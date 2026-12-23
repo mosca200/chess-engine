@@ -15,6 +15,104 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 
 `verifica.ps1` esegue in serie regole, confronto con chess.js, minimax, interruzioni e protocollo con partita. Interrompe la suite al primo errore con stato diverso da zero. Ogni esecuzione scrive una nuova cartella in `ricerca/runs` con data UTC e millisecondi, riepilogo, hash dei file, tempi e log. I test C++ usano controlli attivi anche con `NDEBUG`. Per una copia priva del solo modulo Node, ripristinarlo dal lockfile in **una copia separata** del laboratorio con `npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund`. Il motore resta indipendente da Node e da altri motori.
 
+## T03-04 · Riuso delle difese
+
+Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/6feb410bacf215fa029b7b8d3e9b8a411de12f29/ORCHESTRATORE.md) confronta SogliaConferma e PVS sulle stesse 320 FEN di T03-02. Il [rapporto](runs/20261223T233846980Z-T03-04-d4/risultati.md) documenta un aumento di visite e di tempo con entrambi i metodi. `ReuseDefense` resta spenta. AlphaBeta è la modalità iniziale.
+
+### Opzione UCI e ambito
+
+Il motore annuncia `option name ReuseDefense type check default false`. Dopo `uciok`, per il caso di prova della difesa tranquilla si possono inviare queste righe.
+
+```text
+setoption name SearchMode value SogliaConferma
+setoption name ReuseDefense value true
+setoption name TraceQuestions value true
+position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+go depth 4
+```
+
+Dopo `bestmove` si può ripetere con `setoption name SearchMode value PVS`. Per disattivare riuso e tracce inviare `setoption name ReuseDefense value false` e `setoption name TraceQuestions value false`. Ogni `go` acquisisce le opzioni correnti.
+
+Il riuso agisce soltanto nell’iterazione d4 della radice e nei due metodi indicati, anche se la ricerca prosegue oltre d4. In `decide` e in ogni invocazione di `visit` la coppia locale conserva la candidata e la risposta legale che ha causato l’ultimo taglio beta nel figlio. Letture dirette della TT, terminali, reclami immediati e ricerche interrotte non la aggiornano. La coppia scade all’uscita dal padre.
+
+Per una candidata diversa, se il figlio ha almeno una semimossa ordinaria, il motore cerca la risposta completa nell’elenco legale, comprese le promozioni. Se presente la porta in testa o subito dopo la mossa legale della TT, mantenendo stabili le altre. Coincidenze, suggerimenti illegali e verifiche sulla candidata di origine lasciano invariato l’ordine. La ricerca usa finestra, storia e regole del nuovo figlio. Nessun trasferimento di valori o limiti. Ordine iniziale e spareggio alla radice, quiescenza e parametri restano invariati.
+
+### Verificare la raccolta pubblicata
+
+Dalla radice del repository con Node.js 24.14.0, i comandi seguenti usano i soli file versionati e non avviano il motore. I test includono casi di dati alterati e intervalli che toccano lo zero.
+
+```powershell
+$id = '20261223T233846980Z-T03-04-d4'
+node .\ricerca\difese\test.mjs
+if ($LASTEXITCODE) { throw 'Test del protocollo falliti' }
+node .\ricerca\difese\test-analisi.mjs
+if ($LASTEXITCODE) { throw 'Test dei calcoli falliti' }
+node .\ricerca\difese\congela.mjs $id --verifica
+if ($LASTEXITCODE) { throw 'Manifesto o calendario non conforme' }
+node .\ricerca\difese\riepilogo.mjs $id --verifica
+if ($LASTEXITCODE) { throw 'Raccolta o prodotti non conformi' }
+```
+
+Il riepilogo controlla hash, rotazioni e 12 precedenze immediate per FEN, dati T03-02, livelli, punteggi PVS, intervalli a soglia, domande e finestre, contatori e costi delle tracce. Ricostruisce e confronta byte per byte sei file. Senza `--verifica` riscrive questi sei prodotti.
+
+| File | Contenuto |
+|---|---|
+| `posizioni.csv` | Una riga per FEN e configurazione, limiti finali, visite, quattro tempi in ms, posti e riga della traccia |
+| `coppie.csv` | Una riga per FEN e metodo, acceso meno spento, tempi sommati su quattro giri e costi dei tentativi |
+| `difese.csv` | Conteggi per FEN, configurazione attiva, padre e tipo. La riga `total` include le successive tre classi |
+| `estremi.json` | Figli della radice e prima risposta anticipata ai due estremi di ciascun metodo |
+| `risultati.json`, `risultati.md` | Misure, bootstrap, contrasti, decisione e rapporto leggibile |
+
+Per ripetere anche la verifica indipendente degli ordini e delle mosse legali serve chess.js 1.4.0 dal lockfile, come per la [suite](#compilare-e-verificare). Il comando confronta il risultato con [legali.json](runs/20261223T233846980Z-T03-04-d4/legali.json). Il riepilogo senza chess.js usa il controllo archiviato, ne verifica versione, hash del modulo e delle tracce e riscontra i conteggi.
+
+```powershell
+node .\ricerca\difese\legali.mjs $id --verifica
+if ($LASTEXITCODE) { throw 'Differenze negli ordini o nelle mosse legali' }
+```
+
+### Leggere una traccia
+
+`TraceQuestions` aggiunge in PVS e SogliaConferma a d4 un record per figlio ordinario completato, a riuso sia acceso sia spento. Il formato è in postordine, con `0000` per mossa assente. I numeri di visita sono cumulativi nel singolo `go`.
+
+```text
+info string defense parent start nodes ply alpha beta value move source reply tt cut exit before after capture cutCapture attempt cost score
+```
+
+- `parent` e `start` sono le visite di ingresso di padre e figlio. `nodes` include il figlio e i suoi discendenti. `ply` va da 1 a 3. Finestra e valore sono nel verso del figlio.
+- `move` è la candidata, `source reply` la coppia all’ingresso, `tt` il suggerimento legale della tabella e `cut` la risposta effettiva del taglio. `exit` vale 0 per ricerca, 1 per TT diretta, 2 per terminale e 3 per reclamo immediato.
+- `before after` sono i posti da 1 dopo l’ordinamento ordinario e dopo il riuso. Zero indica nessuna difesa legale proposta. `capture cutCapture` indicano le catture della risposta proposta se legale e di quella che taglia.
+- `attempt cost score` registrano prima visita, costo inclusivo e risultato della sola risposta spostata e provata. Restano zero quando il suggerimento TT ha già tagliato. La somma dei costi può includere prove annidate. Il conteggio distinto usa l’unione degli intervalli di visita.
+
+`tracce.jsonl.gz` contiene blocchi gzip concatenati. Per leggere le righe citate nel rapporto, indicare il numero della riga JSONL e l’indice in `lines`, entrambi da 1. Questo esempio mostra il controllo, il taglio d’origine e il tentativo fallito in `03eEH`.
+
+```powershell
+node .\ricerca\difese\estrai.mjs $id 769:158 770:157 770:158
+```
+
+### Riprodurre il protocollo in una nuova cartella
+
+La consegna usa una sola raccolta. Per riprodurla separatamente, compilare e superare la suite come sopra. Il congelamento senza ID verifica gli hash dell’ultima suite T03-04, usa le 320 FEN di T03-02 e crea un nuovo archivio. Il generatore Mulberry32 usa il seme `30304` per il calendario e `123456789` per i 10.000 ricampionamenti appaiati per FEN. Inserire l’ID appena stampato.
+
+```powershell
+node .\ricerca\difese\congela.mjs
+if ($LASTEXITCODE) { throw 'Congelamento fallito' }
+$nuovo = Read-Host 'ID appena congelato'
+node .\ricerca\difese\congela.mjs $nuovo --verifica
+if ($LASTEXITCODE) { throw 'Calendario non riproducibile' }
+node .\ricerca\difese\misura.mjs $nuovo
+if ($LASTEXITCODE) { throw 'Raccolta incompleta, vedere anomalie.json e raccolta.json' }
+node .\ricerca\difese\legali.mjs $nuovo
+if ($LASTEXITCODE) { throw 'Controllo di legalità fallito' }
+node .\ricerca\difese\riepilogo.mjs $nuovo
+if ($LASTEXITCODE) { throw 'Analisi fallita' }
+node .\ricerca\difese\riepilogo.mjs $nuovo --verifica
+if ($LASTEXITCODE) { throw 'Ricostruzione fallita' }
+```
+
+`misura.mjs` rifiuta una cartella già usata. Registra otto riscaldamenti fuori campione, 5.120 tempi esterni da `go depth 4` a `bestmove` con tracce disattivate e poi, in un processo separato, 1.280 tracce. Un solo eseguibile, un thread, 120 MiB di TT e una generazione nuova per ricerca. I tempi delle tracce sono esclusi.
+
+Le sezioni storiche restano valide per la ricostruzione offline. Per **nuove misure con i motori precedenti** usare una copia del commit di consegna corrispondente, [e0cf428 per T03-02](https://github.com/mosca200/chess-engine/commit/e0cf4288832bb07e155dcabf8f8004ee9c0e6a80) o [a624484 per T03-03](https://github.com/mosca200/chess-engine/commit/a6244845730f36ebb4586ee310cd940b997820b6). La verifica della replica pubblicata identifica i vecchi sorgenti tramite gli hash del manifesto e della suite storica.
+
 ## T03-03 · Replica su 960 posizioni
 
 Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/4024c727b7ee2f5d3649572261a5df1b00e3b6de/ORCHESTRATORE.md) fissa la replica a d4. Il [rapporto](runs/20261223T230937570Z-T03-03-d4/risultati.md) usa unicamente le 960 nuove posizioni. Il motore e la configurazione sono quelli di [e0cf428](https://github.com/mosca200/chess-engine/commit/e0cf4288832bb07e155dcabf8f8004ee9c0e6a80).

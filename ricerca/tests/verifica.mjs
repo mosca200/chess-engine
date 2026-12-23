@@ -6,7 +6,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
-const id = new Date().toISOString().replaceAll(/[-:.]/g, '') + '-T03-02'
+const id = new Date().toISOString().replaceAll(/[-:.]/g, '') + '-T03-04'
 const run = join(root, 'runs', id)
 mkdirSync(run, { recursive: true })
 const start = performance.now()

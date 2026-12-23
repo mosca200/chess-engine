@@ -77,7 +77,16 @@ export function frozen(id) {
   const { build, cases, preparation } = manifest
   assert.equal(manifest.id, id)
   assert.deepEqual(manifest.protocol, protocol)
-  assert.deepEqual(manifest.scripts, digests(root, scripts))
+  // La replica pubblicata identifica i sorgenti di a624484. Il manifesto
+  // fissa gli hash originali anche dopo l'evoluzione del motore e del client.
+  const archived = id === '20261223T230937570Z-T03-03-d4'
+  if (archived) {
+    assert.equal(manifestHash, '23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d')
+    for (const file of scripts) {
+      if (!['misure/sessione.mjs', 'replica/protocollo.mjs'].includes(file))
+        assert.equal(hash(join(root, file)), manifest.scripts[file], file)
+    }
+  } else assert.deepEqual(manifest.scripts, digests(root, scripts))
   assert.deepEqual(manifest.sha256, digests(dir, archives))
   const { report, test } = checkedSuite(build.suite)
   assert.equal(build.approved, approved)
@@ -86,6 +95,7 @@ export function frozen(id) {
   assert.equal(build.binary, test.sha256['build/motore.exe'])
   assert.equal(build.generator, test.sha256['build/regole.exe'])
   for (const [file, digest] of Object.entries(test.sha256)) {
+    if (archived && (file.startsWith('src/') || file.startsWith('tests/'))) continue
     if (!file.startsWith('build/') && !file.includes('node_modules/')) assert.equal(hash(join(root, file)), digest, file)
   }
 

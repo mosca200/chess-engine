@@ -28,13 +28,16 @@ struct Variant {
     std::uint64_t questionsD4 = 0, nodesD4 = 0;
     int rivalsD4 = 0, changedFirst = 0, equalUpper = 0, maxUpper = 0, tiedBestD4 = 0;
     int successes = 0, failures = 0;
+    bool reuse = false;
+    int reordered = 0, tried = 0;
 
     std::string label() const {
         const char* method = mode == SearchMode::AlphaBeta ? "AlphaBeta"
                            : mode == SearchMode::PVS ? "PVS"
                            : mode == SearchMode::SogliaU3 ? "SogliaU3"
                            : mode == SearchMode::SogliaConferma ? "SogliaConferma" : "Soglia";
-        return std::string("metodo=") + method + (engine.bytes() ? " tt=1" : " tt=0");
+        return std::string("metodo=") + method + (engine.bytes() ? " tt=1" : " tt=0") +
+            (reuse ? " riuso=1" : "");
     }
 
     // Un solo rapporto finale per radice. I rapporti intermedi sono cumulativi.
@@ -380,6 +383,7 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
         Limits limits;
         limits.depth = depth;
         limits.mode = variant.mode;
+        limits.reuseDefense = variant.reuse;
         const bool u3 = limits.mode == SearchMode::SogliaU3;
         const bool confirm = limits.mode == SearchMode::SogliaConferma;
         const bool threshold = usesThreshold(limits.mode);
@@ -405,7 +409,7 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
                     + " mossa=" + q.move.uci() + " t=" + std::to_string(q.threshold)
                     + " prima=" + range(q.before) + " dopo=" + range(q.after));
             if (depth == 4 && limits.mode == SearchMode::Soglia) control.trace.push_back(q);
-            if ((u3 && (q.depth < 4 || !proof.sawRival)) || (confirm && !proof.confirmed)) {
+            if ((u3 && (q.depth < 4 || !proof.sawRival)) || (confirm && !variant.reuse && !proof.confirmed)) {
                 const auto context = mode + " d=" + std::to_string(q.depth) + " FEN=" + fen;
                 check(questions < control.trace.size(), "Prefisso piu' lungo " + context);
                 const auto& original = control.trace[questions];
@@ -446,7 +450,7 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
                 announced = 0;
                 proof.finish(r, b.claimable(), variant, mode, fen);
                 check(r.nodes == questionNodes + d, mode + " visite per domanda incoerenti FEN=" + fen);
-                if (depth == 4) {
+                if (depth == 4 && !variant.reuse) {
                     auto& original = control.levels[d - 1];
                     if (limits.mode == SearchMode::Soglia) original = r;
                     else if (d < 4 || (confirm && !proof.confirmed))
@@ -507,7 +511,14 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
                       << " valutazioni=" << r.evaluations << " domande=" << r.questions
                       << " interrotte=" << r.interruptedQuestions << " aperte=" << r.openDecisions << '\n';
         };
-        const auto result = variant.engine.run(b, limits, stop, validate, onQuestion, onRoot);
+        Search::DefenseObserver onDefense;
+        if (variant.reuse) onDefense = [&](const DefenseTrace& e) {
+            check(completed == 3 && e.ply >= 1 && e.ply <= 3,
+                  "Difesa fuori d4 o in quiescenza " + mode);
+            if (e.before > e.after) ++variant.reordered;
+            if (e.attemptNodes) ++variant.tried;
+        };
+        const auto result = variant.engine.run(b, limits, stop, validate, onQuestion, onRoot, onDefense);
         check(completed == depth && result.depth == depth && result.interval == last.interval &&
               result.best == last.best && result.questions == questions && result.openDecisions == open &&
               !result.interruptedQuestions && result.nodes == last.nodes, mode + " esito finale incoerente FEN=" + fen);
@@ -576,6 +587,43 @@ void confirmationTests(Search& tt, Search& plain) {
     std::cout << "Minimax T03-02 radici=" << count.positions << " coppie=" << count.pairs
               << " confronti=" << variants.size() * count.pairs << " nodiMinimax=" << count.nodes
               << " differenze=0\n";
+}
+
+void defenseTests(Search& tt, Search& plain) {
+    Counters count;
+    std::array<Variant, 4> variants{{
+        {SearchMode::PVS, plain}, {SearchMode::PVS, tt},
+        {SearchMode::SogliaConferma, plain}, {SearchMode::SogliaConferma, tt}
+    }};
+    for (auto& v : variants) v.reuse = true;
+    auto test = [&](const std::string& name, const std::string& fen) {
+        compare("difesa-" + name, Board(fen), variants, count, 4);
+    };
+    test("tranquilla", "7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1");
+    test("stessa-candidata", "7k/8/8/3p4/4P3/8/2K5/8 b - - 0 1");
+    test("conferma", "8/8/5k2/8/8/2P5/3K4/8 w - - 0 1");
+    test("promozione", "8/k1P5/2K5/8/8/8/8/8 w - - 0 1");
+    test("en-passant", "k7/8/8/3pP3/4K3/8/8/8 w - d6 0 2");
+    test("reclamo", "7k/8/8/8/8/8/P7/K7 b - - 99 51");
+    test("terminale", "7k/8/5KQ1/8/8/8/8/8 w - - 0 1");
+    test("rivale", "7r/3k2p1/8/8/8/8/1P6/R3K3 w Q - 1 2");
+    test("sondaggio", "7r/4k1p1/8/8/8/8/1P6/R3K3 w Q - 1 2");
+    test("cattura", "4k3/6pr/8/8/8/8/1P6/R3K3 w Q - 1 2");
+    std::uint64_t answers = 0, d4 = 0;
+    for (const auto& v : variants) {
+        check(v.comparisons == count.pairs && v.ties && v.tried && v.reordered >= v.tried,
+              "Copertura riuso " + v.label());
+        if (v.mode == SearchMode::PVS) check(v.probes && v.researches, "Copertura PVS " + v.label());
+        else check(v.questionsD4 && v.successes && v.failures, "Copertura conferme " + v.label());
+        answers += v.questions;
+        d4 += v.questionsD4;
+        std::cout << "Difese " << v.label() << " confronti=" << v.comparisons
+                  << " domande=" << v.questions << " domandeD4=" << v.questionsD4
+                  << " cambiOrdine=" << v.reordered << " tentativi=" << v.tried << '\n';
+    }
+    std::cout << "Minimax T03-04 radici=" << count.positions << " coppie=" << count.pairs
+              << " confronti=" << variants.size() * count.pairs << " nodiMinimax=" << count.nodes
+              << " risposte=" << answers << " risposteD4=" << d4 << " differenze=0\n";
 }
 
 void runTests() {
@@ -653,6 +701,7 @@ void runTests() {
               << " reclamiTranquilliQ=" << count.quietClaims << '\n';
     priorityTests(tt, plain);
     confirmationTests(tt, plain);
+    defenseTests(tt, plain);
 }
 }  // namespace
 

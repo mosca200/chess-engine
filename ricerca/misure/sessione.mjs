@@ -52,16 +52,22 @@ export function session(exe) {
     assert.deepEqual(lines, ['readyok'])
   }
   return {
-    async init({ u3 = false, confirmation = false, trace = false } = {}) {
+    async init({ u3 = false, confirmation = false, trace = false, defense = false } = {}) {
       const { lines } = await exchange('uci', 'uciok')
       assert.ok(lines.includes('option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia' +
         (u3 ? ' var SogliaU3' : '') + (confirmation ? ' var SogliaConferma' : '')))
       if (u3) assert.ok(lines.includes('option name TraceQuestions type check default false'))
+      if (defense) assert.ok(lines.includes('option name ReuseDefense type check default false'))
       await ready(['ucinewgame', ...(trace ? ['setoption name TraceQuestions value true'] : [])])
       return lines
     },
     async search(fen, trial) {
-      await ready(['setoption name SearchMode value ' + trial.mode, 'position fen ' + fen])
+      const options = ['setoption name SearchMode value ' + trial.mode]
+      if (trial.reuse !== undefined) {
+        assert.equal(typeof trial.reuse, 'boolean')
+        options.push('setoption name ReuseDefense value ' + trial.reuse)
+      }
+      await ready([...options, 'position fen ' + fen])
       const go = trial.budget === 'd4' ? 'go depth 4' : command(trial.budget)
       Object.assign(trial, await exchange(go, 'bestmove'))
       await ready([]) // Intercetta anche risposte duplicate o tardive.

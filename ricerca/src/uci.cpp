@@ -101,7 +101,7 @@ struct Request {
     bool trace = false;
 };
 
-void setOption(std::istringstream& in, SearchMode& mode, bool& trace) {
+void setOption(std::istringstream& in, SearchMode& mode, bool& trace, bool& reuseDefense) {
     std::string nameTag, name, valueTag, value, extra;
     if (!(in >> nameTag >> name >> valueTag >> value) || in >> extra)
         throw std::invalid_argument("setoption non valido");
@@ -109,10 +109,11 @@ void setOption(std::istringstream& in, SearchMode& mode, bool& trace) {
         for (char& c : *token) c = static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
     if (nameTag != "name" || valueTag != "value")
         throw std::invalid_argument("opzione sconosciuta");
-    if (name == "tracequestions") {
+    if (name == "tracequestions" || name == "reusedefense") {
         if (value != "true" && value != "false")
-            throw std::invalid_argument("TraceQuestions richiede true o false");
-        trace = value == "true";
+            throw std::invalid_argument(name == "tracequestions" ? "TraceQuestions richiede true o false"
+                                                                : "ReuseDefense richiede true o false");
+        (name == "tracequestions" ? trace : reuseDefense) = value == "true";
         return;
     }
     if (name != "searchmode") throw std::invalid_argument("opzione sconosciuta");
@@ -179,6 +180,7 @@ class Session {
     Search search_;
     SearchMode mode_ = SearchMode::AlphaBeta;
     bool trace_ = false;
+    bool reuseDefense_ = false;
     std::thread worker_;
     std::atomic_bool stop_{false};
 
@@ -190,6 +192,7 @@ class Session {
     void think(Request req) {
         Search::Observer question;
         Search::RootObserver initial;
+        Search::DefenseObserver defense;
         if (req.trace) {
             initial = [](int depth, Move move, Interval bounds, int u3) {
                 if (depth == 3 || depth == 4)
@@ -201,10 +204,17 @@ class Session {
                     send("info string question ", q.depth, " ", q.move.uci(), " ", q.threshold,
                          " ", q.value, " ", static_cast<int>(q.kind), " ", q.previousUpper, " ", q.nodes);
             };
+            defense = [](const DefenseTrace& e) {
+                send("info string defense ", e.parent, " ", e.start, " ", e.nodes, " ", e.ply,
+                     " ", e.alpha, " ", e.beta, " ", e.value, " ", e.candidate.uci(), " ", e.source.uci(),
+                     " ", e.reply.uci(), " ", e.tt.uci(), " ", e.cutoff.uci(), " ", static_cast<int>(e.exit),
+                     " ", e.before, " ", e.after, " ", e.capture, " ", e.cutCapture,
+                     " ", e.attemptStart, " ", e.attemptNodes, " ", e.attemptScore);
+            };
         }
         Report r = search_.run(*board_, req.limits, stop_, [&](const Report& level) {
             iteration(level, req.limits.mode);
-        }, question, initial);
+        }, question, initial, defense);
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
         if (r.plyLimit) send("info string limite di sicurezza raggiunto, iterazione scartata");
@@ -238,9 +248,10 @@ public:
                     send("id author Progetto Ricerca");
                     send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma");
                     send("option name TraceQuestions type check default false");
+                    send("option name ReuseDefense type check default false");
                     send("uciok");
                 } else if (cmd == "setoption") {
-                    setOption(in, mode_, trace_);
+                    setOption(in, mode_, trace_, reuseDefense_);
                 } else if (cmd == "isready") {
                     send("readyok");
                 } else if (cmd == "stop") {
@@ -265,6 +276,7 @@ public:
                     auto req = readGo(in, board_->white());
                     // Solo il thread UCI legge mode_. Ogni go ne riceve una copia.
                     req.limits.mode = mode_;
+                    req.limits.reuseDefense = reuseDefense_;
                     req.trace = trace_;
                     stop_.store(false, std::memory_order_relaxed);
                     // Budget utile nullo: la sola riserva legale non richiede

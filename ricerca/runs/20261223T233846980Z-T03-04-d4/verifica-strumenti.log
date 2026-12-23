@@ -1,0 +1,428 @@
+T03-04 · Verifiche su Windows x64, Node.js 24.14.0
+Comandi dalla radice del repository. Orari delle raccolte in UTC.
+Suite Release in ricerca/runs/20261223T233528650Z-T03-04/, compilazione.log e verifica.json.
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+OK 6565 ms 20261223T233528650Z-T03-04
+Uscita 0
+
+Rotazioni, controlli negativi e congelamento prima delle ricerche
+node .\ricerca\difese\test.mjs
+node .\ricerca\difese\congela.mjs
+OK · rotazioni, 12 precedenze, prefissi, limiti, controllo PVS e rifiuto di dati alterati
+20261223T233846980Z-T03-04-d4 congelato f8732eeacae6b7a6a2e5b0bf447b239e3ac0b17e970a31932ec816c6925f0daa { riscaldamento: 8, misure: 5120, tracce: 1280 }
+Calendario b68dc41d30b7e48242ec2d4c250ef34949360c1a88b73b1420fdf1575894027f 320 FEN, 16 posti e 12 precedenze distinte per FEN
+Uscita 0
+
+Ripetibilità del calendario prima delle ricerche
+node .\ricerca\difese\congela.mjs 20261223T233846980Z-T03-04-d4 --verifica
+20261223T233846980Z-T03-04-d4 verificato f8732eeacae6b7a6a2e5b0bf447b239e3ac0b17e970a31932ec816c6925f0daa { riscaldamento: 8, misure: 5120, tracce: 1280 }
+Calendario b68dc41d30b7e48242ec2d4c250ef34949360c1a88b73b1420fdf1575894027f 320 FEN, 16 posti e 12 precedenze distinte per FEN
+Uscita 0
+
+Raccolta unica, misure e tracce in processi successivi
+node .\ricerca\difese\misura.mjs 20261223T233846980Z-T03-04-d4
+20261223T233846980Z-T03-04-d4 f8732eeacae6b7a6a2e5b0bf447b239e3ac0b17e970a31932ec816c6925f0daa { riscaldamento: 8, misure: 5120, tracce: 1280 }
+misure 320 / 5120
+misure 640 / 5120
+misure 960 / 5120
+misure 1280 / 5120
+misure 1600 / 5120
+misure 1920 / 5120
+misure 2240 / 5120
+misure 2560 / 5120
+misure 2880 / 5120
+misure 3200 / 5120
+misure 3520 / 5120
+misure 3840 / 5120
+misure 4160 / 5120
+misure 4480 / 5120
+misure 4800 / 5120
+misure 5120 / 5120
+Misure complete, inizio tracce separate
+tracce 160 / 1280
+tracce 320 / 1280
+tracce 480 / 1280
+tracce 640 / 1280
+tracce 800 / 1280
+tracce 960 / 1280
+tracce 1120 / 1280
+tracce 1280 / 1280
+20261223T233846980Z-T03-04-d4 OK { riscaldamento: 8, misure: 5120, tracce: 1280 }
+Uscita 0
+
+Verifica indipendente delle mosse e degli ordini
+node .\ricerca\difese\legali.mjs 20261223T233846980Z-T03-04-d4
+20261223T233846980Z-T03-04-d4 chess.js 1.4.0 {
+  traces: 1280,
+  children: 1778848,
+  searched: 1660564,
+  cuts: 1566601,
+  offers: 756547,
+  legal: 655976,
+  illegal: 100571,
+  changes: 415495
+} differenze=0
+Uscita 0
+
+Ricostruzione del controllo di legalità
+node .\ricerca\difese\legali.mjs 20261223T233846980Z-T03-04-d4 --verifica
+20261223T233846980Z-T03-04-d4 chess.js 1.4.0 {
+  traces: 1280,
+  children: 1778848,
+  searched: 1660564,
+  cuts: 1566601,
+  offers: 756547,
+  legal: 655976,
+  illegal: 100571,
+  changes: 415495
+} differenze=0
+Uscita 0
+
+Test del protocollo, dell’analisi e generazione dei sei prodotti
+node .\ricerca\difese\test.mjs
+if ($LASTEXITCODE) {throw 'Test T03-04'}
+node .\ricerca\difese\test-analisi.mjs
+if ($LASTEXITCODE) {throw 'Verifica analisi'}
+node .\ricerca\difese\congela.mjs 20261223T233846980Z-T03-04-d4 --verifica
+if ($LASTEXITCODE) {throw 'Calendario'}
+node .\ricerca\difese\riepilogo.mjs 20261223T233846980Z-T03-04-d4
+OK · rotazioni, 12 precedenze, prefissi, limiti, controllo PVS e rifiuto di dati alterati
+OK · sommatorie, bootstrap appaiato, soglie di decisione, visite distinte e anomalie nelle tracce
+20261223T233846980Z-T03-04-d4 verificato f8732eeacae6b7a6a2e5b0bf447b239e3ac0b17e970a31932ec816c6925f0daa { riscaldamento: 8, misure: 5120, tracce: 1280 }
+Calendario b68dc41d30b7e48242ec2d4c250ef34949360c1a88b73b1420fdf1575894027f 320 FEN, 16 posti e 12 precedenze distinte per FEN
+20261223T233846980Z-T03-04-d4 ricostruiti 6 file {
+  positions: 320,
+  completed: 5120,
+  traces: 1280,
+  rotations: 1280,
+  precedences: 3840,
+  levels: 20480,
+  pairedLevels: 5120,
+  samePrefix: 7680,
+  historical: 2560,
+  incomplete: 0,
+  mismatches: 0
+} {
+  complete: true,
+  validated: true,
+  SogliaConferma: {
+    visits: 'aggravio',
+    noSlower: false,
+    time: 'aggravio',
+    replicate: false
+  },
+  PVS: {
+    visits: 'aggravio',
+    noSlower: false,
+    time: 'aggravio',
+    replicate: false
+  },
+  greaterForThreshold: true
+}
+S1 S0 visite 522013 14.36414907744285 [ 10.598411738242453, 18.34557718706925 ] tempo 3681.5848 8.82050921568648 [ 6.489422464878263, 11.141359776970985 ]
+P1 P0 visite 590916 17.465550880007616 [ 13.998593365437678, 21.02446476135008 ] tempo 4334.0177 10.825802370774094 [ 8.842207321412014, 12.828948083240137 ]
+S0 P0 visite 250815 7.413273873053209 [ 2.856966607502867, 12.640609375629321 ] tempo 1704.7669 4.258281997241775 [ 1.2217408197237718, 7.607955491138076 ]
+S1 P1 visite 181912 4.577278819919989 [ 0.9139615350492395, 8.735672951415307 ] tempo 1052.334 2.371822212806262 [ -0.2822958454140815, 5.220327178317259 ]
+Differenza in punti percentuali {
+  estimate: -3.101401802564766,
+  ci95: [ -5.622743119351242, -0.9176929564463379 ]
+}
+Uscita 0
+
+Ricostruzione in sola lettura senza motore, moduli chess.js o accesso in scrittura
+node --permission --allow-fs-read=.\ricerca\difese --allow-fs-read=.\ricerca\runs --allow-fs-read=.\ricerca\misure --allow-fs-read=.\ricerca\ordine --allow-fs-read=.\laboratorio\alberi.mjs --allow-fs-read=.\laboratorio\risultati .\ricerca\difese\riepilogo.mjs 20261223T233846980Z-T03-04-d4 --verifica
+20261223T233846980Z-T03-04-d4 verificati 6 file byte per byte {
+  positions: 320,
+  completed: 5120,
+  traces: 1280,
+  rotations: 1280,
+  precedences: 3840,
+  levels: 20480,
+  pairedLevels: 5120,
+  samePrefix: 7680,
+  historical: 2560,
+  incomplete: 0,
+  mismatches: 0
+} {
+  complete: true,
+  validated: true,
+  SogliaConferma: {
+    visits: 'aggravio',
+    noSlower: false,
+    time: 'aggravio',
+    replicate: false
+  },
+  PVS: {
+    visits: 'aggravio',
+    noSlower: false,
+    time: 'aggravio',
+    replicate: false
+  },
+  greaterForThreshold: true
+}
+S1 S0 visite 522013 14.36414907744285 [ 10.598411738242453, 18.34557718706925 ] tempo 3681.5848 8.82050921568648 [ 6.489422464878263, 11.141359776970985 ]
+P1 P0 visite 590916 17.465550880007616 [ 13.998593365437678, 21.02446476135008 ] tempo 4334.0177 10.825802370774094 [ 8.842207321412014, 12.828948083240137 ]
+S0 P0 visite 250815 7.413273873053209 [ 2.856966607502867, 12.640609375629321 ] tempo 1704.7669 4.258281997241775 [ 1.2217408197237718, 7.607955491138076 ]
+S1 P1 visite 181912 4.577278819919989 [ 0.9139615350492395, 8.735672951415307 ] tempo 1052.334 2.371822212806262 [ -0.2822958454140815, 5.220327178317259 ]
+Differenza in punti percentuali {
+  estimate: -3.101401802564766,
+  ci95: [ -5.622743119351242, -0.9176929564463379 ]
+}
+Uscita 0
+
+Righe grezze citate per gli estremi
+node .\ricerca\difese\estrai.mjs 20261223T233846980Z-T03-04-d4 1174:167 1173:168 1174:168 770:157 769:158 770:158 732:10 731:11 732:11 208:7 207:8 208:8
+207:8 03SUf P0 info string defense 12450 12588 4 3 -149 -148 1077 a2a4 0000 0000 0000 e5g4 0 0 0 0 1 0 0 0
+208:7 03SUf P1 info string defense 12450 12571 17 3 -149 -148 -58 g4g7 g4e6 e7e6 0000 e5d3 0 0 0 0 1 0 0 0
+208:8 03SUf P1 info string defense 12450 12588 14 3 -149 -148 164 a2a4 g4g7 e5d3 0000 e5d3 0 2 1 1 1 12589 13 164
+731:11 022Py P0 info string defense 6482 7896 392 3 212 213 222 a1e1 0000 0000 0000 g8g5 0 0 0 0 0 0 0 0
+732:10 022Py P1 info string defense 6482 7409 487 3 212 213 222 a1d1 h3h6 h7h6 0000 g8g5 0 0 0 0 0 0 0 0
+732:11 022Py P1 info string defense 6482 7896 53 3 212 213 222 a1e1 a1d1 g8g5 0000 g8g5 0 4 1 0 0 7897 52 222
+769:158 03eEH S0 info string defense 4634 4709 21 3 -16 -15 -7 b6b5 0000 0000 0000 b2f6 0 0 0 0 1 0 0 0
+770:157 03eEH S1 info string defense 4634 4703 6 3 -16 -15 234 c5d4 h7h5 b2e5 0000 b2d4 0 0 0 0 1 0 0 0
+770:158 03eEH S1 info string defense 4634 4709 27 3 -16 -15 -7 b6b5 c5d4 b2d4 0000 b2f6 0 6 1 0 1 4710 6 -218
+1173:168 02y4j S0 info string defense 3932 4024 8 3 -201 -200 125 b2e5 0000 0000 0000 d6e5 0 0 0 0 1 0 0 0
+1174:167 02y4j S1 info string defense 3932 4018 6 3 -201 -200 107 b2d4 d1d6 e7d6 0000 e4f3 0 0 0 0 1 0 0 0
+1174:168 02y4j S1 info string defense 3932 4024 7 3 -201 -200 107 b2e5 b2d4 e4f3 0000 e4f3 0 2 1 1 1 4025 6 107
+Uscita 0
+
+Ricalcolo indipendente dai dialoghi compressi, tempi in ns
+@'
+import fs from 'node:fs'
+import {gunzipSync} from 'node:zlib'
+import assert from 'node:assert/strict'
+const dir="ricerca/runs/20261223T233846980Z-T03-04-d4/"
+const read=f=>fs.readFileSync(dir+f)
+const official=JSON.parse(read('risultati.json'))
+const rows=gunzipSync(read('misure.jsonl.gz')).toString().trimEnd().split('\n').map(l=>JSON.parse(l))
+assert.equal(rows.length,5120)
+const set=new Set(), by={}, base=['S0','S1','P0','P1']
+for (const r of rows) {
+ const key=r.id+r.code+r.rep
+ assert(!set.has(key))
+ set.add(key)
+ const infos=r.lines.filter(t=>/^info depth/.test(t))
+ assert.equal(infos.length,4)
+ const [,,d3,n]=infos.map(t=>Number(t.match(/ nodes (\d+)/)[1]))
+ const pos=by[r.id]??={}
+ const a=pos[r.code]??={m:infos.map(t=>t.split(' ').at(-1)),d:n-d3,n,t:0}
+ assert.equal(r.code,(r.mode==='PVS'?'P':'S')+Number(r.reuse))
+ assert.deepEqual(infos.map(t=>t.split(' ').at(-1)),a.m)
+ assert.equal(a.n,n)
+ assert.equal(a.d,n-d3)
+ a.t+=Math.round(r.wallMs*1e6)
+}
+const ids=Object.keys(by).sort()
+assert.equal(ids.length,320)
+for(const id of ids) for(const c of base) assert.deepEqual(by[id][c].m,by[id].P0.m)
+const ratio=(x,y)=>(x/y-1)*100
+const compare=([a,b,c,d])=>[ratio(b,a),ratio(d,c),ratio(a,c),ratio(b,d),ratio(b,a)-ratio(d,c)]
+const almost=(a,b)=>assert(Math.abs(a-b)<1e-10)
+const fields=[['d','d4','d4'],['n','cumulative','nodes'],['t','wallMs','ns']]
+for(const [field,metric,key] of fields) {
+ const data=ids.map(id=>base.map(c=>by[id][c][field]))
+ const sum=[0,0,0,0]
+ for (const costs of data) for(let j=0;j<4;j++) sum[j]+=costs[j]
+ let s=123456789
+ const draws=[[],[],[],[],[]]
+ for(let i=0;i<10000;i++){
+   let a=0,b=0,c=0,d=0
+   for(let j=0;j<320;j++){
+     let z=s=(s+1831565813)|0
+     z=Math.imul(z^z>>>15,z|1)
+     z^=z+Math.imul(z^z>>>7,z|61)
+     const k=Math.trunc(((z^z>>>14)>>>0)*320/2**32)
+     const costs=data[k]
+     a+=costs[0];b+=costs[1];c+=costs[2];d+=costs[3]
+   }
+   compare([a,b,c,d]).forEach((value,i)=>draws[i].push(value))
+ }
+ const expected=[...official.groups.totale.comparisons.map(p=>p[metric]),official.groups.totale.contrast[key]]
+ for(const [i,sample] of draws.entries()){
+   sample.sort((x,y)=>x-y)
+   almost(compare(sum)[i],expected[i].estimate)
+   almost(sample[249],expected[i].ci95[0])
+   almost(sample[9749],expected[i].ci95[1])
+ }
+ console.log(metric, sum, '4 confronti + contrasto: stime e IC 95% confermati')
+}
+console.log('5120 misure, 320 FEN, 15 stime e 30 estremi IC verificati dai messaggi UCI senza importare il riepilogo.')
+'@ | node --input-type=module -
+d4 [ 3634138, 4156151, 3383323, 3974239 ] 4 confronti + contrasto: stime e IC 95% confermati
+cumulative [ 4680059, 5202072, 4448713, 5039629 ] 4 confronti + contrasto: stime e IC 95% confermati
+wallMs [ 41738914500, 45420499300, 40034147600, 44368165300 ] 4 confronti + contrasto: stime e IC 95% confermati
+5120 misure, 320 FEN, 15 stime e 30 estremi IC verificati dai messaggi UCI senza importare il riepilogo.
+Uscita 0
+
+Compatibilità con gli archivi storici
+$ErrorActionPreference = 'Stop'
+node .\ricerca\misure\test.mjs
+if ($LASTEXITCODE) {throw 'Test T02-01C'}
+node .\ricerca\misure\riepilogo.mjs 20261223T214130553Z-T02-01C --verifica
+if ($LASTEXITCODE) {throw 'Archivio T02-01C'}
+node .\ricerca\ordine\test.mjs
+if ($LASTEXITCODE) {throw 'Test T03'}
+node .\ricerca\ordine\riepilogo.mjs 20261223T222011512Z-T03-01-d4 --verifica
+if ($LASTEXITCODE) {throw 'Archivio T03-01'}
+node .\ricerca\ordine\riepilogo.mjs 20261223T224025893Z-T03-02-d4 --verifica
+if ($LASTEXITCODE) {throw 'Archivio T03-02'}
+node .\ricerca\replica\test.mjs
+if ($LASTEXITCODE) {throw 'Test T03-03 campione'}
+node .\ricerca\replica\test-analisi.mjs
+if ($LASTEXITCODE) {throw 'Test T03-03 analisi'}
+node .\ricerca\replica\congela.mjs 20261223T230937570Z-T03-03-d4 --verifica
+if ($LASTEXITCODE) {throw 'Estrazione di archivio T03-03'}
+node .\ricerca\replica\riepilogo.mjs 20261223T230937570Z-T03-03-d4 --verifica
+if ($LASTEXITCODE) {throw 'Archivio T03-03'}
+OK · dialoghi UCI, errori intenzionali, rotazioni, ricampionamento, tempi e visite appaiate
+20261223T214130553Z-T02-01C verificato 7680 ricerche
+{
+  rotations: 1920,
+  fixedPairs: 960,
+  fixedCommonLevels: 1692,
+  noCommonLevel: 22,
+  commonRefs: 1611,
+  commonThree: 1606,
+  rootsWithoutTriple: 0,
+  iterations: 30397
+}
+{
+  group: 'totale',
+  budget: 't50',
+  left: 'Soglia',
+  right: 'PVS',
+  positions: 320,
+  reps: 3,
+  trials: 960,
+  leftDepth: 3.9895833333333335,
+  rightDepth: 4.003125,
+  mean: -0.013541666666666667,
+  ci95: [ -0.04791666666666667, 0.020833333333333332 ],
+  positive: 26,
+  zero: 264,
+  negative: 30,
+  verdict: 'inconcludente',
+  differentMoves: 14,
+  differentPositions: 8
+}
+OK · visite marginali, bootstrap appaiato, tempi, repliche e discordanza nei prefissi
+OK · prefisso, esiti della conferma, esclusione con rivale unica, saldi C − Q − V ed errori intenzionali
+20261223T222011512Z-T03-01-d4 verificato {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaU3',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3675249,
+  rightNodes: 3674579,
+  delta: 670,
+  ratio: 1.0001823338129348,
+  percent: 0.01823338129347607,
+  ci95: [ -0.32577225722796876, 0.4279877680330415 ],
+  verdict: 'inconcludente',
+  savedNodes: 8185,
+  addedNodes: 8855,
+  fewer: 65,
+  equal: 224,
+  more: 31
+}
+20261223T224025893Z-T03-02-d4 verificato {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3634138,
+  rightNodes: 3674579,
+  delta: -40441,
+  ratio: 0.9889943854792617,
+  percent: -1.1005614520738294,
+  ci95: [ -2.2230714489158436, -0.03363365867816978 ],
+  verdict: 'risparmio',
+  savedNodes: 87528,
+  addedNodes: 47087,
+  fewer: 83,
+  equal: 51,
+  more: 186
+}
+OK · campi Lichess, filtri, partite, trasposizioni, simmetrie, arrocco, en passant e calendario
+OK · intervallo per FEN, rapporto delle somme, limite della scelta binaria e decisione
+20261223T230937570Z-T03-03-d4 estrazione verificata 23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d
+Storico 1760 bacino 32768 esaminate 4300 escluse 3340 sovrapposizioni { ids: 0, games: 0, fen: 0, positions: 0, orbits: 0 }
+Brevi 480 lunghe 480 mosse concordi 34930 { riscaldamento: 6, misure: 8640, tracce: 1920 }
+20261223T230937570Z-T03-03-d4 verificati 6 file byte per byte {
+  positions: 960,
+  rotations: 2880,
+  completed: 8640,
+  levels: 34560,
+  pairedLevels: 11520,
+  identicalPrefixLevels: 8640,
+  traces: 1920,
+  reconciled: 787,
+  wholeLevel: 173,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 960,
+  leftNodes: 10443039,
+  rightNodes: 10711365,
+  delta: -268326,
+  ratio: 0.9749494112094957,
+  percent: -2.5050588790504293,
+  ci95: [ -3.6666503256680407, -1.467453555802928 ],
+  verdict: 'risparmio',
+  savedNodes: 403950,
+  addedNodes: 135624,
+  fewer: 246,
+  equal: 179,
+  more: 535
+} {
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  n: 960,
+  leftNs: 87693967800,
+  rightNs: 89163061600,
+  percent: -1.6476484472803252,
+  ci95: [ -2.5096138209176573, -0.854667620454987 ]
+} {
+  n: 960,
+  best: 10307415,
+  costs: {
+    PVS: { visits: 9924540, delta: 382875, percent: 3.85786142229262 },
+    Soglia: { visits: 10711365, delta: -403950, percent: -3.7712280367628215 },
+    SogliaConferma: { visits: 10443039, delta: -135624, percent: -1.2987024179455808 }
+  },
+  gap: 786825,
+  residual: 382875
+} {
+  complete: true,
+  validated: true,
+  visits: 'risparmio',
+  noSlower: true,
+  timeEvidence: 'più rapida',
+  proceed: true
+}
+Uscita 0

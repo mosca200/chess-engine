@@ -44,12 +44,27 @@ struct Question {
     std::uint64_t nodes;
 };
 
+// Solo per la diagnostica. Un record per figlio ordinario completato a d4.
+// parent e start sono numeri di visita, univoci anche in caso di trasposizione.
+enum class ReplyExit { Searched, Table, Terminal, Claim };
+struct DefenseTrace {
+    std::uint64_t parent, start, nodes;
+    int ply, alpha, beta, value;
+    Move candidate, source, reply, tt, cutoff;
+    ReplyExit exit = ReplyExit::Searched;
+    int before = 0, after = 0;  // Posti da 1. Zero se manca una difesa legale.
+    bool capture = false, cutCapture = false;
+    std::uint64_t attemptStart = 0, attemptNodes = 0;
+    int attemptScore = 0;
+};
+
 struct Limits {
     int depth = MaxDepth;
     std::uint64_t nodes = std::numeric_limits<std::uint64_t>::max();
     SearchMode mode = SearchMode::AlphaBeta;
     Clock::time_point start = Clock::now();
     Clock::time_point deadline = Clock::time_point::max();
+    bool reuseDefense = false;
 };
 
 struct Report {
@@ -73,8 +88,10 @@ public:
     using Listener = std::function<void(const Report&)>;
     using Observer = std::function<void(const Question&)>;
     using RootObserver = std::function<void(int, Move, Interval, int)>;
+    using DefenseObserver = std::function<void(const DefenseTrace&)>;
     Report run(Board pos, Limits limits, const std::atomic_bool& stop,
-               Listener listener = {}, Observer observer = {}, RootObserver rootObserver = {});
+               Listener listener = {}, Observer observer = {}, RootObserver rootObserver = {},
+               DefenseObserver defenseObserver = {});
     std::size_t bytes() const { return table_.size() * sizeof(Entry); }
 
 private:

@@ -446,6 +446,37 @@ async function confirmation() {
   console.log('SogliaConferma UCI, arresto durante la conferma a ' + budget + ' nodi e ripetizione integra')
 }
 
+async function defense() {
+  const fen = '7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1'
+  for (const mode of ['PVS', 'SogliaConferma']) {
+    const run = (go = 'go depth 4') => search(position(fen), go, { mode })
+    await ready('setoption name SearchMode value ' + mode, 'setoption name TraceQuestions value true')
+    const off = await run()
+    const records = r => r.notices.filter(s => s.startsWith('info string defense ')).map(s => s.split(' ').slice(3))
+    assert(records(off).length && records(off).every(e => e[9] === '0000' && +e[13] === 0))
+    await ready('setoption name ReuseDefense value true')
+    const invalid = []
+    send('setoption name ReuseDefense value yes', 'isready')
+    await waitFor('readyok', invalid)
+    assert.deepEqual(invalid, ['info string errore ReuseDefense richiede true o false'])
+    const on = await run()
+    assert.deepEqual(on.iterations.slice(0, 3), off.iterations.slice(0, 3))
+    assert.equal(on.move, off.move)
+    const event = records(on).find(e => e[9] === 'g7f6' && e[11] === e[9] && +e[18] >= 2)
+    assert(event && +event[13] > +event[14] && +event[19] >= +event[5])
+    const budget = +event[17]
+    await ready('setoption name TraceQuestions value false')
+    const partial = await run('go nodes ' + budget)
+    assert.equal(partial.nodes, budget)
+    assert.deepEqual(partial.iterations, on.iterations.slice(0, 3))
+    assert.deepEqual(await run(), { ...on, notices: [] })
+    await ready('setoption name ReuseDefense value false')
+    assert.deepEqual(await run(), { ...off, notices: [] })
+    console.log('ReuseDefense UCI ' + mode + ' · g7f6, stop a ' + budget + ' nodi, d3 e ripristino verificati')
+  }
+  await ready('setoption name SearchMode value AlphaBeta')
+}
+
 async function protocol() {
   const id = []
   send('uci')
@@ -455,6 +486,7 @@ async function protocol() {
   assert.deepEqual(id.filter(line => line.startsWith('option name SearchMode ')),
     ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma'])
   assert.ok(id.includes('option name TraceQuestions type check default false'))
+  assert.ok(id.includes('option name ReuseDefense type check default false'))
   await ready('ucinewgame')
   await invalidPosition()
   const fixed = await search(position(), 'go depth 3')
@@ -547,6 +579,7 @@ try {
   await protocol()
   await orderedQuestions()
   await confirmation()
+  await defense()
   await rules()
   await game()
   send('quit')

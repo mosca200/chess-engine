@@ -1,8 +1,10 @@
 #include "search.hpp"
+#include "defense.hpp"
 #include "selection.hpp"
 
 #include <algorithm>
 #include <iostream>
+#include <map>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -425,6 +427,155 @@ void currentClaim(Search& search) {
               << " metodi=3 scelta=a2a3 senza=-696 con=0\n";
 }
 
+void defenseOrder() {
+    using detail::Ranks;
+    using detail::promoteDefense;
+    const Move tt{12, 20}, quiet{8, 24}, base{3, 10}, queen{48, 56, 'q'}, rook{48, 56, 'r'};
+    const std::vector<Move> original{tt, base, queen, quiet, rook};
+    auto moves = original;
+    check(promoteDefense(moves, tt, tt) == Ranks{1, 1} && moves == original, "Difesa uguale alla TT");
+    check(promoteDefense(moves, tt, base) == Ranks{2, 2} && moves == original, "Gia' prima dopo TT");
+    check(promoteDefense(moves, {}, tt) == Ranks{1, 1} && moves == original, "Gia' prima");
+    check(promoteDefense(moves, tt, {48, 56, 'b'}) == Ranks{} && moves == original, "Promozione illegale");
+    check(promoteDefense(moves, tt, rook) == Ranks{5, 2} &&
+          moves == std::vector<Move>{tt, rook, base, queen, quiet}, "TT e sottopromozione");
+    check(promoteDefense(moves, {0, 1}, quiet) == Ranks{5, 1} &&
+          moves == std::vector<Move>{quiet, tt, rook, base, queen}, "TT illegale o ordine instabile");
+    const detail::Refutation saved{queen, quiet};
+    check(saved.forSibling(queen) == Move{} && saved.forSibling(rook) == quiet, "Identita' della sorella");
+    std::cout << "Ordine difese: TT coincidente, prioritaria o illegale, mosse stabili, promozioni distinte\n";
+}
+
+struct DefenseRun {
+    std::vector<Report> levels;
+    std::vector<DefenseTrace> events;
+    Report outcome;
+};
+
+// La visita del padre identifica una singola invocazione, anche se la
+// stessa posizione viene cercata di nuovo con un'altra finestra.
+DefenseRun recorded(Search& search, const Board& b, SearchMode mode, bool reuse, int depth = 4) {
+    DefenseRun run;
+    const std::atomic_bool stop{false};
+    const Limits limits{.depth = depth, .mode = mode, .reuseDefense = reuse};
+    std::map<std::uint64_t, detail::Refutation> pairs;
+    auto observe = [&](const DefenseTrace& e) {
+        check(run.levels.size() == 3 && e.ply >= 1 && e.ply <= 3, "Difesa fuori iterazione o in quiescenza");
+        check(e.start > e.parent && e.nodes > 0 && e.alpha < e.beta, "Intervallo difesa errato");
+        auto& last = pairs[e.parent];
+        check(e.source == last.candidate && e.reply == last.reply, "Coppia non locale o aggiornata senza taglio");
+        const bool cut = e.exit == ReplyExit::Searched && e.value >= e.beta;
+        check((e.cutoff.from >= 0) == cut, "Miglior mossa confusa con taglio");
+        if (e.source == e.candidate || e.exit != ReplyExit::Searched || e.reply.from < 0)
+            check(!e.before && !e.after, "Suggerimento senza sorella valida");
+        if (e.before) {
+            check(e.before >= e.after && e.after == 1 + (e.tt.from >= 0 && e.tt != e.reply),
+                  "Precedenza TT violata");
+        }
+        if (e.attemptNodes) {
+            check(e.before > e.after && e.attemptStart > e.start &&
+                  e.attemptStart + e.attemptNodes <= e.start + e.nodes, "Visite fuori risposta anticipata");
+            check((e.attemptScore >= e.beta) == (e.cutoff == e.reply), "Taglio della difesa non dimostrato");
+        } else if (e.before > e.after) {
+            check(e.tt.from >= 0 && e.tt == e.cutoff, "Mancato tentativo senza taglio TT");
+        }
+        if (reuse && cut) last = {e.candidate, e.cutoff};
+        run.events.push_back(e);
+    };
+    run.outcome = search.run(b, limits, stop, [&](Report r) { run.levels.push_back(r); }, {}, {}, observe);
+    check(run.outcome.depth == depth && identical(run.outcome, search.run(b, limits, stop)),
+          "Traccia o go precedente altera la ricerca");
+    return run;
+}
+
+void defenseCases(Search& search, SearchMode mode) {
+    const bool tt = search.bytes() != 0;
+    const bool pvs = mode == SearchMode::PVS;
+    const char* method = pvs ? "PVS" : "SogliaConferma";
+    const Board pawns("7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1");
+    const auto on = recorded(search, pawns, mode, true, 5);
+    const auto off = recorded(search, pawns, mode, false, 5);
+    for (int i = 0; i < 3; ++i) check(identical(on.levels[i], off.levels[i]), "Divergenza prima di d4");
+    check(!on.events.empty() && !off.events.empty(), "Manca la diagnostica");
+    const auto changed = std::find_if(on.events.begin(), on.events.end(), [](const auto& e) {
+        return !e.capture && e.attemptNodes >= 2 && e.reply == e.cutoff;
+    });
+    check(changed != on.events.end(), "Difesa tranquilla senza taglio anticipato");
+    const auto& q = *changed;
+    const std::atomic_bool stop{false};
+    const Limits budget{.depth = 4, .nodes = q.attemptStart, .mode = mode, .reuseDefense = true};
+    const auto partial = search.run(pawns, budget, stop);
+    check(partial.nodes == budget.nodes && sameDecision(partial, on.levels[2]),
+          "Arresto nella risposta anticipata senza recupero di d3");
+    check(pvs || partial.interruptedQuestions == 1, "Domanda interrotta mancante");
+    const auto again = search.run(pawns, Limits{.depth = 4, .mode = mode, .reuseDefense = true}, stop);
+    check(identical(again, on.levels[3]), "Coppia residua dopo stop");
+    std::cout << "Difesa tranquilla " << method << " tt=" << tt << " padre=" << q.parent
+              << " origine=" << q.source.uci() << " sorella=" << q.candidate.uci()
+              << " risposta=" << q.reply.uci() << " posto=" << q.before << "->" << q.after
+              << " beta=" << q.beta << " valore=" << q.attemptScore << " visite=" << q.attemptNodes
+              << " stop=" << partial.nodes << " d3=" << partial.best.uci() << " d5 senza interventi\n";
+
+    check(std::any_of(on.events.begin(), on.events.end(), [](const auto& e) {
+        return e.exit == ReplyExit::Searched && e.reply.uci() == "d5e4" && e.candidate != e.source && !e.before;
+    }), "Cattura illegale nella sorella non ignorata");
+    const Board second("7r/3k2p1/8/8/8/8/1P6/R3K3 w Q - 1 2");
+    const auto rooks = recorded(search, second, mode, true);
+    check(std::any_of(rooks.events.begin(), rooks.events.end(), [](const auto& e) {
+        return e.ply == 1 && e.before > e.after && e.attemptNodes;
+    }), "Nessun cambio di ordine alla radice");
+    check(std::any_of(rooks.events.begin(), rooks.events.end(), [](const auto& e) {
+        return e.attemptNodes && e.attemptScore < e.beta;
+    }), "Manca una risposta legale senza taglio");
+    if (!pvs) {
+        const auto retry = recorded(search, Board(tt ? "7k/8/8/3p4/4P3/8/2K5/8 b - - 0 1"
+                                                   : "7k/8/8/3p4/8/4P3/3K4/8 b - - 1 1"), mode, true);
+        const auto same = std::find_if(retry.events.begin(), retry.events.end(), [&](const auto& e) {
+            return e.ply == 1 && e.source == e.candidate && e.candidate.uci() == (tt ? "d5e4" : "d5d4");
+        });
+        check(same != retry.events.end() && !same->before, "Nuova domanda sulla stessa candidata non isolata");
+        std::cout << "Stessa candidata tt=" << tt << " mossa=" << same->candidate.uci()
+                  << " risposta non anticipata=" << same->reply.uci() << '\n';
+    }
+    auto verifyExit = [&](const char* fen, ReplyExit exit) {
+        const auto test = recorded(search, Board(fen), mode, true);
+        check(std::any_of(test.events.begin(), test.events.end(), [&](const auto& e) {
+            return e.exit == exit && e.source.from >= 0 && !e.before && e.cutoff.from < 0 && e.nodes == 1;
+        }), "Uscita senza ricerca della risposta non isolata");
+    };
+    verifyExit("8/k1P5/2K5/8/8/8/8/8 w - - 0 1", ReplyExit::Terminal);
+    verifyExit(pvs ? "7k/8/8/3p4/8/4P3/2K5/8 w - - 98 51" : "6k1/8/8/8/8/8/P7/K7 w - - 100 52",
+               ReplyExit::Claim);
+    if (tt) {
+        verifyExit(pvs ? "7k/8/3p1b2/4p3/3P4/8/8/K3R3 w - - 0 1" : "7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1",
+                   ReplyExit::Table);
+        check(std::any_of(on.events.begin(), on.events.end(), [](const auto& e) {
+            return e.before == 1 && e.reply == e.tt;
+        }), "Coincidenza con TT non osservata");
+        const auto failure = std::find_if(rooks.events.begin(), rooks.events.end(), [](const auto& e) {
+            return e.ply == 1 && e.reply.uci() == "h8a8" && e.tt.uci() == "h8e8" &&
+                   e.after == 2 && e.attemptNodes && e.attemptScore < e.beta && e.cutoff.uci() == "h8d8";
+        });
+        check(failure != rooks.events.end(), "Conflitto TT o risposta non decisiva non osservati");
+        std::cout << "Conflitto TT " << method << " origine=" << failure->source.uci()
+                  << " sorella=" << failure->candidate.uci() << " TT=h8e8 difesa=h8a8 posto="
+                  << failure->before << "->2 visite=" << failure->attemptNodes << " beta=" << failure->beta
+                  << " valore=" << failure->attemptScore << " taglio=h8d8\n";
+    }
+}
+
+void inertOptions(Search& search) {
+    const Board pos("7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1");
+    for (auto mode : {SearchMode::AlphaBeta, SearchMode::Soglia, SearchMode::SogliaU3}) {
+        const auto on = recorded(search, pos, mode, true, 5);
+        const auto off = recorded(search, pos, mode, false, 5);
+        check(on.events.empty() && off.events.empty(), "Traccia di difese fuori modalita'");
+        for (int i = 0; i < 5; ++i)
+            check(identical(on.levels[i], off.levels[i]), "Opzione attiva fuori modalita'");
+    }
+    std::cout << "Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=" << (search.bytes() != 0) << '\n';
+}
+
 void draws(Search& search) {
     const std::atomic_bool stop{false};
     auto go = [&](Board pos) { return search.run(pos, Limits{.depth = 2}, stop); };
@@ -454,10 +605,14 @@ int main() {
         interruption(search);
         draws(search);
         confirmationSelector();
+        defenseOrder();
         chess::Search plain(0);
         const chess::Board skewer("4q3/8/8/4k3/8/8/8/R6K w - - 0 1");
         const chess::Board promotion("8/k1P5/2K5/8/8/8/8/8 w - - 0 1");
         for (auto* engine : {&plain, &search}) {
+            inertOptions(*engine);
+            defenseCases(*engine, SearchMode::PVS);
+            defenseCases(*engine, SearchMode::SogliaConferma);
             pvsCuts(*engine, skewer, 1);
             pvsCuts(*engine, promotion, 2);
             thresholdCuts(*engine, skewer, 1);

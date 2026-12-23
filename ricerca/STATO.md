@@ -1,4 +1,70 @@
-# T03-03 · Replica consegnata per il riesame
+# T03-04 · Riuso delle difese consegnato per il riesame
+
+**24 dicembre 2026 · Il riuso aumenta il costo in entrambi i metodi.** Sulle 320 FEN di sviluppo, a d4 SogliaConferma richiede **522.013 visite in più (+14,3641%, IC 95% da +10,5984% a +18,3456%)**. Anche il tempo esterno cresce dell’**8,8205%**. In PVS le visite aumentano del **17,4656%** e il tempo del **10,8258%**. Con il [criterio fissato dal direttore](https://github.com/mosca200/chess-engine/blob/6feb410bacf215fa029b7b8d3e9b8a411de12f29/ORCHESTRATORE.md) **non raccomando una replica per nessuno dei due metodi**. `ReuseDefense` resta spenta. SogliaConferma senza riuso è il controllo per la ricerca a soglia, PVS il riferimento e AlphaBeta la modalità predefinita.
+
+[Rapporto completo](runs/20261223T233846980Z-T03-04-d4/risultati.md) · [Manifesto](runs/20261223T233846980Z-T03-04-d4/manifest.json) · [Risultati numerici](runs/20261223T233846980Z-T03-04-d4/risultati.json) · [Coppie](runs/20261223T233846980Z-T03-04-d4/coppie.csv) · [Tempi per giro](runs/20261223T233846980Z-T03-04-d4/posizioni.csv) · [Diagnosi](runs/20261223T233846980Z-T03-04-d4/difese.csv) · [Estremi](runs/20261223T233846980Z-T03-04-d4/estremi.json) · [Comandi](README.md#t03-04--riuso-delle-difese) · [Verifiche](runs/20261223T233846980Z-T03-04-d4/verifica-strumenti.log)
+
+## Intervento e controlli
+
+Solo durante l’iterazione d4, il padre conserva l’ultima candidata confutata e la risposta legale che ha causato il taglio beta nel figlio. Per un’altra candidata, la risposta viene cercata nella lista legale e provata dopo la mossa TT valida o in testa. Le rimanenti mantengono il proprio ordine. La coppia è locale, non contiene valori e si estingue col padre. Si applica anche alle difese tranquille e distingue le promozioni. Nessun intervento in quiescenza o sull’ordine iniziale e lo spareggio delle candidate alla radice.
+
+- [Compilazione Release](runs/20261223T233528650Z-T03-04/compilazione.log) e [cinque gruppi di test](runs/20261223T233528650Z-T03-04/verifica.json) superati. I 17 perft, 3.072 ripristini e 33.932 mosse di 1.024 FEN confrontate con chess.js concordano. Il protocollo ha restituito un solo `bestmove` per ciascuno dei 92 `go`, con 13 arresti e PGN verificato.
+- Ai 484 confronti precedenti si aggiungono [160 confronti minimax esaustivi](runs/20261223T233528650Z-T03-04/minimax.log) su dieci piccole posizioni fino a d4, con e senza TT. Verificate mossa e valutazione esatta PVS, mossa, limiti e 915 risposte individuali di SogliaConferma, di cui 269 a d4. Nessuna differenza su 744.351 visite di riferimento della nuova prova.
+- Nelle [prove mirate](runs/20261223T233528650Z-T03-04/controllo.log) la tranquilla `g7f6` passa dal secondo al primo posto in entrambi i metodi, taglia a −140 in due visite e consente di interrompere durante la prima. Con TT, a 216 nodi in PVS e 388 in SogliaConferma, entrambi recuperano la decisione d3 `c2d3`. Senza TT lo stesso avviene a 203 e 410 nodi. Il `go` successivo riproduce d4.
+- In conflitto con `h8e8` della TT, `h8a8` sale dal posto 19 al secondo e costa 11 visite senza tagliare. Taglia poi `h8d8`. Verificati anche la coincidenza con la TT, il rifiuto di una risposta illegale, nuove domande sulla stessa candidata, isolamento fra padri, uscite immediate e inattività fuori modalità e fuori iterazione. Le domande ripetute usano due posizioni mirate, dato che i limiti fail-soft con e senza TT possono cambiare il seguito.
+
+## Misure e decisione
+
+Un solo [calendario congelato](runs/20261223T233846980Z-T03-04-d4/calendario.jsonl.gz) con seme `30304` sulle 160 brevi e 160 lunghe di T03-02. Nessuna delle 960 FEN di T03-03. Quattro giri appaiati per configurazione, ciascun posto e ciascuna delle 12 precedenze immediate coperti una volta per FEN. Un solo eseguibile, un thread, TT di 120 MiB con nuova generazione a ogni ricerca. Otto riscaldamenti fuori campione. Cronometro da `go depth 4` a `bestmove`, gestione dei suggerimenti inclusa.
+
+Tutte le [5.120 ricerche](runs/20261223T233846980Z-T03-04-d4/misure.jsonl.gz) hanno completato d4. Le configurazioni spente riproducono i 2.560 livelli storici e fino a d3 coincidono con le rispettive varianti accese. A ogni livello le quattro mosse concordano, i valori PVS coincidono e rientrano nei due intervalli a soglia. Le [1.280 tracce separate](runs/20261223T233846980Z-T03-04-d4/tracce.jsonl.gz) confermano le decisioni e i conteggi. [Controllo con chess.js](runs/20261223T233846980Z-T03-04-d4/legali.json) su 1.778.848 figli ordinari, 756.547 suggerimenti esaminati, 100.571 illegali e 415.495 cambi di ordine. Nessuna discrepanza.
+
+| Metodo | Riuso | Visite solo d4 | Cumulativo | Tempo totale (ms) | Mediana / p95 (ms) |
+|---|---|---:|---:|---:|---:|
+| SogliaConferma | Spento | 3.634.138 | 4.680.059 | 41.738,915 | 26,152 / 80,128 |
+| SogliaConferma | Acceso | 4.156.151 | 5.202.072 | 45.420,499 | 29,092 / 82,527 |
+| PVS | Spento | 3.383.323 | 4.448.713 | 40.034,148 | 25,908 / 77,239 |
+| PVS | Acceso | 3.974.239 | 5.039.629 | 44.368,165 | 29,032 / 81,706 |
+
+Per le visite conto una volta ogni FEN, sottraendo d3 dal cumulativo d4. Per il tempo uso le 1.280 ricerche per riga. I 10.000 ricampionamenti per FEN con seme `123456789` tengono insieme i quattro giri e tutte le configurazioni, ricalcolando le variazioni delle somme con intervalli percentili al 95%.
+
+- **SogliaConferma** risparmia visite su 44 FEN e ne aggiunge su 276, senza parità. Il tempo aumenta di 3.681,585 ms (IC della variazione da +6,4894% a +11,1414%). È più rapida su 50 FEN e più lenta su 270.
+- **PVS** risparmia visite su 33 FEN e ne aggiunge su 287, senza parità. Il saldo è +590.916 visite (IC da +13,9986% a +21,0245%) e +4.334,018 ms (IC da +8,8422% a +12,8289%). È più rapida su 41 FEN e più lenta su 279.
+- **SogliaConferma meno PVS** sulle variazioni relative dà −3,1014 punti percentuali (IC da −5,6227 a −0,9177). SogliaConferma subisce l’aggravio relativo minore. Il suo divario da PVS scende da 250.815 visite (+7,4133%) a 181.912 (+4,5773%). Entrambi i metodi spendono di più con il riuso.
+
+## Perché il taglio non basta
+
+| Metodo | Anticipate e provate | Tagli | Senza taglio | Visite nei fallimenti | Visite distinte |
+|---|---:|---:|---:|---:|---:|
+| SogliaConferma | 183.324 | 159.254 | 24.070 | 266.532 | 265.468 |
+| PVS | 185.876 | 164.149 | 21.727 | 253.742 | 252.578 |
+
+La colonna finale unisce gli intervalli di visita delle prove fallite annidate. Il saldo è misurato sull’intera iterazione. Sui tre ply ordinari SogliaConferma aggiunge 11.481 visite e PVS ne risparmia 897. La quiescenza, a regole invariate, registra rispettivamente **510.532 e 591.813 visite in più**.
+
+- In SogliaConferma gli estremi sono `02y4j` (−23.550) e `03eEH` (+21.404). Nella seconda posizione la prima anticipazione `b2d4` costa sei visite senza tagliare. Lo stesso figlio passa da 21 a 27 visite.
+- In PVS gli estremi sono `022Py` (−15.833) e `03SUf` (+18.819). In `03SUf`, dopo `e1e5 c6e5 a2a4`, `e5d3` taglia ma il figlio costa 14 visite. Nell’ordine originale `e5g4` tagliava in un figlio da quattro visite. Il [rapporto](runs/20261223T233846980Z-T03-04-d4/risultati.md#tracce-agli-estremi) distingue l’effetto locale dal saldo di ogni FEN.
+
+La raccolta con le tracce è durata 241,317 s. Verificati i sei prodotti byte per byte senza motore e i riepiloghi storici da T02-01C a T03-03. Un ricalcolo indipendente dalle righe UCI conferma le 15 stime complessive e gli estremi dei rispettivi intervalli. Nessuna prova richiesta rimasta aperta. Limiti della prova sono la profondità fissa, le possibili affinità tra posizioni di sviluppo e la dipendenza dei tempi da macchina e carico. Nessuna conclusione Elo. Nessun addestramento o ulteriore esperimento.
+
+### Resoconto copiabile
+
+```text
+T03-04 · Provata l’ultima difesa locale fra sorelle in SogliaConferma e PVS soltanto a d4.
+Modifiche in ricerca/src, tests e difese. Rapporto in ricerca/runs/20261223T233846980Z-T03-04-d4/risultati.md.
+node .\ricerca\difese\riepilogo.mjs 20261223T233846980Z-T03-04-d4 --verifica
+Attese e osservate 320 FEN, 5.120 ricerche, 1.280 tracce, zero divergenze. Suite Release superata.
+SogliaConferma acceso meno spento +522.013 visite (+14,3641%, IC 95% da +10,5984% a +18,3456%).
+PVS +590.916 visite (+17,4656%, IC 95% da +13,9986% a +21,0245%).
+Differenza −3,1014 punti (IC da −5,6227 a −0,9177). Divario da PVS +7,4133% spento, +4,5773% acceso.
+In 03eEH b2d4 costa sei visite senza taglio. La posizione costa 21.404 visite in più.
+Tempi esterni +8,8205% e +10,8258%. Raccolta con tracce 241,317 s. Nessuna stima Elo.
+Non raccomando repliche. ReuseDefense resta spenta, PVS riferimento e AlphaBeta predefinito.
+Prossima prova da definire dal direttore dopo il riesame. Lavoro fermo.
+```
+
+---
+
+# T03-03 · Resoconto storico approvato in T03-04
 
 **24 dicembre 2026 · Risparmio replicato.** Su 960 nuove posizioni SogliaConferma riduce di **268.326** le visite del quarto livello rispetto a Soglia (**−2,5051%, IC 95% da −3,6667% a −1,4675%**). Il tempo esterno totale fino a d4 scende di **1.469,094 ms (−1,6476%, IC 95% da −2,5096% a −0,8547%)**. Il campione è completo e i controlli sono superati. Secondo il [criterio del direttore](https://github.com/mosca200/chess-engine/blob/4024c727b7ee2f5d3649572261a5df1b00e3b6de/ORCHESTRATORE.md) raccomando di **proseguire con la variante**. SogliaConferma resta disattivata. AlphaBeta resta predefinito.
 
