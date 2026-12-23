@@ -1,4 +1,105 @@
-# T02-01B · Consegnato per il riesame
+# T02-01C · Consegnato per il riesame
+
+**23 dicembre 2026. A 50 ms il vantaggio di Soglia su PVS resta inconcludente.** Soglia ha completato in media 3,9896 semimosse e PVS 4,0031. La differenza appaiata è **−0,0135 semimosse** con **IC 95% da −0,0479 a +0,0208**. Sulle 320 radici il saldo di Soglia è positivo in 26, nullo in 264 e negativo in 30. Anche a 200 ms l'intervallo comprende zero. Il motore di [`57d1db9`](https://github.com/mosca200/chess-engine/commit/57d1db927f0fbacc5d54528f18218fbf6da71702) è rimasto invariato.
+
+[Risultati completi](runs/20261223T214130553Z-T02-01C/risultati.md) · [Dati per posizione a 50 ms](runs/20261223T214130553Z-T02-01C/posizioni-50ms.csv) · [Riepilogo numerico](runs/20261223T214130553Z-T02-01C/riepilogo.json) · [Misure grezze compresse](runs/20261223T214130553Z-T02-01C/misure.jsonl.gz) · [Manifest](runs/20261223T214130553Z-T02-01C/manifest.json)
+
+## Protocollo e copertura
+
+Ho verificato [l'incarico su main](https://github.com/mosca200/chess-engine/blob/4ed5a663c60eed8a36dd5efaa7a48c7aa0548bfa/ORCHESTRATORE.md) e ricompilato da zero in [Release](runs/20261223T213819893Z-T02-01B/compilazione.log). Windows x64, Ryzen 3 7320U, Clang e LLD 23.1.8, CMake 4.5.2, Ninja 1.13.2, Node.js 24.14.0 e chess.js 1.4.0. Tutti i metodi hanno usato lo stesso eseguibile, SHA-256 `be6c8fdef802d752a0aa00ba103f9916bd3479b3ab848f65aa7c586b1d324712`. Gli hash dei sorgenti e dei test coincidono con quelli approvati. La [suite ordinaria](runs/20261223T213819893Z-T02-01B/verifica.json) mantiene il suffisso T02-01B del verificatore originale. Cinque gruppi superati, inclusi 324 confronti minimax e 1.200 domande verificate.
+
+Prima delle misure ho censito 160 casi brevi e 160 lunghi negli archivi originali. Ho usato ID, FEN, lunghezza e mossa di riferimento. Le FEN erano già pronte per l'analisi. Anche limitando la chiave ai primi quattro campi, **zero duplicati, zero terminali e zero mosse uniche**. Tutte le 320 radici hanno almeno due mosse legali. Tutte le soluzioni indicate sono legali. Nessuna esclusione dalla misura principale.
+
+Un processo, un thread di calcolo e TT da 120 MiB con generazione nuova per ogni `go`. [Riscaldamento](runs/20261223T214130553Z-T02-01C/riscaldamento.json) su due radici esterne, sei ricerche escluse dai conteggi. Ordine riproducibile con seme `20261223`. Sono state verificate tutte le 1.920 rotazioni per FEN, modalità e budget a tempo. In ciascuna terna di repliche ogni metodo ha occupato una volta ciascun posto. Cronometro monotono esterno tra invio di `go` e ricezione di `bestmove`, dopo `readyok` e prima di elaborare o salvare i dati.
+
+| Controllo | Atteso | Osservato |
+|---|---|---|
+| [Raccolta](runs/20261223T214130553Z-T02-01C/raccolta.json) | 320 × 3 modalità × (2 budget di nodi + 2 tempi × 3 repliche) | 7.680/7.680, durata complessiva 11 min 59,8 s incluso il riscaldamento |
+| Vincoli UCI | Una sola risposta legale, ultima decisione o riserva | 7.680 risposte valide, zero [anomalie di protocollo](runs/20261223T214130553Z-T02-01C/anomalie.json) |
+| Limiti di 1.024 e 4.096 nodi | Budget rispettati e prefissi comuni identici | 1.920 limiti raggiunti esattamente. 960 coppie, 1.692 livelli comuni concordi. In 22 coppie la prova da 1.024 nodi ha restituito la riserva |
+| Accordo a pari profondità | Stessa mossa, valori esatti uguali per i riferimenti e contenuti nell'intervallo di Soglia | 30.397 iterazioni complete registrate. 1.611 coppie distinte FEN/profondità comuni ai riferimenti, 1.606 comuni a tutti e tre, zero divergenze. Ogni FEN ha almeno un livello comune ai tre metodi |
+
+## Profondità completata
+
+Ogni radice pesa una volta. A tempo fisso ho mediato le tre differenze appaiate per posizione, contando la riserva come d0. Ho ricampionato le posizioni con rimpiazzo 10.000 volte per confronto, tenendo unite le repliche. Intervalli percentili al 2,5% e 97,5%, seme `123456789`. I segni contano posizioni, comprese quelle in cui differenze opposte si compensano.
+
+| Soglia meno PVS | Posizioni | Δ medio | IC 95% | Positive / nulle / negative |
+|---|---:|---:|---:|---:|
+| 50 ms, totale | 320 | −0,0135 | [−0,0479, +0,0208] | 26 / 264 / 30 |
+| 50 ms, brevi | 160 | −0,0396 | [−0,0896, +0,0083] | 11 / 131 / 18 |
+| 50 ms, lunghe | 160 | +0,0125 | [−0,0333, +0,0583] | 15 / 133 / 12 |
+| 200 ms, totale | 320 | +0,0063 | [−0,0198, +0,0323] | 27 / 269 / 24 |
+| 1.024 nodi | 320 | +0,0125 | [−0,0281, +0,0531] | 20 / 282 / 18 |
+| 4.096 nodi | 320 | +0,0188 | [−0,0188, +0,0563] | 22 / 282 / 16 |
+
+Rispetto ad AlphaBeta il saldo di Soglia è +0,0625 a 50 ms, +0,0708 a 200 ms, +0,1000 a 1.024 nodi e +0,1438 a 4.096 nodi. I quattro intervalli sul totale sono sopra zero. I [confronti secondari](runs/20261223T214130553Z-T02-01C/risultati.md#profondità-completata) riportano anche PVS rispetto ad AlphaBeta e tutti i risultati separati per lunghezza. Sono descrittivi.
+
+## Visite per completare lo stesso livello
+
+Ciascuna radice conta una sola volta nella tabella seguente. Per ogni metodo ho preso il cumulativo del solo livello richiesto alla prima occorrenza disponibile in qualunque prova. I conteggi per livello si sono ripetuti identici. I [dettagli per budget e replica](runs/20261223T214130553Z-T02-01C/risultati.md#visite-per-completare-lo-stesso-livello) distinguono i casi raggiunti da entrambi, da un solo metodo o da nessuno.
+
+| Livello | FEN comuni | Nodi Soglia | Nodi PVS | Rapporto delle somme | Meno / uguali / più visite per Soglia |
+|---|---:|---:|---:|---:|---:|
+| d2 | 320 | 290.579 | 296.600 | 0,9797 | 217 / 3 / 100 |
+| d3 | 320 | 1.045.921 | 1.065.390 | 0,9817 | 229 / 1 / 90 |
+| d4 | 320 | 4.720.500 | 4.448.713 | 1,0611 | 187 / 0 / 133 |
+
+Il risparmio di visite a d2 e d3 si inverte a d4. Qui i costi aggiuntivi sulle 133 radici più onerose per Soglia superano i risparmi sulle altre 187 di 271.787 visite. A 50 ms su 960 coppie, 737 completano d4 con entrambi, 23 solo con Soglia, 53 solo con PVS e 147 con nessuno. Confrontando Soglia e AlphaBeta su tutti i budget, entrambi raggiungono d4 su 317 radici e solo Soglia sulle altre tre.
+
+## Prima mossa, tempi e lavoro svolto
+
+| Budget | Concordi con la soluzione Soglia / PVS / AlphaBeta | Mosse diverse Soglia e PVS | Riserve Soglia / PVS / AlphaBeta |
+|---|---:|---:|---:|
+| 50 ms | 772 / 770 / 764 su 960 | 14 su 960 | 0 / 0 / 1 |
+| 200 ms | 800 / 804 / 797 su 960 | 12 su 960 | 0 / 0 / 0 |
+| 1.024 nodi | 213 / 204 / 203 su 320 | 9 su 320 | 5 / 7 / 10 |
+| 4.096 nodi | 237 / 236 / 232 su 320 | 12 su 320 | 0 / 0 / 0 |
+
+Il motore riserva 3 ms a entrambi i tempi nominali. A 50 ms le mediane esterne sono state 47,194 ms per Soglia, 47,180 per PVS e 47,195 per AlphaBeta. I rispettivi p95 sono 47,279, 47,271 e 47,281 ms. A 200 ms le mediane esterne vanno da 197,197 a 197,211 ms. Le [tabelle dei tempi](runs/20261223T214130553Z-T02-01C/risultati.md#prima-mossa-e-tempi) includono anche il tempo interno e i superamenti per metodo e gruppo.
+
+Su 2.880 ricerche a 50 ms, nove hanno superato 50 ms e cinque anche 55 ms. A 200 ms sono quattro oltre 200 e due oltre 220 su 2.880. Ho conservato **tutte** le prove. Il [registro degli scostamenti](runs/20261223T214130553Z-T02-01C/scostamenti.json) identifica FEN e dialogo per le riserve e i superamenti. Alla riga 2.277, AlphaBeta su `03eEH` ha registrato 51 ms interni e zero visite, con riserva legale `d8d1`. I log non identificano la causa del ritardo.
+
+A 50 ms Soglia ha visitato 20.405.768 nodi, inclusi 17.950.224 di quiescenza, con 15.617.015 valutazioni e 982.181 riusi TT. Ha completato 156.967 domande e ne ha interrotte 959. Su 3.830 decisioni, 3.493 avevano ancora un intervallo aperto. Il [costo totale](runs/20261223T214130553Z-T02-01C/risultati.md#costo-totale) riporta i contatori finali per tutti i budget e metodi, senza sommare le iterazioni cumulative.
+
+## Diagnosi e limite della conclusione
+
+I [tre esempi favorevoli e i tre sfavorevoli](runs/20261223T214130553Z-T02-01C/risultati.md#esempi-a-50-ms) sono gli estremi del saldo a 50 ms, con spareggio per ID ASCII. Per ciascuno sono disponibili FEN, soluzione, mosse e profondità delle tre repliche, visite complessive, tempi esterni e visite necessarie a completare il livello discriminante.
+
+- Su `00QCD`, `00pny` e `015PN` Soglia completa d5 e PVS d4 in tutte le repliche. In `00QCD` per d5 servono 23.001 visite a Soglia e 28.103 a PVS. Entrambi scelgono `g2b7`.
+- Su `00UZP`, `00WlQ` e `01sqg` Soglia completa d3 e PVS d4 nelle tre repliche. In `01sqg` per d4 servono 25.284 visite a Soglia e 16.418 a PVS. Entrambi scelgono `f3h3`.
+
+In tutti e sei gli esempi i due metodi scelgono la stessa mossa. In `015PN` e `00WlQ` questa differisce dalla prima mossa pubblicata. Il campione era già usato nello sviluppo. Il confronto misura profondità e concordanza su questa macchina e su queste posizioni. Non consente stime Elo né conclusioni sulla forza generale.
+
+**Unica ipotesi per il direttore, non implementata.** A d4, verificare prima le rivali con limite superiore più alto a d3 potrebbe ridurre il costo dei casi in cui Soglia richiede più visite di PVS. La priorità riguarderebbe solo l'ordine delle domande, con intervalli reinizializzati e spareggio invariato. Le misure attuali non attribuiscono il costo all'ordine delle domande.
+
+## Riproduzione
+
+Comandi eseguiti dalla radice. Per la ricompilazione da zero ho eseguito anche il target CMake `clean` nella build esistente. Per un primo clone valgono i comandi del [README](../README.md#compilazione-e-prova). Il comando di raccolta crea sempre una nuova cartella.
+
+```powershell
+npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund
+if ($LASTEXITCODE) { throw 'Ripristino delle dipendenze fallito' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+if ($LASTEXITCODE) { throw 'Compilazione fallita' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node .\ricerca\misure\misura.mjs
+```
+
+Per ricostruire i risultati pubblicati e controllare la corrispondenza dei file senza avviare il motore ho eseguito anche i comandi seguenti. Le [istruzioni degli strumenti](README.md#confronto-a-parità-di-risorse-t02-01c) spiegano come consultare un singolo dialogo.
+
+```powershell
+node .\ricerca\misure\test.mjs
+node .\ricerca\misure\riepilogo.mjs 20261223T214130553Z-T02-01C
+node .\ricerca\misure\riepilogo.mjs 20261223T214130553Z-T02-01C --verifica
+node .\ricerca\misure\riepilogo.mjs 20261223T214130553Z-T02-01C --dialogo 2277
+```
+
+**Stato finale.** Test degli strumenti superati e ricostruzione verificata byte per byte. Nessuna ricerca mancante. Lavoro fermo per il riesame del direttore. Nessuna modifica al motore e nessun avvio della tappa 3.
+
+---
+
+# T02-01B · Resoconto storico del commit 57d1db9
 
 **23 dicembre 2026.** Il direttore ha approvato T02-01A e assegnato T02-01B su [`8f977e1`](https://github.com/mosca200/chess-engine/commit/8f977e114b25f7494d39ec11891d4af593dc9bf3). La nuova modalità [Soglia](README.md#decisione-a-soglia) ha scelto la stessa mossa di minimax in **108 confronti su 108**. In 84 il punteggio è rimasto aperto, in 24 è risultato esatto. Tutte le 1.200 risposte controllate hanno ristretto correttamente l'intervallo. Restano superati i 216 confronti di AlphaBeta e PVS. AlphaBeta rimane la modalità predefinita.
 

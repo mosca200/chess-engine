@@ -1,0 +1,102 @@
+{
+  "id": "20261223T213819893Z-T02-01B",
+  "node": "v24.14.0",
+  "os": "win32",
+  "version": "10.0.26300",
+  "arch": "x64",
+  "cpu": "AMD Ryzen 3 7320U with Radeon Graphics         ",
+  "ram": 7865888768,
+  "threadsRicerca": 1,
+  "sha256": {
+    "CMakeLists.txt": "a90a2595765f8edf3723c8509a5ec921cc899b4b5e3e54232c4214246c244591",
+    "compila.ps1": "3664b02297c3c1b02142d3e6eaf22b55267f6eeca916ac85238572345ec12ddd",
+    "toolchain.ps1": "47ebd41fdc66aabec2e33e360a9adb626b4c4b0b5c93f02e9a233a8a06209552",
+    "verifica.ps1": "bce2b5abe83758aa541101ad45a225cebf6dc2be1cc55d012940aebfd7bf1b99",
+    "src/board.cpp": "abe879ce7eaee6d16b5fca0505222a68c7e9685f4911181b179b08662c5d77bf",
+    "src/board.hpp": "129e45ba5bd2879d8a278b36c15aa75c272e93f7fde734758841544306f03594",
+    "src/search.cpp": "c02d956fba28e68860f3539ade44fa3662751e957cde746b765271e329f21ef9",
+    "src/search.hpp": "7a63b752d0da77a9ddf46c41bbb021f1f9353df302ff13d3e20df093409d9edb",
+    "src/uci.cpp": "326fb085f2e864e4a1c7fb91b7247b7d8e479b383311ca27fa59e40c07e17a41",
+    "tests/controllo.cpp": "d5724de1aac2b33d1c8c388feca29369fa81bd9e76b4ccaccc6060e87a5edb04",
+    "tests/generatore.mjs": "2072a5e3be3c31dfc6c55471f9027dccea0e7b62a970bb8e7453098eebcb3169",
+    "tests/minimax.cpp": "34fbfeb3ca74742a0d1f481b22fdb281112a6cece5c753f2518204a68bc0f3b6",
+    "tests/regole.cpp": "e770b05caa7e186ccbd08def6e45386748094e986285ce27926c58fd76eec7b8",
+    "tests/uci.mjs": "2b5f2f1a85acdf95e950406cee14eddcf550cb064e6b6ef8d54f7b3d85830e68",
+    "tests/verifica.mjs": "d136876262f9045d729ff21479880976f98ecd27ada811025de13e4cfef02984",
+    "build/motore.exe": "be6c8fdef802d752a0aa00ba103f9916bd3479b3ab848f65aa7c586b1d324712",
+    "build/regole.exe": "06eb7b59a45afb60b8d14ccfb321cb7e880302f25b75c9c08715af319e6e74d0",
+    "build/minimax.exe": "6d17ddd84cda35d0e90e3a052c1978de3d42cffdcd48759570e50fd36eded9e8",
+    "build/controllo.exe": "4cffc69e4c52036f309a45e5055af99fd8daa471a9bc50f6838a59355586f6a4",
+    "../laboratorio/tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+    "../laboratorio/tattica/node_modules/chess.js/dist/cjs/chess.js": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "../laboratorio/risultati/sfida-breve-4096.jsonl.gz": "95e6a9046e3067ff6ad2b29035faae281a73aec32b7cfb02cfe8bee6eaf187fc",
+    "../laboratorio/risultati/sfida-lunga-4096.jsonl.gz": "6574198586de53f45525c344ef357b56e15b53066c55a8208a46ad27c84748f6"
+  },
+  "tests": [
+    {
+      "name": "regole",
+      "ms": 172,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "generatore",
+      "ms": 3760,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "minimax",
+      "ms": 221,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "controllo",
+      "ms": 120,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "protocollo",
+      "ms": 810,
+      "code": 0,
+      "signal": null
+    }
+  ],
+  "ok": true,
+  "measurements": {
+    "ttBytes": 125829120,
+    "peakBytes": 130473984,
+    "minimumWallMs": [
+      0.28,
+      0.479
+    ],
+    "over1ms": 0,
+    "stopWallMs": [
+      0.044,
+      1.178
+    ],
+    "timed": [
+      {
+        "go": "go movetime 50",
+        "wallMs": 47.316,
+        "timeMs": 47,
+        "nodes": 33064
+      },
+      {
+        "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+        "wallMs": 57.375,
+        "timeMs": 57,
+        "nodes": 38677
+      },
+      {
+        "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+        "wallMs": 57.294,
+        "timeMs": 57,
+        "nodes": 35826
+      }
+    ]
+  },
+  "ms": 5111
+}

@@ -1,0 +1,88 @@
+{
+  "greeting": [
+    "id name Ricerca 0.1",
+    "id author Progetto Ricerca",
+    "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia",
+    "uciok"
+  ],
+  "preparation": [
+    {
+      "id": "warmup-0",
+      "budget": "n4096",
+      "mode": "AlphaBeta",
+      "lines": [
+        "info depth 1 score cp 24 nodes 21 time 1 pv b1c3",
+        "info depth 2 score cp 0 nodes 81 time 1 pv b1c3",
+        "info depth 3 score cp 24 nodes 607 time 2 pv b1c3",
+        "info depth 4 score cp 0 nodes 2075 time 4 pv b1c3",
+        "info string total nodes 4096 qnodes 2944 time 8 tthits 294 ttbytes 125829120 peakbytes 130330624 mode AlphaBeta probes 0 researches 0 evaluations 2814 decisions 4 open 0 questions 0 interrupted 0",
+        "bestmove b1c3"
+      ],
+      "wallMs": 9.1262
+    },
+    {
+      "id": "warmup-0",
+      "budget": "n4096",
+      "mode": "PVS",
+      "lines": [
+        "info depth 1 score cp 24 nodes 21 time 0 pv b1c3",
+        "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+        "info depth 3 score cp 24 nodes 607 time 1 pv b1c3",
+        "info depth 4 score cp 0 nodes 2066 time 3 pv b1c3",
+        "info string pvs interrupted probe",
+        "info string total nodes 4096 qnodes 2937 time 6 tthits 296 ttbytes 125829120 peakbytes 130355200 mode PVS probes 281 researches 0 evaluations 2813 decisions 4 open 0 questions 0 interrupted 0",
+        "bestmove b1c3"
+      ],
+      "wallMs": 6.4937
+    },
+    {
+      "id": "warmup-0",
+      "budget": "n4096",
+      "mode": "Soglia",
+      "lines": [
+        "info string interval depth 1 lower 24 upper 29999",
+        "info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3",
+        "info string interval depth 2 lower 0 upper 0",
+        "info depth 2 score cp 0 nodes 83 time 0 pv b1c3",
+        "info string interval depth 3 lower 24 upper 29999",
+        "info depth 3 score cp 24 lowerbound nodes 588 time 1 pv b1c3",
+        "info string interval depth 4 lower 0 upper 0",
+        "info depth 4 score cp 0 nodes 2051 time 3 pv b1c3",
+        "info string total nodes 4096 qnodes 2928 time 6 tthits 290 ttbytes 125829120 peakbytes 130355200 mode Soglia probes 0 researches 0 evaluations 2813 decisions 4 open 2 questions 84 interrupted 1",
+        "bestmove b1c3"
+      ],
+      "wallMs": 6.5665
+    },
+    {
+      "id": "warmup-1",
+      "budget": "n4096",
+      "mode": "AlphaBeta",
+      "lines": [
+        "info string total nodes 4096 qnodes 4095 time 8 tthits 206 ttbytes 125829120 peakbytes 130379776 mode AlphaBeta probes 0 researches 0 evaluations 3338 decisions 0 open 0 questions 0 interrupted 0",
+        "bestmove e2a6"
+      ],
+      "wallMs": 8.9092
+    },
+    {
+      "id": "warmup-1",
+      "budget": "n4096",
+      "mode": "PVS",
+      "lines": [
+        "info string pvs interrupted probe",
+        "info string total nodes 4096 qnodes 4095 time 8 tthits 208 ttbytes 125829120 peakbytes 130379776 mode PVS probes 3 researches 0 evaluations 3331 decisions 0 open 0 questions 0 interrupted 0",
+        "bestmove e2a6"
+      ],
+      "wallMs": 8.942
+    },
+    {
+      "id": "warmup-1",
+      "budget": "n4096",
+      "mode": "Soglia",
+      "lines": [
+        "info string total nodes 4096 qnodes 4095 time 9 tthits 157 ttbytes 125829120 peakbytes 130400256 mode Soglia probes 0 researches 0 evaluations 3387 decisions 0 open 0 questions 3 interrupted 1",
+        "bestmove e2a6"
+      ],
+      "wallMs": 9.7367
+    }
+  ]
+}

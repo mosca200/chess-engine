@@ -15,6 +15,46 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 
 `verifica.ps1` esegue in serie regole, confronto con chess.js, minimax, interruzioni e protocollo con partita. Interrompe la suite al primo errore con stato diverso da zero. Ogni esecuzione scrive una nuova cartella in `ricerca/runs` con data UTC e millisecondi, riepilogo, hash dei file, tempi e log. I test C++ usano controlli attivi anche con `NDEBUG`. Per una copia priva del solo modulo Node, ripristinarlo dal lockfile in **una copia separata** del laboratorio con `npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund`. Il motore resta indipendente da Node e da altri motori.
 
+## Confronto a parità di risorse T02-01C
+
+Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/4ed5a663c60eed8a36dd5efaa7a48c7aa0548bfa/ORCHESTRATORE.md) riguarda il motore di `57d1db9`. Gli strumenti in [misure](misure) sono esterni al motore. Dalla radice del repository, dopo la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova), avviare una sola raccolta. Sulla macchina di prova occorrono circa 12 minuti.
+
+```powershell
+node .\ricerca\misure\misura.mjs
+if ($LASTEXITCODE) { throw 'Raccolta incompleta' }
+```
+
+Il comando stampa l'identificativo della nuova cartella in `ricerca/runs`. Per ricostruire i risultati pubblicati bastano Node.js 24 e i file versionati, senza compilare, installare dipendenze o eseguire il motore. Per una nuova raccolta sostituire l'identificativo con quello appena stampato.
+
+```powershell
+$id = '20261223T214130553Z-T02-01C'
+node .\ricerca\misure\riepilogo.mjs $id
+if ($LASTEXITCODE) { throw 'Riepilogo non riuscito' }
+```
+
+La variante `node .\ricerca\misure\riepilogo.mjs $id --verifica` confronta in memoria i risultati ricostruiti con quelli su disco. Con `--dialogo 1` al posto di `--verifica` mostra la prima ricerca. La numerazione corrisponde alle righe di `misure.jsonl.gz` dopo la decompressione. Il comando `node .\ricerca\misure\test.mjs` controlla su dati sintetici sia i calcoli sia il rifiuto di dialoghi errati.
+
+### Raccolta e controlli
+
+- [misura.mjs](misure/misura.mjs) controlla gli hash della suite più recente di T02-01B, inclusi i sorgenti approvati e l'eseguibile locale. Il nome della suite segue il suffisso fisso dello script originale. Prima di avviare il motore salva il manifest con le condizioni, le tre modalità, gli hash e la selezione. Le mosse legali sono quelle già confrontate con chess.js dalla suite ordinaria.
+- [piano.mjs](misure/piano.mjs) legge solo ID, FEN, lunghezza e prima mossa pubblicata dei due archivi. La verifica di unicità sui primi quattro campi FEN è più restrittiva del confronto su tutti e sei. Il piano è specifico per queste 320 radici senza esclusioni. Se cambia il campione il programma si ferma.
+- Un solo processo UCI, un solo thread di calcolo e una nuova generazione logica della TT da 120 MiB per ogni `go`. Riscaldamento fuori campione a 4.096 visite dalla posizione iniziale e da Kiwipete, una volta per metodo. Il motore riceve la FEN pronta per l'analisi. ID, lunghezza e soluzione rimangono nel programma di misura.
+- Fisher–Yates con xorshift32 e seme `20261223` permuta l'ordine delle radici a ogni passaggio e stabilisce l'ordine di base dei tre metodi per FEN. Dopo il passaggio a 1.024 e 4.096 nodi seguono tre passaggi a 50 e 200 ms. I due budget si alternano in apertura di ciascun gruppo. Per ogni FEN e budget a tempo ciascun metodo occupa una volta ogni posto.
+- [sessione.mjs](misure/sessione.mjs) aspetta `readyok` dopo il caricamento della FEN. Usa `process.hrtime.bigint()` dall'invio di `go` fino alla ricezione della riga `bestmove`, includendo il trasporto UCI. Analisi, compressione e scrittura avvengono fuori dal tratto cronometrato. La barriera successiva intercetta le risposte duplicate.
+- [controlli.mjs](misure/controlli.mjs) confronta tutti i livelli comuni anche tra budget e repliche differenti. All'interno di un metodo verifica anche l'identità di limiti e visite cumulative. Per i riferimenti converte `mate N` nella scala interna usando la parità della semimossa. Per Soglia usa gli estremi grezzi. Una discordanza blocca la raccolta e conserva i dialoghi interessati.
+- [verifica.mjs](misure/verifica.mjs) rilegge l'archivio, controlla il calendario e verifica separatamente rotazioni, copertura e prefissi. [statistiche.mjs](misure/statistiche.mjs) calcola il saldo appaiato per FEN, il bootstrap percentile e i costi per livello.
+
+### File della raccolta
+
+| File | Contenuto |
+|---|---|
+| `manifest.json`, `riscaldamento.json` | Campione, ambiente, semi, identificativi, opzioni e sei ricerche fuori campione |
+| `misure.jsonl.gz` | Una riga per ricerca con posizione identificata da ID, budget, replica, posto, modalità, millisecondi esterni e righe UCI integrali da `go` a `bestmove`. Archivio gzip in blocchi concatenati |
+| `raccolta.json`, `anomalie.json` | Conteggio, esito, hash dell'archivio e violazioni del protocollo |
+| `risultati.md`, `riepilogo.json` | Tabelle, esempi e valori numerici prima dell'arrotondamento |
+| `posizioni-50ms.csv` | Profondità per metodo e replica, somma e media delle tre differenze Soglia meno PVS |
+| `scostamenti.json` | Riserve e superamenti del tempo nominale con FEN e numero di riga per `--dialogo` |
+
 ## Posizione e arbitro
 
 - `src/board.*` genera mosse pseudo-legali e verifica la sicurezza del re sulla scacchiera modificata. `make` e `undo` salvano e ripristinano l'intero stato. `play` convalida la mossa e rifiuta continuazioni da posizioni concluse. Perft percorre le mosse legalmente eseguibili sulla scacchiera senza fermarsi ai reclami o alle patte automatiche.
