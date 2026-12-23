@@ -1,0 +1,28 @@
+Perft startpos d=1 atteso=20 osservato=20 ms=0.0025
+Perft startpos d=2 atteso=400 osservato=400 ms=0.0187
+Perft startpos d=3 atteso=8902 osservato=8902 ms=0.3687
+Perft startpos d=4 atteso=197281 osservato=197281 ms=7.3333
+Perft Kiwipete d=1 atteso=48 osservato=48 ms=0.0019
+Perft Kiwipete d=2 atteso=2039 osservato=2039 ms=0.0664
+Perft Kiwipete d=3 atteso=97862 osservato=97862 ms=3.1509
+Perft CPW3 d=1 atteso=14 osservato=14 ms=0.0009
+Perft CPW3 d=2 atteso=191 osservato=191 ms=0.0134
+Perft CPW3 d=3 atteso=2812 osservato=2812 ms=0.146
+Perft CPW3 d=4 atteso=43238 osservato=43238 ms=2.436
+Perft CPW4 d=1 atteso=6 osservato=6 ms=0.0013
+Perft CPW4 d=2 atteso=264 osservato=264 ms=0.0129
+Perft CPW4 d=3 atteso=9467 osservato=9467 ms=0.3332
+Perft CPW5 d=1 atteso=44 osservato=44 ms=0.0017
+Perft CPW5 d=2 atteso=1486 osservato=1486 ms=0.0527
+Perft CPW5 d=3 atteso=62379 osservato=62379 ms=2.328
+k7/8/8/3pP3/4K3/8/8/8 w - d6 0 52 accettata
+k7/8/8/3pP3/4K3/8/8/8 w - d6 1 52 rifiutata
+k7/8/8/3pP3/4K3/8/8/8 w - d6 100 52 rifiutata
+8/8/8/4k3/3Pp3/8/8/K7 b - d3 0 52 accettata
+8/8/8/4k3/3Pp3/8/8/K7 b - d3 1 52 rifiutata
+8/8/8/4k3/3Pp3/8/8/K7 b - d3 100 52 rifiutata
+Controllo vivo a1b1 a2a3 b1c1 a3a1 matto
+8/8/8/8/8/8/r1k5/K7 w - - 0 2 perft=1/5 dead=1 play(a1a2)=0
+k7/R1K5/8/8/8/8/8/8 b - - 0 2 perft=1/5 dead=1 play(a8a7)=0
+OK FEN, arrocchi, en passant, 16 promozioni, matto, stallo, posizioni morte, ripetizioni 3/5, mosse 50/75, precedenza matto, chiavi
+Undo casuali seed=20261223 sequenze=32 verifiche=3072 differenze=0

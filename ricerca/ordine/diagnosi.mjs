@@ -8,7 +8,7 @@ const center = s => axis[s % 8] + axis[s >> 3]
 
 // L'elenco esterno garantisce la legalità, non l'ordine del generatore C++.
 // Ricostruiamo lo spareggio dal quadrato di partenza, direzione e distanza.
-function root({ fen, legal }) {
+export function root({ fen, legal }) {
   const [placement, , , ep, half] = fen.split(' ')
   const cells = placement.toLowerCase().split('/').reverse().join('').replace(/\d/g, n => '.'.repeat(+n))
   assert(cells.length === 64 && legal.length === new Set(legal).size && legal.length >= 2, fen)
@@ -37,9 +37,25 @@ function root({ fen, legal }) {
 
 // Solo le righe aggiuntive rispetto al protocollo delle prove cronometrate.
 const candidate = /^info string candidate ([34]) (\S+) (-?\d+) (-?\d+) (-?\d+)$/
-const question = /^info string question ([34]) (\S+) (-?\d+) (-?\d+) ([01]) (-?\d+) (\d+)$/
+const question = /^info string question ([34]) (\S+) (-?\d+) (-?\d+) ([012]) (-?\d+) (\d+)$/
 
-function replay(position, trace) {
+// Fotografia della prima scelta basata soltanto sul prefisso già completato.
+// La posizione nella lista parte da 1. Soglia chiederebbe B alla soglia tB.
+function snapshot(leader, rivals, needed, initial, estimate, target, spent, index) {
+  const describe = c => ({ move: c.move, lower: c.lower, upper: c.upper, rank: c.i + 1 })
+  const eligible = rivals.map(c => ({ ...describe(c), threshold: needed(c) }))
+  const raised = leader.lower > initial
+  const reasons = []
+  if (rivals.length < 2) reasons.push('unica')
+  if (!raised) reasons.push('minimoIniziale')
+  if (leader.lower === leader.upper) reasons.push('chiusa')
+  return {
+    index, spent, estimate, target, A: describe(leader), B: eligible[0], initial, raised,
+    tA: leader.lower + 1, tB: needed(rivals[0]), rivalCount: rivals.length, eligible, reasons
+  }
+}
+
+export function replay(position, trace) {
   const { mode, iterations, lines } = trace
   assert.equal(iterations.length, 4)
   const records = lines.filter(s => /^info string (candidate|question)/.test(s))
@@ -64,6 +80,7 @@ function replay(position, trace) {
       return { move, lower, upper: top, priority, i }
     })
     const queries = []
+    let choice
     let nodes = 1  // Visita della radice del livello.
     for (;;) {
       const leader = moves.reduce((a, b) => b.lower > a.lower ? b : a)
@@ -73,19 +90,26 @@ function replay(position, trace) {
         const final = x => position.claim ? Math.max(x, 0) : x
         assert.deepEqual([result.depth, result.move, result.lower, result.upper, result.nodes - previous.nodes],
           [depth, leader.move, final(leader.lower), final(leader.upper), nodes], label + ' chiusura o visite errate')
-        return { moves, queries, nodes }
+        return { moves, queries, nodes, choice }
       }
 
       const target = Math.min(previous.lower, Math.max(...moves.map(c => c.upper)))
-      const rival = leader.lower >= target
+      const reached = leader.lower >= target
+      const firstChoice = reached && !choice && depth === 4 && !active
+      if (firstChoice) {
+        choice = snapshot(leader, rivals, needed, ordered[leader.i].lower,
+          previous.lower, target, nodes, queries.length + 1)
+      }
+      const confirming = mode === 'SogliaConferma' && firstChoice && !choice.reasons.length
+      const rival = reached && !confirming
       // L'ordine di precedenza resta immutato. Un massimo ex aequo va alla prima.
-      const chosen = rival ? rivals.reduce((a, b) => b.priority > a.priority ? b : a)
+      const chosen = confirming ? leader : rival ? rivals.reduce((a, b) => b.priority > a.priority ? b : a)
         : moves.find(c => c.upper >= target)
-      const threshold = rival ? needed(chosen) : target
+      const threshold = confirming ? leader.lower + 1 : rival ? needed(chosen) : target
       const context = label + ' domanda ' + (queries.length + 1) + ' ' + chosen.move +
         ' t=' + threshold + ' [' + chosen.lower + ',' + chosen.upper + ']'
       const [, d, m, t, answer, phase, saved, cost] = take(question, context)
-      assert.deepEqual([+d, m, +t, +phase, +saved], [depth, chosen.move, threshold, +rival, chosen.priority],
+      assert.deepEqual([+d, m, +t, +phase, +saved], [depth, chosen.move, threshold, confirming ? 2 : +rival, chosen.priority],
         context + ' scelta, fase, soglia o U3 errati')
       assert(chosen.lower < threshold && threshold <= chosen.upper, context + ' soglia fuori intervallo')
       const value = Number(answer)
@@ -95,6 +119,10 @@ function replay(position, trace) {
       assert(Number.isSafeInteger(+cost) && +cost > 0, context + ' visite non valide')
       nodes += +cost
       const q = { move: m, threshold, value, nodes: +cost, rival, u3: u3?.get(m) }
+      if (confirming) {
+        assert(value >= threshold || chosen.lower === chosen.upper, context + ' conferma negativa senza chiusura')
+        q.confirmation = true
+      }
       if (rival && active) {
         q.eligible = rivals.length
         q.tied = rivals.filter(c => c.priority === chosen.priority).length

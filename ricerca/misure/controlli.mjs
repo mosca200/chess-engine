@@ -1,7 +1,7 @@
 // Protocollo di Ricerca, compatibile con i registri di T02-01C.
 const depthLine = /^info depth (\d+)(?: score (cp|mate) (-?\d+)(?: (lowerbound|upperbound))?)? nodes (\d+) time (\d+) pv (\S+)$/
 const intervalLine = /^info string interval depth (\d+) lower (-?\d+) upper (-?\d+)$/
-const totalLine = /^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia|SogliaU3) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/
+const totalLine = /^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia|SogliaU3|SogliaConferma) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/
 const label = r => `${r.id} ${r.mode} ${r.budget} replica=${r.rep} ordine=${r.slot}`
 
 function score(unit, value, check) {
@@ -19,7 +19,7 @@ function score(unit, value, check) {
 export function parse(trial, position) {
   const { mode, budget, wallMs, lines } = trial
   const { legal, terminal } = position
-  const threshold = mode === 'Soglia' || mode === 'SogliaU3'
+  const threshold = mode.startsWith('Soglia')
   function check(ok, message) {
     if (!ok) throw new Error(`${label(trial)} FEN=${position.fen} — ${message}`)
   }

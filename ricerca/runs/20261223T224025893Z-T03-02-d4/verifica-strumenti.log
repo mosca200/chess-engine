@@ -1,0 +1,129 @@
+PowerShell, dalla radice del repository. Tutti i comandi sono terminati con codice 0.
+
+node .\ricerca\misure\test.mjs
+node .\ricerca\misure\riepilogo.mjs 20261223T214130553Z-T02-01C --verifica
+node .\ricerca\ordine\test.mjs
+node .\ricerca\ordine\riepilogo.mjs 20261223T222011512Z-T03-01-d4 --verifica
+node .\ricerca\ordine\riepilogo.mjs 20261223T224025893Z-T03-02-d4
+node .\ricerca\ordine\riepilogo.mjs 20261223T224025893Z-T03-02-d4 --verifica
+
+OK · dialoghi UCI, errori intenzionali, rotazioni, ricampionamento, tempi e visite appaiate
+20261223T214130553Z-T02-01C verificato 7680 ricerche
+{
+  rotations: 1920,
+  fixedPairs: 960,
+  fixedCommonLevels: 1692,
+  noCommonLevel: 22,
+  commonRefs: 1611,
+  commonThree: 1606,
+  rootsWithoutTriple: 0,
+  iterations: 30397
+}
+{
+  group: 'totale',
+  budget: 't50',
+  left: 'Soglia',
+  right: 'PVS',
+  positions: 320,
+  reps: 3,
+  trials: 960,
+  leftDepth: 3.9895833333333335,
+  rightDepth: 4.003125,
+  mean: -0.013541666666666667,
+  ci95: [ -0.04791666666666667, 0.020833333333333332 ],
+  positive: 26,
+  zero: 264,
+  negative: 30,
+  verdict: 'inconcludente',
+  differentMoves: 14,
+  differentPositions: 8
+}
+OK · visite marginali, bootstrap appaiato, tempi, repliche e discordanza nei prefissi
+OK · prefisso, esiti della conferma, esclusione con rivale unica, saldi C − Q − V ed errori intenzionali
+20261223T222011512Z-T03-01-d4 verificato {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaU3',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3675249,
+  rightNodes: 3674579,
+  delta: 670,
+  ratio: 1.0001823338129348,
+  percent: 0.01823338129347607,
+  ci95: [ -0.32577225722796876, 0.4279877680330415 ],
+  verdict: 'inconcludente',
+  savedNodes: 8185,
+  addedNodes: 8855,
+  fewer: 65,
+  equal: 224,
+  more: 31
+}
+20261223T224025893Z-T03-02-d4 ricostruito {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3634138,
+  rightNodes: 3674579,
+  delta: -40441,
+  ratio: 0.9889943854792617,
+  percent: -1.1005614520738294,
+  ci95: [ -2.2230714489158436, -0.03363365867816978 ],
+  verdict: 'risparmio',
+  savedNodes: 87528,
+  addedNodes: 47087,
+  fewer: 83,
+  equal: 51,
+  more: 186
+}
+20261223T224025893Z-T03-02-d4 verificato {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3634138,
+  rightNodes: 3674579,
+  delta: -40441,
+  ratio: 0.9889943854792617,
+  percent: -1.1005614520738294,
+  ci95: [ -2.2230714489158436, -0.03363365867816978 ],
+  verdict: 'risparmio',
+  savedNodes: 87528,
+  addedNodes: 47087,
+  fewer: 83,
+  equal: 51,
+  more: 186
+}

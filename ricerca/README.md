@@ -15,9 +15,38 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 
 `verifica.ps1` esegue in serie regole, confronto con chess.js, minimax, interruzioni e protocollo con partita. Interrompe la suite al primo errore con stato diverso da zero. Ogni esecuzione scrive una nuova cartella in `ricerca/runs` con data UTC e millisecondi, riepilogo, hash dei file, tempi e log. I test C++ usano controlli attivi anche con `NDEBUG`. Per una copia priva del solo modulo Node, ripristinarlo dal lockfile in **una copia separata** del laboratorio con `npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund`. Il motore resta indipendente da Node e da altri motori.
 
+## T03-02 · Conferma della favorita a profondità 4
+
+Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/6567e2359e7c8e5e9ed11aedb707cf574133ee48/ORCHESTRATORE.md) confronta SogliaConferma con Soglia e PVS. Per ripetere la raccolta, eseguire prima la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova) dalla radice del repository. In PowerShell, con Node.js 24, usare i comandi seguenti.
+
+```powershell
+node .\ricerca\ordine\test.mjs
+if ($LASTEXITCODE) { throw 'Test degli strumenti falliti' }
+node .\ricerca\ordine\misura.mjs
+if ($LASTEXITCODE) { throw 'Raccolta incompleta' }
+```
+
+Il comando stampa l’ID di una cartella nuova in `ricerca/runs`. Per produrre il rapporto di quella raccolta sostituire l’ID dell’esempio con il nuovo. Per ricostruire il [rapporto pubblicato](runs/20261223T224025893Z-T03-02-d4/risultati.md) bastano i file versionati e Node.js. Il comando con `--verifica` esegue il confronto byte per byte senza scrivere file.
+
+```powershell
+$id = '20261223T224025893Z-T03-02-d4'
+node .\ricerca\ordine\riepilogo.mjs $id
+if ($LASTEXITCODE) { throw 'Riepilogo non riuscito' }
+node .\ricerca\ordine\riepilogo.mjs $id --verifica
+```
+
+### Come leggere la prova
+
+- [protocollo.mjs](ordine/protocollo.mjs) richiede che la suite T03-02 più recente sia completa e che gli hash locali corrispondano. Rilegge i dati grezzi di T03-01 e verifica calendario, repliche e riferimenti. In ciascuna delle 320 FEN la variante occupa i posti prima assegnati a SogliaU3. I tre metodi usano il medesimo eseguibile con TT da 120 MiB e nuova generazione a ogni `go`.
+- [misura.mjs](ordine/misura.mjs) esegue sei riscaldamenti fuori campione, poi 2.880 ricerche a `go depth 4`. Cronometro monotono dall’invio del comando fino alla ricezione di `bestmove`. Le 640 tracce provengono da un processo successivo. Gli archivi `riscaldamento.jsonl.gz`, `misure.jsonl.gz` e `tracce.jsonl.gz` conservano le righe UCI. Configurazione, semi, hash ed esiti sono in `manifest.json`, `raccolta.json` e `anomalie.json`.
+- [diagnosi.mjs](ordine/diagnosi.mjs) ricostruisce la precedenza e gli intervalli da zero. [conferma.mjs](ordine/conferma.mjs) verifica il prefisso comune fino alla prima rivale e l’intero livello senza intervento. Ad ogni FEN corrisponde una riga di `prima.jsonl` con i dati noti al momento della scelta e una di `dopo.jsonl` con gli esiti. Si collegano tramite `id`.
+- In `prima.jsonl`, `spent` include la visita della radice d4. `A` è la favorita, `B` la prima rivale, `rank` indica la posizione nell’ordine di spareggio a partire da 1. `tA` è il tentativo di conferma e `tB` la soglia del controllo. `eligible` riporta intervalli, precedenze e soglie di tutte le rivali ammissibili. Se il livello si chiude prima della scelta, tutte le visite vanno al prefisso. In `dopo.jsonl`, `gain` misura l’aumento del minimo della favorita e `removed` elenca le rivali escluse immediatamente.
+- In `coppie.csv`, una riga per FEN, `C` è il costo residuo del controllo inclusa B, `Q` il costo della conferma e `V` il costo residuo successivo della variante. Il risparmio è `C − Q − V`. Senza intervento i tre campi sono vuoti e il risparmio è zero. I tempi sono somme delle tre repliche in ms. `posizioni.csv` conserva la mossa e i singoli tempi per ogni metodo. [statistiche.mjs](ordine/statistiche.mjs) usa tutte le FEN una volta per le visite e tutte le repliche per i tempi. Il rapporto percentuale usa il segno opposto al risparmio in visite.
+- [test.mjs](ordine/test.mjs) verifica su dati sintetici ricampionamento, appaiamenti, prefissi, saldi e rifiuto di tracce errate. [riepilogo.mjs](ordine/riepilogo.mjs) ricostruisce tabelle, risultati numerici ed esempi. Per T03-01 conserva nel campo `analysis` gli hash degli script originali del commit approvato. Le statistiche storiche vengono ricalcolate dai registri.
+
 ## Ordine delle rivali a profondità 4 · T03-01
 
-Per ripetere il [confronto](runs/20261223T222011512Z-T03-01-d4/risultati.md) tra SogliaU3, Soglia e PVS, eseguire prima la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova). Dalla radice del repository avviare la raccolta con Node.js 24.
+Per ripetere il [confronto](runs/20261223T222011512Z-T03-01-d4/risultati.md) tra SogliaU3, Soglia e PVS, usare una copia separata della [versione T03-01](https://github.com/mosca200/chess-engine/tree/46e50e9deef978fd2cbdd827ef7186151424aac4). Dopo la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova), avviare la raccolta dalla radice di quella versione con Node.js 24. Nel ramo corrente il comando di raccolta esegue T03-02.
 
 ```powershell
 node .\ricerca\ordine\misura.mjs
@@ -93,7 +122,7 @@ La variante `node .\ricerca\misure\riepilogo.mjs $id --verifica` confronta in me
 
 ## Modalità di ricerca UCI
 
-Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
+Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
 
 ```text
 setoption name SearchMode value PVS
@@ -121,6 +150,21 @@ Il motore sceglie `bestmove b1c3`. La riga `info string interval depth 1 lower 2
 
 Per i matti resta la convenzione UCI in mosse. Ad esempio `score mate 3 lowerbound` con intervallo `[29995,29999]` dimostra una vittoria entro tre mosse e lascia aperta la possibilità di un matto più rapido. Con `[29999,29999]` il motore scrive `score mate 1`.
 
+### Variante sperimentale SogliaConferma
+
+Per attivarla, dopo `uciok` inviare le righe seguenti. La seconda riga abilita la diagnostica facoltativa.
+
+```text
+setoption name SearchMode value SogliaConferma
+setoption name TraceQuestions value true
+position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+go depth 4
+```
+
+Solo a d4, quando Soglia interrogherebbe per la prima volta una rivale B, il [selettore](src/selection.hpp) conta le rivali ammissibili. Per confermare la favorita A occorrono almeno due rivali, una risposta completa che abbia già alzato L(A) nel livello e un intervallo ancora aperto. Il minimo iniziale garantito da un reclamo non basta. Se il livello è già chiuso o manca una condizione, la variante segue Soglia per tutto il livello.
+
+La conferma chiede una sola volta se A raggiunge L(A)+1. Una risposta positiva diventa il nuovo minimo, una negativa chiude l’intervallo al minimo precedente. La scelta riparte con le regole ordinarie, anche se B è uscita dalla gara. In questo esempio la conferma su `c2d3` a 24 restituisce 31 e la prima rivale `c2d2` deve raggiungere 32. Lo stato della conferma dura solo per il livello e per il `go` corrente. La variante è disattivata all’avvio e non usa U3.
+
 ### Variante sperimentale SogliaU3
 
 La variante è disattivata all’avvio. Per provare il caso delle sottopromozioni con le tracce attive inviare dopo `uciok` le seguenti righe.
@@ -134,7 +178,9 @@ go depth 4
 
 A d3 completata, SogliaU3 registra per ogni mossa, promozione compresa, il limite superiore prima del reclamo corrente. A d4 inizializza normalmente gli intervalli. Solo dopo aver raggiunto la stima iniziale o abbassata, a ogni domanda sceglie la rivale ammissibile con U3 più alto, incluso 29.999. A parità sceglie la prima secondo la precedenza originale. La ricerca iniziale di una candidata, la favorita e lo spareggio delle mosse mantengono le regole di Soglia. Nessuna priorità U3 negli altri livelli. I dati durano un solo `go`.
 
-L’opzione `TraceQuestions` è disattivata per impostazione predefinita. Per entrambi i metodi a soglia, a d3 e d4 emette `info string candidate profondità mossa L U U3` nell’ordine iniziale e `info string question profondità mossa soglia risposta rivale U3 visite` per ogni risposta completa. Il campo rivale vale 1 nella scelta tra rivali e 0 durante la ricerca della prima candidata che raggiunge la stima. Il codice 32.000 indica priorità inattiva. Per tornare al controllo senza tracce, dopo `bestmove` inviare `setoption name TraceQuestions value false` e `setoption name SearchMode value Soglia`.
+### Tracce delle domande
+
+L’opzione `TraceQuestions` è disattivata per impostazione predefinita. Per i metodi a soglia, a d3 e d4 emette `info string candidate profondità mossa L U U3` nell’ordine iniziale e `info string question profondità mossa soglia risposta fase U3 visite` per ogni risposta completa. Il campo fase vale 0 durante la ricerca della prima candidata che raggiunge la stima, 1 per una rivale e 2 per la conferma. Il codice 32.000 indica priorità inattiva. Per tornare al controllo senza tracce, dopo `bestmove` inviare `setoption name TraceQuestions value false` e `setoption name SearchMode value Soglia`.
 
 ## Ricerca e spareggio
 

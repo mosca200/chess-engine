@@ -1,0 +1,46 @@
+1.4.0
+[1/1] Cleaning all built files...
+Cleaning... 11 files.
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin
+Configuration file: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.13.2
+-- Configuring done (0.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./ricerca/build
+[1/11] Building CXX object CMakeFiles/scacchi.dir/src/board.cpp.obj
+[2/11] Building CXX object CMakeFiles/scacchi.dir/src/search.cpp.obj
+[3/11] Linking CXX static library libscacchi.a
+[4/11] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[5/11] Building CXX object CMakeFiles/regole.dir/tests/regole.cpp.obj
+[6/11] Building CXX object CMakeFiles/minimax.dir/tests/minimax.cpp.obj
+[7/11] Building CXX object CMakeFiles/controllo.dir/tests/controllo.cpp.obj
+[8/11] Linking CXX executable motore.exe
+[9/11] Linking CXX executable regole.exe
+[10/11] Linking CXX executable minimax.exe
+[11/11] Linking CXX executable controllo.exe
+
+.\ricerca\build\motore.exe:	file format coff-x86-64
+    DLL Name: KERNEL32.dll
+    DLL Name: api-ms-win-crt-stdio-l1-1-0.dll
+    DLL Name: api-ms-win-crt-string-l1-1-0.dll
+    DLL Name: api-ms-win-crt-locale-l1-1-0.dll
+    DLL Name: api-ms-win-crt-runtime-l1-1-0.dll
+    DLL Name: api-ms-win-crt-heap-l1-1-0.dll
+    DLL Name: api-ms-win-crt-private-l1-1-0.dll
+    DLL Name: api-ms-win-crt-time-l1-1-0.dll
+    DLL Name: api-ms-win-crt-multibyte-l1-1-0.dll
+    DLL Name: api-ms-win-crt-convert-l1-1-0.dll
+    DLL Name: api-ms-win-crt-math-l1-1-0.dll
+    DLL Name: api-ms-win-crt-environment-l1-1-0.dll
+    DLL Name: api-ms-win-crt-filesystem-l1-1-0.dll
+
+Algorithm : SHA256
+Hash      : BCDC3A281F09D14DCBC84A50EAD76D4AA8E0E4B451197C5932CC8423556826F3
+Path      : .\ricerca\build\motore.exe

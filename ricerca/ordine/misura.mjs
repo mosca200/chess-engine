@@ -5,13 +5,13 @@ import { join } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import { hash, root } from '../misure/piano.mjs'
 import { session } from '../misure/sessione.mjs'
-import { prepare, runs, suiteId } from './protocollo.mjs'
+import { prepare, runs } from './protocollo.mjs'
 
-const suite = readdirSync(runs).filter(name => suiteId.test(name)).sort().at(-1)
+const suite = readdirSync(runs).filter(name => /^\d{8}T\d{9}Z-T03-02$/.test(name)).sort().at(-1)
 const { config, plan, positions, validate } = prepare(suite, true)
 const exe = join(root, 'build/motore.exe')
 const start = new Date().toISOString()
-const id = start.replaceAll(/[-:.]/g, '') + '-T03-01-d4'
+const id = start.replaceAll(/[-:.]/g, '') + '-T03-02-d4'
 const dir = join(runs, id)
 mkdirSync(dir)
 const save = (name, value) => writeFileSync(join(dir, name), JSON.stringify(value, null, 2) + '\n')
@@ -48,7 +48,7 @@ async function collect(key) {
 }
 try {
   engine = session(exe)
-  status.greetings.misure = await engine.init({ u3: true })
+  status.greetings.misure = await engine.init({ u3: true, confirmation: true })
   await collect('riscaldamento')
   await collect('misure')
   await engine.quit()
@@ -56,7 +56,7 @@ try {
   console.log('Misure complete, inizio delle tracce separate')
   assert.equal(hash(exe), config.binary)
   engine = session(exe)
-  status.greetings.tracce = await engine.init({ u3: true, trace: true })
+  status.greetings.tracce = await engine.init({ u3: true, confirmation: true, trace: true })
   await collect('tracce')
   await engine.quit()
   assert.equal(hash(exe), config.binary)

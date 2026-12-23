@@ -1,4 +1,59 @@
-# T03-01 · Consegnato per il riesame
+# T03-02 · Consegnato per il riesame
+
+**23 dicembre 2026. A profondità 4 SogliaConferma risparmia 40.441 visite rispetto a Soglia.** La variazione del costo del solo quarto livello è **−1,1006%**, con **IC 95% da −2,2231% a −0,0336%**. Il tempo esterno totale fino a d4 diminuisce di **219,154 ms (−0,7073%)**. Le verifiche sono superate. Secondo il [criterio del direttore](https://github.com/mosca200/chess-engine/blob/6567e2359e7c8e5e9ed11aedb707cf574133ee48/ORCHESTRATORE.md) raccomando di **estendere la prova**. La variante resta disattivata in attesa del riesame.
+
+[Rapporto completo](runs/20261223T224025893Z-T03-02-d4/risultati.md) · [Dati appaiati per FEN](runs/20261223T224025893Z-T03-02-d4/coppie.csv) · [Risultati numerici](runs/20261223T224025893Z-T03-02-d4/risultati.json) · [Configurazione e hash](runs/20261223T224025893Z-T03-02-d4/manifest.json) · [Comandi di riproduzione](README.md#t03-02--conferma-della-favorita-a-profondità-4) · [Verifica degli strumenti e degli archivi](runs/20261223T224025893Z-T03-02-d4/verifica-strumenti.log)
+
+## Intervento e verifiche
+
+`setoption name SearchMode value SogliaConferma` attiva la variante. Solo a d4, quando Soglia interrogherebbe la prima rivale B, la favorita A può ricevere una domanda a L(A)+1. Servono almeno due rivali ammissibili, un aumento del minimo di A già ottenuto con una risposta completa nel livello e un intervallo aperto. Anche la rinuncia consuma l’unica occasione. Dopo la risposta si ricalcola la decisione con le regole ordinarie. AlphaBeta resta predefinito. SogliaU3 è separata e disattivata.
+
+La [compilazione Release da zero](runs/20261223T223835200Z-T03-02/compilazione.log) ha usato Clang e LLD 23.1.8, CMake 4.5.2 e Ninja 1.13.2. Windows x64, Ryzen 3 7320U, Node.js 24.14.0. SHA-256 del motore `bcdc3a281f09d14dcbc84a50ead76d4aa8e0e4b451197c5932cc8423556826f3`. Tutti i cinque gruppi della [suite](runs/20261223T223835200Z-T03-02/verifica.json) sono passati prima delle misure.
+
+- [Minimax esaustivo](runs/20261223T223835200Z-T03-02/minimax.log) ha confermato **484 confronti su 484**. Ai 404 precedenti si aggiungono 80 confronti su cinque radici a d1–d4 con e senza TT, per Soglia e SogliaConferma. Controllate 462 nuove risposte, di cui 114 a d4, con verifica di soglie, intervalli, precedenze e mossa finale.
+- In `conferma-si` il minimo di `c2d3` sale da 23 a 31 alla soglia 24. La prima rivale `c2d2` deve raggiungere 32. Alla fine `c2d3` e `c2c3` valgono 140 e prevale `c2d3` per precedenza. In `conferma-no`, `c3c4` risponde 123 alla soglia 124. L’intervallo si chiude a [123,123] e vince poi `d2d3`, senza nuova conferma. Gli altri casi coprono la rivale unica, il minimo iniziale da reclamo e la chiusura prima delle rivali.
+- [Prove dirette e arresti](runs/20261223T223835200Z-T03-02/controllo.log) verificano anche la rinuncia con A già esatta e due rivali, l’esclusione di B e il limite di un solo intervento. Alla prima visita della conferma, con budget di 155 e 193 nodi, restano disponibili rispettivamente le decisioni d3 `c2d3` [23,29999] e `c3c4` [123,29999]. Stesso esito con e senza TT. Controllate le ricerche successive e l’assenza di conferme a d1–d3 e d5.
+- Confermati i 17 perft, 3.072 ripristini e 33.932 mosse in 1.024 posizioni rispetto a chess.js 1.4.0. [Protocollo UCI](runs/20261223T223835200Z-T03-02/protocollo.log) con 82 comandi `go`, 82 risposte e partita PGN verificata.
+
+## Copertura
+
+Stesse 320 FEN di T03-01, 160 brevi e 160 lunghe, senza esclusioni. Stesso eseguibile per i tre metodi, un thread, TT da 120 MiB con una nuova generazione a ogni `go`. Sei [riscaldamenti fuori campione](runs/20261223T224025893Z-T03-02-d4/riscaldamento.jsonl.gz), poi tre repliche appaiate di `go depth 4`. Calendario con seme `20261223`, verificato contro T03-01 per ogni FEN, replica e posto. Cronometro monotono da `go` a `bestmove`, comprese selezione e conferma. Registrazione su disco fuori intervallo.
+
+Tutte le [2.880 ricerche cronometrate](runs/20261223T224025893Z-T03-02-d4/misure.jsonl.gz) hanno concluso d4 con conteggi riproducibili. In 3.840 confronti per livello la mossa coincide e il punteggio esatto PVS rientra in entrambi gli intervalli. Nei 2.880 confronti fino a d3 coincidono anche visite e intervalli dei due metodi a soglia. Nessuno scostamento nei 2.560 livelli storici di PVS e Soglia, né nelle tracce di Soglia a d3 e d4 rispetto a T03-01.
+
+Le [640 tracce separate](runs/20261223T224025893Z-T03-02-d4/tracce.jsonl.gz) riproducono le misure. A d4 coincidono mossa interrogata, soglia, risposta e visite per tutte le 3.236 domande prima della prima rivale. Nei 46 casi senza intervento coincide l’intero livello. In 43 il livello si chiude senza interrogare rivali e in tre rimane una sola rivale. [Nessuna anomalia](runs/20261223T224025893Z-T03-02-d4/anomalie.json).
+
+## Visite e tempi
+
+Le visite contano ciascuna FEN una volta. Si sottrae il cumulativo d3 dal cumulativo d4 e si confrontano le somme. I 10.000 ricampionamenti appaiati per FEN usano lo stesso ordine per ID e lo stesso seme `123456789` di T03-01. Si ricalcola il rapporto delle somme a ogni estrazione. I tempi includono tutte le 960 ricerche per metodo.
+
+| Metodo | Visite d1–d3 | Solo d4 | Visite d1–d4 | Tempo esterno totale (ms) | Mediana (ms) | p95 (ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| SogliaConferma | 1.045.921 | 3.634.138 | 4.680.059 | 30.763,416 | 25,576 | 78,828 |
+| Soglia | 1.045.921 | 3.674.579 | 4.720.500 | 30.982,571 | 25,926 | 79,365 |
+| PVS | 1.065.390 | 3.383.323 | 4.448.713 | 29.586,318 | 25,334 | 77,199 |
+
+- Rispetto a Soglia la variante risparmia 87.528 visite in 83 FEN, ne usa altrettante in 51 e aggiunge 47.087 visite in 186. Risparmio netto di 27.204 visite nelle brevi e 13.237 nelle lunghe. Gli intervalli dei singoli gruppi includono zero.
+- Sulle 960 differenze di tempo esterno variante meno Soglia, mediana +0,035 ms e p95 +2,264 ms. Sulla media delle tre repliche la variante è più rapida in 152 FEN e più lenta in 168, senza parità. Il calo del totale dipende dall’entità dei risparmi. I [tempi di ciascuna replica](runs/20261223T224025893Z-T03-02-d4/posizioni.csv) consentono il confronto appaiato.
+- PVS conserva il costo totale minore. Rispetto a PVS la variante spende il 7,4133% in più a d4, il 5,2003% in più sul cumulativo e il 3,9785% in più in tempo esterno. Il [rapporto](runs/20261223T224025893Z-T03-02-d4/risultati.md) riporta i confronti per ogni coppia e per lunghezza.
+
+## Costo della conferma e limiti
+
+Su 3.674.579 visite di Soglia a d4, **1.066.469 (29,0229%)** coprono radice e prefisso prima della prima rivale. Le altre **2.608.110 (70,9771%)** coprono la prima rivale e il lavoro fino alla chiusura. I [dati disponibili alla scelta](runs/20261223T224025893Z-T03-02-d4/prima.jsonl) sono separati dagli [esiti](runs/20261223T224025893Z-T03-02-d4/dopo.jsonl). Nelle 274 FEN con intervento, la differenza di visite d4 coincide sempre con il risparmio netto **C − Q − V**, dove C comprende B e il resto del controllo, Q la conferma e V tutto il lavoro successivo della variante.
+
+| Esito | FEN | C | Q | V | Risparmio netto | Meno / uguali / più visite |
+|---|---:|---:|---:|---:|---:|---:|
+| L aumenta | 207 | 1.994.004 | 32.780 | 1.894.522 | +66.702 | 82 / 0 / 125 |
+| U scende a L | 67 | 613.255 | 30.709 | 608.807 | −26.261 | 1 / 5 / 61 |
+| Totale | 274 | 2.607.259 | 63.489 | 2.503.329 | +40.441 | 83 / 5 / 186 |
+
+Tutte le rivali ammissibili hanno ancora U = 29.999 al punto di scelta. **Nessuna viene esclusa subito.** Il lavoro successivo diminuisce di 103.930 visite complessive prima di addebitare le 63.489 visite delle conferme. In `053oa` il minimo sale di 74, la domanda su `f2f4` passa da 6.845 a 1.720 visite e il risparmio netto è 8.762. In `002e8` il minimo sale di un solo punto al costo di 4.546 visite e l’aggravio netto è 4.514. Il rapporto mostra le FEN e le domande decisive per entrambi i casi.
+
+L’estremo superiore dell’intervallo primario è vicino a zero e in più della metà delle FEN il costo aumenta. I risultati riguardano il totale su queste posizioni di sviluppo. Il ricampionamento tratta le FEN come indipendenti, i tempi risentono del carico della macchina e il confronto comprende gli effetti ordinari della TT. Nessuna deduzione Elo. Raccomando al direttore una verifica più estesa prima di decidere sull’uso della variante. Lavoro fermo per il riesame.
+
+---
+
+# T03-01 · Resoconto storico approvato in T03-02
 
 **23 dicembre 2026. Esito inconcludente.** A profondità 4, dare precedenza alle rivali con limite superiore precedente più alto ha aggiunto **670 visite su 3.674.579** rispetto a Soglia, pari a **+0,0182%**. L’intervallo al 95% da **−0,3258% a +0,4280%** include zero. La variante resta disattivata. AlphaBeta è la modalità predefinita.
 

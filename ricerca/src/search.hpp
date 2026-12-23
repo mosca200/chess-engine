@@ -18,11 +18,13 @@ constexpr std::size_t TableBytes = 120ULL << 20;
 
 int evaluate(const Board& board);  // Centipedoni dal lato al tratto.
 
-enum class SearchMode { AlphaBeta, PVS, Soglia, SogliaU3 };
+enum class SearchMode { AlphaBeta, PVS, Soglia, SogliaU3, SogliaConferma };
 constexpr bool usesThreshold(SearchMode mode) {
-    return mode == SearchMode::Soglia || mode == SearchMode::SogliaU3;
+    return mode == SearchMode::Soglia || mode == SearchMode::SogliaU3 ||
+           mode == SearchMode::SogliaConferma;
 }
 enum class PvsStep { None, Probe, Research };
+enum class QuestionKind { Witness = 0, Rival = 1, Confirmation = 2 };
 
 // Da una radice giocabile si puo' dare matto alla prima semimossa,
 // subirlo al piu' presto alla seconda. I limiti sono inclusivi.
@@ -37,7 +39,7 @@ struct Question {
     Move move;
     int threshold, value;  // Risposta fail-soft vista dalla radice.
     Interval before, after;
-    bool rival;
+    QuestionKind kind;
     int previousUpper;  // Infinity fuori da SogliaU3 a d4.
     std::uint64_t nodes;
 };

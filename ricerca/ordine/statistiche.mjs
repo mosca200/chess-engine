@@ -1,7 +1,5 @@
 import assert from 'node:assert/strict'
 
-const modes = ['SogliaU3', 'Soglia', 'PVS']
-const pairs = [['SogliaU3', 'Soglia'], ['SogliaU3', 'PVS'], ['Soglia', 'PVS']]
 const groupNames = { totale: 'Totale', breve: 'Brevi', lunga: 'Lunghe' }
 const resamples = 10000
 const byId = (a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0
@@ -11,8 +9,8 @@ const change = (a, b) => b ? 100 * (a - b) / b : null
 const fourth = r => r.iterations[3].nodes - r.iterations[2].nodes
 
 // Un solo conteggio per FEN dopo aver verificato le tre repliche.
-function organize(cases, rows) {
-  const index = new Map(cases.map(({ id, group }) => [id, { id, group, SogliaU3: [], Soglia: [], PVS: [] }]))
+function organize(cases, rows, modes) {
+  const index = new Map(cases.map(({ id, group }) => [id, { id, group, [modes[0]]: [], Soglia: [], PVS: [] }]))
   assert(index.size && index.size === cases.length, 'Campione vuoto o ID duplicati')
   for (const r of rows) {
     const p = index.get(r.id)
@@ -111,16 +109,19 @@ function resources(sample, group, mode) {
   }
 }
 
-function extremes(positions, sign) {
-  return positions.map(p => ({ id: p.id, delta: fourth(p.SogliaU3[0]) - fourth(p.Soglia[0]) }))
+function extremes(positions, sign, variant) {
+  return positions.map(p => ({ id: p.id, delta: fourth(p[variant][0]) - fourth(p.Soglia[0]) }))
     .filter(x => sign * x.delta > 0)
     .sort((a, b) => sign * (b.delta - a.delta) || byId(a, b))
     .slice(0, 3).map(x => x.id)
 }
 
-export function summarize(cases, rows, seed = 123456789) {
+export function summarize(cases, rows, seed = 123456789, variant = 'SogliaU3') {
+  assert.ok(['SogliaU3', 'SogliaConferma'].includes(variant))
+  const modes = [variant, 'Soglia', 'PVS']
+  const pairs = [[variant, 'Soglia'], [variant, 'PVS'], ['Soglia', 'PVS']]
   assert.equal(seed >>> 0, seed, 'Seme non valido')
-  const positions = organize(cases, rows)
+  const positions = organize(cases, rows, modes)
   const comparisons = [], methods = []
   for (const group of Object.keys(groupNames)) {
     const sample = positions.filter(p => group === 'totale' || p.group === group)
@@ -145,7 +146,7 @@ export function summarize(cases, rows, seed = 123456789) {
   const data = {
     positions: positions.length, searches: rows.length, seed, generator: 'Mulberry32', resamples,
     primary: { group, left, right, positions: positions.length, ...incremental },
-    comparisons, methods, savings: extremes(positions, -1), increases: extremes(positions, 1)
+    comparisons, methods, savings: extremes(positions, -1, variant), increases: extremes(positions, 1, variant)
   }
   return { data, markdown: render(data) }
 }
@@ -165,7 +166,7 @@ function render(data) {
   const p = data.primary
   const lines = [
     '## Visite del quarto livello', '',
-    '**SogliaU3 rispetto a Soglia** · ' + pct(p.percent) + ' con IC 95% da ' + range(p) +
+    '**' + p.left + ' rispetto a Soglia** · ' + pct(p.percent) + ' con IC 95% da ' + range(p) +
       '. Esito **' + p.verdict + '**.', '',
     'Ogni FEN conta una volta. Si sottrae al cumulativo di d4 quello di d3 dopo aver verificato ' +
       'che le tre repliche concordino sulle visite di ogni livello. La variazione è 100 × (ΣA − ΣB) / ΣB. ' +
@@ -188,7 +189,7 @@ function render(data) {
         return [groupNames[r.group], pair(r), r.positions, num(v.leftNodes), num(v.rightNodes),
           signed(v.delta), pct(v.percent), range(v), balance(v)]
       }))
-    if (field === 'incremental') lines.push('Sul quarto livello SogliaU3 risparmia complessivamente ' +
+    if (field === 'incremental') lines.push('Sul quarto livello ' + p.left + ' risparmia complessivamente ' +
       num(p.savedNodes) + ' visite nelle posizioni dove costa meno di Soglia e ne aggiunge ' +
       num(p.addedNodes) + ' nelle altre. Il saldo è di ' + signed(p.delta) + ' visite.', '')
   }

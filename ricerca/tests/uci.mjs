@@ -167,7 +167,7 @@ async function search(board, go, { mode = 'AlphaBeta', stop = '', modeChange } =
   }
   const summary = info.filter(line => line.startsWith('info string total nodes '))
   assert.equal(summary.length, 1, `Contatori mancanti o duplicati per ${go}`)
-  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia|SogliaU3) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/)
+  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia|SogliaU3|SogliaConferma) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/)
   assert.ok(totals, summary[0])
   const [nodes, qnodes, timeMs, tthits, ttBytes, peakBytes] = totals.slice(1, 7).map(Number)
   assert.equal(totals[7], mode, `Modalità inattesa per ${go}`)
@@ -226,7 +226,7 @@ async function invalidMode() {
   const info = []
   send('setoption name SearchMode value Invalido', 'isready')
   await waitFor('readyok', info)
-  assert.deepEqual(info, ['info string errore SearchMode richiede AlphaBeta, PVS, Soglia o SogliaU3'])
+  assert.deepEqual(info, ['info string errore SearchMode richiede AlphaBeta, PVS, Soglia, SogliaU3 o SogliaConferma'])
 }
 
 async function invalidGo() {
@@ -416,6 +416,36 @@ async function orderedQuestions() {
   await ready('setoption name SearchMode value AlphaBeta')
 }
 
+async function confirmation() {
+  const mode = 'SogliaConferma'
+  const fen = '7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1'
+  const run = (go = 'go depth 4') => search(position(fen), go, { mode })
+  await ready('setoption name SearchMode value Soglia')
+  const control = await search(position(fen), 'go depth 4', { mode: 'Soglia' })
+  await ready('setoption name SearchMode value ' + mode)
+  const full = await run()
+  assert.deepEqual(full.notices, [])
+  assert.deepEqual(full.iterations.slice(0, 3), control.iterations.slice(0, 3))
+  assert.equal(full.move, control.move)
+  await ready('setoption name TraceQuestions value true')
+  const traced = await run()
+  assert.deepEqual({ ...traced, notices: [] }, full)
+  const questions = traced.notices.filter(s => s.startsWith('info string question 4 '))
+  assert.match(questions[0], /^info string question 4 c2d3 23 23 0 32000 /)
+  assert.match(questions[1], /^info string question 4 c2d3 24 31 2 32000 /)
+  assert.equal(questions.filter(s => s.split(' ')[7] === '2').length, 1)
+  const budget = full.iterations[2].nodes + 1 + Number(questions[0].split(' ').at(-1)) + 1
+  const stopped = await run('go nodes ' + budget)
+  assert.equal(stopped.nodes, budget)
+  assert.equal(stopped.interrupted, 1)
+  assert.deepEqual(stopped.iterations, full.iterations.slice(0, 3))
+  assert.deepEqual(stopped.notices.filter(s => s.startsWith('info string question 4 ')), [questions[0]])
+  await ready('setoption name TraceQuestions value false')
+  assert.deepEqual(await run(), full)
+  await ready('setoption name SearchMode value AlphaBeta')
+  console.log('SogliaConferma UCI, arresto durante la conferma a ' + budget + ' nodi e ripetizione integra')
+}
+
 async function protocol() {
   const id = []
   send('uci')
@@ -423,7 +453,7 @@ async function protocol() {
   stats.engine = id.find(line => line.startsWith('id name '))?.slice(8)
   assert.ok(stats.engine && id.some(line => line.startsWith('id author ')))
   assert.deepEqual(id.filter(line => line.startsWith('option name SearchMode ')),
-    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3'])
+    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma'])
   assert.ok(id.includes('option name TraceQuestions type check default false'))
   await ready('ucinewgame')
   await invalidPosition()
@@ -516,6 +546,7 @@ async function game() {
 try {
   await protocol()
   await orderedQuestions()
+  await confirmation()
   await rules()
   await game()
   send('quit')

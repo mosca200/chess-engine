@@ -1,4 +1,5 @@
 #include "search.hpp"
+#include "selection.hpp"
 
 #include <algorithm>
 #include <iostream>
@@ -28,7 +29,7 @@ bool identical(const Report& a, const Report& b) {
 // Confronto indipendente dalla priorita', verificata separatamente per mossa.
 bool sameQuestion(const Question& a, const Question& b) {
     return a.depth == b.depth && a.move == b.move && a.threshold == b.threshold &&
-           a.rival == b.rival && a.nodes == b.nodes && a.value == b.value &&
+           a.kind == b.kind && a.nodes == b.nodes && a.value == b.value &&
            a.before == b.before && a.after == b.after;
 }
 
@@ -249,7 +250,7 @@ void reorderedCut(Search& search, const Board& pos, const Board& drawSoon) {
     const auto& old = control.trace[n];
     const auto& next = variant.trace[n];
     const int oldUpper = upperAtThree(control.trace, old.move);
-    check(old.depth == 4 && next.depth == 4 && old.rival && next.rival &&
+    check(old.depth == 4 && next.depth == 4 && old.kind == QuestionKind::Rival && next.kind == old.kind &&
           next.previousUpper > oldUpper && next.nodes > 1, where + "rivale non interrompibile");
 
     // Stessi pezzi, ma a 99 semimosse la mossa del re offre il reclamo
@@ -286,6 +287,91 @@ void reorderedCut(Search& search, const Board& pos, const Board& drawSoon) {
               << " visita=1/" << next.nodes << " budget=" << cut.result.nodes
               << " mantenuta d3 " << cut.result.best.uci() << " [" << cut.result.interval.lower
               << ',' << cut.result.interval.upper << "] d5 senza priorita'\n";
+}
+
+void confirmationSelector() {
+    // B precede A e puo' pareggiare. A parita' di U la terza mossa
+    // invece e' gia' esclusa. Le precedenze sono quelle del vettore.
+    using namespace chess::detail;
+    std::vector<Candidate> moves{{{0, 1}, {0, 20}}, {{0, 2}, {20, 40}},
+                                 {{0, 3}, {0, 20}}, {{0, 4}, {0, 20}}};
+    auto& a = moves[1];
+    auto pick = [&](Confirmation& state, QuestionKind kind, int index, int threshold) {
+        const auto q = selectQuestion(moves, 20, false, state);
+        check(!q.decided && q.kind == kind && &q.candidate == &moves[index] && q.threshold == threshold &&
+              !state.pending, "Selettore di conferma errato per " + std::to_string(index));
+    };
+    Confirmation one{true, &a};
+    pick(one, QuestionKind::Rival, 0, 20);
+    moves[2].bounds.upper = 35;
+    moves[3].bounds.upper = 36;
+    a.bounds.upper = 20;
+    Confirmation closed{true, &a};
+    pick(closed, QuestionKind::Rival, 0, 20);
+    a.bounds.upper = 40;
+    Confirmation raised{true, &a};
+    pick(raised, QuestionKind::Confirmation, 1, 21);
+    a.bounds.lower = 24;
+    // B non e' piu' ammissibile dopo la conferma.
+    pick(raised, QuestionKind::Rival, 2, 25);
+    moves[2].bounds.lower = 28;
+    raised.raised = &moves[2];
+    pick(raised, QuestionKind::Rival, 1, 28);
+    // Anche dopo una rinuncia non si puo' confermare una nuova favorita.
+    Confirmation initial{true};
+    pick(initial, QuestionKind::Rival, 1, 28);
+    a.bounds.lower = 29;
+    initial.raised = &a;
+    pick(initial, QuestionKind::Rival, 2, 30);
+    std::cout << "Selettore conferma: parita', rivale unica, intervallo chiuso, esclusione di B,"
+                 " cambio favorita, rinuncia definitiva\n";
+}
+
+void confirmationCut(Search& search, const Board& pos) {
+    const auto where = pos.fen() + (search.bytes() ? " TT " : " senza-TT ");
+    const std::atomic_bool stop{false};
+    std::vector<Question> trace;
+    std::vector<Report> levels;
+    const auto mode = SearchMode::SogliaConferma;
+    const auto full = search.run(pos, Limits{.depth = 5, .mode = mode}, stop,
+        [&](const Report& r) { levels.push_back(r); },
+        [&](const Question& q) {
+            check(q.previousUpper == Infinity, where + "combinazione con U3");
+            trace.push_back(q);
+        });
+    const auto isConfirmation = [](const Question& q) { return q.kind == QuestionKind::Confirmation; };
+    check(full.depth == 5 && levels.size() == 5 && full.questions > levels[3].questions &&
+          std::count_if(trace.begin(), trace.end(), isConfirmation) == 1, where + "numero conferme");
+    const auto it = std::find_if(trace.begin(), trace.end(), isConfirmation);
+    const auto index = static_cast<std::uint64_t>(it - trace.begin());
+    check(it->depth == 4 && it->threshold == it->before.lower + 1 && it->nodes > 1 &&
+          index + 1 < levels[3].questions, where + "conferma non interrompibile");
+    std::uint64_t before = 4;
+    for (auto q = trace.begin(); q != it; ++q) before += q->nodes;
+    auto cut = [&](std::uint64_t used) {
+        const auto budget = before + used;
+        std::size_t seen = 0;
+        const auto r = search.run(pos, Limits{.depth = 4, .nodes = budget, .mode = mode}, stop,
+            {}, [&](const Question& q) {
+                check(seen < trace.size() && sameQuestion(q, trace[seen++]), where + "prefisso prima dello stop");
+            });
+        check(r.nodes == budget && r.questions == seen && seen == index + (used == it->nodes) &&
+              r.interruptedQuestions == (used > 0 && used < it->nodes) && sameDecision(r, levels[2]),
+              where + "stop, contatori o decisione d3");
+        return r;
+    };
+    cut(0);
+    const auto during = cut(1);
+    cut(it->nodes - 1);
+    cut(it->nodes);
+    const auto control = search.run(pos, Limits{.depth = 4, .mode = SearchMode::Soglia}, stop);
+    check(control.best == levels[3].best && identical(cut(1), during) &&
+          identical(search.run(pos, Limits{.depth = 4, .mode = mode}, stop), levels[3]),
+          where + "stato residuo dopo interruzione o cambio modalita'");
+    std::cout << "Stop SogliaConferma " << where << "d4 " << it->move.uci() << " t=" << it->threshold
+              << " risposta=" << it->value << " costo=" << it->nodes << " budget=" << during.nodes
+              << " mantenuta d3 " << during.best.uci() << " [" << during.interval.lower << ','
+              << during.interval.upper << "] conferme d1-d5=0/0/0/1/0\n";
 }
 
 void thresholdEdges(Search& search) {
@@ -367,6 +453,7 @@ int main() {
         check(search.bytes() <= (128ULL << 20), "Budget memoria");
         interruption(search);
         draws(search);
+        confirmationSelector();
         chess::Search plain(0);
         const chess::Board skewer("4q3/8/8/4k3/8/8/8/R6K w - - 0 1");
         const chess::Board promotion("8/k1P5/2K5/8/8/8/8/8 w - - 0 1");
@@ -376,6 +463,8 @@ int main() {
             thresholdCuts(*engine, skewer, 1);
             thresholdCuts(*engine, promotion, 2);
             reorderedCut(*engine, promotion, chess::Board("8/k1P5/2K5/8/8/8/8/8 w - - 99 51"));
+            confirmationCut(*engine, chess::Board("7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1"));
+            confirmationCut(*engine, chess::Board("8/8/5k2/8/8/2P5/3K4/8 w - - 0 1"));
             thresholdEdges(*engine);
             currentClaim(*engine);
         }

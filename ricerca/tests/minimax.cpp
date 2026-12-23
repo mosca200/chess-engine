@@ -27,11 +27,13 @@ struct Variant {
     int openMultiple = 0, lowered = 0;
     std::uint64_t questionsD4 = 0, nodesD4 = 0;
     int rivalsD4 = 0, changedFirst = 0, equalUpper = 0, maxUpper = 0, tiedBestD4 = 0;
+    int successes = 0, failures = 0;
 
     std::string label() const {
         const char* method = mode == SearchMode::AlphaBeta ? "AlphaBeta"
                            : mode == SearchMode::PVS ? "PVS"
-                           : mode == SearchMode::SogliaU3 ? "SogliaU3" : "Soglia";
+                           : mode == SearchMode::SogliaU3 ? "SogliaU3"
+                           : mode == SearchMode::SogliaConferma ? "SogliaConferma" : "Soglia";
         return std::string("metodo=") + method + (engine.bytes() ? " tt=1" : " tt=0");
     }
 
@@ -169,6 +171,8 @@ struct Proof {
     int guess;
     bool lowered = false;
     bool sawRival = false;
+    bool confirmed = false, firstRaised = false;
+    int firstRivals = 0, gain = 0;
 
     // Anche per la vincitrice si usa l'estremo della singola candidata,
     // prima del reclamo corrente. Move comprende il pezzo di promozione.
@@ -186,7 +190,7 @@ struct Proof {
         line << "Domanda " << mode << " d=" << q.depth << " mossa=" << q.move.uci()
              << " t=" << q.threshold << " risposta=" << q.value
              << " prima=" << range(q.before) << " dopo=" << range(q.after)
-             << " rivale=" << q.rival << " U3=" << q.previousUpper << " nodi=" << q.nodes;
+             << " fase=" << static_cast<int>(q.kind) << " U3=" << q.previousUpper << " nodi=" << q.nodes;
         const auto it = std::find_if(moves.begin(), moves.end(), [&](const auto& c) { return c.move == q.move; });
         if (it != moves.end()) line << " minimax=" << it->score;
         const auto detail = line.str() + " FEN=" + fen;
@@ -209,8 +213,33 @@ struct Proof {
         check(!eligible.empty(), "Domanda a decisione conclusa " + detail);
         if (target < guess) lowered = true;
         target = std::min(target, guess);
-        check(q.rival == (leader->bounds.lower >= target), "Fase errata " + detail);
-        if (q.rival) {
+        const bool reached = leader->bounds.lower >= target;
+        const bool firstChoice = reached && !firstRivals;
+        if (firstChoice) {
+            firstRivals = static_cast<int>(eligible.size());
+            // L e' monotono. Confronto col minimo iniziale, incluso il reclamo.
+            firstRaised = leader->bounds.lower > (leader->declared ? 0 : Interval{}.lower);
+        }
+        const bool confirm = variant.mode == SearchMode::SogliaConferma && depth == 4 &&
+            firstChoice && firstRivals >= 2 && firstRaised && !leader->bounds.exact();
+        const auto expected = confirm ? QuestionKind::Confirmation
+                            : reached ? QuestionKind::Rival : QuestionKind::Witness;
+        check(q.kind == expected, "Fase errata " + detail);
+        if (confirm) {
+            check(!confirmed && !sawRival && it == leader, "Conferma errata o ripetuta " + detail);
+            confirmed = true;
+            target = leader->bounds.lower + 1;
+            gain = q.after.lower - q.before.lower;
+            if (q.value >= target) {
+                check(gain > 0, "Conferma senza aumento " + detail);
+                ++variant.successes;
+            } else {
+                check(!gain && q.after.exact(), "Conferma negativa senza chiusura " + detail);
+                ++variant.failures;
+            }
+            line << " conferma=" << (gain ? "riuscita" : "fallita") << " deltaL=" << gain
+                 << " rivali=" << firstRivals << " prima=" << eligible.front()->move.uci();
+        } else if (reached) {
             // Senza U3 le priorita' sono tutte uguali. max_element sceglie
             // il primo massimo, conservando l'ordine iniziale anche a pari U.
             const auto first = *std::max_element(eligible.begin(), eligible.end(), [](auto a, auto b) {
@@ -236,7 +265,7 @@ struct Proof {
         } else {
             const auto witness = std::find_if(moves.begin(), moves.end(),
                 [&](const auto& c) { return c.bounds.upper >= target; });
-            check(!sawRival && it == witness, "Ordine della ricerca iniziale errato " + detail);
+            check(!firstRivals && it == witness, "Ordine della ricerca iniziale errato " + detail);
         }
         check(q.threshold == target, "Soglia attesa=" + std::to_string(target) + " " + detail);
 
@@ -293,7 +322,7 @@ struct Proof {
 
 struct Control {
     std::vector<Question> trace;
-    std::array<Report, 3> levels;
+    std::array<Report, 4> levels;
 };
 
 void compare(const std::string& name, Board b, std::span<Variant> variants, Counters& count, int depth = 3) {
@@ -352,7 +381,8 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
         limits.depth = depth;
         limits.mode = variant.mode;
         const bool u3 = limits.mode == SearchMode::SogliaU3;
-        const bool threshold = limits.mode == SearchMode::Soglia || u3;
+        const bool confirm = limits.mode == SearchMode::SogliaConferma;
+        const bool threshold = usesThreshold(limits.mode);
         auto& control = controls[variant.engine.bytes() != 0];
         int completed = 0;
         std::uint64_t questions = 0, open = 0, questionNodes = 0;
@@ -374,20 +404,24 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
                 throw std::runtime_error(mode + " domanda inattesa FEN=" + fen + " d=" + std::to_string(q.depth)
                     + " mossa=" + q.move.uci() + " t=" + std::to_string(q.threshold)
                     + " prima=" + range(q.before) + " dopo=" + range(q.after));
-            if (depth == 4 && !u3) control.trace.push_back(q);
-            if (u3 && (q.depth < 4 || !proof.sawRival)) {
+            if (depth == 4 && limits.mode == SearchMode::Soglia) control.trace.push_back(q);
+            if ((u3 && (q.depth < 4 || !proof.sawRival)) || (confirm && !proof.confirmed)) {
                 const auto context = mode + " d=" + std::to_string(q.depth) + " FEN=" + fen;
                 check(questions < control.trace.size(), "Prefisso piu' lungo " + context);
                 const auto& original = control.trace[questions];
-                check(q.depth == original.depth && q.rival == original.rival, "Fasi diverse " + context);
-                if (q.depth == 4 && q.rival) {
+                check(q.depth == original.depth, "Livelli diversi " + context);
+                if (q.kind == QuestionKind::Confirmation) {
+                    check(original.kind == QuestionKind::Rival && q.move != original.move,
+                          "Conferma fuori dal punto di scelta " + context);
+                } else if (u3 && q.depth == 4 && q.kind == QuestionKind::Rival) {
+                    check(original.kind == QuestionKind::Rival, "Fasi diverse " + context);
                     std::cout << "Prima rivale " << mode << " originale=" << original.move.uci()
                               << " variante=" << q.move.uci() << " U3=" << q.previousUpper << '\n';
                     if (name == "u3-prima")
                         check(original.move.uci() == "c2d2" && q.move.uci() == "c2c3",
                               "Prima rivale non discriminante " + context);
                 } else {
-                    check(q.move == original.move && q.threshold == original.threshold &&
+                    check(q.kind == original.kind && q.move == original.move && q.threshold == original.threshold &&
                           q.before == original.before && q.after == original.after &&
                           q.value == original.value && q.nodes == original.nodes,
                           "Prefisso diverso " + context + " mossa=" + q.move.uci());
@@ -412,17 +446,35 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
                 announced = 0;
                 proof.finish(r, b.claimable(), variant, mode, fen);
                 check(r.nodes == questionNodes + d, mode + " visite per domanda incoerenti FEN=" + fen);
-                if (depth == 4 && d < 4) {
+                if (depth == 4) {
                     auto& original = control.levels[d - 1];
-                    if (!u3) original = r;
-                    else check(original.best == r.best && original.interval == r.interval &&
-                               original.nodes == r.nodes && original.questions == r.questions,
-                               mode + " differenza rispetto a Soglia prima di d4 FEN=" + fen);
+                    if (limits.mode == SearchMode::Soglia) original = r;
+                    else if (d < 4 || (confirm && !proof.confirmed))
+                        check(original.best == r.best && original.interval == r.interval &&
+                              original.nodes == r.nodes && original.questions == r.questions,
+                              mode + " differenza senza intervento FEN=" + fen);
                 }
                 if (d == 4) {
                     variant.questionsD4 += r.questions - last.questions;
                     variant.nodesD4 += r.nodes - last.nodes;
                     if (ref.optimal.size() > 1) ++variant.tiedBestD4;
+                    if (confirm) {
+                        if (name == "conferma-si")
+                            check(proof.gain > 0 && ref.optimal.size() == 2 && r.best.uci() == "c2d3",
+                                  mode + " conferma riuscita o spareggio assente");
+                        if (name == "conferma-no")
+                            check(proof.confirmed && !proof.gain && r.best != last.best,
+                                  mode + " conferma fallita senza cambio della favorita");
+                        if (name == "unica-rivale")
+                            check(proof.firstRivals == 1 && proof.firstRaised && !proof.confirmed,
+                                  mode + " rivale unica non isolata");
+                        if (name == "minimo-reclamo")
+                            check(proof.firstRivals >= 2 && !proof.firstRaised && !proof.confirmed,
+                                  mode + " minimo iniziale non isolato");
+                        if (name == "decisione-chiusa")
+                            check(!proof.firstRivals && r.interval.exact() && !proof.confirmed,
+                                  mode + " chiusura prima delle rivali assente");
+                    }
                 }
                 if (!r.interval.exact()) ++open;
                 if (d < depth) {
@@ -494,6 +546,34 @@ void priorityTests(Search& tt, Search& plain) {
             check(v.changedFirst && v.equalUpper && v.maxUpper, v.label() + " copertura U3 incompleta");
     }
     std::cout << "Minimax T03-01 radici=" << count.positions << " coppie=" << count.pairs
+              << " confronti=" << variants.size() * count.pairs << " nodiMinimax=" << count.nodes
+              << " differenze=0\n";
+}
+
+void confirmationTests(Search& tt, Search& plain) {
+    Counters count;
+    std::array<Variant, 4> variants{{
+        {SearchMode::Soglia, plain}, {SearchMode::Soglia, tt},
+        {SearchMode::SogliaConferma, plain}, {SearchMode::SogliaConferma, tt}
+    }};
+    auto test = [&](const std::string& name, const std::string& fen) {
+        compare(name, Board(fen), variants, count, 4);
+    };
+    test("conferma-si", "7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1");
+    test("conferma-no", "8/8/5k2/8/8/2P5/3K4/8 w - - 0 1");
+    test("unica-rivale", "7k/8/6P1/8/8/5K2/8/8 b - - 0 51");
+    test("minimo-reclamo", "7k/8/8/8/8/8/P7/K7 b - - 99 51");
+    test("decisione-chiusa", "7k/8/5KQ1/8/8/8/8/8 w - - 0 1");
+    for (const auto& v : variants) {
+        check(v.comparisons == 4 * count.positions && v.tiedBestD4, "Copertura " + v.label());
+        if (v.mode == SearchMode::SogliaConferma)
+            check(v.successes == 1 && v.failures == 1, "Conferme inattese " + v.label());
+        std::cout << "Conferma d4 " << v.label() << " confrontiD1D4=" << v.comparisons
+                  << " domandeD1D4=" << v.questions << " domandeD4=" << v.questionsD4
+                  << " nodiD4=" << v.nodesD4 << " riuscite=" << v.successes
+                  << " fallite=" << v.failures << " paritaSceltaD4=" << v.tiedBestD4 << '\n';
+    }
+    std::cout << "Minimax T03-02 radici=" << count.positions << " coppie=" << count.pairs
               << " confronti=" << variants.size() * count.pairs << " nodiMinimax=" << count.nodes
               << " differenze=0\n";
 }
@@ -572,6 +652,7 @@ void runTests() {
               << " scacchiQ=" << count.qChecks << " standPatErratiEvitati=" << count.wrongStandPat
               << " reclamiTranquilliQ=" << count.quietClaims << '\n';
     priorityTests(tt, plain);
+    confirmationTests(tt, plain);
 }
 }  // namespace
 

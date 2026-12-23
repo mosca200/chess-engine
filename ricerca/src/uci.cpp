@@ -45,6 +45,7 @@ const char* modeName(SearchMode mode) {
         case SearchMode::PVS: return "PVS";
         case SearchMode::Soglia: return "Soglia";
         case SearchMode::SogliaU3: return "SogliaU3";
+        case SearchMode::SogliaConferma: return "SogliaConferma";
     }
     return "";
 }
@@ -119,7 +120,8 @@ void setOption(std::istringstream& in, SearchMode& mode, bool& trace) {
     else if (value == "pvs") mode = SearchMode::PVS;
     else if (value == "soglia") mode = SearchMode::Soglia;
     else if (value == "sogliau3") mode = SearchMode::SogliaU3;
-    else throw std::invalid_argument("SearchMode richiede AlphaBeta, PVS, Soglia o SogliaU3");
+    else if (value == "sogliaconferma") mode = SearchMode::SogliaConferma;
+    else throw std::invalid_argument("SearchMode richiede AlphaBeta, PVS, Soglia, SogliaU3 o SogliaConferma");
 }
 
 Request readGo(std::istringstream& in, bool white) {
@@ -197,7 +199,7 @@ class Session {
             question = [](const Question& q) {
                 if (q.depth == 3 || q.depth == 4)
                     send("info string question ", q.depth, " ", q.move.uci(), " ", q.threshold,
-                         " ", q.value, " ", q.rival, " ", q.previousUpper, " ", q.nodes);
+                         " ", q.value, " ", static_cast<int>(q.kind), " ", q.previousUpper, " ", q.nodes);
             };
         }
         Report r = search_.run(*board_, req.limits, stop_, [&](const Report& level) {
@@ -234,7 +236,7 @@ public:
                 if (cmd == "uci") {
                     send("id name Ricerca 0.1");
                     send("id author Progetto Ricerca");
-                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3");
+                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma");
                     send("option name TraceQuestions type check default false");
                     send("uciok");
                 } else if (cmd == "setoption") {

@@ -52,10 +52,10 @@ export function session(exe) {
     assert.deepEqual(lines, ['readyok'])
   }
   return {
-    async init({ u3 = false, trace = false } = {}) {
+    async init({ u3 = false, confirmation = false, trace = false } = {}) {
       const { lines } = await exchange('uci', 'uciok')
       assert.ok(lines.includes('option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia' +
-        (u3 ? ' var SogliaU3' : '')))
+        (u3 ? ' var SogliaU3' : '') + (confirmation ? ' var SogliaConferma' : '')))
       if (u3) assert.ok(lines.includes('option name TraceQuestions type check default false'))
       await ready(['ucinewgame', ...(trace ? ['setoption name TraceQuestions value true'] : [])])
       return lines

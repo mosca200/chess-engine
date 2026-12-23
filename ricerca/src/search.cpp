@@ -1,4 +1,5 @@
 #include "search.hpp"
+#include "selection.hpp"
 
 #include <algorithm>
 #include <cstdlib>
@@ -6,6 +7,9 @@
 #include <utility>
 
 namespace chess {
+using detail::Candidate;
+using detail::Confirmation;
+
 namespace {
 
 constexpr char kind(char c) { return c >= 'A' && c <= 'Z' ? char(c + 32) : c; }
@@ -39,53 +43,6 @@ void order(const Board& pos, std::vector<Move>& moves, Move hint) {
     std::stable_sort(moves.begin(), moves.end(), [&](Move a, Move b) {
         return priority(pos, a, hint) > priority(pos, b, hint);
     });
-}
-
-struct Candidate {
-    Move move;
-    Interval bounds;
-    int previousUpper = Infinity;
-};
-
-struct Selection {
-    Candidate& candidate;
-    int threshold;
-    bool decided;
-    bool rival = false;
-};
-
-// L'ordine nell'array fissa la precedenza per l'intero livello.
-Selection selectQuestion(std::vector<Candidate>& moves, int estimate, bool useU3) {
-    auto leader = moves.begin();
-    int maxUpper = leader->bounds.upper;
-    for (auto it = moves.begin(); it != moves.end(); ++it) {
-        if (it->bounds.lower > leader->bounds.lower) leader = it;
-        maxUpper = std::max(maxUpper, it->bounds.upper);
-    }
-    const int target = std::min(estimate, maxUpper);
-    auto rival = moves.end();
-    for (auto it = moves.begin(); it != moves.end(); ++it) {
-        if (it == leader) continue;
-        const int needed = leader->bounds.lower + (it > leader ? 1 : 0);
-        if (it->bounds.upper < needed) continue;
-        if (leader->bounds.lower >= target) {
-            if (!useU3) return {*it, needed, false, true};
-            // A parita' di U3 resta la prima ammissibile. La precedenza
-            // per lo spareggio non cambia mai, neppure dopo una risposta.
-            if (rival == moves.end() || it->previousUpper > rival->previousUpper) rival = it;
-            continue;
-        }
-
-        // Decisione ancora aperta e stima senza testimone. Almeno una
-        // candidata ha U >= target, anche dopo aver abbassato la stima.
-        auto witness = std::find_if(moves.begin(), moves.end(), [&](const Candidate& c) {
-            return c.bounds.upper >= target;
-        });
-        return {*witness, target, false};
-    }
-    if (rival != moves.end())
-        return {*rival, leader->bounds.lower + (rival > leader ? 1 : 0), false, true};
-    return {*leader, 0, true};
 }
 
 // La distanza in TT e' relativa al nodo. In ricerca e' relativa alla radice.
@@ -279,9 +236,10 @@ struct Search::Traversal {
             if (rootObserver) rootObserver(depth, m, c.bounds, c.previousUpper);
         }
         const int estimate = depth == 1 && moves.size() > 1 ? staticValue(pos) : info.interval.lower;
+        Confirmation confirm{limits.mode == SearchMode::SogliaConferma && depth == 4};
         for (;;) {
             const auto start = Clock::now();
-            auto [candidate, t, decided, rival] = selectQuestion(moves, estimate, useU3);
+            auto [candidate, t, decided, kind] = detail::selectQuestion(moves, estimate, useU3, confirm);
             info.selectionNs += std::chrono::duration_cast<std::chrono::nanoseconds>(
                 Clock::now() - start).count();
             auto& bounds = candidate.bounds;
@@ -322,13 +280,21 @@ struct Search::Traversal {
                 return {};
             }
             const Interval before = bounds;
-            if (score >= t) bounds.lower = score;
-            else bounds.upper = score;
+            if (score >= t) {
+                bounds.lower = score;
+                // La prima risposta positiva raggiunge la stima corrente.
+                // Un minimo iniziale dovuto al reclamo non basta.
+                if (confirm.pending) confirm.raised = &candidate;
+            } else {
+                bounds.upper = score;
+            }
+            if (bounds.lower > bounds.upper)
+                throw std::logic_error("Limiti incompatibili FEN=" + pos.fen() +
+                    " mossa=" + candidate.move.uci() + " d=" + std::to_string(depth) +
+                    " t=" + std::to_string(t) + " risposta=" + std::to_string(score));
             ++info.questions;
             if (observer) observer({depth, candidate.move, t, score, before, bounds,
-                                    rival, candidate.previousUpper, info.nodes - nodes});
-            if (bounds.lower > bounds.upper)
-                throw std::logic_error("Limiti incompatibili");
+                                    kind, candidate.previousUpper, info.nodes - nodes});
         }
     }
 };
