@@ -143,13 +143,34 @@ struct Search::Traversal {
         std::stable_sort(moves.begin(), moves.end(), [&](Move a, Move b) {
             return priority(pos, a, hint) > priority(pos, b, hint);
         });
+        bool first = true;
         for (Move m : moves) {
             pos.make(m);
-            Move ignored;
-            int score = -visit(pos, depth ? depth - 1 : 0, ply + 1, -beta, -alpha, ignored);
-            if (score < 0 && pos.claimable()) score = 0;  // Reclamo sulla mossa dichiarata.
+            auto child = [&](PvsStep step) {
+                const auto before = info.nodes;
+                const int lower = step == PvsStep::Probe ? -alpha - 1 : -beta;
+                Move ignored;
+                int score = -visit(pos, depth ? depth - 1 : 0, ply + 1, lower, -alpha, ignored);
+                // Una chiamata respinta all'ingresso non ha consumato visite.
+                // In caso di stop conserva la fase interrotta piu' interna.
+                if (step != PvsStep::None && info.nodes > before) {
+                    if (step == PvsStep::Probe) ++info.probes;
+                    else ++info.researches;
+                    if (aborted && info.interrupted == PvsStep::None) info.interrupted = step;
+                }
+                if (!aborted && score < 0 && pos.claimable()) score = 0;
+                return score;
+            };
+            // La quiescenza resta identica per i due metodi. Un sondaggio
+            // interno alla finestra richiede conferma prima di cambiare alpha.
+            const bool probe = limits.mode == SearchMode::PVS && depth > 0 &&
+                               !first && beta - alpha > 1;
+            int score = child(probe ? PvsStep::Probe : PvsStep::None);
+            if (probe && !aborted && alpha < score && score < beta)
+                score = child(PvsStep::Research);
             pos.undo();
             if (aborted) return 0;
+            first = false;
             if (score > best) {
                 best = score;
                 choice = m;

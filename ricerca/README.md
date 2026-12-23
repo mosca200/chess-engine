@@ -1,4 +1,4 @@
-# Ricerca 0.1 · Tappa 1
+# Ricerca 0.1 · Alpha-beta e PVS
 
 Motore UCI di scacchi classici per CPU. Il generatore, la ricerca e la valutazione sono in C++20. Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Il [resoconto della tappa](STATO.md) identifica la build e le misure.
 
@@ -26,13 +26,37 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 - Dopo il controllo di matto e stallo, il motore riconosce la patta anche quando **tutte** le mosse legali lasciano subito uno dei materiali morti elencati. Il criterio usa la lista completa prima di selezionare le mosse di quiescenza. Basta escludere dal conteggio il pezzo catturato, poiché un alfiere resta su case dello stesso colore. Una mossa tranquilla conserva il materiale, una presa en passant lascia un pedone e una promozione offre anche la donna. La prova si ferma a una semimossa. Può non riconoscere blocchi, stalli forzati o sequenze più lunghe. Perft continua a usare `legal`, `make` e `undo` anche quando `play` rifiuta la continuazione della partita.
 - Un comando UCI `position` errato invalida la posizione precedente. Il motore diagnostica l'errore e rifiuta ogni `go` senza avviare la ricerca, emettendo una diagnostica e un solo `bestmove 0000`. `isready` rimane disponibile. Un nuovo `position` valido ripristina il gioco e `ucinewgame` reimposta la posizione iniziale.
 
-## Ricerca di controllo
+## Modalità di ricerca UCI
 
-`src/search.*` usa negamax alpha-beta con approfondimento iterativo da profondità 1. L'ordine stabile favorisce la decisione precedente, poi il suggerimento in tabella nei nodi interni, promozioni, catture ordinate per vittima e attaccante e guadagno di centralità. Sorpasso a punteggio strettamente maggiore. Alla frontiera si esaminano catture e promozioni. In scacco si cercano tutte le evasioni legali con i normali tagli alpha-beta, senza valutazione statica come alternativa. Si controllano anche le mosse tranquille che permettono di reclamare. Il punteggio di matto è ±30.000 corretto per la distanza in semimosse.
+Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
+
+```text
+setoption name SearchMode value PVS
+isready
+```
+
+Dopo `readyok` si può provare il matto in una mossa.
+
+```text
+position fen 7k/8/5KQ1/8/8/8/8/8 w - - 0 1
+go depth 1
+```
+
+Il risultato atteso è `bestmove g6g7`. Per tornare alla modalità predefinita usare `setoption name SearchMode value AlphaBeta`. Un valore sconosciuto produce una diagnostica e lascia invariata la selezione. Ogni `go` riceve una copia della modalità corrente, quindi un cambio durante il calcolo vale dalla ricerca successiva.
+
+## Ricerca e spareggio
+
+`src/search.*` usa negamax con approfondimento iterativo da profondità 1. Alla radice l'ordine iniziale è stabile e tiene conto di promozioni, catture ordinate per vittima e attaccante e guadagno di centralità. A parità prevale la prima ottima in quest'ordine, salvo quando la scelta dell'ultima iterazione completa è ancora ottima. Nei nodi interni può avere precedenza il suggerimento della tabella. Una candidata sostituisce la favorita solo con un punteggio strettamente maggiore.
+
+In [PVS](https://chessprogramming.org/Principal_Variation_Search) il primo figlio usa la finestra corrente negata `[-β, −α]`. Per i figli successivi, se `β − α > 1`, il motore sonda `[-α−1, −α]`. Se il risultato visto dal genitore è strettamente compreso fra α e β, ripete la ricerca con `[-β, −α]` prima di aggiornare la favorita. I limiti in tabella mantengono il proprio verso. La quiescenza usa lo stesso alpha-beta per entrambe le modalità.
+
+Alla frontiera si esaminano catture e promozioni. In scacco si cercano tutte le evasioni legali con i normali tagli alpha-beta, senza valutazione statica come alternativa. Si controllano anche le mosse tranquille che permettono di reclamare. Il punteggio di matto è ±30.000 corretto per la distanza in semimosse.
 
 La tabella delle trasposizioni (TT) è a indirizzamento diretto, 120 MiB. Una nuova generazione logica a ogni `go` isola le ricerche. Riutilizza un valore esatto o un limite sufficiente al taglio solo a parità di chiave, impronta storica e profondità residua. Il matto è memorizzato rispetto al nodo. Una mossa suggerita cambia solo l'ordine della lista legale. I dati dei nodi interrotti non vengono salvati. Il contatore comprende la radice a ogni iterazione, quiescenza e letture risolutive dalla TT. Il passaggio alla quiescenza conta una volta. La preparazione della riserva è inclusa nel tempo, fuori dal conto delle visite.
 
 Il valutatore esprime centipedoni dal lato al tratto. Pedone 100, cavallo 320, alfiere 330, torre 500, donna 900. La centralità C vale 14 meno le distanze assolute dal centro raddoppiate sui due assi, da 0 a 12. Il pedone riceve 7 per traversa dalla propria base più C, il cavallo 4C, l'alfiere 2C, la torre 14 in settima. Il re riceve 4C se il materiale totale esclusi re e pedoni è al massimo 1.800, altrimenti −2C. La valutazione è limitata a ±28.000, separata dai matti.
+
+La riga finale `info string total nodes` indica anche `mode`, `probes` (sondaggi) e `researches` (seconde ricerche). Ogni fase conta quando visita almeno un nodo, anche se interrotta. Il totale dei nodi include tutte le visite ripetute. In caso di interruzione dentro una fase, `info string pvs interrupted probe` o `research` identifica quella più interna. I contatori comprendono il lavoro parziale, mentre la decisione conserva solo i livelli completi.
 
 `src/uci.cpp` mantiene disponibile l'ingresso durante la ricerca. Un solo thread effettua il calcolo. `stop` usa un flag atomico e attende la fine del lavoro. Una ricerca interrotta conserva l'ultima iterazione completa o la riserva legale. La variante UCI mostra la prima mossa. Il limite di profondità nominale è 128. A 256 semimosse totali la ricerca scarta il livello in corso e segnala il limite, senza inventare una foglia in scacco. `go infinite` aspetta sempre `stop` o la chiusura della ricerca, anche in posizione terminale.
 

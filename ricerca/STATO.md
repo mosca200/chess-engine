@@ -1,4 +1,61 @@
-# T01-REV1 · Consegnato per il riesame
+# T02-01A · Consegnato per il riesame
+
+**23 dicembre 2026.** Il direttore ha approvato T01-REV1 su `ac109f5`. Ho verificato l'incarico T02-01A su `origin/main` al commit `14664e0`. Alpha-beta rimane la modalità predefinita. L'opzione UCI [SearchMode](README.md#modalità-di-ricerca-uci) permette di selezionare PVS nello stesso processo. **216 confronti esatti superati su 216**. Nessuna differenza di mossa o di punteggio. Il lavoro è fermo per il riesame.
+
+## Riproduzione e registri
+
+Comandi eseguiti dalla radice con Node.js 24.14.0, chess.js 1.4.0, Clang e LLD 23.1.8, CMake 4.5.2 e Ninja 1.13.2 su Windows x64, Ryzen 3 7320U. Un thread di calcolo. Tutti i comandi hanno restituito 0.
+
+```powershell
+npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund
+if ($LASTEXITCODE) { throw 'Ripristino delle dipendenze fallito' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+if ($LASTEXITCODE) { throw 'Compilazione fallita' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+```
+
+La [prima esecuzione](runs/20261223T210209910Z-T02-01A/verifica.json) ha verificato l'oracolo e le interruzioni in C++. La [suite finale](runs/20261223T210338493Z-T02-01A/verifica.json) aggiunge quattro arresti mirati tramite UCI. Entrambe hanno completato i cinque gruppi e prodotto lo stesso log minimax, byte per byte. L'ultima verifica è durata 5,196 s, esclusa la [compilazione](runs/20261223T210338493Z-T02-01A/compilazione.log). Il binario `ricerca/build/motore.exe` ha SHA-256 `1b89c4d4c92bc4cd5be3fdeae559ad8de876c25f054c0b1f7488b819de172256`.
+
+## Equivalenza e costo a profondità uguale
+
+L'[oracolo minimax](runs/20261223T210338493Z-T02-01A/minimax.log) calcola gli ottimi e lo spareggio prima di eseguire le quattro configurazioni. Ricostruisce l'ordine iniziale senza interrogare la ricerca. Se la sua scelta precedente resta ottima, la conserva. La migliore mossa giocabile viene scelta prima di applicare l'eventuale reclamo già disponibile alla radice.
+
+- Campione originale di 18 radici, 51 coppie posizione/profondità e 14 parità. Attesi e osservati 204 accordi esatti. Conservate le prove di scacco, matto, evasione unica, ripetizioni, reclami e stallo.
+- Aggiunta la posizione `8/7k/8/8/8/1K6/8/Q7 w - - 0 1`. A d1 vince `b3c4` (+932). A d2 `a1f6` viene prima nell'ordine iniziale ma pareggia a +916 con `b3c4`, che mantiene la precedenza. A d3 `a1f6` diventa l'unica ottima (+932). Le quattro configurazioni concordano a tutti e tre i livelli, per altri 12 confronti.
+- Totale di 19 radici, 54 coppie, 15 parità e 66.142 visite minimax. In due parità la precedenza della scelta precedente cambia effettivamente la mossa rispetto all'ordine iniziale. Profondità nominale 2 per startpos, 1 dopo e4, 3 sulle altre 17 radici, con quiescenza comune.
+
+Ogni riga somma il conteggio finale cumulativo delle 19 ricerche, una per radice. Le visite includono le iterazioni precedenti, la quiescenza e le seconde ricerche. Ogni configurazione ha completato le stesse profondità.
+
+| Metodo | TT | Accordi | Nodi totali | Quiescenza | Riusi TT | Sondaggi | Seconde ricerche |
+|---|---|---:|---:|---:|---:|---:|---:|
+| AlphaBeta | Spenta | 54/54 | 4.596 | 3.858 | 0 | 0 | 0 |
+| PVS | Spenta | 54/54 | 4.701 | 3.952 | 0 | 1.051 | 30 |
+| AlphaBeta | 120 MiB | 54/54 | 4.450 | 3.720 | 96 | 0 | 0 |
+| PVS | 120 MiB | 54/54 | 4.515 | 3.778 | 110 | 1.029 | 24 |
+
+**PVS ha visitato più nodi** in 13 radici su 19, altrettanti in 5 e meno in una, sia con sia senza TT. Con TT il saldo è +65 (+1,46%), di cui 58 in quiescenza. Senza TT è +105 (+2,28%), di cui 94 in quiescenza. Sulle sole 18 radici originali il saldo con TT è +60, da 3.419 a 3.479 nodi.
+
+Quando il sondaggio suggerisce un miglioramento interno alla finestra, PVS torna sul figlio per confermarlo. In questo campione i risparmi ottenuti con la finestra stretta non hanno compensato le visite aggiuntive. Con TT, sottopromozione e inchiodatura incidono rispettivamente per +17 e +13 nodi, mentre nella ricattura PVS ne risparmia 3. Senza TT la sottopromozione richiede 6 seconde ricerche e 46 nodi in più rispetto ad alpha-beta. Il campione verifica la correttezza a piccola profondità. Non consente conclusioni sulla velocità generale o sulla forza in partita.
+
+## Sondaggi, interruzioni e protocollo
+
+Nel [log UCI](runs/20261223T210338493Z-T02-01A/uci.log), per `7k/8/5KQ1/8/8/8/8/8 w - - 0 1`, la riserva a zero nodi è `g6e4`. A d1 PVS trova il matto `g6g7` con 28 visite, 27 di quiescenza, 22 sondaggi e una seconda ricerca. A 27 visite rimane la riserva.
+
+Le [prove C++](runs/20261223T210338493Z-T02-01A/controllo.log) individuano il primo budget che interrompe ciascuna fase dopo almeno una visita. Con e senza TT, ogni arresto è stato ripetuto e ha consumato esattamente il budget. Le [prove UCI](runs/20261223T210338493Z-T02-01A/uci.json) confermano le quattro interruzioni con TT.
+
+| Livello interrotto | Budget nel sondaggio | Budget nella seconda ricerca | Mossa conservata | Scelta a livello completo |
+|---|---:|---:|---|---|
+| d1, infilata | 3 | 12 | `a1d1` di riserva | `a1e1` |
+| d2, sottopromozione | 18 | 62 | `c7c8r` da d1 | `c6d7` |
+
+Il passaggio AlphaBeta → PVS → AlphaBeta è avvenuto nello stesso processo. Un valore non valido ha lasciato PVS attivo. Un cambio durante `go infinite` ha avuto effetto dal `go` successivo. Osservati 55 comandi `go` e 55 risposte `bestmove`, comprese 54 ricerche e un rifiuto dopo una posizione errata. Nessuna mossa illegale, risposta duplicata o blocco. [Partita PGN](runs/20261223T210338493Z-T02-01A/partita.pgn) conclusa per matto in tre e riletta correttamente.
+
+Restano superate le tre regressioni di T01-REV1, i [17 conteggi perft e 3.072 annullamenti](runs/20261223T210338493Z-T02-01A/regole.log) e il [confronto di 33.932 mosse su 1.024 posizioni](runs/20261223T210338493Z-T02-01A/generatore.log). Resta il limite documentato delle posizioni morte riconosciute con una sola semimossa forzata. I budget mirati UCI dipendono dall'ordinamento e vanno riconfermati se questo cambia. Nessun blocco aperto. Ricerca a soglia, confronto esteso e apprendimento non avviati.
+
+---
+
+# T01-REV1 · Resoconto storico del commit ac109f5
 
 **23 dicembre 2026.** La tappa 1 è stata approvata sul commit `112fe72` con tre correzioni richieste. Ho verificato l'incarico su `origin/main` al commit `59dd688` e completato solo queste correzioni. La suite è passata con uscita 0. In attesa dell'orchestratore.
 

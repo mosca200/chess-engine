@@ -13,7 +13,8 @@ void check(bool ok, const std::string& msg) {
 
 bool identical(const Report& a, const Report& b) {
     return a.score == b.score && a.depth == b.depth && a.best == b.best &&
-           a.nodes == b.nodes && a.qnodes == b.qnodes && a.hits == b.hits;
+           a.nodes == b.nodes && a.qnodes == b.qnodes && a.hits == b.hits &&
+           a.probes == b.probes && a.researches == b.researches && a.interrupted == b.interrupted;
 }
 
 void interruption(Search& search) {
@@ -60,6 +61,43 @@ void interruption(Search& search) {
               << " nodes=" << noTT.nodes << " ms=" << noTT.ms << '\n';
 }
 
+// Trova il primo budget che interrompe davvero ciascuna fase, dopo almeno
+// una visita. Il test non si lega a un conteggio fisso del generatore.
+void pvsCuts(Search& search, const Board& pos, int depth) {
+    const std::atomic_bool stop{false};
+    auto run = [&](std::uint64_t nodes) {
+        return search.run(pos, Limits{.depth = depth, .nodes = nodes, .mode = SearchMode::PVS}, stop);
+    };
+    const auto previous = depth == 1 ? run(0) :
+        search.run(pos, Limits{.depth = depth - 1, .mode = SearchMode::PVS}, stop);
+    const auto full = run(Limits{}.nodes);
+    check(full.depth == depth && previous.depth == depth - 1 && full.best != previous.best,
+          "Serve un cambio di decisione per provare le interruzioni PVS");
+    Board legal = pos;
+    check(legal.play(previous.best.uci()), "Riserva o decisione precedente illegale");
+    bool probe = false, research = false;
+    for (auto budget = previous.nodes + 1; budget < full.nodes && !(probe && research); ++budget) {
+        auto r = run(budget);
+        check(r.nodes == budget && !r.plyLimit && r.depth == previous.depth &&
+              r.best == previous.best && r.score == previous.score, "Decisione PVS parziale pubblicata");
+        if (r.interrupted == PvsStep::None) continue;
+        const bool inProbe = r.interrupted == PvsStep::Probe;
+        bool& found = inProbe ? probe : research;
+        if (found) continue;
+        found = true;
+        check(r.probes > previous.probes && (inProbe || r.researches > previous.researches),
+              "Fase PVS senza visita");
+        check(identical(run(budget), r), "Interruzione PVS non riproducibile");
+        std::cout << "Stop PVS tt=" << (search.bytes() != 0) << " d=" << depth
+                  << " fase=" << (inProbe ? "sondaggio" : "seconda-ricerca")
+                  << " budget=" << budget << " nodes=" << r.nodes << " probes=" << r.probes
+                  << " researches=" << r.researches << " completata=" << r.depth
+                  << " mantenuta=" << r.best.uci() << " a-fine-livello=" << full.best.uci() << '\n';
+    }
+    check(probe && research, "Interruzioni PVS mancanti a d=" + std::to_string(depth));
+    check(identical(run(full.nodes), full), "Ricerca PVS non riproducibile dopo lo stop");
+}
+
 void draws(Search& search) {
     const std::atomic_bool stop{false};
     auto go = [&](Board pos) { return search.run(pos, Limits{.depth = 2}, stop); };
@@ -86,6 +124,11 @@ int main() {
         check(search.bytes() <= (128ULL << 20), "Budget memoria");
         interruption(search);
         draws(search);
+        chess::Search plain(0);
+        for (auto* engine : {&search, &plain}) {
+            pvsCuts(*engine, chess::Board("4q3/8/8/4k3/8/8/8/R6K w - - 0 1"), 1);
+            pvsCuts(*engine, chess::Board("8/k1P5/2K5/8/8/8/8/8 w - - 0 1"), 2);
+        }
         return 0;
     } catch (const std::exception& e) {
         std::cerr << "ERRORE controllo: " << e.what() << '\n';

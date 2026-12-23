@@ -1,0 +1,276 @@
+Oracolo caso=iniziale d=1 nodi=21 mossa=b1c3 punteggio=24 ottimi=2 primaOttima=b1c3 precedenza=0
+Oracolo caso=iniziale d=2 nodi=478 mossa=b1c3 punteggio=0 ottimi=2 primaOttima=b1c3 precedenza=0
+Cumulativo caso=iniziale metodo=AlphaBeta tt=0 d=1 mossa=b1c3 punteggio=24 nodi=21 qnodes=20 hits=0 probes=0 researches=0
+Cumulativo caso=iniziale metodo=AlphaBeta tt=0 d=2 mossa=b1c3 punteggio=0 nodi=81 qnodes=59 hits=0 probes=0 researches=0
+Cumulativo caso=iniziale metodo=AlphaBeta tt=1 d=1 mossa=b1c3 punteggio=24 nodi=21 qnodes=20 hits=0 probes=0 researches=0
+Cumulativo caso=iniziale metodo=AlphaBeta tt=1 d=2 mossa=b1c3 punteggio=0 nodi=81 qnodes=59 hits=0 probes=0 researches=0
+Cumulativo caso=iniziale metodo=PVS tt=0 d=1 mossa=b1c3 punteggio=24 nodi=21 qnodes=20 hits=0 probes=19 researches=0
+Cumulativo caso=iniziale metodo=PVS tt=0 d=2 mossa=b1c3 punteggio=0 nodi=81 qnodes=59 hits=0 probes=57 researches=0
+Cumulativo caso=iniziale metodo=PVS tt=1 d=1 mossa=b1c3 punteggio=24 nodi=21 qnodes=20 hits=0 probes=19 researches=0
+Cumulativo caso=iniziale metodo=PVS tt=1 d=2 mossa=b1c3 punteggio=0 nodi=81 qnodes=59 hits=0 probes=57 researches=0
+Oracolo caso=dopo-e4 d=1 nodi=33 mossa=b8c6 punteggio=6 ottimi=2 primaOttima=b8c6 precedenza=0
+Cumulativo caso=dopo-e4 metodo=AlphaBeta tt=0 d=1 mossa=b8c6 punteggio=6 nodi=21 qnodes=20 hits=0 probes=0 researches=0
+Cumulativo caso=dopo-e4 metodo=AlphaBeta tt=1 d=1 mossa=b8c6 punteggio=6 nodi=21 qnodes=20 hits=0 probes=0 researches=0
+Cumulativo caso=dopo-e4 metodo=PVS tt=0 d=1 mossa=b8c6 punteggio=6 nodi=21 qnodes=20 hits=0 probes=19 researches=0
+Cumulativo caso=dopo-e4 metodo=PVS tt=1 d=1 mossa=b8c6 punteggio=6 nodi=21 qnodes=20 hits=0 probes=19 researches=0
+Oracolo caso=infilata-bianco d=1 nodi=47 mossa=a1e1 punteggio=452 ottimi=1 primaOttima=a1e1 precedenza=0
+Oracolo caso=infilata-bianco d=2 nodi=720 mossa=a1e1 punteggio=452 ottimi=1 primaOttima=a1e1 precedenza=0
+Oracolo caso=infilata-bianco d=3 nodi=13974 mossa=a1e1 punteggio=452 ottimi=1 primaOttima=a1e1 precedenza=0
+Cumulativo caso=infilata-bianco metodo=AlphaBeta tt=0 d=1 mossa=a1e1 punteggio=452 nodi=32 qnodes=31 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-bianco metodo=AlphaBeta tt=0 d=2 mossa=a1e1 punteggio=452 nodi=82 qnodes=64 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-bianco metodo=AlphaBeta tt=0 d=3 mossa=a1e1 punteggio=452 nodi=432 qnodes=376 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-bianco metodo=AlphaBeta tt=1 d=1 mossa=a1e1 punteggio=452 nodi=32 qnodes=31 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-bianco metodo=AlphaBeta tt=1 d=2 mossa=a1e1 punteggio=452 nodi=74 qnodes=56 hits=7 probes=0 researches=0
+Cumulativo caso=infilata-bianco metodo=AlphaBeta tt=1 d=3 mossa=a1e1 punteggio=452 nodi=417 qnodes=361 hits=20 probes=0 researches=0
+Cumulativo caso=infilata-bianco metodo=PVS tt=0 d=1 mossa=a1e1 punteggio=452 nodi=41 qnodes=40 hits=0 probes=15 researches=1
+Cumulativo caso=infilata-bianco metodo=PVS tt=0 d=2 mossa=a1e1 punteggio=452 nodi=91 qnodes=73 hits=0 probes=35 researches=1
+Cumulativo caso=infilata-bianco metodo=PVS tt=0 d=3 mossa=a1e1 punteggio=452 nodi=441 qnodes=385 hits=0 probes=70 researches=1
+Cumulativo caso=infilata-bianco metodo=PVS tt=1 d=1 mossa=a1e1 punteggio=452 nodi=40 qnodes=39 hits=1 probes=15 researches=1
+Cumulativo caso=infilata-bianco metodo=PVS tt=1 d=2 mossa=a1e1 punteggio=452 nodi=82 qnodes=64 hits=8 probes=35 researches=1
+Cumulativo caso=infilata-bianco metodo=PVS tt=1 d=3 mossa=a1e1 punteggio=452 nodi=425 qnodes=369 hits=21 probes=70 researches=1
+Oracolo caso=infilata-nero d=1 nodi=47 mossa=a8e8 punteggio=452 ottimi=1 primaOttima=a8e8 precedenza=0
+Oracolo caso=infilata-nero d=2 nodi=720 mossa=a8e8 punteggio=452 ottimi=1 primaOttima=a8e8 precedenza=0
+Oracolo caso=infilata-nero d=3 nodi=13974 mossa=a8e8 punteggio=452 ottimi=1 primaOttima=a8e8 precedenza=0
+Cumulativo caso=infilata-nero metodo=AlphaBeta tt=0 d=1 mossa=a8e8 punteggio=452 nodi=32 qnodes=31 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-nero metodo=AlphaBeta tt=0 d=2 mossa=a8e8 punteggio=452 nodi=82 qnodes=64 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-nero metodo=AlphaBeta tt=0 d=3 mossa=a8e8 punteggio=452 nodi=434 qnodes=378 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-nero metodo=AlphaBeta tt=1 d=1 mossa=a8e8 punteggio=452 nodi=32 qnodes=31 hits=0 probes=0 researches=0
+Cumulativo caso=infilata-nero metodo=AlphaBeta tt=1 d=2 mossa=a8e8 punteggio=452 nodi=74 qnodes=56 hits=7 probes=0 researches=0
+Cumulativo caso=infilata-nero metodo=AlphaBeta tt=1 d=3 mossa=a8e8 punteggio=452 nodi=419 qnodes=363 hits=20 probes=0 researches=0
+Cumulativo caso=infilata-nero metodo=PVS tt=0 d=1 mossa=a8e8 punteggio=452 nodi=41 qnodes=40 hits=0 probes=15 researches=1
+Cumulativo caso=infilata-nero metodo=PVS tt=0 d=2 mossa=a8e8 punteggio=452 nodi=91 qnodes=73 hits=0 probes=35 researches=1
+Cumulativo caso=infilata-nero metodo=PVS tt=0 d=3 mossa=a8e8 punteggio=452 nodi=443 qnodes=387 hits=0 probes=70 researches=1
+Cumulativo caso=infilata-nero metodo=PVS tt=1 d=1 mossa=a8e8 punteggio=452 nodi=40 qnodes=39 hits=1 probes=15 researches=1
+Cumulativo caso=infilata-nero metodo=PVS tt=1 d=2 mossa=a8e8 punteggio=452 nodi=82 qnodes=64 hits=8 probes=35 researches=1
+Cumulativo caso=infilata-nero metodo=PVS tt=1 d=3 mossa=a8e8 punteggio=452 nodi=427 qnodes=371 hits=21 probes=70 researches=1
+Oracolo caso=unica-evasione d=1 nodi=2 mossa=h8g8 punteggio=-530 ottimi=1 primaOttima=h8g8 precedenza=0
+Oracolo caso=unica-evasione d=2 nodi=27 mossa=h8g8 punteggio=-530 ottimi=1 primaOttima=h8g8 precedenza=0
+Oracolo caso=unica-evasione d=3 nodi=49 mossa=h8g8 punteggio=-538 ottimi=1 primaOttima=h8g8 precedenza=0
+Cumulativo caso=unica-evasione metodo=AlphaBeta tt=0 d=1 mossa=h8g8 punteggio=-530 nodi=2 qnodes=1 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=AlphaBeta tt=0 d=2 mossa=h8g8 punteggio=-530 nodi=27 qnodes=24 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=AlphaBeta tt=0 d=3 mossa=h8g8 punteggio=-538 nodi=67 qnodes=43 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=AlphaBeta tt=1 d=1 mossa=h8g8 punteggio=-530 nodi=2 qnodes=1 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=AlphaBeta tt=1 d=2 mossa=h8g8 punteggio=-530 nodi=27 qnodes=24 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=AlphaBeta tt=1 d=3 mossa=h8g8 punteggio=-538 nodi=67 qnodes=43 hits=1 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=PVS tt=0 d=1 mossa=h8g8 punteggio=-530 nodi=2 qnodes=1 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=PVS tt=0 d=2 mossa=h8g8 punteggio=-530 nodi=27 qnodes=24 hits=0 probes=18 researches=0
+Cumulativo caso=unica-evasione metodo=PVS tt=0 d=3 mossa=h8g8 punteggio=-538 nodi=69 qnodes=44 hits=0 probes=37 researches=1
+Cumulativo caso=unica-evasione metodo=PVS tt=1 d=1 mossa=h8g8 punteggio=-530 nodi=2 qnodes=1 hits=0 probes=0 researches=0
+Cumulativo caso=unica-evasione metodo=PVS tt=1 d=2 mossa=h8g8 punteggio=-530 nodi=27 qnodes=24 hits=0 probes=18 researches=0
+Cumulativo caso=unica-evasione metodo=PVS tt=1 d=3 mossa=h8g8 punteggio=-538 nodi=69 qnodes=44 hits=1 probes=37 researches=1
+Oracolo caso=sottopromozione d=1 nodi=10 mossa=c7c8r punteggio=524 ottimi=1 primaOttima=c7c8r precedenza=0
+Oracolo caso=sottopromozione d=2 nodi=141 mossa=c6d7 punteggio=900 ottimi=1 primaOttima=c6d7 precedenza=0
+Oracolo caso=sottopromozione d=3 nodi=302 mossa=c7c8r punteggio=29997 ottimi=1 primaOttima=c7c8r precedenza=0
+Cumulativo caso=sottopromozione metodo=AlphaBeta tt=0 d=1 mossa=c7c8r punteggio=524 nodi=10 qnodes=9 hits=0 probes=0 researches=0
+Cumulativo caso=sottopromozione metodo=AlphaBeta tt=0 d=2 mossa=c6d7 punteggio=900 nodi=79 qnodes=68 hits=0 probes=0 researches=0
+Cumulativo caso=sottopromozione metodo=AlphaBeta tt=0 d=3 mossa=c7c8r punteggio=29997 nodi=181 qnodes=151 hits=0 probes=0 researches=0
+Cumulativo caso=sottopromozione metodo=AlphaBeta tt=1 d=1 mossa=c7c8r punteggio=524 nodi=10 qnodes=9 hits=0 probes=0 researches=0
+Cumulativo caso=sottopromozione metodo=AlphaBeta tt=1 d=2 mossa=c6d7 punteggio=900 nodi=79 qnodes=68 hits=0 probes=0 researches=0
+Cumulativo caso=sottopromozione metodo=AlphaBeta tt=1 d=3 mossa=c7c8r punteggio=29997 nodi=165 qnodes=135 hits=11 probes=0 researches=0
+Cumulativo caso=sottopromozione metodo=PVS tt=0 d=1 mossa=c7c8r punteggio=524 nodi=11 qnodes=10 hits=0 probes=8 researches=1
+Cumulativo caso=sottopromozione metodo=PVS tt=0 d=2 mossa=c6d7 punteggio=900 nodi=96 qnodes=84 hits=0 probes=19 researches=3
+Cumulativo caso=sottopromozione metodo=PVS tt=0 d=3 mossa=c7c8r punteggio=29997 nodi=227 qnodes=193 hits=0 probes=61 researches=6
+Cumulativo caso=sottopromozione metodo=PVS tt=1 d=1 mossa=c7c8r punteggio=524 nodi=11 qnodes=10 hits=0 probes=8 researches=1
+Cumulativo caso=sottopromozione metodo=PVS tt=1 d=2 mossa=c6d7 punteggio=900 nodi=81 qnodes=69 hits=3 probes=19 researches=2
+Cumulativo caso=sottopromozione metodo=PVS tt=1 d=3 mossa=c7c8r punteggio=29997 nodi=182 qnodes=149 hits=14 probes=52 researches=3
+Oracolo caso=en-passant d=1 nodi=9 mossa=e5d6 punteggio=193 ottimi=1 primaOttima=e5d6 precedenza=0
+Oracolo caso=en-passant d=2 nodi=50 mossa=e5d6 punteggio=177 ottimi=1 primaOttima=e5d6 precedenza=0
+Oracolo caso=en-passant d=3 nodi=255 mossa=e5d6 punteggio=182 ottimi=1 primaOttima=e5d6 precedenza=0
+Cumulativo caso=en-passant metodo=AlphaBeta tt=0 d=1 mossa=e5d6 punteggio=193 nodi=9 qnodes=8 hits=0 probes=0 researches=0
+Cumulativo caso=en-passant metodo=AlphaBeta tt=0 d=2 mossa=e5d6 punteggio=177 nodi=29 qnodes=19 hits=0 probes=0 researches=0
+Cumulativo caso=en-passant metodo=AlphaBeta tt=0 d=3 mossa=e5d6 punteggio=182 nodi=109 qnodes=80 hits=0 probes=0 researches=0
+Cumulativo caso=en-passant metodo=AlphaBeta tt=1 d=1 mossa=e5d6 punteggio=193 nodi=9 qnodes=8 hits=0 probes=0 researches=0
+Cumulativo caso=en-passant metodo=AlphaBeta tt=1 d=2 mossa=e5d6 punteggio=177 nodi=29 qnodes=19 hits=0 probes=0 researches=0
+Cumulativo caso=en-passant metodo=AlphaBeta tt=1 d=3 mossa=e5d6 punteggio=182 nodi=109 qnodes=80 hits=0 probes=0 researches=0
+Cumulativo caso=en-passant metodo=PVS tt=0 d=1 mossa=e5d6 punteggio=193 nodi=10 qnodes=9 hits=0 probes=7 researches=1
+Cumulativo caso=en-passant metodo=PVS tt=0 d=2 mossa=e5d6 punteggio=177 nodi=30 qnodes=20 hits=0 probes=16 researches=1
+Cumulativo caso=en-passant metodo=PVS tt=0 d=3 mossa=e5d6 punteggio=182 nodi=111 qnodes=82 hits=0 probes=33 researches=2
+Cumulativo caso=en-passant metodo=PVS tt=1 d=1 mossa=e5d6 punteggio=193 nodi=10 qnodes=9 hits=0 probes=7 researches=1
+Cumulativo caso=en-passant metodo=PVS tt=1 d=2 mossa=e5d6 punteggio=177 nodi=30 qnodes=20 hits=0 probes=16 researches=1
+Cumulativo caso=en-passant metodo=PVS tt=1 d=3 mossa=e5d6 punteggio=182 nodi=111 qnodes=82 hits=0 probes=33 researches=2
+Oracolo caso=inchiodatura d=1 nodi=23 mossa=e1e2 punteggio=-593 ottimi=1 primaOttima=e1e2 precedenza=0
+Oracolo caso=inchiodatura d=2 nodi=104 mossa=e1e2 punteggio=-593 ottimi=1 primaOttima=e1e2 precedenza=0
+Oracolo caso=inchiodatura d=3 nodi=1300 mossa=e1e2 punteggio=-601 ottimi=3 primaOttima=e1e2 precedenza=0
+Cumulativo caso=inchiodatura metodo=AlphaBeta tt=0 d=1 mossa=e1e2 punteggio=-593 nodi=23 qnodes=22 hits=0 probes=0 researches=0
+Cumulativo caso=inchiodatura metodo=AlphaBeta tt=0 d=2 mossa=e1e2 punteggio=-593 nodi=58 qnodes=50 hits=0 probes=0 researches=0
+Cumulativo caso=inchiodatura metodo=AlphaBeta tt=0 d=3 mossa=e1e2 punteggio=-601 nodi=198 qnodes=164 hits=0 probes=0 researches=0
+Cumulativo caso=inchiodatura metodo=AlphaBeta tt=1 d=1 mossa=e1e2 punteggio=-593 nodi=23 qnodes=22 hits=0 probes=0 researches=0
+Cumulativo caso=inchiodatura metodo=AlphaBeta tt=1 d=2 mossa=e1e2 punteggio=-593 nodi=48 qnodes=40 hits=6 probes=0 researches=0
+Cumulativo caso=inchiodatura metodo=AlphaBeta tt=1 d=3 mossa=e1e2 punteggio=-601 nodi=177 qnodes=143 hits=12 probes=0 researches=0
+Cumulativo caso=inchiodatura metodo=PVS tt=0 d=1 mossa=e1e2 punteggio=-593 nodi=23 qnodes=22 hits=0 probes=5 researches=0
+Cumulativo caso=inchiodatura metodo=PVS tt=0 d=2 mossa=e1e2 punteggio=-593 nodi=58 qnodes=50 hits=0 probes=22 researches=0
+Cumulativo caso=inchiodatura metodo=PVS tt=0 d=3 mossa=e1e2 punteggio=-601 nodi=229 qnodes=194 hits=0 probes=52 researches=1
+Cumulativo caso=inchiodatura metodo=PVS tt=1 d=1 mossa=e1e2 punteggio=-593 nodi=23 qnodes=22 hits=0 probes=5 researches=0
+Cumulativo caso=inchiodatura metodo=PVS tt=1 d=2 mossa=e1e2 punteggio=-593 nodi=48 qnodes=40 hits=6 probes=22 researches=0
+Cumulativo caso=inchiodatura metodo=PVS tt=1 d=3 mossa=e1e2 punteggio=-601 nodi=190 qnodes=155 hits=20 probes=52 researches=1
+Oracolo caso=arrocco-corto d=1 nodi=24 mossa=h8h1 punteggio=492 ottimi=1 primaOttima=h8h1 precedenza=0
+Oracolo caso=arrocco-corto d=2 nodi=457 mossa=h8h1 punteggio=492 ottimi=1 primaOttima=h8h1 precedenza=0
+Oracolo caso=arrocco-corto d=3 nodi=8427 mossa=h8h1 punteggio=492 ottimi=1 primaOttima=h8h1 precedenza=0
+Cumulativo caso=arrocco-corto metodo=AlphaBeta tt=0 d=1 mossa=h8h1 punteggio=492 nodi=24 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=arrocco-corto metodo=AlphaBeta tt=0 d=2 mossa=h8h1 punteggio=492 nodi=75 qnodes=56 hits=0 probes=0 researches=0
+Cumulativo caso=arrocco-corto metodo=AlphaBeta tt=0 d=3 mossa=h8h1 punteggio=492 nodi=411 qnodes=355 hits=0 probes=0 researches=0
+Cumulativo caso=arrocco-corto metodo=AlphaBeta tt=1 d=1 mossa=h8h1 punteggio=492 nodi=24 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=arrocco-corto metodo=AlphaBeta tt=1 d=2 mossa=h8h1 punteggio=492 nodi=72 qnodes=53 hits=3 probes=0 researches=0
+Cumulativo caso=arrocco-corto metodo=AlphaBeta tt=1 d=3 mossa=h8h1 punteggio=492 nodi=408 qnodes=352 hits=6 probes=0 researches=0
+Cumulativo caso=arrocco-corto metodo=PVS tt=0 d=1 mossa=h8h1 punteggio=492 nodi=32 qnodes=31 hits=0 probes=16 researches=2
+Cumulativo caso=arrocco-corto metodo=PVS tt=0 d=2 mossa=h8h1 punteggio=492 nodi=83 qnodes=64 hits=0 probes=34 researches=2
+Cumulativo caso=arrocco-corto metodo=PVS tt=0 d=3 mossa=h8h1 punteggio=492 nodi=419 qnodes=363 hits=0 probes=72 researches=2
+Cumulativo caso=arrocco-corto metodo=PVS tt=1 d=1 mossa=h8h1 punteggio=492 nodi=30 qnodes=29 hits=2 probes=16 researches=2
+Cumulativo caso=arrocco-corto metodo=PVS tt=1 d=2 mossa=h8h1 punteggio=492 nodi=78 qnodes=59 hits=5 probes=34 researches=2
+Cumulativo caso=arrocco-corto metodo=PVS tt=1 d=3 mossa=h8h1 punteggio=492 nodi=414 qnodes=358 hits=8 probes=72 researches=2
+Oracolo caso=ricattura d=1 nodi=75 mossa=d4d5 punteggio=37 ottimi=1 primaOttima=d4d5 precedenza=0
+Oracolo caso=ricattura d=2 nodi=1220 mossa=d4d5 punteggio=21 ottimi=2 primaOttima=d4e5 precedenza=1
+Oracolo caso=ricattura d=3 nodi=13808 mossa=d4d5 punteggio=37 ottimi=1 primaOttima=d4d5 precedenza=0
+Cumulativo caso=ricattura metodo=AlphaBeta tt=0 d=1 mossa=d4d5 punteggio=37 nodi=43 qnodes=42 hits=0 probes=0 researches=0
+Cumulativo caso=ricattura metodo=AlphaBeta tt=0 d=2 mossa=d4d5 punteggio=21 nodi=108 qnodes=91 hits=0 probes=0 researches=0
+Cumulativo caso=ricattura metodo=AlphaBeta tt=0 d=3 mossa=d4d5 punteggio=37 nodi=462 qnodes=405 hits=0 probes=0 researches=0
+Cumulativo caso=ricattura metodo=AlphaBeta tt=1 d=1 mossa=d4d5 punteggio=37 nodi=40 qnodes=39 hits=1 probes=0 researches=0
+Cumulativo caso=ricattura metodo=AlphaBeta tt=1 d=2 mossa=d4d5 punteggio=21 nodi=92 qnodes=75 hits=11 probes=0 researches=0
+Cumulativo caso=ricattura metodo=AlphaBeta tt=1 d=3 mossa=d4d5 punteggio=37 nodi=421 qnodes=365 hits=19 probes=0 researches=0
+Cumulativo caso=ricattura metodo=PVS tt=0 d=1 mossa=d4d5 punteggio=37 nodi=44 qnodes=43 hits=0 probes=14 researches=1
+Cumulativo caso=ricattura metodo=PVS tt=0 d=2 mossa=d4d5 punteggio=21 nodi=109 qnodes=92 hits=0 probes=36 researches=1
+Cumulativo caso=ricattura metodo=PVS tt=0 d=3 mossa=d4d5 punteggio=37 nodi=445 qnodes=388 hits=0 probes=70 researches=3
+Cumulativo caso=ricattura metodo=PVS tt=1 d=1 mossa=d4d5 punteggio=37 nodi=41 qnodes=40 hits=1 probes=14 researches=1
+Cumulativo caso=ricattura metodo=PVS tt=1 d=2 mossa=d4d5 punteggio=21 nodi=93 qnodes=76 hits=11 probes=36 researches=1
+Cumulativo caso=ricattura metodo=PVS tt=1 d=3 mossa=d4d5 punteggio=37 nodi=418 qnodes=362 hits=19 probes=70 researches=3
+Oracolo caso=50-annunciata d=1 nodi=4 mossa=h8g7 punteggio=0 ottimi=3 primaOttima=h8g7 precedenza=0
+Oracolo caso=50-annunciata d=2 nodi=62 mossa=h8g7 punteggio=0 ottimi=3 primaOttima=h8g7 precedenza=0
+Oracolo caso=50-annunciata d=3 nodi=301 mossa=h8g7 punteggio=0 ottimi=3 primaOttima=h8g7 precedenza=0
+Cumulativo caso=50-annunciata metodo=AlphaBeta tt=0 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=0 researches=0
+Cumulativo caso=50-annunciata metodo=AlphaBeta tt=0 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-annunciata metodo=AlphaBeta tt=0 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-annunciata metodo=AlphaBeta tt=1 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=0 researches=0
+Cumulativo caso=50-annunciata metodo=AlphaBeta tt=1 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-annunciata metodo=AlphaBeta tt=1 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-annunciata metodo=PVS tt=0 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=2 researches=0
+Cumulativo caso=50-annunciata metodo=PVS tt=0 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=18 researches=0
+Cumulativo caso=50-annunciata metodo=PVS tt=0 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=34 researches=0
+Cumulativo caso=50-annunciata metodo=PVS tt=1 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=2 researches=0
+Cumulativo caso=50-annunciata metodo=PVS tt=1 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=18 researches=0
+Cumulativo caso=50-annunciata metodo=PVS tt=1 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=34 researches=0
+Oracolo caso=50-attuale d=1 nodi=4 mossa=h8g7 punteggio=0 ottimi=3 primaOttima=h8g7 precedenza=0
+Oracolo caso=50-attuale d=2 nodi=62 mossa=h8g7 punteggio=0 ottimi=3 primaOttima=h8g7 precedenza=0
+Oracolo caso=50-attuale d=3 nodi=301 mossa=h8g7 punteggio=0 ottimi=3 primaOttima=h8g7 precedenza=0
+Cumulativo caso=50-attuale metodo=AlphaBeta tt=0 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=0 researches=0
+Cumulativo caso=50-attuale metodo=AlphaBeta tt=0 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-attuale metodo=AlphaBeta tt=0 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-attuale metodo=AlphaBeta tt=1 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=0 researches=0
+Cumulativo caso=50-attuale metodo=AlphaBeta tt=1 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-attuale metodo=AlphaBeta tt=1 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=0 researches=0
+Cumulativo caso=50-attuale metodo=PVS tt=0 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=2 researches=0
+Cumulativo caso=50-attuale metodo=PVS tt=0 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=18 researches=0
+Cumulativo caso=50-attuale metodo=PVS tt=0 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=34 researches=0
+Cumulativo caso=50-attuale metodo=PVS tt=1 d=1 mossa=h8g7 punteggio=0 nodi=4 qnodes=3 hits=0 probes=2 researches=0
+Cumulativo caso=50-attuale metodo=PVS tt=1 d=2 mossa=h8g7 punteggio=0 nodi=23 qnodes=18 hits=0 probes=18 researches=0
+Cumulativo caso=50-attuale metodo=PVS tt=1 d=3 mossa=h8g7 punteggio=0 nodi=42 qnodes=18 hits=0 probes=34 researches=0
+Oracolo caso=reclamo-q d=1 nodi=18 mossa=a1d1 punteggio=0 ottimi=15 primaOttima=a1d1 precedenza=0
+Oracolo caso=reclamo-q d=2 nodi=58 mossa=a1d1 punteggio=0 ottimi=15 primaOttima=a1d1 precedenza=0
+Oracolo caso=reclamo-q d=3 nodi=1124 mossa=a1d1 punteggio=0 ottimi=15 primaOttima=a1d1 precedenza=0
+Cumulativo caso=reclamo-q metodo=AlphaBeta tt=0 d=1 mossa=a1d1 punteggio=0 nodi=17 qnodes=16 hits=0 probes=0 researches=0
+Cumulativo caso=reclamo-q metodo=AlphaBeta tt=0 d=2 mossa=a1d1 punteggio=0 nodi=50 qnodes=33 hits=0 probes=0 researches=0
+Cumulativo caso=reclamo-q metodo=AlphaBeta tt=0 d=3 mossa=a1d1 punteggio=0 nodi=356 qnodes=306 hits=0 probes=0 researches=0
+Cumulativo caso=reclamo-q metodo=AlphaBeta tt=1 d=1 mossa=a1d1 punteggio=0 nodi=17 qnodes=16 hits=0 probes=0 researches=0
+Cumulativo caso=reclamo-q metodo=AlphaBeta tt=1 d=2 mossa=a1d1 punteggio=0 nodi=50 qnodes=33 hits=1 probes=0 researches=0
+Cumulativo caso=reclamo-q metodo=AlphaBeta tt=1 d=3 mossa=a1d1 punteggio=0 nodi=356 qnodes=306 hits=1 probes=0 researches=0
+Cumulativo caso=reclamo-q metodo=PVS tt=0 d=1 mossa=a1d1 punteggio=0 nodi=17 qnodes=16 hits=0 probes=14 researches=0
+Cumulativo caso=reclamo-q metodo=PVS tt=0 d=2 mossa=a1d1 punteggio=0 nodi=50 qnodes=33 hits=0 probes=30 researches=0
+Cumulativo caso=reclamo-q metodo=PVS tt=0 d=3 mossa=a1d1 punteggio=0 nodi=356 qnodes=306 hits=0 probes=59 researches=0
+Cumulativo caso=reclamo-q metodo=PVS tt=1 d=1 mossa=a1d1 punteggio=0 nodi=17 qnodes=16 hits=0 probes=14 researches=0
+Cumulativo caso=reclamo-q metodo=PVS tt=1 d=2 mossa=a1d1 punteggio=0 nodi=50 qnodes=33 hits=0 probes=30 researches=0
+Cumulativo caso=reclamo-q metodo=PVS tt=1 d=3 mossa=a1d1 punteggio=0 nodi=356 qnodes=306 hits=0 probes=59 researches=0
+Oracolo caso=matto-a-150 d=1 nodi=24 mossa=g6g7 punteggio=29999 ottimi=1 primaOttima=g6g7 precedenza=0
+Oracolo caso=matto-a-150 d=2 nodi=24 mossa=g6g7 punteggio=29999 ottimi=1 primaOttima=g6g7 precedenza=0
+Oracolo caso=matto-a-150 d=3 nodi=24 mossa=g6g7 punteggio=29999 ottimi=1 primaOttima=g6g7 precedenza=0
+Cumulativo caso=matto-a-150 metodo=AlphaBeta tt=0 d=1 mossa=g6g7 punteggio=29999 nodi=24 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=matto-a-150 metodo=AlphaBeta tt=0 d=2 mossa=g6g7 punteggio=29999 nodi=48 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=matto-a-150 metodo=AlphaBeta tt=0 d=3 mossa=g6g7 punteggio=29999 nodi=72 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=matto-a-150 metodo=AlphaBeta tt=1 d=1 mossa=g6g7 punteggio=29999 nodi=24 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=matto-a-150 metodo=AlphaBeta tt=1 d=2 mossa=g6g7 punteggio=29999 nodi=48 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=matto-a-150 metodo=AlphaBeta tt=1 d=3 mossa=g6g7 punteggio=29999 nodi=72 qnodes=23 hits=0 probes=0 researches=0
+Cumulativo caso=matto-a-150 metodo=PVS tt=0 d=1 mossa=g6g7 punteggio=29999 nodi=25 qnodes=24 hits=0 probes=22 researches=1
+Cumulativo caso=matto-a-150 metodo=PVS tt=0 d=2 mossa=g6g7 punteggio=29999 nodi=49 qnodes=24 hits=0 probes=44 researches=1
+Cumulativo caso=matto-a-150 metodo=PVS tt=0 d=3 mossa=g6g7 punteggio=29999 nodi=73 qnodes=24 hits=0 probes=66 researches=1
+Cumulativo caso=matto-a-150 metodo=PVS tt=1 d=1 mossa=g6g7 punteggio=29999 nodi=25 qnodes=24 hits=0 probes=22 researches=1
+Cumulativo caso=matto-a-150 metodo=PVS tt=1 d=2 mossa=g6g7 punteggio=29999 nodi=49 qnodes=24 hits=0 probes=44 researches=1
+Cumulativo caso=matto-a-150 metodo=PVS tt=1 d=3 mossa=g6g7 punteggio=29999 nodi=73 qnodes=24 hits=0 probes=66 researches=1
+Oracolo caso=triplice-annunciata d=1 nodi=6 mossa=h7h8 punteggio=0 ottimi=1 primaOttima=h7h8 precedenza=0
+Oracolo caso=triplice-annunciata d=2 nodi=102 mossa=h7h8 punteggio=0 ottimi=1 primaOttima=h7h8 precedenza=0
+Oracolo caso=triplice-annunciata d=3 nodi=487 mossa=h7h8 punteggio=0 ottimi=1 primaOttima=h7h8 precedenza=0
+Cumulativo caso=triplice-annunciata metodo=AlphaBeta tt=0 d=1 mossa=h7h8 punteggio=0 nodi=6 qnodes=5 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-annunciata metodo=AlphaBeta tt=0 d=2 mossa=h7h8 punteggio=0 nodi=32 qnodes=25 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-annunciata metodo=AlphaBeta tt=0 d=3 mossa=h7h8 punteggio=0 nodi=99 qnodes=67 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-annunciata metodo=AlphaBeta tt=1 d=1 mossa=h7h8 punteggio=0 nodi=6 qnodes=5 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-annunciata metodo=AlphaBeta tt=1 d=2 mossa=h7h8 punteggio=0 nodi=32 qnodes=25 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-annunciata metodo=AlphaBeta tt=1 d=3 mossa=h7h8 punteggio=0 nodi=97 qnodes=65 hits=1 probes=0 researches=0
+Cumulativo caso=triplice-annunciata metodo=PVS tt=0 d=1 mossa=h7h8 punteggio=0 nodi=7 qnodes=6 hits=0 probes=4 researches=1
+Cumulativo caso=triplice-annunciata metodo=PVS tt=0 d=2 mossa=h7h8 punteggio=0 nodi=34 qnodes=27 hits=0 probes=22 researches=2
+Cumulativo caso=triplice-annunciata metodo=PVS tt=0 d=3 mossa=h7h8 punteggio=0 nodi=103 qnodes=70 hits=0 probes=42 researches=3
+Cumulativo caso=triplice-annunciata metodo=PVS tt=1 d=1 mossa=h7h8 punteggio=0 nodi=7 qnodes=6 hits=0 probes=4 researches=1
+Cumulativo caso=triplice-annunciata metodo=PVS tt=1 d=2 mossa=h7h8 punteggio=0 nodi=34 qnodes=27 hits=0 probes=22 researches=2
+Cumulativo caso=triplice-annunciata metodo=PVS tt=1 d=3 mossa=h7h8 punteggio=0 nodi=99 qnodes=67 hits=1 probes=40 researches=2
+Oracolo caso=stesso-fen-senza-storia d=1 nodi=6 mossa=h7g6 punteggio=-500 ottimi=1 primaOttima=h7g6 precedenza=0
+Oracolo caso=stesso-fen-senza-storia d=2 nodi=102 mossa=h7g6 punteggio=-514 ottimi=1 primaOttima=h7g6 precedenza=0
+Oracolo caso=stesso-fen-senza-storia d=3 nodi=487 mossa=h7g6 punteggio=-498 ottimi=1 primaOttima=h7g6 precedenza=0
+Cumulativo caso=stesso-fen-senza-storia metodo=AlphaBeta tt=0 d=1 mossa=h7g6 punteggio=-500 nodi=6 qnodes=5 hits=0 probes=0 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=AlphaBeta tt=0 d=2 mossa=h7g6 punteggio=-514 nodi=51 qnodes=44 hits=0 probes=0 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=AlphaBeta tt=0 d=3 mossa=h7g6 punteggio=-498 nodi=147 qnodes=108 hits=0 probes=0 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=AlphaBeta tt=1 d=1 mossa=h7g6 punteggio=-500 nodi=6 qnodes=5 hits=0 probes=0 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=AlphaBeta tt=1 d=2 mossa=h7g6 punteggio=-514 nodi=51 qnodes=44 hits=0 probes=0 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=AlphaBeta tt=1 d=3 mossa=h7g6 punteggio=-498 nodi=114 qnodes=82 hits=1 probes=0 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=PVS tt=0 d=1 mossa=h7g6 punteggio=-500 nodi=6 qnodes=5 hits=0 probes=4 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=PVS tt=0 d=2 mossa=h7g6 punteggio=-514 nodi=52 qnodes=45 hits=0 probes=22 researches=1
+Cumulativo caso=stesso-fen-senza-storia metodo=PVS tt=0 d=3 mossa=h7g6 punteggio=-498 nodi=149 qnodes=108 hits=0 probes=55 researches=3
+Cumulativo caso=stesso-fen-senza-storia metodo=PVS tt=1 d=1 mossa=h7g6 punteggio=-500 nodi=6 qnodes=5 hits=0 probes=4 researches=0
+Cumulativo caso=stesso-fen-senza-storia metodo=PVS tt=1 d=2 mossa=h7g6 punteggio=-514 nodi=52 qnodes=45 hits=0 probes=22 researches=1
+Cumulativo caso=stesso-fen-senza-storia metodo=PVS tt=1 d=3 mossa=h7g6 punteggio=-498 nodi=115 qnodes=83 hits=1 probes=44 researches=1
+Oracolo caso=triplice-rinunciabile d=1 nodi=18 mossa=a1a7 punteggio=538 ottimi=1 primaOttima=a1a7 precedenza=0
+Oracolo caso=triplice-rinunciabile d=2 nodi=58 mossa=a1a7 punteggio=530 ottimi=1 primaOttima=a1a7 precedenza=0
+Oracolo caso=triplice-rinunciabile d=3 nodi=1124 mossa=a1a7 punteggio=538 ottimi=1 primaOttima=a1a7 precedenza=0
+Cumulativo caso=triplice-rinunciabile metodo=AlphaBeta tt=0 d=1 mossa=a1a7 punteggio=538 nodi=17 qnodes=16 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-rinunciabile metodo=AlphaBeta tt=0 d=2 mossa=a1a7 punteggio=530 nodi=47 qnodes=30 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-rinunciabile metodo=AlphaBeta tt=0 d=3 mossa=a1a7 punteggio=538 nodi=359 qnodes=312 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-rinunciabile metodo=AlphaBeta tt=1 d=1 mossa=a1a7 punteggio=538 nodi=17 qnodes=16 hits=0 probes=0 researches=0
+Cumulativo caso=triplice-rinunciabile metodo=AlphaBeta tt=1 d=2 mossa=a1a7 punteggio=530 nodi=47 qnodes=30 hits=1 probes=0 researches=0
+Cumulativo caso=triplice-rinunciabile metodo=AlphaBeta tt=1 d=3 mossa=a1a7 punteggio=538 nodi=359 qnodes=312 hits=1 probes=0 researches=0
+Cumulativo caso=triplice-rinunciabile metodo=PVS tt=0 d=1 mossa=a1a7 punteggio=538 nodi=18 qnodes=17 hits=0 probes=14 researches=1
+Cumulativo caso=triplice-rinunciabile metodo=PVS tt=0 d=2 mossa=a1a7 punteggio=530 nodi=48 qnodes=31 hits=0 probes=28 researches=1
+Cumulativo caso=triplice-rinunciabile metodo=PVS tt=0 d=3 mossa=a1a7 punteggio=538 nodi=361 qnodes=314 hits=0 probes=60 researches=2
+Cumulativo caso=triplice-rinunciabile metodo=PVS tt=1 d=1 mossa=a1a7 punteggio=538 nodi=18 qnodes=17 hits=0 probes=14 researches=1
+Cumulativo caso=triplice-rinunciabile metodo=PVS tt=1 d=2 mossa=a1a7 punteggio=530 nodi=48 qnodes=31 hits=1 probes=28 researches=1
+Cumulativo caso=triplice-rinunciabile metodo=PVS tt=1 d=3 mossa=a1a7 punteggio=538 nodi=361 qnodes=314 hits=1 probes=60 researches=2
+Oracolo caso=verso-quintupla d=1 nodi=6 mossa=h7h8 punteggio=0 ottimi=1 primaOttima=h7h8 precedenza=0
+Oracolo caso=verso-quintupla d=2 nodi=85 mossa=h7h8 punteggio=0 ottimi=1 primaOttima=h7h8 precedenza=0
+Oracolo caso=verso-quintupla d=3 nodi=430 mossa=h7h8 punteggio=0 ottimi=1 primaOttima=h7h8 precedenza=0
+Cumulativo caso=verso-quintupla metodo=AlphaBeta tt=0 d=1 mossa=h7h8 punteggio=0 nodi=6 qnodes=5 hits=0 probes=0 researches=0
+Cumulativo caso=verso-quintupla metodo=AlphaBeta tt=0 d=2 mossa=h7h8 punteggio=0 nodi=16 qnodes=9 hits=0 probes=0 researches=0
+Cumulativo caso=verso-quintupla metodo=AlphaBeta tt=0 d=3 mossa=h7h8 punteggio=0 nodi=52 qnodes=35 hits=0 probes=0 researches=0
+Cumulativo caso=verso-quintupla metodo=AlphaBeta tt=1 d=1 mossa=h7h8 punteggio=0 nodi=6 qnodes=5 hits=0 probes=0 researches=0
+Cumulativo caso=verso-quintupla metodo=AlphaBeta tt=1 d=2 mossa=h7h8 punteggio=0 nodi=16 qnodes=9 hits=0 probes=0 researches=0
+Cumulativo caso=verso-quintupla metodo=AlphaBeta tt=1 d=3 mossa=h7h8 punteggio=0 nodi=52 qnodes=35 hits=0 probes=0 researches=0
+Cumulativo caso=verso-quintupla metodo=PVS tt=0 d=1 mossa=h7h8 punteggio=0 nodi=7 qnodes=6 hits=0 probes=4 researches=1
+Cumulativo caso=verso-quintupla metodo=PVS tt=0 d=2 mossa=h7h8 punteggio=0 nodi=17 qnodes=10 hits=0 probes=8 researches=1
+Cumulativo caso=verso-quintupla metodo=PVS tt=0 d=3 mossa=h7h8 punteggio=0 nodi=53 qnodes=36 hits=0 probes=12 researches=1
+Cumulativo caso=verso-quintupla metodo=PVS tt=1 d=1 mossa=h7h8 punteggio=0 nodi=7 qnodes=6 hits=0 probes=4 researches=1
+Cumulativo caso=verso-quintupla metodo=PVS tt=1 d=2 mossa=h7h8 punteggio=0 nodi=17 qnodes=10 hits=0 probes=8 researches=1
+Cumulativo caso=verso-quintupla metodo=PVS tt=1 d=3 mossa=h7h8 punteggio=0 nodi=53 qnodes=36 hits=0 probes=12 researches=1
+Campione originale coppie=51 parita=14 confronti=204 differenze=0
+Oracolo caso=spareggio d=1 nodi=43 mossa=b3c4 punteggio=932 ottimi=1 primaOttima=b3c4 precedenza=0
+Oracolo caso=spareggio d=2 nodi=131 mossa=b3c4 punteggio=916 ottimi=2 primaOttima=a1f6 precedenza=1
+Oracolo caso=spareggio d=3 nodi=4754 mossa=a1f6 punteggio=932 ottimi=1 primaOttima=a1f6 precedenza=0
+Cumulativo caso=spareggio metodo=AlphaBeta tt=0 d=1 mossa=b3c4 punteggio=932 nodi=34 qnodes=33 hits=0 probes=0 researches=0
+Cumulativo caso=spareggio metodo=AlphaBeta tt=0 d=2 mossa=b3c4 punteggio=916 nodi=94 qnodes=63 hits=0 probes=0 researches=0
+Cumulativo caso=spareggio metodo=AlphaBeta tt=0 d=3 mossa=a1f6 punteggio=932 nodi=1031 qnodes=940 hits=0 probes=0 researches=0
+Cumulativo caso=spareggio metodo=AlphaBeta tt=1 d=1 mossa=b3c4 punteggio=932 nodi=34 qnodes=33 hits=0 probes=0 researches=0
+Cumulativo caso=spareggio metodo=AlphaBeta tt=1 d=2 mossa=b3c4 punteggio=916 nodi=94 qnodes=63 hits=3 probes=0 researches=0
+Cumulativo caso=spareggio metodo=AlphaBeta tt=1 d=3 mossa=a1f6 punteggio=932 nodi=1031 qnodes=940 hits=3 probes=0 researches=0
+Cumulativo caso=spareggio metodo=PVS tt=0 d=1 mossa=b3c4 punteggio=932 nodi=35 qnodes=34 hits=0 probes=28 researches=1
+Cumulativo caso=spareggio metodo=PVS tt=0 d=2 mossa=b3c4 punteggio=916 nodi=95 qnodes=64 hits=0 probes=58 researches=1
+Cumulativo caso=spareggio metodo=PVS tt=0 d=3 mossa=a1f6 punteggio=932 nodi=1036 qnodes=943 hits=0 probes=148 researches=3
+Cumulativo caso=spareggio metodo=PVS tt=1 d=1 mossa=b3c4 punteggio=932 nodi=35 qnodes=34 hits=0 probes=28 researches=1
+Cumulativo caso=spareggio metodo=PVS tt=1 d=2 mossa=b3c4 punteggio=916 nodi=95 qnodes=64 hits=3 probes=58 researches=1
+Cumulativo caso=spareggio metodo=PVS tt=1 d=3 mossa=a1f6 punteggio=932 nodi=1036 qnodes=943 hits=3 probes=148 researches=3
+Totale metodo=AlphaBeta tt=0 confronti=54 parita=15 nodi=4596 qnodes=3858 hits=0 probes=0 researches=0
+Totale metodo=AlphaBeta tt=1 confronti=54 parita=15 nodi=4450 qnodes=3720 hits=96 probes=0 researches=0
+Totale metodo=PVS tt=0 confronti=54 parita=15 nodi=4701 qnodes=3952 hits=0 probes=1051 researches=30
+Totale metodo=PVS tt=1 confronti=54 parita=15 nodi=4515 qnodes=3778 hits=110 probes=1029 researches=24
+Minimax radici=19 profondita=1,2,3 coppie=54 confronti=216 differenze=0 parita=15 precedenze=2 nodiMinimax=66142 scacchiQ=5600 standPatErratiEvitati=406 reclamiTranquilliQ=234

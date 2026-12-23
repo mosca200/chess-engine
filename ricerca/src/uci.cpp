@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <charconv>
+#include <cctype>
 #include <cstdlib>
 #include <iostream>
 #include <mutex>
@@ -73,6 +74,19 @@ struct Request {
     bool infinite = false;
 };
 
+void setOption(std::istringstream& in, SearchMode& mode) {
+    std::string nameTag, name, valueTag, value, extra;
+    if (!(in >> nameTag >> name >> valueTag >> value) || in >> extra)
+        throw std::invalid_argument("setoption non valido");
+    for (auto* token : {&nameTag, &name, &valueTag, &value})
+        for (char& c : *token) c = static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
+    if (nameTag != "name" || name != "searchmode" || valueTag != "value")
+        throw std::invalid_argument("opzione sconosciuta");
+    if (value == "alphabeta") mode = SearchMode::AlphaBeta;
+    else if (value == "pvs") mode = SearchMode::PVS;
+    else throw std::invalid_argument("SearchMode richiede AlphaBeta o PVS");
+}
+
 Request readGo(std::istringstream& in, bool white) {
     Request req;
     long long remain = -1, increment = 0, movetime = -1, moves = 30;
@@ -126,6 +140,7 @@ const char* reason(Result result) {
 class Session {
     std::optional<Board> board_{std::in_place};
     Search search_;
+    SearchMode mode_ = SearchMode::AlphaBeta;
     std::thread worker_;
     std::atomic_bool stop_{false};
 
@@ -139,6 +154,8 @@ class Session {
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
         if (r.plyLimit) send("info string limite di sicurezza raggiunto, iterazione scartata");
+        if (r.interrupted != PvsStep::None)
+            send("info string pvs interrupted ", r.interrupted == PvsStep::Probe ? "probe" : "research");
         if (r.terminal != Result::Ongoing) send("info string terminal ", reason(r.terminal));
         else if (board_->claimable()) send("info string draw claim available now");
         else {
@@ -147,7 +164,9 @@ class Session {
             if (after.claimable()) send("info string draw claim available with ", r.best.uci());
         }
         send("info string total nodes ", r.nodes, " qnodes ", r.qnodes, " time ", r.ms,
-             " tthits ", r.hits, " ttbytes ", search_.bytes(), " peakbytes ", peakBytes());
+             " tthits ", r.hits, " ttbytes ", search_.bytes(), " peakbytes ", peakBytes(),
+             " mode ", req.limits.mode == SearchMode::PVS ? "PVS" : "AlphaBeta",
+             " probes ", r.probes, " researches ", r.researches);
         send("bestmove ", r.best.uci());
     }
 
@@ -162,7 +181,10 @@ public:
                 if (cmd == "uci") {
                     send("id name Ricerca 0.1");
                     send("id author Progetto Ricerca");
+                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS");
                     send("uciok");
+                } else if (cmd == "setoption") {
+                    setOption(in, mode_);
                 } else if (cmd == "isready") {
                     send("readyok");
                 } else if (cmd == "stop") {
@@ -185,6 +207,8 @@ public:
                         continue;
                     }
                     auto req = readGo(in, board_->white());
+                    // Solo il thread UCI legge mode_. Ogni go ne riceve una copia.
+                    req.limits.mode = mode_;
                     stop_.store(false, std::memory_order_relaxed);
                     // Budget utile nullo: la sola riserva legale non richiede
                     // il costo di creazione e schedulazione di un thread.

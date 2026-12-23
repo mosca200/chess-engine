@@ -86,7 +86,7 @@ function position(fen, moves = []) {
   return board
 }
 
-async function search(board, go, stop = '') {
+async function search(board, go, { mode = 'AlphaBeta', stop = '', modeChange } = {}) {
   const legal = new Set(board.moves({ verbose: true }).map(m => m.lan))
   if (!legal.size) legal.add('0000')
   const info = []
@@ -95,8 +95,9 @@ async function search(board, go, stop = '') {
     stopped = since = send(go, 'stop', 'stop')
   } else {
     since = send(go)
-    if (stop === 'in corso') {
+    if (stop === 'in corso' || modeChange) {
       await waitFor('depth', info)
+      if (modeChange) send('setoption name SearchMode value ' + modeChange)
       send('isready')
       await waitFor('readyok', info)
       stopped = send('stop', 'stop')
@@ -104,7 +105,7 @@ async function search(board, go, stop = '') {
   }
   // Soglia di blocco con margine per la comunicazione e lo scheduler di Windows.
   const timeout = go.startsWith('go movetime') ? 500 : go.startsWith('go wtime') ? 1200 :
-    stop ? 2000 : 10000
+    stopped !== undefined ? 2000 : 10000
   const reply = await waitFor('bestmove', info, timeout)
   // Misura dalla scrittura del comando alla ricezione di bestmove.
   // Le scritture sincrone su disco avvengono fuori da questo intervallo.
@@ -119,9 +120,13 @@ async function search(board, go, stop = '') {
   }
   const summary = info.filter(line => line.startsWith('info string total nodes '))
   assert.equal(summary.length, 1, `Contatori mancanti o duplicati per ${go}`)
-  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+)$/)
+  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS) probes (\d+) researches (\d+)$/)
   assert.ok(totals, summary[0])
-  const [, nodes, qnodes, timeMs, tthits, ttBytes, peakBytes] = totals.map(Number)
+  const [nodes, qnodes, timeMs, tthits, ttBytes, peakBytes] = totals.slice(1, 7).map(Number)
+  assert.equal(totals[7], mode, `Modalità inattesa per ${go}`)
+  const [probes, researches] = totals.slice(8).map(Number)
+  assert.ok(researches <= probes, summary[0])
+  if (mode === 'AlphaBeta') assert.equal(probes, 0)
   if (go === 'go movetime 50') assert.ok(timeMs >= 45, 'Ricerca a tempo terminata in anticipo')
   if (go.startsWith('go wtime')) assert.ok(timeMs >= 55 && timeMs < 1200, 'Budget con incremento')
   assert.ok(ttBytes > 0 && ttBytes <= 128 * 2 ** 20)
@@ -142,9 +147,10 @@ async function search(board, go, stop = '') {
   }
   const notices = info.filter(line => line.startsWith('info string ') && !line.startsWith('info string total '))
   assert.ok(!notices.some(line => line.startsWith('info string errore') || line.startsWith('info string limite')), notices.join('\n'))
-  stats.searches.push({ go, stop, wallMs, stopMs, nodes, qnodes, timeMs, tthits, move, iterations, notices })
+  const result = { mode, move, nodes, qnodes, tthits, probes, researches, iterations, notices }
+  stats.searches.push({ go, stop, modeChange, wallMs, stopMs, timeMs, ...result })
   await ready()
-  return { move, nodes, qnodes, tthits, iterations, notices }
+  return result
 }
 
 async function invalidPosition() {
@@ -168,12 +174,70 @@ async function invalidPosition() {
   stats.rejectedGo.recoveryMove = recovery.move
 }
 
+async function searchModes(alphaBeta) {
+  const pvs = { mode: 'PVS' }
+  const fen = '7k/8/5KQ1/8/8/8/8/8 w - - 0 1'
+  await ready('setoption name SearchMode value PVS')
+  const reserve = await search(position(fen), 'go nodes 0', pvs)
+  assert.equal(reserve.move, 'g6e4')
+  assert.equal(reserve.nodes, 0)
+  assert.equal(reserve.probes, 0)
+  assert.deepEqual(reserve.iterations, [])
+  const mate = await search(position(fen), 'go depth 1', pvs)
+  assert.equal(mate.move, 'g6g7')
+  assert.equal(mate.iterations[0].score, 'mate 1')
+  assert.ok(mate.probes > 0 && mate.researches > 0, 'Attesi sondaggio e seconda ricerca')
+  assert.ok(mate.qnodes >= mate.probes + mate.researches)
+
+  // Interrompi una visita prima del completamento, prima con sola riserva
+  // e poi con due livelli già conclusi. Ogni go riparte a TT fredda.
+  const first = await search(position(fen), 'go nodes ' + (mate.nodes - 1), pvs)
+  assert.equal(first.nodes, mate.nodes - 1)
+  assert.deepEqual(first.iterations, [])
+  assert.equal(first.move, reserve.move)
+
+  // Riproduci via UCI i quattro punti di arresto individuati da controllo.cpp.
+  // Cambiando ordine o valutatore si devono riconfermare i budget nel suo log.
+  for (const [root, depth, move, probe, research] of [
+    ['4q3/8/8/4k3/8/8/8/R6K w - - 0 1', 0, 'a1d1', 3, 12],
+    ['8/k1P5/2K5/8/8/8/8/8 w - - 0 1', 1, 'c7c8r', 18, 62]
+  ]) {
+    for (const [phase, budget] of Object.entries({ probe, research })) {
+      const cut = await search(position(root), 'go nodes ' + budget, pvs)
+      assert.equal(cut.nodes, budget)
+      assert.ok(cut.notices.includes('info string pvs interrupted ' + phase))
+      assert.equal(cut.iterations.length, depth)
+      assert.equal(cut.move, move)
+    }
+  }
+
+  const full = await search(position(), 'go depth 3', pvs)
+  const choices = r => r.iterations.map(({ depth, score, move }) => ({ depth, score, move }))
+  assert.deepEqual(choices(full), choices(alphaBeta))
+  const partial = await search(position(), 'go nodes ' + (full.nodes - 1), pvs)
+  assert.equal(partial.nodes, full.nodes - 1)
+  assert.deepEqual(partial.iterations, full.iterations.slice(0, -1))
+  assert.equal(partial.move, full.iterations.at(-2).move)
+
+  await ready('setoption name SearchMode value Invalido')
+  assert.deepEqual(await search(position(), 'go depth 3', pvs), full)
+
+  // Il cambio di modalità vale dal prossimo go. Questo doppio stop è
+  // registrato separatamente dal campione originale dei tempi di arresto.
+  const active = await search(position(), 'go infinite', { ...pvs, modeChange: 'AlphaBeta' })
+  assert.ok(active.probes > 0)
+  assert.deepEqual(await search(position(), 'go depth 3'), alphaBeta)
+  console.log(`SearchMode AlphaBeta -> PVS -> AlphaBeta, matto in uno, sondaggi=${mate.probes}, seconde ricerche=${mate.researches}`)
+}
+
 async function protocol() {
   const id = []
   send('uci')
   await waitFor('uciok', id, 10000)
   stats.engine = id.find(line => line.startsWith('id name '))?.slice(8)
   assert.ok(stats.engine && id.some(line => line.startsWith('id author ')))
+  assert.deepEqual(id.filter(line => line.startsWith('option name SearchMode ')),
+    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS'])
   await ready('ucinewgame')
   await invalidPosition()
   const fixed = await search(position(), 'go depth 3')
@@ -189,8 +253,8 @@ async function protocol() {
   assert.equal((await search(position(), 'go nodes 1')).nodes, 1)
   assert.equal((await search(position(), 'go nodes 0')).nodes, 0)
   for (let i = 0; i < 6; i++) {
-    await search(position(), 'go infinite', 'immediato')
-    await search(position(undefined, ['d2d4']), 'go infinite', 'in corso')
+    await search(position(), 'go infinite', { stop: 'immediato' })
+    await search(position(undefined, ['d2d4']), 'go infinite', { stop: 'in corso' })
   }
   const kiwi = 'r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1'
   for (let i = 0; i < 3; i++) {
@@ -203,6 +267,7 @@ async function protocol() {
   await search(position(undefined, ['f2f3', 'e7e5', 'g2g4', 'd8h4']), 'go depth 1')
   await search(position('7k/6Q1/6K1/8/8/8/8/8 b - - 0 1'), 'go depth 2')
   await search(position('7k/5Q2/6K1/8/8/8/8/8 b - - 0 1'), 'go movetime 1')
+  await searchModes(fixed)
 }
 
 async function rules() {
@@ -224,7 +289,7 @@ async function rules() {
   send('position fen 7k/8/8/8/8/8/P7/R3K3 w - - 150 76 moves a2a3', 'isready')
   await waitFor('readyok', errors)
   assert.deepEqual(errors, ['info string errore mossa illegale a2a3'])
-  const mate = await search(position(fen + '149 76', ['g6g7']), 'go infinite', 'immediato')
+  const mate = await search(position(fen + '149 76', ['g6g7']), 'go infinite', { stop: 'immediato' })
   assert.equal(mate.move, '0000')
   assert.deepEqual(mate.notices, ['info string terminal checkmate'])
   const promo = await search(position('8/k1P5/2K5/8/8/8/8/8 w - - 0 1'), 'go depth 1')

@@ -1,0 +1,46 @@
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+if ($LASTEXITCODE) { throw 'Compilazione fallita' }
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin
+Configuration file: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.13.2
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./ricerca/build
+[1/9] Building CXX object CMakeFiles/scacchi.dir/src/search.cpp.obj
+[2/9] Linking CXX static library libscacchi.a
+[3/9] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[4/9] Building CXX object CMakeFiles/minimax.dir/tests/minimax.cpp.obj
+[5/9] Building CXX object CMakeFiles/controllo.dir/tests/controllo.cpp.obj
+[6/9] Linking CXX executable motore.exe
+[7/9] Linking CXX executable regole.exe
+[8/9] Linking CXX executable minimax.exe
+[9/9] Linking CXX executable controllo.exe
+
+.\ricerca\build\motore.exe:	file format coff-x86-64
+    DLL Name: KERNEL32.dll
+    DLL Name: api-ms-win-crt-stdio-l1-1-0.dll
+    DLL Name: api-ms-win-crt-string-l1-1-0.dll
+    DLL Name: api-ms-win-crt-locale-l1-1-0.dll
+    DLL Name: api-ms-win-crt-runtime-l1-1-0.dll
+    DLL Name: api-ms-win-crt-heap-l1-1-0.dll
+    DLL Name: api-ms-win-crt-private-l1-1-0.dll
+    DLL Name: api-ms-win-crt-time-l1-1-0.dll
+    DLL Name: api-ms-win-crt-multibyte-l1-1-0.dll
+    DLL Name: api-ms-win-crt-convert-l1-1-0.dll
+    DLL Name: api-ms-win-crt-math-l1-1-0.dll
+    DLL Name: api-ms-win-crt-environment-l1-1-0.dll
+    DLL Name: api-ms-win-crt-filesystem-l1-1-0.dll
+
+
+
+
+Algorithm : SHA256
+Hash      : 7D5675F013F17FCF92838B8E30133E60F52704370FDBE79063803A1248A18645
+Path      : .\ricerca\build\motore.exe
