@@ -40,6 +40,8 @@ public:
     int repetitions() const;
     bool claimable() const { return halfmove() >= 100 || repetitions() >= 3; }
     // Chiamare prima di claimable(). Le patte reclamabili non chiudono la partita.
+    // Passare la lista completa, prima di filtrare le mosse di quiescenza.
+    Result result(const std::vector<Move>& moves) const;
     Result result(bool hasLegalMoves) const;
 
 private:
@@ -64,7 +66,7 @@ private:
     bool attacked(int sq, bool byWhite) const;
     bool safe(int from, int to);
     bool hasLegalEp();
-    bool dead() const;
+    bool deadMaterial(int excluded = -1) const;
 };
 
 }  // namespace chess

@@ -1,5 +1,6 @@
 #include "board.hpp"
 
+#include <algorithm>
 #include <charconv>
 #include <limits>
 #include <sstream>
@@ -136,6 +137,7 @@ Board::Board(const std::string& fen) {
             invalid();
     }
     parseNumber(half, state_.halfmove);
+    if (state_.ep != -1 && state_.halfmove != 0) invalid();
     parseNumber(full, state_.fullmove);
     if (!state_.fullmove) invalid();
     updateKeys(true);
@@ -278,7 +280,7 @@ std::vector<Move> Board::legal() {
 
 bool Board::play(const std::string& uci) {
     const auto list = legal();
-    if (result(!list.empty()) != Result::Ongoing) return false;
+    if (result(list) != Result::Ongoing) return false;
     for (Move move : list) {
         if (move.uci() == uci) {
             make(move);
@@ -350,11 +352,12 @@ int Board::repetitions() const {
     return count;
 }
 
-bool Board::dead() const {
+bool Board::deadMaterial(int excluded) const {
     // Criterio sufficiente. Due cavalli contro re non escludono un matto
     // cooperativo, anche se non possono forzarlo. Non analizziamo le fortezze.
     int knights = 0, bishops = 0;
     for (int sq = 0; sq < 64; ++sq) {
+        if (sq == excluded) continue;
         switch (kind(piece(sq))) {
             case 'k': case '.': break;
             case 'n': ++knights; break;
@@ -366,8 +369,21 @@ bool Board::dead() const {
 }
 
 Result Board::result(bool hasLegalMoves) const {
-    if (!hasLegalMoves) return inCheck() ? Result::Mate : Result::Stalemate;
-    if (dead()) return Result::Dead;
+    // Compatibilita' con chi non conserva la lista delle mosse.
+    if (!hasLegalMoves) return result(std::vector<Move>{});
+    Board copy = *this;
+    return result(copy.legal());
+}
+
+Result Board::result(const std::vector<Move>& moves) const {
+    if (moves.empty()) return inCheck() ? Result::Mate : Result::Stalemate;
+    if (deadMaterial()) return Result::Dead;
+    // Una sola semimossa: ogni alternativa deve lasciare materiale morto.
+    // Per le catture basta omettere la vittima: l'alfiere mantiene il colore
+    // delle case, l'en passant lascia un pedone e si puo' promuovere a donna.
+    if (std::all_of(moves.begin(), moves.end(), [&](Move move) {
+            return isCapture(move) && !move.promotion && deadMaterial(move.to);
+        })) return Result::Dead;
     if (repetitions() >= 5) return Result::Fivefold;
     if (halfmove() >= 150) return Result::SeventyFive;
     return Result::Ongoing;

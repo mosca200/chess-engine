@@ -1,4 +1,35 @@
-# Tappa 1 · Pronta per il primo riesame
+# T01-REV1 · Consegnato per il riesame
+
+**23 dicembre 2026.** La tappa 1 è stata approvata sul commit `112fe72` con tre correzioni richieste. Ho verificato l'incarico su `origin/main` al commit `59dd688` e completato solo queste correzioni. La suite è passata con uscita 0. In attesa dell'orchestratore.
+
+| Regressione | Prima, sul motore originale | Dopo la correzione |
+|---|---|---|
+| Posizione morta con unica evasione | `8/8/8/8/8/8/r1k5/K7 w - - 0 2` risultava giocabile e `play("a1a2")` riusciva. | Patta prima della cattura, mossa rifiutata e stato invariato. Perft conta ancora 1 e 5 a d1 e d2. Passa anche il caso a colori invertiti. Con il re nero in c3 resta possibile `1. Kb1 Ra3 2. Kc1 Ra1#`. |
+| FEN con casa en passant | Con d6 per il Bianco e d3 per il Nero il parser accettava i contatori 0, 1 e 100. | Accetta entrambe le FEN con 0 ed entrambe le prese. Rifiuta tutte e quattro le varianti con 1 o 100. |
+| UCI dopo `position startpos moves e2e4 e7e9` | `go movetime 1` restituiva `bestmove b1c3` dalla vecchia posizione. | Diagnostica di rifiuto, un solo `bestmove 0000` senza ricerca, `readyok` e, dopo `position startpos moves d2d4`, la risposta legale `b8c6`. |
+
+**Registri prima della correzione** · [Tre regressioni con uscita 1](runs/20261223T204805335Z-T01-REV1-prima/regressioni.log) e [dialogo UCI](runs/20261223T204805335Z-T01-REV1-prima/uci.log). Le prove isolate hanno usato lo stesso eseguibile della tappa 1. Gli hash dei due file di test coincidono con quelli della suite finale.
+
+**Registri dopo la correzione** · [Compilazione](runs/20261223T204932107Z-tappa1/compilazione.log), [regole e FEN](runs/20261223T204932107Z-tappa1/regole.log), [dialogo UCI](runs/20261223T204932107Z-tappa1/uci.log), [risultati e hash](runs/20261223T204932107Z-tappa1/verifica.json). Il binario `ricerca/build/motore.exe` ha SHA-256 `280b30a400009d291f610318de83b9c818562f4dac5abfbd09c52562735e8d99`.
+
+**Suite completa** · 5 gruppi superati in 4,957 s. Confermati i 17 conteggi perft, 3.072 annullamenti, [33.932 mosse in 1.024 posizioni](runs/20261223T204932107Z-tappa1/generatore.log), [102 confronti con minimax](runs/20261223T204932107Z-tappa1/minimax.log) e [13 controlli sulle interruzioni](runs/20261223T204932107Z-tappa1/controllo.log). Le [42 ricerche UCI](runs/20261223T204932107Z-tappa1/uci.json) e il `go` rifiutato, registrato separatamente, hanno prodotto una risposta ciascuno. Nessuna mossa illegale, risposta duplicata o blocco. [Partita di collaudo](runs/20261223T204932107Z-tappa1/partita.pgn) conclusa per matto in tre e riletta correttamente.
+
+**Comandi eseguiti dalla radice** · Il ripristino ha installato chess.js 1.4.0. I due test C++ sono eseguibili anche singolarmente con `ricerca/build/regole.exe --forced-dead` e `ricerca/build/regole.exe --ep-clock`. La verifica completa ripete entrambi insieme al test UCI.
+
+```powershell
+npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund
+if ($LASTEXITCODE) { throw 'Ripristino delle dipendenze fallito' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+if ($LASTEXITCODE) { throw 'Compilazione fallita' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+```
+
+**Limiti residui** · La nuova prova di posizione morta verifica tutte le continuazioni legali per una sola semimossa. Restano possibili posizioni morte non riconosciute per blocchi o sequenze forzate più lunghe. La coerenza del contatore en passant non garantisce la raggiungibilità di una FEN. [Convenzioni e limiti](README.md#posizione-e-arbitro). Nessun blocco aperto per T01-REV1.
+
+---
+
+# Tappa 1 · Resoconto storico del commit 112fe72
 
 **23 dicembre 2026.** Il motore UCI di riferimento è compilato e verificato. Il lavoro è fermo in attesa dell'orchestratore. Nessun addestramento, PVS, confronto a soglia o incontro con un motore esterno.
 

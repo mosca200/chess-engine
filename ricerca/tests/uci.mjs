@@ -147,6 +147,27 @@ async function search(board, go, stop = '') {
   return { move, nodes, qnodes, tthits, iterations, notices }
 }
 
+async function invalidPosition() {
+  const invalid = 'position startpos moves e2e4 e7e9'
+  const go = 'go movetime 1'
+  const info = []
+  send('position startpos', invalid, go)
+  const reply = await waitFor('bestmove', info)
+  stats.rejectedGo = { invalid, go, info, reply }
+  assert.equal(reply, 'bestmove 0000', `Dopo e7e9 ricevuto ${reply}, atteso bestmove 0000`)
+  send('isready')
+  await waitFor('readyok', info)
+  // Il rifiuto non deve produrre né iterazioni né contatori di una ricerca.
+  assert.deepEqual(info, [
+    'info string errore mossa illegale e7e9',
+    'info string errore go rifiutato: inviare un comando position valido'
+  ])
+  // Tocca al Nero. Una mossa dalla vecchia posizione iniziale sarebbe illegale.
+  const recovery = await search(position(undefined, ['d2d4']), 'go depth 1')
+  assert.equal(recovery.iterations.at(-1)?.depth, 1)
+  stats.rejectedGo.recoveryMove = recovery.move
+}
+
 async function protocol() {
   const id = []
   send('uci')
@@ -154,6 +175,7 @@ async function protocol() {
   stats.engine = id.find(line => line.startsWith('id name '))?.slice(8)
   assert.ok(stats.engine && id.some(line => line.startsWith('id author ')))
   await ready('ucinewgame')
+  await invalidPosition()
   const fixed = await search(position(), 'go depth 3')
   assert.equal(fixed.iterations.at(-1)?.depth, 3)
   let reference

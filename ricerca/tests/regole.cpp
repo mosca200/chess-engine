@@ -146,6 +146,56 @@ void enPassant() {
           "En passant senza cattura");
 }
 
+void enPassantClock() {
+    int rejected = 0;
+    for (const std::string prefix : {"k7/8/8/3pP3/4K3/8/8/8 w - d6 ",
+                                     "8/8/8/4k3/3Pp3/8/8/K7 b - d3 "}) {
+        const auto valid = prefix + "0 52";
+        Board board(valid);
+        check(board.fen() == valid && has(board, board.white() ? "e5d6" : "e4d3"),
+              "En passant valido non disponibile " + valid);
+        std::cout << valid << " accettata\n";
+        for (int clock : {1, 100}) {
+            const auto invalid = prefix + std::to_string(clock) + " 52";
+            try {
+                Board unexpected(invalid);
+                std::cout << invalid << " accettata per errore\n";
+            } catch (const std::invalid_argument&) {
+                ++rejected;
+                std::cout << invalid << " rifiutata\n";
+            }
+        }
+    }
+    check(rejected == 4, "Con casa en passant il contatore deve essere zero");
+}
+
+void forcedDead() {
+    Board live("8/8/8/8/8/2k5/r7/K7 w - - 0 2");
+    check(status(live) == Result::Ongoing && has(live, "a1a2") && has(live, "a1b1"),
+          "Patta indebita con evasione alternativa");
+    for (auto mv : {"a1b1", "a2a3", "b1c1", "a3a1"}) play(live, mv);
+    check(status(live) == Result::Mate, "Matto cooperativo non riconosciuto");
+    std::cout << "Controllo vivo a1b1 a2a3 b1c1 a3a1 matto\n";
+
+    for (bool white : {true, false}) {
+        Board board(white ? "8/8/8/8/8/8/r1k5/K7 w - - 0 2" : "k7/R1K5/8/8/8/8/8/8 b - - 0 2");
+        const std::string only = white ? "a1a2" : "a8a7";
+        Snapshot start(board);
+        check(board.inCheck() && start.legal == std::vector<std::string>{only}, "Evasione unica " + only);
+        const auto nodes = perft(board, 2);
+        check(nodes == 5, "Perft alterato dalla patta");
+        board.make(board.legal().front());
+        check(status(board) == Result::Dead, "Soli re dopo la cattura");
+        board.undo();
+        const bool dead = status(board) == Result::Dead;
+        const bool played = board.play(only);
+        std::cout << start.fen << " perft=1/" << nodes << " dead=" << dead
+                  << " play(" << only << ")=" << played << '\n';
+        check(dead && !played, "La patta deve precedere la cattura obbligata " + only);
+        start.verify(board, "Dopo cattura rifiutata");
+    }
+}
+
 void promotions() {
     for (bool white : {true, false}) {
         Board board(white ? "1r5k/P7/8/8/8/8/8/7K w - - 0 1"
@@ -254,6 +304,14 @@ void randomUndo() {
 
 int main(int argc, char** argv) {
     try {
+        if (argc == 2 && std::string(argv[1]) == "--forced-dead") {
+            forcedDead();
+            return 0;
+        }
+        if (argc == 2 && std::string(argv[1]) == "--ep-clock") {
+            enPassantClock();
+            return 0;
+        }
         if (argc == 2 && std::string(argv[1]) == "--legal") {
             std::string fen;
             while (std::getline(std::cin, fen)) {
@@ -265,7 +323,7 @@ int main(int argc, char** argv) {
             }
             return 0;
         }
-        check(argc == 1, "Uso: regole [--legal]");
+        check(argc == 1, "Uso: regole [--legal | --forced-dead | --ep-clock]");
         checkPerft("startpos", Board(), {20, 400, 8902, 197281});
         checkPerft("Kiwipete", Board("r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1"),
                    {48, 2039, 97862});
@@ -276,6 +334,8 @@ int main(int argc, char** argv) {
         checkPerft("CPW5", Board("rnbq1k1r/pp1Pbppp/2p5/8/2B5/8/PPP1NnPP/RNBQK2R w KQ - 1 8"),
                    {44, 1486, 62379});
         fenValidation();
+        enPassantClock();
+        forcedDead();
         castling();
         enPassant();
         promotions();

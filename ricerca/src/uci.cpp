@@ -5,6 +5,7 @@
 #include <cstdlib>
 #include <iostream>
 #include <mutex>
+#include <optional>
 #include <sstream>
 #include <stdexcept>
 #include <thread>
@@ -123,7 +124,7 @@ const char* reason(Result result) {
 }
 
 class Session {
-    Board board_;
+    std::optional<Board> board_{std::in_place};
     Search search_;
     std::thread worker_;
     std::atomic_bool stop_{false};
@@ -134,14 +135,14 @@ class Session {
     }
 
     void think(Request req) {
-        Report r = search_.run(board_, req.limits, stop_, iteration);
+        Report r = search_.run(*board_, req.limits, stop_, iteration);
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
         if (r.plyLimit) send("info string limite di sicurezza raggiunto, iterazione scartata");
         if (r.terminal != Result::Ongoing) send("info string terminal ", reason(r.terminal));
-        else if (board_.claimable()) send("info string draw claim available now");
+        else if (board_->claimable()) send("info string draw claim available now");
         else {
-            Board after = board_;
+            Board after = *board_;
             after.make(r.best);
             if (after.claimable()) send("info string draw claim available with ", r.best.uci());
         }
@@ -170,13 +171,20 @@ public:
                     break;
                 } else if (cmd == "ucinewgame") {
                     finish();
-                    board_ = Board();
+                    board_.emplace();
                 } else if (cmd == "position") {
                     finish();
+                    // Un errore di parsing invalida anche la posizione precedente.
+                    board_.reset();
                     board_ = position(in);
                 } else if (cmd == "go") {
                     finish();
-                    auto req = readGo(in, board_.white());
+                    if (!board_) {
+                        send("info string errore go rifiutato: inviare un comando position valido");
+                        send("bestmove 0000");
+                        continue;
+                    }
+                    auto req = readGo(in, board_->white());
                     stop_.store(false, std::memory_order_relaxed);
                     // Budget utile nullo: la sola riserva legale non richiede
                     // il costo di creazione e schedulazione di un thread.

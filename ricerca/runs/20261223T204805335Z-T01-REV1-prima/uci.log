@@ -1,0 +1,19 @@
+10.376 ms	> uci
+61.99 ms	< id name Ricerca 0.1
+62.008 ms	< id author Progetto Ricerca
+62.013 ms	< uciok
+62.429 ms	> ucinewgame
+62.435 ms	> isready
+62.657 ms	< readyok
+62.818 ms	> position startpos
+62.823 ms	> position startpos moves e2e4 e7e9
+62.84 ms	> go movetime 1
+63.126 ms	< info string errore mossa illegale e7e9
+63.134 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130007040
+63.139 ms	< bestmove b1c3
+64.731 ms	ERRORE Dopo e7e9 ricevuto bestmove b1c3, atteso bestmove 0000
++ actual - expected
+
++ 'bestmove b1c3'
+- 'bestmove 0000'
+            ^

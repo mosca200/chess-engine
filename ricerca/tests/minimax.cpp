@@ -28,7 +28,7 @@ int minimax(Board& b, int depth, int ply, Counters& count, Answer* root = nullpt
     if (++count.nodes > 2'000'000) throw std::runtime_error("Oracolo oltre il budget di collaudo");
     const int sign = b.white() ? 1 : -1;
     const auto legal = b.legal();
-    const Result end = b.result(!legal.empty());
+    const Result end = b.result(legal);
     if (end != Result::Ongoing) return end == Result::Mate ? sign * (ply - Mate) : 0;
 
     const auto better = [white = b.white()](int a, int c) {
@@ -73,7 +73,7 @@ void check(bool valid, const std::string& msg) {
 }
 
 void compare(const std::string& name, Board b, Search& tt, Search& plain, Counters& count) {
-    check(b.result(!b.legal().empty()) == Result::Ongoing, "Radice terminale " + name);
+    check(b.result(b.legal()) == Result::Ongoing, "Radice terminale " + name);
     ++count.positions;
     // L'albero esaustivo di apertura con tutti gli scambi e le evasioni
     // cresce rapidamente. Limitiamo la profondita' nominale, mai le foglie.

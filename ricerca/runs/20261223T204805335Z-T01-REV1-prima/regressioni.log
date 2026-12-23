@@ -1,0 +1,49 @@
+T01-REV1 prima
+Base 59dd6889b1fbba03ef9b4fe5f2fc6b9453901c66
+build/motore.exe SHA256 0ec0858e8ba783b6eb2177088ea540fe8aaa9860de97b5cd0b4ff03a147baed9
+build/regole.exe SHA256 9814ca71df7a31e0c4c539094e95b654c56014b932cfdea3cf5d92b5223f3063
+tests/regole.cpp SHA256 e770b05caa7e186ccbd08def6e45386748094e986285ce27926c58fd76eec7b8
+tests/uci.mjs SHA256 adb915a44984e04e447abb089b918dbf4b9a4613d82b5a5f87695938f35ac84c
+
+$ ricerca/build/regole.exe --forced-dead
+Controllo vivo a1b1 a2a3 b1c1 a3a1 matto
+8/8/8/8/8/8/r1k5/K7 w - - 0 2 perft=1/5 dead=0 play(a1a2)=1
+ERRORE regole: La patta deve precedere la cattura obbligata a1a2
+exit=1
+
+$ ricerca/build/regole.exe --ep-clock
+k7/8/8/3pP3/4K3/8/8/8 w - d6 0 52 accettata
+k7/8/8/3pP3/4K3/8/8/8 w - d6 1 52 accettata per errore
+k7/8/8/3pP3/4K3/8/8/8 w - d6 100 52 accettata per errore
+8/8/8/4k3/3Pp3/8/8/K7 b - d3 0 52 accettata
+8/8/8/4k3/3Pp3/8/8/K7 b - d3 1 52 accettata per errore
+8/8/8/4k3/3Pp3/8/8/K7 b - d3 100 52 accettata per errore
+ERRORE regole: Con casa en passant il contatore deve essere zero
+exit=1
+
+$ node ricerca/tests/uci.mjs ./ricerca/build/motore.exe ./ricerca/runs/20261223T204805335Z-T01-REV1-prima
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Dopo e7e9 ricevuto bestmove b1c3, atteso bestmove 0000
++ actual - expected
+
++ 'bestmove b1c3'
+- 'bestmove 0000'
+            ^
+
+    at invalidPosition (./ricerca/tests/uci.mjs:157:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async protocol (./ricerca/tests/uci.mjs:178:3)
+    at async ./ricerca/tests/uci.mjs:265:3 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'bestmove b1c3',
+  expected: 'bestmove 0000',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.14.0
+exit=1

@@ -111,7 +111,7 @@ struct Search::Traversal {
         }
 
         auto moves = pos.legal();
-        const Result result = pos.result(!moves.empty());
+        const Result result = pos.result(moves);
         if (result != Result::Ongoing) return result == Result::Mate ? -Mate + ply : 0;
 
         const bool quietLeaf = depth == 0 && !pos.inCheck();
@@ -181,7 +181,7 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop, Liste
             return priority(pos, a, {}) < priority(pos, b, {});
         });
     }
-    report.terminal = pos.result(!legal.empty());
+    report.terminal = pos.result(legal);
     if (report.terminal == Result::Ongoing) {
         for (int d = 1; d <= std::min(limits.depth, MaxDepth); ++d) {
             Move best;

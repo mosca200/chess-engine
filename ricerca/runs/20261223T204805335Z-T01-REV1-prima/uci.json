@@ -1,0 +1,17 @@
+{
+  "searches": [],
+  "illegal": 0,
+  "timeouts": 0,
+  "engine": "Ricerca 0.1",
+  "rejectedGo": {
+    "invalid": "position startpos moves e2e4 e7e9",
+    "go": "go movetime 1",
+    "info": [
+      "info string errore mossa illegale e7e9",
+      "info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130007040"
+    ],
+    "reply": "bestmove b1c3"
+  },
+  "ok": false,
+  "error": "AssertionError [ERR_ASSERTION]: Dopo e7e9 ricevuto bestmove b1c3, atteso bestmove 0000\n+ actual - expected\n\n+ 'bestmove b1c3'\n- 'bestmove 0000'\n            ^\n\n    at invalidPosition (./ricerca/tests/uci.mjs:157:10)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async protocol (./ricerca/tests/uci.mjs:178:3)\n    at async ./ricerca/tests/uci.mjs:265:3"
+}
