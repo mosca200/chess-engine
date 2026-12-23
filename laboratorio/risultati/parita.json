@@ -1,0 +1,363 @@
+{
+  "seed": 631191,
+  "node": "v24.14.0",
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "lichess-inizio.zst": "e035957878e569f37f4f713c4b400208463ef15d68f4909501beb8959db1be96",
+    "tattica/posizioni.mjs": "a7ab560fa515d33927b00807346d1c86d4fe561c6ef1f2094a9a1d10af2e674e",
+    "tattica/risposte-varianti.mjs": "c1036f1c271ade745f5e3dbd6de6990a78f0b510f59efaa1ae94838ad36e1720",
+    "tattica/parita.mjs": "0ce387051795defdefedc3d49d4d8632cb5c23b04ae6b661d8c28ee27f9dfa1b",
+    "tattica/quiescenza.mjs": "ae5e6184e76c21008f37ebbd7f2c5f7337fca79e1c18eae4fc854dbeeba9fce0",
+    "tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+    "risultati/tattica-matto.jsonl.gz": "38ca52448679ef451209df308465d66a66b24ee6670c96b802d0320b791a4c76",
+    "risultati/tattica-vantaggio.jsonl.gz": "85d80a00521fc918a0a476f3aec8dfcdd11a3646f8391c51d078007628f739c0",
+    "risultati/tattica-replica.jsonl.gz": "c46c83b54f1c4aa0340bb995edb6561d1edd01b4bb4e90f522c78687d118c36f",
+    "risultati/tattica-matto3.jsonl.gz": "027238c97f7fd5bf4b39e3e45964bceb00c81ac8386c35c898ef6224cdd901a7",
+    "risultati/estesa-breve.jsonl.gz": "38a730bc3f5a95fff3096f8e1e4e449275a448886ad90826e351dcf5232a3fcc",
+    "risultati/estesa-lunga.jsonl.gz": "7d4f89ddec19056c5e427ba0229f0410237d6e97af868d51f73954f634314c0e"
+  },
+  "results": [
+    {
+      "budget": 1024,
+      "set": "breve",
+      "n": 120,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "abQ",
+          "opt": 75,
+          "visits": 1024,
+          "qVisits": 622.425,
+          "incomplete": 2,
+          "fallback": 2,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposteQ",
+          "opt": 55.83333,
+          "visits": 1024,
+          "qVisits": 969.39167,
+          "incomplete": 53,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "terzoQ",
+          "opt": 53.33333,
+          "visits": 1024,
+          "qVisits": 841.60833,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "ab",
+          "opt": 50,
+          "visits": 1024,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposte",
+          "opt": 70,
+          "visits": 971.325,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "delta": {
+        "x": "risposteQ",
+        "y": "abQ",
+        "pp": -19.16667,
+        "lo": -27.5,
+        "hi": -10.83333,
+        "better": 5,
+        "worse": 28
+      }
+    },
+    {
+      "budget": 1024,
+      "set": "lunga",
+      "n": 120,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "abQ",
+          "opt": 56.66667,
+          "visits": 1024,
+          "qVisits": 750.55833,
+          "incomplete": 4,
+          "fallback": 4,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposteQ",
+          "opt": 43.33333,
+          "visits": 1024,
+          "qVisits": 978.95,
+          "incomplete": 73,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "terzoQ",
+          "opt": 39.16667,
+          "visits": 1024,
+          "qVisits": 851.70833,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "ab",
+          "opt": 45.83333,
+          "visits": 1024,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposte",
+          "opt": 49.16667,
+          "visits": 1017.54167,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "delta": {
+        "x": "risposteQ",
+        "y": "abQ",
+        "pp": -13.33333,
+        "lo": -20.83333,
+        "hi": -6.66667,
+        "better": 2,
+        "worse": 18
+      }
+    },
+    {
+      "budget": 4096,
+      "set": "breve",
+      "n": 120,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "abQ",
+          "opt": 85,
+          "visits": 4096,
+          "qVisits": 2071.075,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposteQ",
+          "opt": 64.16667,
+          "visits": 4096,
+          "qVisits": 3894.725,
+          "incomplete": 10,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "terzoQ",
+          "opt": 61.66667,
+          "visits": 4061.525,
+          "qVisits": 3583.5,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "ab",
+          "opt": 74.16667,
+          "visits": 4096,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposte",
+          "opt": 75.83333,
+          "visits": 3413.53333,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "delta": {
+        "x": "risposteQ",
+        "y": "abQ",
+        "pp": -20.83333,
+        "lo": -29.16667,
+        "hi": -13.33333,
+        "better": 2,
+        "worse": 27
+      }
+    },
+    {
+      "budget": 4096,
+      "set": "lunga",
+      "n": 120,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "abQ",
+          "opt": 62.5,
+          "visits": 4096,
+          "qVisits": 2526.9,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposteQ",
+          "opt": 44.16667,
+          "visits": 4096,
+          "qVisits": 3928.73333,
+          "incomplete": 18,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "terzoQ",
+          "opt": 46.66667,
+          "visits": 4096,
+          "qVisits": 3639.00833,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "ab",
+          "opt": 55.83333,
+          "visits": 4096,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "risposte",
+          "opt": 53.33333,
+          "visits": 3678.4,
+          "qVisits": 0,
+          "incomplete": 0,
+          "fallback": 0,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "delta": {
+        "x": "risposteQ",
+        "y": "abQ",
+        "pp": -18.33333,
+        "lo": -26.66667,
+        "hi": -10,
+        "better": 4,
+        "worse": 26
+      }
+    },
+    {
+      "budget": "50ms",
+      "set": "breve",
+      "n": 80,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "abQ",
+          "opt": 70.625,
+          "visits": 861.25,
+          "qVisits": 540.7125,
+          "incomplete": 3,
+          "fallback": 3,
+          "ms": 50.15189,
+          "over10": 1
+        },
+        {
+          "m": "risposteQ",
+          "opt": 60,
+          "visits": 836.24375,
+          "qVisits": 784.51875,
+          "incomplete": 92,
+          "fallback": 0,
+          "ms": 50.36504,
+          "over10": 1
+        }
+      ],
+      "delta": {
+        "x": "risposteQ",
+        "y": "abQ",
+        "pp": -10.625,
+        "lo": -20,
+        "hi": -2.5,
+        "better": 4,
+        "worse": 14
+      }
+    },
+    {
+      "budget": "50ms",
+      "set": "lunga",
+      "n": 80,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "abQ",
+          "opt": 53.75,
+          "visits": 846.33125,
+          "qVisits": 625.975,
+          "incomplete": 13,
+          "fallback": 13,
+          "ms": 50.09749,
+          "over10": 0
+        },
+        {
+          "m": "risposteQ",
+          "opt": 43.75,
+          "visits": 799,
+          "qVisits": 756.65625,
+          "incomplete": 117,
+          "fallback": 2,
+          "ms": 50.26881,
+          "over10": 2
+        }
+      ],
+      "delta": {
+        "x": "risposteQ",
+        "y": "abQ",
+        "pp": -10,
+        "lo": -17.5,
+        "hi": -3.75,
+        "better": 1,
+        "worse": 9
+      }
+    }
+  ]
+}

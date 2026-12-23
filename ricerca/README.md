@@ -1,0 +1,47 @@
+# Ricerca 0.1 · Tappa 1
+
+Motore UCI di scacchi classici per CPU. Il generatore, la ricerca e la valutazione sono in C++20. Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Il [resoconto della tappa](STATO.md) identifica la build e le misure.
+
+## Compilare e verificare
+
+Dalla cartella che contiene `ricerca` e `laboratorio`, in PowerShell, eseguire i due comandi in ordine. Il secondo verifica i binari presenti in `build`. Ripetere il primo dopo modifiche ai sorgenti.
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+```
+
+`compila.ps1` usa CMake in Release, C++20, `-O3 -DNDEBUG`, runtime C++ statico, Ninja con un processo di compilazione alla volta. Se mancano gli strumenti, `toolchain.ps1` usa curl e tar di Windows per scaricare gli archivi in `ricerca/.tools`, verificarne lo SHA-256 prima dell'estrazione e usarli senza installazione globale. Gli strumenti già presenti vengono riutilizzati. Console di prova con Windows PowerShell 5.1 e Node.js 24.14.0. Nell'archivio della consegna sono inclusi i binari e il sottoinsieme del laboratorio necessario alle prove. Estrarlo in una cartella separata.
+
+`verifica.ps1` esegue in serie regole, confronto con chess.js, minimax, interruzioni e protocollo con partita. Interrompe la suite al primo errore con stato diverso da zero. Ogni esecuzione scrive una nuova cartella in `ricerca/runs` con data UTC e millisecondi, riepilogo, hash dei file, tempi e log. I test C++ usano controlli attivi anche con `NDEBUG`. Per una copia priva del solo modulo Node, ripristinarlo dal lockfile in **una copia separata** del laboratorio con `npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund`. Il motore resta indipendente da Node e da altri motori.
+
+## Posizione e arbitro
+
+- `src/board.*` genera mosse pseudo-legali e verifica la sicurezza del re sulla scacchiera modificata. `make` e `undo` salvano e ripristinano l'intero stato. `play` convalida la mossa e rifiuta continuazioni da posizioni concluse. Perft percorre le mosse legalmente eseguibili sulla scacchiera senza fermarsi ai reclami o alle patte automatiche.
+- FEN a sei campi. I controlli strutturali non dimostrano che ogni posizione sia raggiungibile. La chiave Zobrist a 64 bit comprende pezzi, turno, diritti e colonna en passant solo se esiste una cattura legale. La FEN conserva anche la casa en passant senza cattura. La storia aggiunge un'impronta a 64 bit del multinsieme delle posizioni dopo l'ultima cattura, spinta di pedone o perdita di diritti, e il contatore delle semimosse. La perdita di diritti interrompe la finestra delle ripetizioni, senza azzerare il contatore delle 50 mosse. Le collisioni sono possibili. Una FEN isolata non ricostruisce le ripetizioni precedenti. Trasmettere la storia con `position startpos moves ...` o `position fen ... moves ...`.
+- Secondo gli [articoli 5 e 9 FIDE](https://handbook.fide.com/chapter/e012023), una triplice ripetizione o 100 semimosse senza cattura né mossa di pedone offrono la possibilità di reclamare. La ricerca tratta lo zero come opzione sia nella posizione attuale sia dichiarando la mossa che raggiungerebbe la condizione. Conserva la miglior mossa giocabile se l'arbitro rinuncia e può preferire una vittoria. La quintupla e le 150 semimosse terminano invece la partita. Il matto sull'ultima mossa prevale.
+- Il [protocollo UCI](https://backscattering.de/chess/uci/) lascia il risultato della partita all'arbitro esterno. Le righe `info string draw claim available ...` sono informative. Per un reclamo sulla mossa prevista l'arbitro deve controllare la storia e accettarlo prima di applicare la mossa. Il collaudo con chess.js chiude alla prima posizione raggiunta reclamabile, senza reclami preventivi. Nessun reclamo si è verificato nella partita. Se arrivasse `go` dopo una patta automatica, il motore segnala `terminal` e, se esistono mosse sulla scacchiera, restituisce una riserva che l'arbitro deve ignorare. Matto e stallo producono `bestmove 0000`.
+- Il riconoscimento delle posizioni morte è sufficiente per soli re, un unico cavallo oltre ai re e soli alfieri tutti su case dello stesso colore oltre ai re. Due cavalli contro re non bastano per concludere che il matto sia impossibile. Restano fuori configurazioni bloccate e gli altri casi che richiedono un'analisi di raggiungibilità. L'arbitro deve gestirli separatamente.
+
+## Ricerca di controllo
+
+`src/search.*` usa negamax alpha-beta con approfondimento iterativo da profondità 1. L'ordine stabile favorisce la decisione precedente, poi il suggerimento in tabella nei nodi interni, promozioni, catture ordinate per vittima e attaccante e guadagno di centralità. Sorpasso a punteggio strettamente maggiore. Alla frontiera si esaminano catture e promozioni. In scacco si cercano tutte le evasioni legali con i normali tagli alpha-beta, senza valutazione statica come alternativa. Si controllano anche le mosse tranquille che permettono di reclamare. Il punteggio di matto è ±30.000 corretto per la distanza in semimosse.
+
+La tabella delle trasposizioni (TT) è a indirizzamento diretto, 120 MiB. Una nuova generazione logica a ogni `go` isola le ricerche. Riutilizza un valore esatto o un limite sufficiente al taglio solo a parità di chiave, impronta storica e profondità residua. Il matto è memorizzato rispetto al nodo. Una mossa suggerita cambia solo l'ordine della lista legale. I dati dei nodi interrotti non vengono salvati. Il contatore comprende la radice a ogni iterazione, quiescenza e letture risolutive dalla TT. Il passaggio alla quiescenza conta una volta. La preparazione della riserva è inclusa nel tempo, fuori dal conto delle visite.
+
+Il valutatore esprime centipedoni dal lato al tratto. Pedone 100, cavallo 320, alfiere 330, torre 500, donna 900. La centralità C vale 14 meno le distanze assolute dal centro raddoppiate sui due assi, da 0 a 12. Il pedone riceve 7 per traversa dalla propria base più C, il cavallo 4C, l'alfiere 2C, la torre 14 in settima. Il re riceve 4C se il materiale totale esclusi re e pedoni è al massimo 1.800, altrimenti −2C. La valutazione è limitata a ±28.000, separata dai matti.
+
+`src/uci.cpp` mantiene disponibile l'ingresso durante la ricerca. Un solo thread effettua il calcolo. `stop` usa un flag atomico e attende la fine del lavoro. Una ricerca interrotta conserva l'ultima iterazione completa o la riserva legale. La variante UCI mostra la prima mossa. Il limite di profondità nominale è 128. A 256 semimosse totali la ricerca scarta il livello in corso e segnala il limite, senza inventare una foglia in scacco. `go infinite` aspetta sempre `stop` o la chiusura della ricerca, anche in posizione terminale.
+
+Con gli orologi si accantona il minore fra 50 ms e il 5% del tempo residuo più 2 ms. Il tempo disponibile si divide per `movestogo` o 30, aggiungendo tre quarti dell'incremento, entro il disponibile. Il margine finale è da 1 a 3 ms, anche per `movetime`. A 1 ms si restituisce la riserva senza creare un thread di calcolo. Lo scheduler del sistema e il trasporto UCI possono introdurre ritardi.
+
+## Provenienza
+
+| Componente | Versione e uso | Licenza o fonte |
+|---|---|---|
+| [LLVM-MinGW](https://github.com/mstorsjo/llvm-mingw/releases/tag/20261215) | 20261215 UCRT x86_64, Clang e LLD 23.1.8 | [LLVM e libc++](licenze/LLVM.txt), Apache 2.0 con eccezioni LLVM |
+| [mingw-w64](https://github.com/mingw-w64/mingw-w64/blob/master/COPYING) | 15.0.0 alpha nel pacchetto della toolchain | Licenze per componente, parti di pubblico dominio, [winpthreads MIT e BSD](licenze/winpthreads.txt) |
+| [CMake](https://github.com/Kitware/CMake/releases/tag/v4.5.2) e [Ninja](https://github.com/ninja-build/ninja/blob/v1.13.2/COPYING) | 4.5.2 e 1.13.2, sola compilazione | BSD-3-Clause e Apache 2.0 |
+| [chess.js](https://github.com/jhlywa/chess.js/releases/tag/v1.4.0) | 1.4.0, oracolo e arbitro nei soli test Node | [BSD-2-Clause](../laboratorio/tattica/node_modules/chess.js/LICENSE) |
+| [Lichess](https://database.lichess.org/#puzzles) | FEN del pilota dai due registri locali a 4.096 visite | CC0 per i problemi, usati per regressione |
+| [Perft Results](https://www.chessprogramming.org/Perft_Results) | Posizioni e conteggi da 1 a 5 | Controllo della generazione delle mosse |

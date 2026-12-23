@@ -1,0 +1,70 @@
+iniziale d=1 nodi=21
+iniziale d=2 nodi=478
+iniziale w d1-d2 24/2 0/2 (punteggio/ottimi) OK con e senza TT
+dopo-e4 d=1 nodi=33
+dopo-e4 b d1-d1 6/2 (punteggio/ottimi) OK con e senza TT
+infilata-bianco d=1 nodi=47
+infilata-bianco d=2 nodi=726
+infilata-bianco d=3 nodi=13995
+infilata-bianco w d1-d3 452/1 452/1 452/1 (punteggio/ottimi) OK con e senza TT
+infilata-nero d=1 nodi=47
+infilata-nero d=2 nodi=726
+infilata-nero d=3 nodi=13995
+infilata-nero b d1-d3 452/1 452/1 452/1 (punteggio/ottimi) OK con e senza TT
+unica-evasione d=1 nodi=2
+unica-evasione d=2 nodi=28
+unica-evasione d=3 nodi=50
+unica-evasione b d1-d3 -530/1 -530/1 -538/1 (punteggio/ottimi) OK con e senza TT
+sottopromozione d=1 nodi=10
+sottopromozione d=2 nodi=141
+sottopromozione d=3 nodi=302
+sottopromozione w d1-d3 524/1 900/1 29997/1 (punteggio/ottimi) OK con e senza TT
+en-passant d=1 nodi=9
+en-passant d=2 nodi=50
+en-passant d=3 nodi=255
+en-passant w d1-d3 193/1 177/1 182/1 (punteggio/ottimi) OK con e senza TT
+inchiodatura d=1 nodi=23
+inchiodatura d=2 nodi=104
+inchiodatura d=3 nodi=1300
+inchiodatura w d1-d3 -593/1 -593/1 -601/3 (punteggio/ottimi) OK con e senza TT
+arrocco-corto d=1 nodi=24
+arrocco-corto d=2 nodi=457
+arrocco-corto d=3 nodi=8427
+arrocco-corto b d1-d3 492/1 492/1 492/1 (punteggio/ottimi) OK con e senza TT
+ricattura d=1 nodi=75
+ricattura d=2 nodi=1220
+ricattura d=3 nodi=13808
+ricattura w d1-d3 37/1 21/2 37/1 (punteggio/ottimi) OK con e senza TT
+50-annunciata d=1 nodi=4
+50-annunciata d=2 nodi=62
+50-annunciata d=3 nodi=301
+50-annunciata b d1-d3 0/3 0/3 0/3 (punteggio/ottimi) OK con e senza TT
+50-attuale d=1 nodi=4
+50-attuale d=2 nodi=62
+50-attuale d=3 nodi=301
+50-attuale b d1-d3 0/3 0/3 0/3 (punteggio/ottimi) OK con e senza TT
+reclamo-q d=1 nodi=18
+reclamo-q d=2 nodi=58
+reclamo-q d=3 nodi=1124
+reclamo-q w d1-d3 0/15 0/15 0/15 (punteggio/ottimi) OK con e senza TT
+matto-a-150 d=1 nodi=24
+matto-a-150 d=2 nodi=24
+matto-a-150 d=3 nodi=24
+matto-a-150 w d1-d3 29999/1 29999/1 29999/1 (punteggio/ottimi) OK con e senza TT
+triplice-annunciata d=1 nodi=6
+triplice-annunciata d=2 nodi=102
+triplice-annunciata d=3 nodi=487
+triplice-annunciata b d1-d3 0/1 0/1 0/1 (punteggio/ottimi) OK con e senza TT
+stesso-fen-senza-storia d=1 nodi=6
+stesso-fen-senza-storia d=2 nodi=102
+stesso-fen-senza-storia d=3 nodi=487
+stesso-fen-senza-storia b d1-d3 -500/1 -514/1 -498/1 (punteggio/ottimi) OK con e senza TT
+triplice-rinunciabile d=1 nodi=18
+triplice-rinunciabile d=2 nodi=58
+triplice-rinunciabile d=3 nodi=1124
+triplice-rinunciabile w d1-d3 538/1 530/1 538/1 (punteggio/ottimi) OK con e senza TT
+verso-quintupla d=1 nodi=6
+verso-quintupla d=2 nodi=85
+verso-quintupla d=3 nodi=430
+verso-quintupla b d1-d3 0/5 0/5 0/5 (punteggio/ottimi) OK con e senza TT
+Minimax radici=18 profondita=1,2,3 confronti=102 differenze=0 parita=17 nodiMinimax=61270 nodiAB=3567 nodiABTT=3421 hitsTT=93 scacchiQ=5131 standPatErratiEvitati=406 reclamiTranquilliQ=234

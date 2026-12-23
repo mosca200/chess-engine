@@ -1,0 +1,1352 @@
+{
+  "node": "v24.14.0",
+  "cpu": "AMD Ryzen 3 7320U with Radeon Graphics",
+  "stats": [
+    {
+      "material": "Q",
+      "edges": 4891672,
+      "legal": 368452,
+      "draws": 23048,
+      "blackClasses": 28056,
+      "maxWhite": 19,
+      "maxBlack": 20
+    },
+    {
+      "material": "R",
+      "edges": 4469208,
+      "legal": 399112,
+      "draws": 22244,
+      "blackClasses": 28056,
+      "maxWhite": 31,
+      "maxBlack": 32
+    },
+    {
+      "material": "P",
+      "legal": 331352,
+      "won": 222564,
+      "critical": 30523,
+      "passes": 20
+    }
+  ],
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "finali.mjs": "6b48eb017fa1eee9223e08b8c7681e7f79b788fd69255b7fbd436bf95684f094",
+    "pedone.mjs": "b77d6166b609582a437960c42346ce5b339bffcc87719418f0a4fd43cc4a38f9",
+    "ricerche.mjs": "7cb3552952d255b0d41199a5e3b3857ceb7f1438c5a9961849df55e0ecfd75bc",
+    "modello.mjs": "fc309c8517c68afec725d42109ec55887715ffc7225a117b6ef4e61c4e9ef7f9",
+    "prove.mjs": "8d9071744078b613e9a31cc6243592ba9d24b4da93cfd9024ae1f0d6d39bb44a",
+    "protocollo.md": "33c28c4fbdbb22b2faf0c64eb7f246749795c5d8b443df6d85398582de8c3f60"
+  },
+  "artificial": [
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "ab",
+      "opt": 65.9,
+      "loss": 0.02467
+    },
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "ampiezza",
+      "opt": 64.1,
+      "loss": 0.0279
+    },
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "valore",
+      "opt": 72.5,
+      "loss": 0.01694
+    },
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "valore10",
+      "opt": 72.1,
+      "loss": 0.0168
+    },
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "duello",
+      "opt": 74.6,
+      "loss": 0.01604
+    },
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "conteggio",
+      "opt": 71.2,
+      "loss": 0.01972
+    },
+    {
+      "kind": "regolare",
+      "cap": 65,
+      "m": "costo",
+      "opt": 74.6,
+      "loss": 0.01577
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "ab",
+      "opt": 76.4,
+      "loss": 0.01263
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "ampiezza",
+      "opt": 68,
+      "loss": 0.02339
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "valore",
+      "opt": 73.4,
+      "loss": 0.01491
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "valore10",
+      "opt": 75.4,
+      "loss": 0.01282
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "duello",
+      "opt": 85.2,
+      "loss": 0.00633
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "conteggio",
+      "opt": 89.2,
+      "loss": 0.00454
+    },
+    {
+      "kind": "regolare",
+      "cap": 257,
+      "m": "costo",
+      "opt": 97.8,
+      "loss": 0.00057
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "ab",
+      "opt": 71.2,
+      "loss": 0.03895
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "ampiezza",
+      "opt": 70.9,
+      "loss": 0.03977
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "valore",
+      "opt": 73.5,
+      "loss": 0.03501
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "valore10",
+      "opt": 72.9,
+      "loss": 0.03513
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "duello",
+      "opt": 73.5,
+      "loss": 0.03063
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "conteggio",
+      "opt": 78,
+      "loss": 0.02371
+    },
+    {
+      "kind": "tattico",
+      "cap": 65,
+      "m": "costo",
+      "opt": 76.9,
+      "loss": 0.02487
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "ab",
+      "opt": 81.1,
+      "loss": 0.01546
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "ampiezza",
+      "opt": 75,
+      "loss": 0.03103
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "valore",
+      "opt": 74.3,
+      "loss": 0.03122
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "valore10",
+      "opt": 78.7,
+      "loss": 0.02192
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "duello",
+      "opt": 84.5,
+      "loss": 0.01279
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "conteggio",
+      "opt": 91.1,
+      "loss": 0.00621
+    },
+    {
+      "kind": "tattico",
+      "cap": 257,
+      "m": "costo",
+      "opt": 95.2,
+      "loss": 0.00323
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "ab",
+      "opt": 48.6,
+      "loss": 0.06458
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "ampiezza",
+      "opt": 48.5,
+      "loss": 0.06548
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "valore",
+      "opt": 54.5,
+      "loss": 0.05323
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "valore10",
+      "opt": 53.7,
+      "loss": 0.0537
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "duello",
+      "opt": 55.8,
+      "loss": 0.05036
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "conteggio",
+      "opt": 51.4,
+      "loss": 0.05786
+    },
+    {
+      "kind": "distorto",
+      "cap": 65,
+      "m": "costo",
+      "opt": 54.6,
+      "loss": 0.05079
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "ab",
+      "opt": 52.5,
+      "loss": 0.05604
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "ampiezza",
+      "opt": 50.8,
+      "loss": 0.06016
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "valore",
+      "opt": 59,
+      "loss": 0.0419
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "valore10",
+      "opt": 60.2,
+      "loss": 0.04081
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "duello",
+      "opt": 75,
+      "loss": 0.01921
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "conteggio",
+      "opt": 74.1,
+      "loss": 0.02008
+    },
+    {
+      "kind": "distorto",
+      "cap": 257,
+      "m": "costo",
+      "opt": 85.6,
+      "loss": 0.00729
+    }
+  ],
+  "learning": {
+    "model": {
+      "names": [
+        "mosse",
+        "valore",
+        "margine",
+        "ampiezza",
+        "rischio",
+        "rivale",
+        "vicine",
+        "indagate",
+        "quotaPrima",
+        "quotaMassima",
+        "profondita",
+        "espansioni",
+        "incertezzaMedia"
+      ],
+      "mu": [
+        18.495666666666665,
+        0.7806809999999981,
+        0.018149666666667005,
+        0.14260050000000152,
+        0.06910666666666686,
+        0.050073333333333046,
+        0.43938316775399106,
+        0.5916970311686258,
+        0.3321108154361646,
+        0.38094793583266573,
+        3.7365,
+        16.75583333333333,
+        0.14806709597155496
+      ],
+      "sd": [
+        8.254007989388565,
+        0.1031493201092486,
+        0.03808804186647312,
+        0.06654824490360374,
+        0.03295324903893703,
+        0.05050436240783721,
+        0.2705866416076808,
+        0.253721157664507,
+        0.20150981040734223,
+        0.18430298810091136,
+        1.1217847758520436,
+        4.3529931432930065,
+        0.04227734698389293
+      ],
+      "w": [
+        -0.011727203670555094,
+        -0.009954029095593824,
+        -0.002746634449259598,
+        -0.004655184270254992,
+        -0.0034309943914291974,
+        0.0026747305162147846,
+        -0.012663460556513335,
+        -0.00570876022096598,
+        -0.006640487237064554,
+        -0.012104404886531262,
+        0.0030305179403583102,
+        -0.002761528295392123,
+        -0.008483808687278724
+      ],
+      "offset": -0.004,
+      "lambda": 0.1,
+      "n": 6000
+    },
+    "nonzero": 864,
+    "validation": [
+      {
+        "k": "Q",
+        "a": 74.6,
+        "b": 68.4,
+        "picked": 74.6,
+        "upper": 82.6,
+        "choice": 15.8,
+        "comparisons": [
+          {
+            "a": "picked",
+            "b": "a",
+            "pp": 0,
+            "lo": -1.4,
+            "hi": 1.4,
+            "different": 12
+          },
+          {
+            "a": "picked",
+            "b": "b",
+            "pp": 6.2,
+            "lo": 2,
+            "hi": 10,
+            "different": 99
+          }
+        ]
+      },
+      {
+        "k": "R",
+        "a": 70,
+        "b": 72.2,
+        "picked": 72,
+        "upper": 78.8,
+        "choice": 43.4,
+        "comparisons": [
+          {
+            "a": "picked",
+            "b": "a",
+            "pp": 2,
+            "lo": -0.2,
+            "hi": 4.4,
+            "different": 34
+          },
+          {
+            "a": "picked",
+            "b": "b",
+            "pp": -0.2,
+            "lo": -2.8,
+            "hi": 2.4,
+            "different": 43
+          }
+        ]
+      },
+      {
+        "k": "P",
+        "a": 92.2,
+        "b": 92.4,
+        "picked": 92,
+        "upper": 94.6,
+        "choice": 55.8,
+        "comparisons": [
+          {
+            "a": "picked",
+            "b": "a",
+            "pp": -0.2,
+            "lo": -1.6,
+            "hi": 1.2,
+            "different": 13
+          },
+          {
+            "a": "picked",
+            "b": "b",
+            "pp": -0.4,
+            "lo": -1.6,
+            "hi": 0.8,
+            "different": 10
+          }
+        ]
+      }
+    ],
+    "test": [
+      {
+        "k": "Q",
+        "a": 71.4,
+        "b": 67,
+        "picked": 72.1,
+        "upper": 79.9,
+        "choice": 19.1,
+        "comparisons": [
+          {
+            "a": "picked",
+            "b": "a",
+            "pp": 0.7,
+            "lo": -0.4,
+            "hi": 1.9,
+            "different": 35
+          },
+          {
+            "a": "picked",
+            "b": "b",
+            "pp": 5.1,
+            "lo": 2.4,
+            "hi": 7.8,
+            "different": 179
+          }
+        ]
+      },
+      {
+        "k": "R",
+        "a": 70.9,
+        "b": 72.1,
+        "picked": 70.5,
+        "upper": 79.1,
+        "choice": 45.1,
+        "comparisons": [
+          {
+            "a": "picked",
+            "b": "a",
+            "pp": -0.4,
+            "lo": -1.9,
+            "hi": 1.1,
+            "different": 60
+          },
+          {
+            "a": "picked",
+            "b": "b",
+            "pp": -1.6,
+            "lo": -3.5,
+            "hi": 0.2,
+            "different": 92
+          }
+        ]
+      },
+      {
+        "k": "P",
+        "a": 88.1,
+        "b": 90.4,
+        "picked": 89.3,
+        "upper": 92.3,
+        "choice": 56.2,
+        "comparisons": [
+          {
+            "a": "picked",
+            "b": "a",
+            "pp": 1.2,
+            "lo": 0,
+            "hi": 2.4,
+            "different": 36
+          },
+          {
+            "a": "picked",
+            "b": "b",
+            "pp": -1.1,
+            "lo": -2.1,
+            "hi": -0.1,
+            "different": 25
+          }
+        ]
+      }
+    ]
+  },
+  "chess": [
+    {
+      "k": "Q",
+      "output": [
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "ab",
+          "opt": 55.4,
+          "draws": 0,
+          "avgDelay": 1.178,
+          "visits": 128
+        },
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "ampiezza",
+          "opt": 47.6,
+          "draws": 0,
+          "avgDelay": 1.462,
+          "visits": 122.871
+        },
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "valore",
+          "opt": 55.7,
+          "draws": 0,
+          "avgDelay": 1.2,
+          "visits": 117.578
+        },
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "valore10",
+          "opt": 55.5,
+          "draws": 0,
+          "avgDelay": 1.216,
+          "visits": 117.827
+        },
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "duello",
+          "opt": 55.2,
+          "draws": 0,
+          "avgDelay": 1.27,
+          "visits": 117.533
+        },
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "conteggio",
+          "opt": 55.7,
+          "draws": 0,
+          "avgDelay": 1.202,
+          "visits": 118.763
+        },
+        {
+          "k": "Q",
+          "cap": 128,
+          "m": "costo",
+          "opt": 58.2,
+          "draws": 0,
+          "avgDelay": 1.138,
+          "visits": 119.293
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "ab",
+          "opt": 61,
+          "draws": 0,
+          "avgDelay": 0.96,
+          "visits": 512
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "ampiezza",
+          "opt": 59.2,
+          "draws": 0,
+          "avgDelay": 1.008,
+          "visits": 498.559
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "valore",
+          "opt": 60.7,
+          "draws": 0,
+          "avgDelay": 0.966,
+          "visits": 501.764
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "valore10",
+          "opt": 61.7,
+          "draws": 0,
+          "avgDelay": 0.926,
+          "visits": 502.689
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "duello",
+          "opt": 71.4,
+          "draws": 0,
+          "avgDelay": 0.654,
+          "visits": 501.171
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "conteggio",
+          "opt": 56.5,
+          "draws": 0,
+          "avgDelay": 1.038,
+          "visits": 502.199
+        },
+        {
+          "k": "Q",
+          "cap": 512,
+          "m": "costo",
+          "opt": 68.9,
+          "draws": 0,
+          "avgDelay": 0.704,
+          "visits": 502.511
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "ab",
+          "opt": 61.7,
+          "draws": 0,
+          "avgDelay": 0.93,
+          "visits": 2048
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "ampiezza",
+          "opt": 62.1,
+          "draws": 0,
+          "avgDelay": 0.918,
+          "visits": 2035.996
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "valore",
+          "opt": 61.7,
+          "draws": 0,
+          "avgDelay": 0.924,
+          "visits": 2037.344
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "valore10",
+          "opt": 63.3,
+          "draws": 0,
+          "avgDelay": 0.87,
+          "visits": 2037.315
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "duello",
+          "opt": 74,
+          "draws": 0,
+          "avgDelay": 0.602,
+          "visits": 2036.392
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "conteggio",
+          "opt": 61.1,
+          "draws": 0,
+          "avgDelay": 0.946,
+          "visits": 2038.373
+        },
+        {
+          "k": "Q",
+          "cap": 2048,
+          "m": "costo",
+          "opt": 74.5,
+          "draws": 0,
+          "avgDelay": 0.57,
+          "visits": 2038.41
+        }
+      ],
+      "comparisons": [
+        {
+          "a": "duello",
+          "b": "ab",
+          "pp": 10.4,
+          "lo": 7.8,
+          "hi": 12.8,
+          "different": 174
+        },
+        {
+          "a": "costo",
+          "b": "duello",
+          "pp": -2.5,
+          "lo": -5.4,
+          "hi": 0.3,
+          "different": 201
+        }
+      ],
+      "examples": [
+        {
+          "fen": "8/8/8/8/k7/2Q5/8/3K4 w - - 0 1",
+          "ab": {
+            "move": "c3c4",
+            "optimal": false,
+            "delay": 2,
+            "draw": false,
+            "used": 512
+          },
+          "duello": {
+            "move": "c3b2",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 504
+          },
+          "costo": {
+            "move": "c3b2",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 512
+          }
+        },
+        {
+          "fen": "8/8/8/5Q2/3k4/8/8/2K5 w - - 0 1",
+          "ab": {
+            "move": "c1c2",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 512
+          },
+          "duello": {
+            "move": "c1b2",
+            "optimal": false,
+            "delay": 2,
+            "draw": false,
+            "used": 481
+          },
+          "costo": {
+            "move": "c1b2",
+            "optimal": false,
+            "delay": 2,
+            "draw": false,
+            "used": 488
+          }
+        }
+      ]
+    },
+    {
+      "k": "R",
+      "output": [
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "ab",
+          "opt": 64.1,
+          "draws": 0,
+          "avgDelay": 1.382,
+          "visits": 128
+        },
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "ampiezza",
+          "opt": 51.9,
+          "draws": 0,
+          "avgDelay": 2.14,
+          "visits": 121.977
+        },
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "valore",
+          "opt": 56.3,
+          "draws": 0,
+          "avgDelay": 1.772,
+          "visits": 121.363
+        },
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "valore10",
+          "opt": 56.3,
+          "draws": 0,
+          "avgDelay": 1.758,
+          "visits": 121.466
+        },
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "duello",
+          "opt": 57.3,
+          "draws": 0,
+          "avgDelay": 1.744,
+          "visits": 121.303
+        },
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "conteggio",
+          "opt": 57.1,
+          "draws": 0,
+          "avgDelay": 1.738,
+          "visits": 121.345
+        },
+        {
+          "k": "R",
+          "cap": 128,
+          "m": "costo",
+          "opt": 59.8,
+          "draws": 0,
+          "avgDelay": 1.598,
+          "visits": 121.92
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "ab",
+          "opt": 68.8,
+          "draws": 0,
+          "avgDelay": 1.09,
+          "visits": 512
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "ampiezza",
+          "opt": 61,
+          "draws": 0,
+          "avgDelay": 1.446,
+          "visits": 501.88
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "valore",
+          "opt": 66.1,
+          "draws": 0,
+          "avgDelay": 1.132,
+          "visits": 504.986
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "valore10",
+          "opt": 66.7,
+          "draws": 0,
+          "avgDelay": 1.092,
+          "visits": 505.182
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "duello",
+          "opt": 70.9,
+          "draws": 0,
+          "avgDelay": 0.912,
+          "visits": 504.646
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "conteggio",
+          "opt": 71.3,
+          "draws": 0,
+          "avgDelay": 0.93,
+          "visits": 506.123
+        },
+        {
+          "k": "R",
+          "cap": 512,
+          "m": "costo",
+          "opt": 73.4,
+          "draws": 0,
+          "avgDelay": 0.822,
+          "visits": 505.311
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "ab",
+          "opt": 72.5,
+          "draws": 0,
+          "avgDelay": 0.888,
+          "visits": 2048
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "ampiezza",
+          "opt": 67,
+          "draws": 0,
+          "avgDelay": 1.114,
+          "visits": 2042.064
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "valore",
+          "opt": 66.4,
+          "draws": 0,
+          "avgDelay": 1.122,
+          "visits": 2041.078
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "valore10",
+          "opt": 68,
+          "draws": 0,
+          "avgDelay": 1.032,
+          "visits": 2040.711
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "duello",
+          "opt": 71.6,
+          "draws": 0,
+          "avgDelay": 0.9,
+          "visits": 2040.478
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "conteggio",
+          "opt": 72.1,
+          "draws": 0,
+          "avgDelay": 0.846,
+          "visits": 2042.029
+        },
+        {
+          "k": "R",
+          "cap": 2048,
+          "m": "costo",
+          "opt": 75.8,
+          "draws": 0,
+          "avgDelay": 0.686,
+          "visits": 2042.024
+        }
+      ],
+      "comparisons": [
+        {
+          "a": "duello",
+          "b": "ab",
+          "pp": 2.1,
+          "lo": -0.3,
+          "hi": 4.5,
+          "different": 159
+        },
+        {
+          "a": "costo",
+          "b": "duello",
+          "pp": 2.5,
+          "lo": 0,
+          "hi": 5,
+          "different": 155
+        }
+      ],
+      "examples": [
+        {
+          "fen": "6k1/8/8/8/4R3/8/8/1K6 w - - 0 1",
+          "ab": {
+            "move": "b1b2",
+            "optimal": false,
+            "delay": 2,
+            "draw": false,
+            "used": 512
+          },
+          "duello": {
+            "move": "e4e7",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 506
+          },
+          "costo": {
+            "move": "e4e7",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 509
+          }
+        },
+        {
+          "fen": "6k1/8/8/8/3K4/8/7R/8 w - - 0 1",
+          "ab": {
+            "move": "d4e5",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 512
+          },
+          "duello": {
+            "move": "h2h5",
+            "optimal": false,
+            "delay": 2,
+            "draw": false,
+            "used": 509
+          },
+          "costo": {
+            "move": "d4e5",
+            "optimal": true,
+            "delay": 0,
+            "draw": false,
+            "used": 496
+          }
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "output": [
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "ab",
+          "opt": 86.3,
+          "draws": 137,
+          "avgDelay": null,
+          "visits": 128
+        },
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "ampiezza",
+          "opt": 84.3,
+          "draws": 157,
+          "avgDelay": null,
+          "visits": 123.984
+        },
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "valore",
+          "opt": 88.2,
+          "draws": 118,
+          "avgDelay": null,
+          "visits": 124.282
+        },
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "valore10",
+          "opt": 87.9,
+          "draws": 121,
+          "avgDelay": null,
+          "visits": 124.236
+        },
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "duello",
+          "opt": 89.2,
+          "draws": 108,
+          "avgDelay": null,
+          "visits": 124.403
+        },
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "conteggio",
+          "opt": 86.2,
+          "draws": 138,
+          "avgDelay": null,
+          "visits": 124.405
+        },
+        {
+          "k": "P",
+          "cap": 128,
+          "m": "costo",
+          "opt": 88.1,
+          "draws": 119,
+          "avgDelay": null,
+          "visits": 124.376
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "ab",
+          "opt": 91.4,
+          "draws": 86,
+          "avgDelay": null,
+          "visits": 512
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "ampiezza",
+          "opt": 90.9,
+          "draws": 91,
+          "avgDelay": null,
+          "visits": 508.802
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "valore",
+          "opt": 90.3,
+          "draws": 97,
+          "avgDelay": null,
+          "visits": 508.758
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "valore10",
+          "opt": 90.2,
+          "draws": 98,
+          "avgDelay": null,
+          "visits": 508.571
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "duello",
+          "opt": 88.1,
+          "draws": 119,
+          "avgDelay": null,
+          "visits": 508.544
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "conteggio",
+          "opt": 88.4,
+          "draws": 116,
+          "avgDelay": null,
+          "visits": 508.596
+        },
+        {
+          "k": "P",
+          "cap": 512,
+          "m": "costo",
+          "opt": 90.8,
+          "draws": 92,
+          "avgDelay": null,
+          "visits": 508.624
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "ab",
+          "opt": 95.2,
+          "draws": 48,
+          "avgDelay": null,
+          "visits": 2048
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "ampiezza",
+          "opt": 91.7,
+          "draws": 83,
+          "avgDelay": null,
+          "visits": 2044.595
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "valore",
+          "opt": 91,
+          "draws": 90,
+          "avgDelay": null,
+          "visits": 2044.634
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "valore10",
+          "opt": 91.8,
+          "draws": 82,
+          "avgDelay": null,
+          "visits": 2044.644
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "duello",
+          "opt": 91.9,
+          "draws": 81,
+          "avgDelay": null,
+          "visits": 2044.712
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "conteggio",
+          "opt": 91.8,
+          "draws": 82,
+          "avgDelay": null,
+          "visits": 2044.625
+        },
+        {
+          "k": "P",
+          "cap": 2048,
+          "m": "costo",
+          "opt": 91.8,
+          "draws": 82,
+          "avgDelay": null,
+          "visits": 2044.509
+        }
+      ],
+      "comparisons": [
+        {
+          "a": "duello",
+          "b": "ab",
+          "pp": -3.3,
+          "lo": -5,
+          "hi": -1.6,
+          "different": 77
+        },
+        {
+          "a": "costo",
+          "b": "duello",
+          "pp": 2.7,
+          "lo": 1,
+          "hi": 4.3,
+          "different": 73
+        }
+      ],
+      "examples": [
+        {
+          "fen": "k7/8/8/1P1K4/8/8/8/8 w - - 0 1",
+          "ab": {
+            "move": "d5c6",
+            "optimal": true,
+            "delay": null,
+            "draw": false,
+            "used": 512
+          },
+          "duello": {
+            "move": "d5c5",
+            "optimal": false,
+            "delay": null,
+            "draw": true,
+            "used": 508
+          },
+          "costo": {
+            "move": "d5c6",
+            "optimal": true,
+            "delay": null,
+            "draw": false,
+            "used": 512
+          }
+        },
+        {
+          "fen": "8/8/1k6/8/8/6K1/3P4/8 w - - 0 1",
+          "ab": {
+            "move": "d2d4",
+            "optimal": false,
+            "delay": null,
+            "draw": true,
+            "used": 512
+          },
+          "duello": {
+            "move": "g3f4",
+            "optimal": true,
+            "delay": null,
+            "draw": false,
+            "used": 506
+          },
+          "costo": {
+            "move": "d2d4",
+            "optimal": false,
+            "delay": null,
+            "draw": true,
+            "used": 504
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "seed": 31143,
+  "node": "v24.14.0",
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "lichess-inizio.zst": "e035957878e569f37f4f713c4b400208463ef15d68f4909501beb8959db1be96",
+    "tattica/posizioni.mjs": "a7ab560fa515d33927b00807346d1c86d4fe561c6ef1f2094a9a1d10af2e674e",
+    "tattica/sfida.mjs": "7b8f05c86e1c7991b935f7d3a2565d5580564f6e5b0d0d4036b51e24f4f4f08b",
+    "tattica/misura-sfida.mjs": "250c7172e99bf74af2534d3e3c63aee8c8af24fcd1b7c740d735dc023f771c9b",
+    "tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+    "risultati/tattica-matto.jsonl.gz": "38ca52448679ef451209df308465d66a66b24ee6670c96b802d0320b791a4c76",
+    "risultati/tattica-vantaggio.jsonl.gz": "85d80a00521fc918a0a476f3aec8dfcdd11a3646f8391c51d078007628f739c0",
+    "risultati/tattica-replica.jsonl.gz": "c46c83b54f1c4aa0340bb995edb6561d1edd01b4bb4e90f522c78687d118c36f",
+    "risultati/tattica-matto3.jsonl.gz": "027238c97f7fd5bf4b39e3e45964bceb00c81ac8386c35c898ef6224cdd901a7",
+    "risultati/estesa-breve.jsonl.gz": "38a730bc3f5a95fff3096f8e1e4e449275a448886ad90826e351dcf5232a3fcc",
+    "risultati/estesa-lunga.jsonl.gz": "7d4f89ddec19056c5e427ba0229f0410237d6e97af868d51f73954f634314c0e",
+    "risultati/parita-breve-1024.jsonl.gz": "209cce8cda9944669068e4b501548cc20953e8902e84198f4c63d4fa43e9c070",
+    "risultati/parita-lunga-1024.jsonl.gz": "fba10a8cf23499c8b51a36ebf7b76058a136546ddc99801fb69601bd2c24189f"
+  },
+  "results": [
+    {
+      "set": "breve",
+      "budget": 1024,
+      "n": 160,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "ab",
+          "opt": 72.5,
+          "visits": 1024,
+          "depth": 1.79375,
+          "qVisits": 629.89375,
+          "p2": 115,
+          "fallback": 3,
+          "open": 0,
+          "completed": 287,
+          "hits": 35.40625,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "pvs",
+          "opt": 71.875,
+          "visits": 1024,
+          "depth": 1.85,
+          "qVisits": 584.9625,
+          "p2": 121,
+          "fallback": 2,
+          "open": 0,
+          "completed": 296,
+          "hits": 49.525,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "soglia",
+          "opt": 73.125,
+          "visits": 1024,
+          "depth": 1.84375,
+          "qVisits": 560.95,
+          "p2": 117,
+          "fallback": 2,
+          "open": 283,
+          "completed": 295,
+          "hits": 42.88125,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "priorita",
+          "opt": 73.125,
+          "visits": 1024,
+          "depth": 1.79375,
+          "qVisits": 579.10625,
+          "p2": 111,
+          "fallback": 2,
+          "open": 275,
+          "completed": 287,
+          "hits": 37.5875,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "ab",
+          "depth": {
+            "diff": -0.05625,
+            "lo": -0.09375,
+            "hi": -0.025,
+            "better": 0,
+            "worse": 9
+          },
+          "pp": {
+            "diff": 0.625,
+            "lo": 0,
+            "hi": 1.875,
+            "better": 1,
+            "worse": 0
+          },
+          "n2": 115,
+          "ratio2": 1.06567
+        },
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": -0.00625,
+            "lo": -0.0625,
+            "hi": 0.05,
+            "better": 11,
+            "worse": 12
+          },
+          "pp": {
+            "diff": 1.25,
+            "lo": -1.25,
+            "hi": 4.375,
+            "better": 4,
+            "worse": 2
+          },
+          "n2": 109,
+          "ratio2": 0.9346
+        },
+        {
+          "m": "priorita",
+          "depth": {
+            "diff": -0.05625,
+            "lo": -0.125,
+            "hi": 0.00625,
+            "better": 11,
+            "worse": 20
+          },
+          "pp": {
+            "diff": 1.25,
+            "lo": -1.25,
+            "hi": 4.375,
+            "better": 4,
+            "worse": 2
+          },
+          "n2": 103,
+          "ratio2": 0.96207
+        }
+      ]
+    },
+    {
+      "set": "breve",
+      "budget": 4096,
+      "n": 160,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "ab",
+          "opt": 76.25,
+          "visits": 4096,
+          "depth": 2.78125,
+          "qVisits": 2120.80625,
+          "p2": 153,
+          "fallback": 1,
+          "open": 0,
+          "completed": 445,
+          "hits": 152.6875,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "pvs",
+          "opt": 76.25,
+          "visits": 4096,
+          "depth": 2.9,
+          "qVisits": 1910.09375,
+          "p2": 158,
+          "fallback": 0,
+          "open": 0,
+          "completed": 464,
+          "hits": 196.75625,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "soglia",
+          "opt": 77.5,
+          "visits": 4096,
+          "depth": 2.8875,
+          "qVisits": 1815.91875,
+          "p2": 157,
+          "fallback": 0,
+          "open": 445,
+          "completed": 462,
+          "hits": 178.5625,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "priorita",
+          "opt": 76.875,
+          "visits": 4096,
+          "depth": 2.8125,
+          "qVisits": 1999.74375,
+          "p2": 156,
+          "fallback": 0,
+          "open": 433,
+          "completed": 450,
+          "hits": 161.775,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "ab",
+          "depth": {
+            "diff": -0.11875,
+            "lo": -0.18125,
+            "hi": -0.06875,
+            "better": 0,
+            "worse": 17
+          },
+          "pp": {
+            "diff": 0,
+            "lo": -1.875,
+            "hi": 1.875,
+            "better": 1,
+            "worse": 1
+          },
+          "n2": 153,
+          "ratio2": 1.11382
+        },
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": -0.0125,
+            "lo": -0.075,
+            "hi": 0.05,
+            "better": 10,
+            "worse": 11
+          },
+          "pp": {
+            "diff": 1.25,
+            "lo": 0,
+            "hi": 3.125,
+            "better": 2,
+            "worse": 0
+          },
+          "n2": 156,
+          "ratio2": 0.96234
+        },
+        {
+          "m": "priorita",
+          "depth": {
+            "diff": -0.0875,
+            "lo": -0.15,
+            "hi": -0.03125,
+            "better": 5,
+            "worse": 18
+          },
+          "pp": {
+            "diff": 0.625,
+            "lo": -1.25,
+            "hi": 2.5,
+            "better": 2,
+            "worse": 1
+          },
+          "n2": 155,
+          "ratio2": 1.03281
+        }
+      ]
+    },
+    {
+      "set": "lunga",
+      "budget": 1024,
+      "n": 160,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "ab",
+          "opt": 55,
+          "visits": 1024,
+          "depth": 1.6875,
+          "qVisits": 686.25,
+          "p2": 106,
+          "fallback": 4,
+          "open": 0,
+          "completed": 270,
+          "hits": 29.7375,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "pvs",
+          "opt": 55.625,
+          "visits": 1024,
+          "depth": 1.7625,
+          "qVisits": 645.54375,
+          "p2": 116,
+          "fallback": 4,
+          "open": 0,
+          "completed": 282,
+          "hits": 42.48125,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "soglia",
+          "opt": 57.5,
+          "visits": 1024,
+          "depth": 1.7875,
+          "qVisits": 610.9,
+          "p2": 116,
+          "fallback": 2,
+          "open": 270,
+          "completed": 286,
+          "hits": 38.58125,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "priorita",
+          "opt": 56.875,
+          "visits": 1024,
+          "depth": 1.7625,
+          "qVisits": 615.71875,
+          "p2": 113,
+          "fallback": 2,
+          "open": 268,
+          "completed": 282,
+          "hits": 36.6,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "ab",
+          "depth": {
+            "diff": -0.075,
+            "lo": -0.11875,
+            "hi": -0.03125,
+            "better": 1,
+            "worse": 13
+          },
+          "pp": {
+            "diff": -0.625,
+            "lo": -1.875,
+            "hi": 0,
+            "better": 0,
+            "worse": 1
+          },
+          "n2": 105,
+          "ratio2": 1.03222
+        },
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": 0.025,
+            "lo": -0.04375,
+            "hi": 0.0875,
+            "better": 12,
+            "worse": 9
+          },
+          "pp": {
+            "diff": 1.875,
+            "lo": 0,
+            "hi": 4.375,
+            "better": 3,
+            "worse": 0
+          },
+          "n2": 107,
+          "ratio2": 0.85845
+        },
+        {
+          "m": "priorita",
+          "depth": {
+            "diff": 0,
+            "lo": -0.06875,
+            "hi": 0.06875,
+            "better": 13,
+            "worse": 13
+          },
+          "pp": {
+            "diff": 1.25,
+            "lo": -1.25,
+            "hi": 3.75,
+            "better": 3,
+            "worse": 1
+          },
+          "n2": 104,
+          "ratio2": 0.89492
+        }
+      ]
+    },
+    {
+      "set": "lunga",
+      "budget": 4096,
+      "n": 160,
+      "reps": 1,
+      "summary": [
+        {
+          "m": "ab",
+          "opt": 68.75,
+          "visits": 4096,
+          "depth": 2.7625,
+          "qVisits": 2195.13125,
+          "p2": 156,
+          "fallback": 0,
+          "open": 0,
+          "completed": 442,
+          "hits": 148.9375,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "pvs",
+          "opt": 68.75,
+          "visits": 4096,
+          "depth": 2.86875,
+          "qVisits": 2011.19375,
+          "p2": 159,
+          "fallback": 0,
+          "open": 0,
+          "completed": 459,
+          "hits": 192.0625,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "soglia",
+          "opt": 70.625,
+          "visits": 4096,
+          "depth": 2.8875,
+          "qVisits": 1909.625,
+          "p2": 157,
+          "fallback": 0,
+          "open": 439,
+          "completed": 462,
+          "hits": 180.8625,
+          "ms": null,
+          "over10": null
+        },
+        {
+          "m": "priorita",
+          "opt": 70.625,
+          "visits": 4096,
+          "depth": 2.84375,
+          "qVisits": 2054.11875,
+          "p2": 157,
+          "fallback": 0,
+          "open": 432,
+          "completed": 455,
+          "hits": 164.1375,
+          "ms": null,
+          "over10": null
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "ab",
+          "depth": {
+            "diff": -0.10625,
+            "lo": -0.15625,
+            "hi": -0.0625,
+            "better": 0,
+            "worse": 17
+          },
+          "pp": {
+            "diff": 0,
+            "lo": -2.5,
+            "hi": 2.5,
+            "better": 2,
+            "worse": 2
+          },
+          "n2": 156,
+          "ratio2": 1.10294
+        },
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": 0.01875,
+            "lo": -0.0375,
+            "hi": 0.075,
+            "better": 10,
+            "worse": 5
+          },
+          "pp": {
+            "diff": 1.875,
+            "lo": 0,
+            "hi": 4.375,
+            "better": 3,
+            "worse": 0
+          },
+          "n2": 157,
+          "ratio2": 0.8967
+        },
+        {
+          "m": "priorita",
+          "depth": {
+            "diff": -0.025,
+            "lo": -0.0875,
+            "hi": 0.0375,
+            "better": 8,
+            "worse": 10
+          },
+          "pp": {
+            "diff": 1.875,
+            "lo": 0,
+            "hi": 4.375,
+            "better": 3,
+            "worse": 0
+          },
+          "n2": 157,
+          "ratio2": 0.95124
+        }
+      ]
+    },
+    {
+      "set": "breve",
+      "budget": "50ms",
+      "n": 100,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "pvs",
+          "opt": 75,
+          "visits": 767.67,
+          "depth": 1.685,
+          "qVisits": 459.1,
+          "p2": 130,
+          "fallback": 10,
+          "open": 0,
+          "completed": 337,
+          "hits": 31.475,
+          "ms": 50.18234,
+          "over10": 2
+        },
+        {
+          "m": "soglia",
+          "opt": 76,
+          "visits": 755.005,
+          "depth": 1.72,
+          "qVisits": 419.585,
+          "p2": 132,
+          "fallback": 8,
+          "open": 330,
+          "completed": 344,
+          "hits": 30.255,
+          "ms": 50.22324,
+          "over10": 1
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": 0.035,
+            "lo": -0.05,
+            "hi": 0.115,
+            "better": 11,
+            "worse": 8
+          },
+          "pp": {
+            "diff": 1,
+            "lo": 0,
+            "hi": 3,
+            "better": 1,
+            "worse": 0
+          },
+          "n2": 119,
+          "ratio2": 0.91895
+        }
+      ]
+    },
+    {
+      "set": "breve",
+      "budget": "200ms",
+      "n": 50,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "pvs",
+          "opt": 68,
+          "visits": 2941.45,
+          "depth": 2.62,
+          "qVisits": 1373.96,
+          "p2": 98,
+          "fallback": 0,
+          "open": 0,
+          "completed": 262,
+          "hits": 153.93,
+          "ms": 200.12262,
+          "over10": 0
+        },
+        {
+          "m": "soglia",
+          "opt": 68,
+          "visits": 2934.51,
+          "depth": 2.54,
+          "qVisits": 1280.94,
+          "p2": 96,
+          "fallback": 0,
+          "open": 248,
+          "completed": 254,
+          "hits": 137.57,
+          "ms": 200.21403,
+          "over10": 0
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": -0.08,
+            "lo": -0.2,
+            "hi": 0.02,
+            "better": 2,
+            "worse": 4
+          },
+          "pp": {
+            "diff": 0,
+            "lo": 0,
+            "hi": 0,
+            "better": 0,
+            "worse": 0
+          },
+          "n2": 96,
+          "ratio2": 0.94801
+        }
+      ]
+    },
+    {
+      "set": "lunga",
+      "budget": "50ms",
+      "n": 100,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "pvs",
+          "opt": 55,
+          "visits": 746.055,
+          "depth": 1.535,
+          "qVisits": 493.95,
+          "p2": 113,
+          "fallback": 15,
+          "open": 0,
+          "completed": 307,
+          "hits": 27.45,
+          "ms": 50.15079,
+          "over10": 1
+        },
+        {
+          "m": "soglia",
+          "opt": 53.5,
+          "visits": 734.145,
+          "depth": 1.57,
+          "qVisits": 467.47,
+          "p2": 118,
+          "fallback": 12,
+          "open": 298,
+          "completed": 314,
+          "hits": 21.875,
+          "ms": 50.13863,
+          "over10": 0
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": 0.035,
+            "lo": -0.05,
+            "hi": 0.12,
+            "better": 15,
+            "worse": 7
+          },
+          "pp": {
+            "diff": -1.5,
+            "lo": -4.5,
+            "hi": 1,
+            "better": 1,
+            "worse": 2
+          },
+          "n2": 99,
+          "ratio2": 0.86051
+        }
+      ]
+    },
+    {
+      "set": "lunga",
+      "budget": "200ms",
+      "n": 50,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "pvs",
+          "opt": 70,
+          "visits": 3005.54,
+          "depth": 2.53,
+          "qVisits": 1474.2,
+          "p2": 96,
+          "fallback": 2,
+          "open": 0,
+          "completed": 253,
+          "hits": 144.73,
+          "ms": 200.21329,
+          "over10": 0
+        },
+        {
+          "m": "soglia",
+          "opt": 68,
+          "visits": 2991.49,
+          "depth": 2.56,
+          "qVisits": 1405.86,
+          "p2": 97,
+          "fallback": 0,
+          "open": 244,
+          "completed": 256,
+          "hits": 124.08,
+          "ms": 200.09136,
+          "over10": 0
+        }
+      ],
+      "vsPvs": [
+        {
+          "m": "soglia",
+          "depth": {
+            "diff": 0.03,
+            "lo": -0.06,
+            "hi": 0.13,
+            "better": 4,
+            "worse": 3
+          },
+          "pp": {
+            "diff": -2,
+            "lo": -6,
+            "hi": 0,
+            "better": 0,
+            "worse": 1
+          },
+          "n2": 96,
+          "ratio2": 0.91793
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "cap": 1024,
+  "reserve": 256,
+  "count": 200,
+  "source": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+  "bytes": [
+    0,
+    524287
+  ],
+  "seed": 271828,
+  "hash": {
+    "tattica/prova.mjs": "bc75ec400561bfb24a9458f9832e5d624be4e33f385b28cde0bcdfad3bc864c2",
+    "tattica/posizioni.mjs": "a7ab560fa515d33927b00807346d1c86d4fe561c6ef1f2094a9a1d10af2e674e",
+    "tattica/risposte.mjs": "338ed63e5773f7d45be7f91a5c1346464b109cb32e6d98561e185706608b2819",
+    "congiunta.mjs": "87b62e5e584fddec7ab1e8565abcbbc7ae1016f5725b00b5577dc9ac11ab263e",
+    "tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+    "lichess-inizio.zst": "e035957878e569f37f4f713c4b400208463ef15d68f4909501beb8959db1be96",
+    "ricerche.mjs": "7cb3552952d255b0d41199a5e3b3857ceb7f1438c5a9961849df55e0ecfd75bc",
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "incrementale.mjs": "2b24346e3e19e38a439db788a525f4adc57f658ab1ef9b85f1149f882d0012c3"
+  },
+  "samples": [
+    {
+      "set": "matto",
+      "all": {
+        "n": 200,
+        "a": 62.5,
+        "c": 55,
+        "j": 52.5,
+        "r": 97,
+        "ap": 100,
+        "cp": 100,
+        "rp": 100,
+        "proven": 200
+      },
+      "checkingKey": {
+        "n": 200,
+        "a": 62.5,
+        "c": 55,
+        "j": 52.5,
+        "r": 97,
+        "ap": 100,
+        "cp": 100,
+        "rp": 100,
+        "proven": 200
+      },
+      "nonCheckingKey": {
+        "n": 0
+      },
+      "unproven": {
+        "n": 0
+      },
+      "diff": [
+        {
+          "a": "r",
+          "b": "a",
+          "pp": 34.5,
+          "lo": 27.5,
+          "hi": 41.5,
+          "improved": 70,
+          "worse": 1
+        },
+        {
+          "a": "j",
+          "b": "c",
+          "pp": -2.5,
+          "lo": -5,
+          "hi": -0.5,
+          "improved": 0,
+          "worse": 5
+        },
+        {
+          "a": "r",
+          "b": "c",
+          "pp": 42,
+          "lo": 35,
+          "hi": 48.5,
+          "improved": 84,
+          "worse": 0
+        },
+        {
+          "a": "rp",
+          "b": "ap",
+          "pp": 0,
+          "lo": 0,
+          "hi": 0,
+          "improved": 0,
+          "worse": 0
+        },
+        {
+          "a": "cp",
+          "b": "c",
+          "pp": 45,
+          "lo": 38,
+          "hi": 52,
+          "improved": 90,
+          "worse": 0
+        },
+        {
+          "a": "ap",
+          "b": "a",
+          "pp": 37.5,
+          "lo": 30.5,
+          "hi": 44,
+          "improved": 75,
+          "worse": 0
+        },
+        {
+          "a": "cp",
+          "b": "ap",
+          "pp": 0,
+          "lo": 0,
+          "hi": 0,
+          "improved": 0,
+          "worse": 0
+        },
+        {
+          "a": "c",
+          "b": "a",
+          "pp": -7.5,
+          "lo": -14.5,
+          "hi": -0.5,
+          "improved": 19,
+          "worse": 34
+        }
+      ]
+    },
+    {
+      "set": "vantaggio",
+      "all": {
+        "n": 200,
+        "a": 50,
+        "c": 33.5,
+        "j": 34,
+        "r": 60,
+        "ap": 50,
+        "cp": 32.5,
+        "rp": 59,
+        "proven": 0
+      },
+      "checkingKey": {
+        "n": 81,
+        "a": 64.198,
+        "c": 35.802,
+        "j": 37.037,
+        "r": 80.247,
+        "ap": 64.198,
+        "cp": 34.568,
+        "rp": 81.481,
+        "proven": 0
+      },
+      "nonCheckingKey": {
+        "n": 119,
+        "a": 40.336,
+        "c": 31.933,
+        "j": 31.933,
+        "r": 46.218,
+        "ap": 40.336,
+        "cp": 31.092,
+        "rp": 43.697,
+        "proven": 0
+      },
+      "unproven": {
+        "n": 200,
+        "a": 50,
+        "c": 33.5,
+        "j": 34,
+        "r": 60,
+        "ap": 50,
+        "cp": 32.5,
+        "rp": 59,
+        "proven": 0
+      },
+      "diff": [
+        {
+          "a": "r",
+          "b": "a",
+          "pp": 10,
+          "lo": 3,
+          "hi": 17,
+          "improved": 36,
+          "worse": 16
+        },
+        {
+          "a": "j",
+          "b": "c",
+          "pp": 0.5,
+          "lo": 0,
+          "hi": 1.5,
+          "improved": 1,
+          "worse": 0
+        },
+        {
+          "a": "r",
+          "b": "c",
+          "pp": 26.5,
+          "lo": 19,
+          "hi": 33.5,
+          "improved": 62,
+          "worse": 9
+        },
+        {
+          "a": "rp",
+          "b": "ap",
+          "pp": 9,
+          "lo": 3,
+          "hi": 15.5,
+          "improved": 32,
+          "worse": 14
+        },
+        {
+          "a": "cp",
+          "b": "c",
+          "pp": -1,
+          "lo": -3,
+          "hi": 1,
+          "improved": 1,
+          "worse": 3
+        },
+        {
+          "a": "ap",
+          "b": "a",
+          "pp": 0,
+          "lo": 0,
+          "hi": 0,
+          "improved": 0,
+          "worse": 0
+        },
+        {
+          "a": "cp",
+          "b": "ap",
+          "pp": -17.5,
+          "lo": -23.5,
+          "hi": -11.5,
+          "improved": 3,
+          "worse": 38
+        },
+        {
+          "a": "c",
+          "b": "a",
+          "pp": -16.5,
+          "lo": -22.5,
+          "hi": -11,
+          "improved": 3,
+          "worse": 36
+        }
+      ]
+    },
+    {
+      "set": "replica",
+      "all": {
+        "n": 300,
+        "a": 51.667,
+        "c": 34.667,
+        "j": 35,
+        "r": 66.333,
+        "ap": 50.333,
+        "cp": 32,
+        "rp": 65.333,
+        "proven": 0
+      },
+      "checkingKey": {
+        "n": 125,
+        "a": 67.2,
+        "c": 44,
+        "j": 45.6,
+        "r": 84.8,
+        "ap": 64.8,
+        "cp": 39.2,
+        "rp": 84.8,
+        "proven": 0
+      },
+      "nonCheckingKey": {
+        "n": 175,
+        "a": 40.571,
+        "c": 28,
+        "j": 27.429,
+        "r": 53.143,
+        "ap": 40,
+        "cp": 26.857,
+        "rp": 51.429,
+        "proven": 0
+      },
+      "unproven": {
+        "n": 300,
+        "a": 51.667,
+        "c": 34.667,
+        "j": 35,
+        "r": 66.333,
+        "ap": 50.333,
+        "cp": 32,
+        "rp": 65.333,
+        "proven": 0
+      },
+      "diff": [
+        {
+          "a": "r",
+          "b": "a",
+          "pp": 14.667,
+          "lo": 9.333333333333334,
+          "hi": 20,
+          "improved": 57,
+          "worse": 13
+        },
+        {
+          "a": "j",
+          "b": "c",
+          "pp": 0.333,
+          "lo": -0.6666666666666666,
+          "hi": 1.6666666666666667,
+          "improved": 2,
+          "worse": 1
+        },
+        {
+          "a": "r",
+          "b": "c",
+          "pp": 31.667,
+          "lo": 26,
+          "hi": 37.666666666666664,
+          "improved": 104,
+          "worse": 9
+        },
+        {
+          "a": "rp",
+          "b": "ap",
+          "pp": 15,
+          "lo": 9.666666666666666,
+          "hi": 20.333333333333332,
+          "improved": 58,
+          "worse": 13
+        },
+        {
+          "a": "cp",
+          "b": "c",
+          "pp": -2.667,
+          "lo": -4.666666666666667,
+          "hi": -1,
+          "improved": 0,
+          "worse": 8
+        },
+        {
+          "a": "ap",
+          "b": "a",
+          "pp": -1.333,
+          "lo": -3,
+          "hi": 0.3333333333333333,
+          "improved": 1,
+          "worse": 5
+        },
+        {
+          "a": "cp",
+          "b": "ap",
+          "pp": -18.333,
+          "lo": -23.333333333333332,
+          "hi": -13.333333333333334,
+          "improved": 6,
+          "worse": 61
+        },
+        {
+          "a": "c",
+          "b": "a",
+          "pp": -17,
+          "lo": -22,
+          "hi": -12.333333333333334,
+          "improved": 8,
+          "worse": 59
+        }
+      ]
+    },
+    {
+      "set": "matto3",
+      "all": {
+        "n": 100,
+        "a": 41,
+        "c": 27,
+        "j": 26,
+        "r": 44,
+        "ap": 38,
+        "cp": 24,
+        "rp": 46,
+        "proven": 0
+      },
+      "checkingKey": {
+        "n": 98,
+        "a": 41.837,
+        "c": 27.551,
+        "j": 26.531,
+        "r": 44.898,
+        "ap": 38.776,
+        "cp": 24.49,
+        "rp": 46.939,
+        "proven": 0
+      },
+      "nonCheckingKey": {
+        "n": 2,
+        "a": 0,
+        "c": 0,
+        "j": 0,
+        "r": 0,
+        "ap": 0,
+        "cp": 0,
+        "rp": 0,
+        "proven": 0
+      },
+      "unproven": {
+        "n": 100,
+        "a": 41,
+        "c": 27,
+        "j": 26,
+        "r": 44,
+        "ap": 38,
+        "cp": 24,
+        "rp": 46,
+        "proven": 0
+      },
+      "diff": [
+        {
+          "a": "r",
+          "b": "a",
+          "pp": 3,
+          "lo": -6,
+          "hi": 12,
+          "improved": 11,
+          "worse": 8
+        },
+        {
+          "a": "j",
+          "b": "c",
+          "pp": -1,
+          "lo": -3,
+          "hi": 0,
+          "improved": 0,
+          "worse": 1
+        },
+        {
+          "a": "r",
+          "b": "c",
+          "pp": 17,
+          "lo": 8,
+          "hi": 26,
+          "improved": 21,
+          "worse": 4
+        },
+        {
+          "a": "rp",
+          "b": "ap",
+          "pp": 8,
+          "lo": -1,
+          "hi": 17,
+          "improved": 15,
+          "worse": 7
+        },
+        {
+          "a": "cp",
+          "b": "c",
+          "pp": -3,
+          "lo": -7,
+          "hi": 0,
+          "improved": 0,
+          "worse": 3
+        },
+        {
+          "a": "ap",
+          "b": "a",
+          "pp": -3,
+          "lo": -7,
+          "hi": 1,
+          "improved": 1,
+          "worse": 4
+        },
+        {
+          "a": "cp",
+          "b": "ap",
+          "pp": -14,
+          "lo": -21,
+          "hi": -7,
+          "improved": 0,
+          "worse": 14
+        },
+        {
+          "a": "c",
+          "b": "a",
+          "pp": -14,
+          "lo": -21,
+          "hi": -7,
+          "improved": 1,
+          "worse": 15
+        }
+      ]
+    }
+  ]
+}

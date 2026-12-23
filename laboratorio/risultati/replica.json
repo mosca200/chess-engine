@@ -1,0 +1,557 @@
+{
+  "node": "v24.14.0",
+  "cpu": "AMD Ryzen 3 7320U with Radeon Graphics",
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "finali.mjs": "6b48eb017fa1eee9223e08b8c7681e7f79b788fd69255b7fbd436bf95684f094",
+    "pedone.mjs": "b77d6166b609582a437960c42346ce5b339bffcc87719418f0a4fd43cc4a38f9",
+    "ricerche.mjs": "7cb3552952d255b0d41199a5e3b3857ceb7f1438c5a9961849df55e0ecfd75bc",
+    "blocchi.mjs": "0d2e6a5dfef3e4183ab875d055354091d39f579cc7ae33ad0fe79a7fae14e765",
+    "incrementale.mjs": "2b24346e3e19e38a439db788a525f4adc57f658ab1ef9b85f1149f882d0012c3",
+    "replica.mjs": "170153f6adacc5f9b853379103ebe0980e0029db46be25c28e2fb8a27c16821e"
+  },
+  "same": [
+    {
+      "k": "Q",
+      "n": 300,
+      "cap": 512,
+      "msRef": 146.3307,
+      "msFast": 108.6781,
+      "ratio": 1.34646
+    },
+    {
+      "k": "Q",
+      "n": 300,
+      "cap": 2048,
+      "msRef": 1645.3126,
+      "msFast": 813.7832,
+      "ratio": 2.02181
+    },
+    {
+      "k": "R",
+      "n": 300,
+      "cap": 512,
+      "msRef": 114.4407,
+      "msFast": 78.8865,
+      "ratio": 1.4507
+    },
+    {
+      "k": "R",
+      "n": 300,
+      "cap": 2048,
+      "msRef": 1337.2802,
+      "msFast": 473.8904,
+      "ratio": 2.82192
+    },
+    {
+      "k": "P",
+      "n": 300,
+      "cap": 512,
+      "msRef": 111.6327,
+      "msFast": 78.3139,
+      "ratio": 1.42545
+    },
+    {
+      "k": "P",
+      "n": 300,
+      "cap": 2048,
+      "msRef": 1180.3021,
+      "msFast": 610.0949,
+      "ratio": 1.93462
+    }
+  ],
+  "clock": [
+    {
+      "stats": [
+        {
+          "k": "Q",
+          "budget": 2,
+          "m": "ab",
+          "n": 500,
+          "opt": 71.33333,
+          "meanMs": 2.0109,
+          "p95": 2.0177,
+          "over10": 5,
+          "fallback": 0,
+          "visits": 21578.302
+        },
+        {
+          "k": "Q",
+          "budget": 2,
+          "m": "costo",
+          "n": 500,
+          "opt": 73.8,
+          "meanMs": 2.0193,
+          "p95": 2.0262,
+          "over10": 28,
+          "fallback": 0,
+          "visits": 1312.50267
+        },
+        {
+          "k": "Q",
+          "budget": 2,
+          "m": "inc",
+          "n": 500,
+          "opt": 72.06667,
+          "meanMs": 2.02269,
+          "p95": 2.0308,
+          "over10": 41,
+          "fallback": 0,
+          "visits": 2158.476
+        },
+        {
+          "k": "Q",
+          "budget": 2,
+          "m": "blocco",
+          "n": 500,
+          "opt": 64.93333,
+          "meanMs": 2.01576,
+          "p95": 2.0198,
+          "over10": 7,
+          "fallback": 0,
+          "visits": 23639.71133
+        },
+        {
+          "k": "Q",
+          "budget": 2,
+          "m": "bloccoAB",
+          "n": 500,
+          "opt": 70.4,
+          "meanMs": 2.01297,
+          "p95": 2.0183,
+          "over10": 12,
+          "fallback": 0,
+          "visits": 20579.274
+        }
+      ],
+      "comparisons": [
+        {
+          "x": "costo",
+          "y": "ab",
+          "pp": 2.46667,
+          "lo": -1.8,
+          "hi": 6.8
+        },
+        {
+          "x": "inc",
+          "y": "ab",
+          "pp": 0.73333,
+          "lo": -3.66667,
+          "hi": 5.26667
+        },
+        {
+          "x": "blocco",
+          "y": "ab",
+          "pp": -6.4,
+          "lo": -10.26667,
+          "hi": -2.8
+        },
+        {
+          "x": "bloccoAB",
+          "y": "ab",
+          "pp": -0.93333,
+          "lo": -4.66667,
+          "hi": 2.53333
+        },
+        {
+          "x": "inc",
+          "y": "costo",
+          "pp": -1.73333,
+          "lo": -4.66667,
+          "hi": 1.26667
+        },
+        {
+          "x": "bloccoAB",
+          "y": "costo",
+          "pp": -3.4,
+          "lo": -7.53333,
+          "hi": 0.6
+        }
+      ]
+    },
+    {
+      "stats": [
+        {
+          "k": "R",
+          "budget": 2,
+          "m": "ab",
+          "n": 500,
+          "opt": 75.66667,
+          "meanMs": 2.01235,
+          "p95": 2.0194,
+          "over10": 10,
+          "fallback": 0,
+          "visits": 17081.696
+        },
+        {
+          "k": "R",
+          "budget": 2,
+          "m": "costo",
+          "n": 500,
+          "opt": 76.66667,
+          "meanMs": 2.07223,
+          "p95": 2.0519,
+          "over10": 47,
+          "fallback": 0,
+          "visits": 1352.47533
+        },
+        {
+          "k": "R",
+          "budget": 2,
+          "m": "inc",
+          "n": 500,
+          "opt": 76.66667,
+          "meanMs": 2.06148,
+          "p95": 2.0442,
+          "over10": 35,
+          "fallback": 0,
+          "visits": 2655.38267
+        },
+        {
+          "k": "R",
+          "budget": 2,
+          "m": "blocco",
+          "n": 500,
+          "opt": 74.46667,
+          "meanMs": 2.01789,
+          "p95": 2.0205,
+          "over10": 11,
+          "fallback": 0,
+          "visits": 22568.07067
+        },
+        {
+          "k": "R",
+          "budget": 2,
+          "m": "bloccoAB",
+          "n": 500,
+          "opt": 74.4,
+          "meanMs": 2.01781,
+          "p95": 2.0205,
+          "over10": 13,
+          "fallback": 0,
+          "visits": 19623.90133
+        }
+      ],
+      "comparisons": [
+        {
+          "x": "costo",
+          "y": "ab",
+          "pp": 1,
+          "lo": -2.4,
+          "hi": 4.66667
+        },
+        {
+          "x": "inc",
+          "y": "ab",
+          "pp": 1,
+          "lo": -2.53333,
+          "hi": 4.73333
+        },
+        {
+          "x": "blocco",
+          "y": "ab",
+          "pp": -1.2,
+          "lo": -4.4,
+          "hi": 1.86667
+        },
+        {
+          "x": "bloccoAB",
+          "y": "ab",
+          "pp": -1.26667,
+          "lo": -4.4,
+          "hi": 1.73333
+        },
+        {
+          "x": "inc",
+          "y": "costo",
+          "pp": 0,
+          "lo": -2.46667,
+          "hi": 2.6
+        },
+        {
+          "x": "bloccoAB",
+          "y": "costo",
+          "pp": -2.26667,
+          "lo": -5.8,
+          "hi": 1.2
+        }
+      ]
+    },
+    {
+      "stats": [
+        {
+          "k": "P",
+          "budget": 2,
+          "m": "ab",
+          "n": 500,
+          "opt": 97.8,
+          "meanMs": 2.01075,
+          "p95": 2.0162,
+          "over10": 6,
+          "fallback": 0,
+          "visits": 17798.656
+        },
+        {
+          "k": "P",
+          "budget": 2,
+          "m": "costo",
+          "n": 500,
+          "opt": 92.6,
+          "meanMs": 2.01561,
+          "p95": 2.0209,
+          "over10": 24,
+          "fallback": 0,
+          "visits": 1442.794
+        },
+        {
+          "k": "P",
+          "budget": 2,
+          "m": "inc",
+          "n": 500,
+          "opt": 92.2,
+          "meanMs": 2.0164,
+          "p95": 2.0244,
+          "over10": 30,
+          "fallback": 0,
+          "visits": 2234.44133
+        },
+        {
+          "k": "P",
+          "budget": 2,
+          "m": "blocco",
+          "n": 500,
+          "opt": 95,
+          "meanMs": 2.01309,
+          "p95": 2.0182,
+          "over10": 7,
+          "fallback": 0,
+          "visits": 17802.53133
+        },
+        {
+          "k": "P",
+          "budget": 2,
+          "m": "bloccoAB",
+          "n": 500,
+          "opt": 95.4,
+          "meanMs": 2.01302,
+          "p95": 2.0184,
+          "over10": 11,
+          "fallback": 0,
+          "visits": 15143.96333
+        }
+      ],
+      "comparisons": [
+        {
+          "x": "costo",
+          "y": "ab",
+          "pp": -5.2,
+          "lo": -7.26667,
+          "hi": -3.26667
+        },
+        {
+          "x": "inc",
+          "y": "ab",
+          "pp": -5.6,
+          "lo": -7.73333,
+          "hi": -3.66667
+        },
+        {
+          "x": "blocco",
+          "y": "ab",
+          "pp": -2.8,
+          "lo": -4.6,
+          "hi": -1
+        },
+        {
+          "x": "bloccoAB",
+          "y": "ab",
+          "pp": -2.4,
+          "lo": -4.2,
+          "hi": -0.6
+        },
+        {
+          "x": "inc",
+          "y": "costo",
+          "pp": -0.4,
+          "lo": -1.46667,
+          "hi": 0.73333
+        },
+        {
+          "x": "bloccoAB",
+          "y": "costo",
+          "pp": 2.8,
+          "lo": 1.13333,
+          "hi": 4.53333
+        }
+      ]
+    },
+    {
+      "stats": [
+        {
+          "k": "Q",
+          "budget": 8,
+          "m": "ab",
+          "n": 300,
+          "opt": 76.22222,
+          "meanMs": 8.01915,
+          "p95": 8.026,
+          "over10": 0,
+          "fallback": 0,
+          "visits": 65552.88889
+        },
+        {
+          "k": "Q",
+          "budget": 8,
+          "m": "inc",
+          "n": 300,
+          "opt": 73.88889,
+          "meanMs": 8.08089,
+          "p95": 8.6242,
+          "over10": 32,
+          "fallback": 1,
+          "visits": 5141.84889
+        },
+        {
+          "k": "Q",
+          "budget": 8,
+          "m": "bloccoAB",
+          "n": 300,
+          "opt": 78.11111,
+          "meanMs": 8.04623,
+          "p95": 8.0257,
+          "over10": 2,
+          "fallback": 0,
+          "visits": 64888.03111
+        }
+      ],
+      "comparisons": [
+        {
+          "x": "inc",
+          "y": "ab",
+          "pp": -2.33333,
+          "lo": -8.44444,
+          "hi": 3.88889
+        },
+        {
+          "x": "bloccoAB",
+          "y": "ab",
+          "pp": 1.88889,
+          "lo": -3.55556,
+          "hi": 7.33333
+        }
+      ]
+    },
+    {
+      "stats": [
+        {
+          "k": "R",
+          "budget": 8,
+          "m": "ab",
+          "n": 300,
+          "opt": 79.33333,
+          "meanMs": 8.0179,
+          "p95": 8.0216,
+          "over10": 0,
+          "fallback": 0,
+          "visits": 76275.76889
+        },
+        {
+          "k": "R",
+          "budget": 8,
+          "m": "inc",
+          "n": 300,
+          "opt": 76.55556,
+          "meanMs": 8.1378,
+          "p95": 8.703,
+          "over10": 39,
+          "fallback": 0,
+          "visits": 6943.05444
+        },
+        {
+          "k": "R",
+          "budget": 8,
+          "m": "bloccoAB",
+          "n": 300,
+          "opt": 77.77778,
+          "meanMs": 8.05588,
+          "p95": 8.0267,
+          "over10": 1,
+          "fallback": 0,
+          "visits": 65704.23444
+        }
+      ],
+      "comparisons": [
+        {
+          "x": "inc",
+          "y": "ab",
+          "pp": -2.77778,
+          "lo": -7.44444,
+          "hi": 2.11111
+        },
+        {
+          "x": "bloccoAB",
+          "y": "ab",
+          "pp": -1.55556,
+          "lo": -5.77778,
+          "hi": 2.55556
+        }
+      ]
+    },
+    {
+      "stats": [
+        {
+          "k": "P",
+          "budget": 8,
+          "m": "ab",
+          "n": 300,
+          "opt": 98.66667,
+          "meanMs": 8.08592,
+          "p95": 8.0226,
+          "over10": 5,
+          "fallback": 0,
+          "visits": 69065.56444
+        },
+        {
+          "k": "P",
+          "budget": 8,
+          "m": "inc",
+          "n": 300,
+          "opt": 94.11111,
+          "meanMs": 8.19738,
+          "p95": 8.6757,
+          "over10": 40,
+          "fallback": 0,
+          "visits": 5626.60667
+        },
+        {
+          "k": "P",
+          "budget": 8,
+          "m": "bloccoAB",
+          "n": 300,
+          "opt": 96.11111,
+          "meanMs": 8.03517,
+          "p95": 8.0452,
+          "over10": 4,
+          "fallback": 0,
+          "visits": 36809.00111
+        }
+      ],
+      "comparisons": [
+        {
+          "x": "inc",
+          "y": "ab",
+          "pp": -4.55556,
+          "lo": -7,
+          "hi": -2.55556
+        },
+        {
+          "x": "bloccoAB",
+          "y": "ab",
+          "pp": -2.55556,
+          "lo": -4.55556,
+          "hi": -0.66667
+        }
+      ]
+    }
+  ]
+}

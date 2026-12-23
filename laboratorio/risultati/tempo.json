@@ -1,0 +1,201 @@
+{
+  "node": "v24.14.0",
+  "cpu": "AMD Ryzen 3 7320U with Radeon Graphics",
+  "stats": [
+    {
+      "material": "Q",
+      "edges": 4891672,
+      "legal": 368452,
+      "draws": 23048,
+      "blackClasses": 28056,
+      "maxWhite": 19,
+      "maxBlack": 20
+    },
+    {
+      "material": "R",
+      "edges": 4469208,
+      "legal": 399112,
+      "draws": 22244,
+      "blackClasses": 28056,
+      "maxWhite": 31,
+      "maxBlack": 32
+    },
+    {
+      "material": "P",
+      "legal": 331352,
+      "won": 222564,
+      "critical": 30523,
+      "passes": 20
+    }
+  ],
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "finali.mjs": "6b48eb017fa1eee9223e08b8c7681e7f79b788fd69255b7fbd436bf95684f094",
+    "pedone.mjs": "b77d6166b609582a437960c42346ce5b339bffcc87719418f0a4fd43cc4a38f9",
+    "ricerche.mjs": "7cb3552952d255b0d41199a5e3b3857ceb7f1438c5a9961849df55e0ecfd75bc",
+    "modello.mjs": "fc309c8517c68afec725d42109ec55887715ffc7225a117b6ef4e61c4e9ef7f9",
+    "prove.mjs": "8d9071744078b613e9a31cc6243592ba9d24b4da93cfd9024ae1f0d6d39bb44a",
+    "protocollo.md": "33c28c4fbdbb22b2faf0c64eb7f246749795c5d8b443df6d85398582de8c3f60"
+  },
+  "runtime": [
+    {
+      "k": "Q",
+      "output": [
+        {
+          "k": "Q",
+          "m": "ab",
+          "opt": 75.66667,
+          "meanMs": 2.01529,
+          "p95": 2.0248,
+          "over10": 1,
+          "fallback": 0,
+          "visits": 20245.75778
+        },
+        {
+          "k": "Q",
+          "m": "valore10",
+          "opt": 61.33333,
+          "meanMs": 2.02068,
+          "p95": 2.033,
+          "over10": 27,
+          "fallback": 0,
+          "visits": 1444.55556
+        },
+        {
+          "k": "Q",
+          "m": "duello",
+          "opt": 70.11111,
+          "meanMs": 2.02688,
+          "p95": 2.0386,
+          "over10": 31,
+          "fallback": 0,
+          "visits": 2043.45444
+        },
+        {
+          "k": "Q",
+          "m": "costo",
+          "opt": 73.88889,
+          "meanMs": 2.0187,
+          "p95": 2.0277,
+          "over10": 17,
+          "fallback": 0,
+          "visits": 1166.43333
+        }
+      ],
+      "comparison": {
+        "a": "duello",
+        "b": "ab",
+        "pp": -5.55556,
+        "lo": -10.33333,
+        "hi": -1.11111,
+        "different": 50
+      }
+    },
+    {
+      "k": "R",
+      "output": [
+        {
+          "k": "R",
+          "m": "ab",
+          "opt": 74.88889,
+          "meanMs": 2.01447,
+          "p95": 2.0195,
+          "over10": 3,
+          "fallback": 0,
+          "visits": 16124.21333
+        },
+        {
+          "k": "R",
+          "m": "valore10",
+          "opt": 70.66667,
+          "meanMs": 2.01397,
+          "p95": 2.0155,
+          "over10": 14,
+          "fallback": 0,
+          "visits": 1915.54111
+        },
+        {
+          "k": "R",
+          "m": "duello",
+          "opt": 72.33333,
+          "meanMs": 2.01602,
+          "p95": 2.0165,
+          "over10": 14,
+          "fallback": 0,
+          "visits": 2472.1
+        },
+        {
+          "k": "R",
+          "m": "costo",
+          "opt": 74.66667,
+          "meanMs": 2.02225,
+          "p95": 2.0357,
+          "over10": 25,
+          "fallback": 0,
+          "visits": 1311.52111
+        }
+      ],
+      "comparison": {
+        "a": "duello",
+        "b": "ab",
+        "pp": -2.55556,
+        "lo": -6.88889,
+        "hi": 2.22222,
+        "different": 54
+      }
+    },
+    {
+      "k": "P",
+      "output": [
+        {
+          "k": "P",
+          "m": "ab",
+          "opt": 97,
+          "meanMs": 2.01359,
+          "p95": 2.0158,
+          "over10": 4,
+          "fallback": 0,
+          "visits": 18785.29778
+        },
+        {
+          "k": "P",
+          "m": "valore10",
+          "opt": 90,
+          "meanMs": 2.01507,
+          "p95": 2.0134,
+          "over10": 16,
+          "fallback": 0,
+          "visits": 2164.99778
+        },
+        {
+          "k": "P",
+          "m": "duello",
+          "opt": 91.66667,
+          "meanMs": 2.01567,
+          "p95": 2.0123,
+          "over10": 17,
+          "fallback": 0,
+          "visits": 2436.14
+        },
+        {
+          "k": "P",
+          "m": "costo",
+          "opt": 93.44444,
+          "meanMs": 2.01765,
+          "p95": 2.0193,
+          "over10": 17,
+          "fallback": 0,
+          "visits": 1309.85667
+        }
+      ],
+      "comparison": {
+        "a": "duello",
+        "b": "ab",
+        "pp": -5.33333,
+        "lo": -8.22222,
+        "hi": -2.77778,
+        "different": 26
+      }
+    }
+  ]
+}

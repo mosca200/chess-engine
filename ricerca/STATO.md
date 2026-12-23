@@ -1,0 +1,55 @@
+# Tappa 1 · Pronta per il primo riesame
+
+**23 dicembre 2026.** Il motore UCI di riferimento è compilato e verificato. Il lavoro è fermo in attesa dell'orchestratore. Nessun addestramento, PVS, confronto a soglia o incontro con un motore esterno.
+
+**Eseguibile** [ricerca/build/motore.exe](build/motore.exe) · Windows x64, 1.516.032 byte  
+**SHA-256** `0ec0858e8ba783b6eb2177088ea540fe8aaa9860de97b5cd0b4ff03a147baed9`  
+**Run di riferimento** [20261223T202302915Z-tappa1](runs/20261223T202302915Z-tappa1/verifica.json) · [compilazione](runs/20261223T202302915Z-tappa1/compilazione.log) · [dettagli tecnici e limiti](README.md)
+
+Dalla radice del progetto sono stati eseguiti entrambi i comandi con uscita 0.
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+```
+
+All'ispezione iniziale la cartella non era un repository Git. Mancavano un compilatore C++, il linker adatto e CMake nel PATH. La toolchain portabile in `.tools` è locale alla ricerca. Il controllo delle dipendenze del binario mostra solo Windows e Universal CRT. Macchina di prova con Ryzen 3 7320U, Windows x64, RAM visibile 7,33 GiB, Node 24.14.0, Clang e LLD 23.1.8, CMake 4.5.2 e Ninja 1.13.2. Un thread di calcolo e una ricerca per volta.
+
+**Consegna per il riesame** · `ricerca/Tappa-1.zip` raccoglie sorgenti, binari, script, prove e dipendenze di test locali. La toolchain rimane fuori dall'archivio. Una [replica in una cartella separata](runs/20261223T202552193Z-tappa1/verifica.json) ha verificato gli hash dopo estrazione e ripetuto i cinque gruppi di test in 4,786 s con uscita 0. Nella stessa copia ho poi introdotto un errore intenzionale nella versione attesa di chess.js. La [prova negativa](runs/20261223T202613161Z-tappa1-negativo/nota.txt) conferma l'uscita 1 al primo errore e l'omissione dei tre gruppi successivi. Il file di prova è stato ripristinato e ne ho controllato l'hash.
+
+## Atteso e osservato
+
+| Prova | Atteso | Osservato |
+|---|---|---|
+| [Perft](runs/20261223T202302915Z-tappa1/regole.log) iniziale, d1–4 | 20 / 400 / 8.902 / 197.281 | 20 / 400 / 8.902 / 197.281 |
+| Kiwipete, d1–3 | 48 / 2.039 / 97.862 | 48 / 2.039 / 97.862 |
+| Altri perft CPW 3, 4 e 5 | 10 conteggi corretti | 10 su 10 |
+| Regole e FEN | Diritti, scacchi, en passant, promozioni, terminali e patte distinti | Superati anche 16 casi di promozione, 8 FEN errate e matto alla semimossa 150 |
+| Annullamento, seme 20261223 | FEN, chiavi, diritti, ripetizioni e mosse ripristinati | 3.072 su 3.072, in 32 sequenze |
+| [Generatore contro chess.js](runs/20261223T202302915Z-tappa1/generatore.jsonl), seme 23122026 | ≥500 posizioni, entrambi i colori, insiemi uguali | 1.024 distinte, 512 per colore, 33.932 mosse, 0 differenze |
+| [Minimax esaustivo](runs/20261223T202302915Z-tappa1/minimax.log) | Punteggio identico e mossa ottima, con e senza TT | 102 su 102, 18 radici e 51 coppie radice/profondità, di cui 14 con più ottimi |
+| [Interruzioni interne](runs/20261223T202302915Z-tappa1/controllo.log) | Ultima iterazione completa o riserva | 13 su 13, compreso stop preventivo |
+| [UCI](runs/20261223T202302915Z-tappa1/uci.log) | Una risposta per ricerca, nessun blocco o mossa illegale | 41 su 41, 4 risposte `0000` tra matti e stallo, 0 duplicati, 0 timeout e 0 arresti anomali |
+| `go infinite` e doppio `stop` | Risposta singola e tempestiva | 7 arresti immediati e 6 in corso con `isready`, latenza 0,049–0,674 ms |
+| `go movetime 1` con mosse disponibili | Mossa legale | 6 su 6, 0,305–0,436 ms fra invio e ricezione |
+| [Partita PGN](runs/20261223T202302915Z-tappa1/partita.pgn) | Matto in tre dal finale scelto, rilettura identica | 1-0, `1. Qb7 Kg8 2. Kf6 Kf8 3. Qf7#`, PGN riletto e validato |
+
+Il campione di mosse comprende 320 FEN del pilota, 13 mirate e 691 casuali. Sono regressioni di legalità, senza confronto con la soluzione dei problemi. L'oracolo minimax usa una ricorrenza separata dal punto di vista del Bianco, senza tagli né TT. Condivide generatore, valutatore e regole delle foglie. Esamina 5.131 nodi di quiescenza in scacco. In 406 di questi la valutazione statica sarebbe risultata migliore di ogni evasione legale. I punteggi e le scelte sono confrontati alle radici, accettando le parità.
+
+## Costo e riproducibilità
+
+- Verifica complessiva in 4,806 s esclusa la compilazione. TT da 120 MiB. Picco del working set del processo UCI 130.449.408 byte, pari a 124,41 MiB. Il limite di 128 MiB riguarda i dati di ricerca.
+- Sulle stesse 51 coppie radice/profondità, minimax ha visitato 61.270 nodi, alpha-beta 3.567 senza TT e 3.421 con TT, con 93 riusi del valore. A profondità 4 dalla posizione iniziale, 2.075 visite con TT contro 2.265 senza, stessa `b1c3` a 0 centipedoni. La ripetizione ha confermato scelta, punteggio e contatori.
+- Dopo `e2e4 c7c5`, tre ricerche a 4.096 nodi hanno riprodotto `b1c3`, d3, +24 centipedoni, 3.311 visite di quiescenza e 153 riusi. Tempo dall'invio alla risposta 8,014–8,746 ms.
+- [Misure UCI](runs/20261223T202302915Z-tappa1/uci.json) dalla posizione iniziale a 50 ms, 31.185 nodi in 47,498 ms esterni. Con 1.200 ms residui e incremento di 30 ms, 57,455 ms per il Bianco e 57,401 ms per il Nero dopo `e4`. Tempi campionari dipendenti dal carico.
+- L'unica partita usa lo stesso eseguibile per entrambi i colori a profondità 5, partendo da `7k/8/4K3/8/8/8/8/1Q6 w - - 0 1`. Serve al collaudo del protocollo. Nessuna stima Elo.
+
+## Problemi incontrati e decisione
+
+Il [primo minimax](runs/20261223-211711-ricerca/nota.txt) è stato interrotto per costo. Nelle prove strumentate è stato superato il limite cumulativo di due milioni di visite durante [startpos d3](runs/20261223-211825-ricerca/nota.txt) e [dopo e4 d2](runs/20261223-211901-ricerca/nota.txt). Questi due confronti restano ineseguiti. La suite definitiva verifica startpos fino a d2, dopo e4 a d1 e le altre 16 radici fino a d3. Ogni confronto conteggiato è esaustivo, incluse tutte le evasioni e le sequenze di scambio. Se raggiunge il limite dell'oracolo, la suite fallisce.
+
+È stato corretto il caricamento di mosse oltre una patta automatica. Il test UCI invia volontariamente `a2a3` da una posizione con 150 semimosse per verificarne il rifiuto. Sono stati separati il tempo di risposta e le scritture su disco del collaudo. In [una prova precedente](runs/20261223T202146039Z-tappa1/verifica.json) il tempo esterno comprensivo di log ha raggiunto 1,023 ms a budget di 1 ms. Il percorso a tempo minimo sceglie subito la riserva. Nessuna garanzia di latenza assoluta su Windows.
+
+Il riconoscimento delle posizioni morte è conservativo. La FEN da sola non contiene la storia completa. La decisione sui reclami spetta all'arbitro esterno. Le convenzioni e i casi coperti sono nel [README](README.md).
+
+**Decisione proposta** · Accettare la tappa 1 come riferimento verificato. La prima verifica aperta è il riesame dell'orchestratore. Dopo l'approvazione, la prossima prova prevista dal mandato riguarda l'equivalenza delle decisioni e dei limiti con minimax nella tappa 2. Non è stata avviata.

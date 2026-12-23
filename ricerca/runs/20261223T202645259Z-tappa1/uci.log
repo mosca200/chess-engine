@@ -1,0 +1,382 @@
+37.387 ms	> uci
+95.329 ms	< id name Ricerca 0.1
+95.348 ms	< id author Progetto Ricerca
+95.353 ms	< uciok
+95.806 ms	> ucinewgame
+95.814 ms	> isready
+96.033 ms	< readyok
+97.892 ms	> position startpos
+103.129 ms	> go depth 3
+106.511 ms	< info depth 1 score cp 24 nodes 21 time 1 pv b1c3
+106.778 ms	< info depth 2 score cp 0 nodes 81 time 2 pv b1c3
+106.946 ms	< info depth 3 score cp 24 nodes 607 time 2 pv b1c3
+107.034 ms	< info string total nodes 607 qnodes 525 time 2 tthits 0 ttbytes 125829120 peakbytes 130838528
+107.052 ms	< bestmove b1c3
+108.024 ms	> isready
+108.38 ms	< readyok
+108.524 ms	> ucinewgame
+108.527 ms	> isready
+108.729 ms	< readyok
+110.911 ms	> position startpos moves e2e4 c7c5
+116.984 ms	> go nodes 4096
+118.027 ms	< info depth 1 score cp 24 nodes 31 time 0 pv b1c3
+118.33 ms	< info depth 2 score cp 0 nodes 147 time 0 pv b1c3
+120.201 ms	< info depth 3 score cp 24 nodes 1206 time 2 pv b1c3
+126.118 ms	< info string total nodes 4096 qnodes 3311 time 8 tthits 153 ttbytes 125829120 peakbytes 130859008
+126.156 ms	< bestmove b1c3
+142.993 ms	> isready
+143.262 ms	< readyok
+143.313 ms	> ucinewgame
+143.315 ms	> isready
+143.447 ms	< readyok
+144.104 ms	> position startpos moves e2e4 c7c5
+146.124 ms	> go nodes 4096
+146.877 ms	< info depth 1 score cp 24 nodes 31 time 0 pv b1c3
+147.133 ms	< info depth 2 score cp 0 nodes 147 time 0 pv b1c3
+148.605 ms	< info depth 3 score cp 24 nodes 1206 time 2 pv b1c3
+154.27 ms	< info string total nodes 4096 qnodes 3311 time 7 tthits 153 ttbytes 125829120 peakbytes 130875392
+154.287 ms	< bestmove b1c3
+154.643 ms	> isready
+154.998 ms	< readyok
+155.862 ms	> ucinewgame
+155.871 ms	> isready
+156.039 ms	< readyok
+156.529 ms	> position startpos moves e2e4 c7c5
+158.299 ms	> go nodes 4096
+158.979 ms	< info depth 1 score cp 24 nodes 31 time 0 pv b1c3
+159.169 ms	< info depth 2 score cp 0 nodes 147 time 0 pv b1c3
+160.781 ms	< info depth 3 score cp 24 nodes 1206 time 2 pv b1c3
+166.524 ms	< info string total nodes 4096 qnodes 3311 time 7 tthits 153 ttbytes 125829120 peakbytes 130875392
+166.542 ms	< bestmove b1c3
+166.853 ms	> isready
+167.004 ms	< readyok
+167.198 ms	> position startpos
+167.971 ms	> go nodes 1
+168.372 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+168.381 ms	< bestmove b1c3
+168.558 ms	> isready
+168.641 ms	< readyok
+168.777 ms	> position startpos
+169.607 ms	> go nodes 0
+169.768 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+169.792 ms	< bestmove b1c3
+169.943 ms	> isready
+170.073 ms	< readyok
+170.295 ms	> position startpos
+171.74 ms	> go infinite
+171.749 ms	> stop
+171.751 ms	> stop
+172.218 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+172.227 ms	< bestmove b1c3
+172.4 ms	> isready
+172.481 ms	< readyok
+172.858 ms	> position startpos moves d2d4
+173.706 ms	> go infinite
+174.289 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+174.429 ms	> isready
+174.525 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+174.529 ms	< readyok
+174.552 ms	> stop
+174.554 ms	> stop
+174.604 ms	< info string total nodes 242 qnodes 188 time 0 tthits 1 ttbytes 125829120 peakbytes 130875392
+174.607 ms	< bestmove b8c6
+174.751 ms	> isready
+174.864 ms	< readyok
+175.043 ms	> position startpos
+176.114 ms	> go infinite
+176.126 ms	> stop
+176.127 ms	> stop
+176.673 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+176.688 ms	< bestmove b1c3
+176.943 ms	> isready
+177.06 ms	< readyok
+177.403 ms	> position startpos moves d2d4
+178.217 ms	> go infinite
+178.712 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+178.82 ms	> isready
+178.895 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+178.899 ms	< readyok
+178.918 ms	> stop
+178.919 ms	> stop
+178.97 ms	< info string total nodes 175 qnodes 138 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+178.974 ms	< bestmove b8c6
+179.123 ms	> isready
+179.177 ms	< readyok
+179.303 ms	> position startpos
+180.115 ms	> go infinite
+180.117 ms	> stop
+180.119 ms	> stop
+180.54 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+180.554 ms	< bestmove b1c3
+180.776 ms	> isready
+180.857 ms	< readyok
+181.146 ms	> position startpos moves d2d4
+181.934 ms	> go infinite
+182.464 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+182.557 ms	> isready
+182.674 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+182.681 ms	< readyok
+182.714 ms	> stop
+182.716 ms	> stop
+182.806 ms	< info string total nodes 253 qnodes 199 time 0 tthits 1 ttbytes 125829120 peakbytes 130875392
+182.813 ms	< bestmove b8c6
+182.965 ms	> isready
+183.028 ms	< readyok
+183.14 ms	> position startpos
+184.006 ms	> go infinite
+184.012 ms	> stop
+184.013 ms	> stop
+184.525 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+184.542 ms	< bestmove b1c3
+184.725 ms	> isready
+184.888 ms	< readyok
+185.311 ms	> position startpos moves d2d4
+186.687 ms	> go infinite
+187.273 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+187.343 ms	> isready
+187.447 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+187.451 ms	< readyok
+187.472 ms	> stop
+187.474 ms	> stop
+187.53 ms	< info string total nodes 194 qnodes 153 time 0 tthits 1 ttbytes 125829120 peakbytes 130875392
+187.534 ms	< bestmove b8c6
+187.651 ms	> isready
+187.71 ms	< readyok
+187.844 ms	> position startpos
+188.665 ms	> go infinite
+188.67 ms	> stop
+188.672 ms	> stop
+189.342 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+189.354 ms	< bestmove b1c3
+189.503 ms	> isready
+189.585 ms	< readyok
+189.929 ms	> position startpos moves d2d4
+190.787 ms	> go infinite
+191.417 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+191.564 ms	> isready
+191.706 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+191.714 ms	< readyok
+191.737 ms	> stop
+191.739 ms	> stop
+191.893 ms	< info string total nodes 201 qnodes 157 time 0 tthits 1 ttbytes 125829120 peakbytes 130875392
+191.899 ms	< bestmove b8c6
+192.031 ms	> isready
+192.127 ms	< readyok
+192.295 ms	> position startpos
+193.658 ms	> go infinite
+193.672 ms	> stop
+193.674 ms	> stop
+194.398 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+194.418 ms	< bestmove b1c3
+194.593 ms	> isready
+194.75 ms	< readyok
+195.113 ms	> position startpos moves d2d4
+195.953 ms	> go infinite
+196.68 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+196.773 ms	> isready
+197.054 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+197.063 ms	< readyok
+197.114 ms	> stop
+197.117 ms	> stop
+197.218 ms	< info string total nodes 352 qnodes 290 time 1 tthits 1 ttbytes 125829120 peakbytes 130875392
+197.224 ms	< bestmove b8c6
+197.377 ms	> isready
+197.496 ms	< readyok
+197.676 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1
+207.705 ms	> go movetime 1
+208.25 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+208.262 ms	< bestmove e2a6
+208.424 ms	> isready
+208.541 ms	< readyok
+209.298 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+217.502 ms	> go movetime 1
+217.904 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+217.917 ms	< bestmove b4c3
+218.112 ms	> isready
+218.303 ms	< readyok
+218.666 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1
+224.331 ms	> go movetime 1
+224.636 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+224.644 ms	< bestmove e2a6
+224.78 ms	> isready
+224.905 ms	< readyok
+225.409 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+229.424 ms	> go movetime 1
+229.881 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+229.891 ms	< bestmove b4c3
+230.035 ms	> isready
+230.103 ms	< readyok
+230.206 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1
+234.823 ms	> go movetime 1
+235.232 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+235.24 ms	< bestmove e2a6
+235.494 ms	> isready
+235.597 ms	< readyok
+236.133 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+240.085 ms	> go movetime 1
+240.411 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+240.418 ms	< bestmove b4c3
+240.561 ms	> isready
+240.648 ms	< readyok
+240.76 ms	> position startpos
+241.929 ms	> go movetime 50
+242.475 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+242.58 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+243.208 ms	< info depth 3 score cp 24 nodes 607 time 1 pv b1c3
+245.815 ms	< info depth 4 score cp 0 nodes 2075 time 3 pv b1c3
+259.435 ms	< info depth 5 score cp 18 nodes 12254 time 16 pv b1c3
+289.355 ms	< info string total nodes 29176 qnodes 24174 time 47 tthits 1256 ttbytes 125829120 peakbytes 130875392
+289.375 ms	< bestmove b1c3
+289.595 ms	> isready
+289.742 ms	< readyok
+289.893 ms	> position startpos
+291.373 ms	> go wtime 1200 btime 6000 winc 30 binc 0
+292.151 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+292.269 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+293.404 ms	< info depth 3 score cp 24 nodes 607 time 1 pv b1c3
+297.482 ms	< info depth 4 score cp 0 nodes 2075 time 5 pv b1c3
+316.221 ms	< info depth 5 score cp 18 nodes 12254 time 24 pv b1c3
+348.991 ms	< info string total nodes 27091 qnodes 22496 time 57 tthits 1149 ttbytes 125829120 peakbytes 130875392
+349.011 ms	< bestmove b1c3
+349.216 ms	> isready
+349.475 ms	< readyok
+349.945 ms	> position startpos moves e2e4
+351.343 ms	> go wtime 6000 btime 1200 winc 0 binc 30
+352.084 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+352.312 ms	< info depth 2 score cp -18 nodes 107 time 0 pv b8c6
+353.954 ms	< info depth 3 score cp 6 nodes 663 time 2 pv b8c6
+362.517 ms	< info depth 4 score cp -12 nodes 4232 time 10 pv g8f6
+409.084 ms	< info string total nodes 22323 qnodes 19217 time 57 tthits 1250 ttbytes 125829120 peakbytes 130875392
+409.104 ms	< bestmove g8f6
+409.31 ms	> isready
+409.497 ms	< readyok
+411.119 ms	> position startpos moves f2f3 e7e5 g2g4 d8h4
+411.287 ms	> go depth 1
+411.832 ms	< info string terminal checkmate
+411.851 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+411.854 ms	< bestmove 0000
+412.167 ms	> isready
+412.334 ms	< readyok
+412.529 ms	> position fen 7k/6Q1/6K1/8/8/8/8/8 b - - 0 1
+412.875 ms	> go depth 2
+413.502 ms	< info string terminal checkmate
+413.519 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+413.522 ms	< bestmove 0000
+413.709 ms	> isready
+413.84 ms	< readyok
+414.005 ms	> position fen 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1
+414.127 ms	> go movetime 1
+414.329 ms	< info string terminal stalemate
+414.336 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+414.339 ms	< bestmove 0000
+414.503 ms	> isready
+414.702 ms	< readyok
+420.63 ms	> position startpos moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8
+423.533 ms	> go depth 1
+424.738 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+424.758 ms	< info string draw claim available now
+424.761 ms	< info string total nodes 21 qnodes 20 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+424.764 ms	< bestmove b1c3
+425.041 ms	> isready
+425.244 ms	< readyok
+429.86 ms	> position startpos moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8
+431.183 ms	> go depth 1
+431.742 ms	< info string terminal fivefold repetition
+431.756 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+431.758 ms	< bestmove b1c3
+431.921 ms	> isready
+432.016 ms	< readyok
+432.128 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 100 51
+435.91 ms	> go depth 1
+436.582 ms	< info depth 1 score mate 1 nodes 24 time 0 pv g6g7
+436.597 ms	< info string draw claim available now
+436.6 ms	< info string total nodes 24 qnodes 23 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+436.603 ms	< bestmove g6g7
+436.8 ms	> isready
+436.974 ms	< readyok
+437.117 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 150 76
+440.691 ms	> go depth 1
+441.242 ms	< info string terminal 75 moves
+441.254 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130875392
+441.257 ms	< bestmove g6e4
+441.422 ms	> isready
+441.6 ms	< readyok
+441.641 ms	> position fen 7k/8/8/8/8/8/P7/R3K3 w - - 150 76 moves a2a3
+441.643 ms	> isready
+441.842 ms	< info string errore mossa illegale a2a3
+441.846 ms	< readyok
+442.578 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 149 76 moves g6g7
+442.63 ms	> go infinite
+442.631 ms	> stop
+442.633 ms	> stop
+443.194 ms	< info string terminal checkmate
+443.205 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 130949120
+443.207 ms	< bestmove 0000
+443.341 ms	> isready
+443.411 ms	< readyok
+443.502 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+444.579 ms	> go depth 1
+444.979 ms	< info depth 1 score cp 524 nodes 10 time 0 pv c7c8r
+444.992 ms	< info string total nodes 10 qnodes 9 time 0 tthits 0 ttbytes 125829120 peakbytes 130949120
+444.997 ms	< bestmove c7c8r
+445.166 ms	> isready
+445.281 ms	< readyok
+445.638 ms	> ucinewgame
+445.643 ms	> isready
+445.754 ms	< readyok
+446.343 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1
+452.141 ms	> go depth 5
+452.781 ms	< info depth 1 score cp 948 nodes 35 time 0 pv e6e5
+452.866 ms	< info depth 2 score cp 932 nodes 93 time 0 pv e6e5
+453.685 ms	< info depth 3 score cp 940 nodes 1035 time 1 pv b1b2
+455.745 ms	< info depth 4 score cp 940 nodes 2555 time 3 pv b1b7
+476.546 ms	< info depth 5 score mate 3 nodes 26513 time 24 pv b1b7
+476.565 ms	< info string total nodes 26513 qnodes 24141 time 24 tthits 26 ttbytes 125829120 peakbytes 130949120
+476.57 ms	< bestmove b1b7
+476.782 ms	> isready
+476.921 ms	< readyok
+478.37 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7
+478.456 ms	> go depth 5
+478.918 ms	< info depth 1 score cp -932 nodes 2 time 0 pv h8g8
+478.931 ms	< info depth 2 score cp -940 nodes 41 time 0 pv h8g8
+479.027 ms	< info depth 3 score cp -940 nodes 104 time 0 pv h8g8
+480.013 ms	< info depth 4 score mate -2 nodes 1232 time 1 pv h8g8
+481.93 ms	< info depth 5 score mate -2 nodes 2808 time 3 pv h8g8
+481.937 ms	< info string total nodes 2808 qnodes 1877 time 3 tthits 46 ttbytes 125829120 peakbytes 130949120
+481.941 ms	< bestmove h8g8
+482.115 ms	> isready
+482.238 ms	< readyok
+483.533 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7 h8g8
+487.906 ms	> go depth 5
+488.514 ms	< info depth 1 score cp 940 nodes 38 time 0 pv e6e5
+488.526 ms	< info depth 2 score cp 940 nodes 100 time 0 pv b7e7
+489.523 ms	< info depth 3 score mate 2 nodes 1227 time 1 pv e6f6
+491.517 ms	< info depth 4 score mate 2 nodes 2802 time 3 pv e6f6
+512.667 ms	< info depth 5 score mate 2 nodes 27628 time 24 pv e6f6
+512.686 ms	< info string total nodes 27628 qnodes 25127 time 24 tthits 46 ttbytes 125829120 peakbytes 130949120
+512.691 ms	< bestmove e6f6
+512.894 ms	> isready
+513.034 ms	< readyok
+515.619 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7 h8g8 e6f6
+515.737 ms	> go depth 5
+516.259 ms	< info depth 1 score cp -916 nodes 3 time 0 pv g8f8
+516.353 ms	< info depth 2 score mate -1 nodes 55 time 0 pv g8f8
+516.359 ms	< info depth 3 score mate -1 nodes 111 time 0 pv g8f8
+517.115 ms	< info depth 4 score mate -1 nodes 1008 time 1 pv g8f8
+518.703 ms	< info depth 5 score mate -1 nodes 2401 time 2 pv g8f8
+518.714 ms	< info string total nodes 2401 qnodes 1575 time 2 tthits 34 ttbytes 125829120 peakbytes 130949120
+518.718 ms	< bestmove g8f8
+518.889 ms	> isready
+519.013 ms	< readyok
+521.711 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7 h8g8 e6f6 g8f8
+525.89 ms	> go depth 5
+526.51 ms	< info depth 1 score mate 1 nodes 32 time 0 pv b7f7
+526.623 ms	< info depth 2 score mate 1 nodes 85 time 0 pv b7f7
+527.34 ms	< info depth 3 score mate 1 nodes 979 time 1 pv b7f7
+528.868 ms	< info depth 4 score mate 1 nodes 2369 time 2 pv b7f7
+549.692 ms	< info depth 5 score mate 1 nodes 25347 time 23 pv b7f7
+549.713 ms	< info string total nodes 25347 qnodes 23143 time 23 tthits 34 ttbytes 125829120 peakbytes 130990080
+549.718 ms	< bestmove b7f7
+549.938 ms	> isready
+550.095 ms	< readyok
+561.056 ms	> quit

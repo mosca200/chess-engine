@@ -1,0 +1,2 @@
+23 dicembre 2026, ora locale. Primo tentativo di compilazione diretta del test regole con clang++ -std=c++20 -Wall -Wextra -Wpedantic -O3 -static.
+Uscita 1. La sandbox ha impedito di avviare clang-23.exe (Permission denied). Nessun test eseguito. Ripetuto con autorizzazione nella run 20261223-211340-regole.

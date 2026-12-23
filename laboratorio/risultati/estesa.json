@@ -1,0 +1,402 @@
+{
+  "seed": 94036,
+  "node": "v24.14.0",
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "lichess-inizio.zst": "e035957878e569f37f4f713c4b400208463ef15d68f4909501beb8959db1be96",
+    "tattica/posizioni.mjs": "a7ab560fa515d33927b00807346d1c86d4fe561c6ef1f2094a9a1d10af2e674e",
+    "tattica/risposte.mjs": "338ed63e5773f7d45be7f91a5c1346464b109cb32e6d98561e185706608b2819",
+    "tattica/risposte-varianti.mjs": "c1036f1c271ade745f5e3dbd6de6990a78f0b510f59efaa1ae94838ad36e1720",
+    "tattica/controllo-ab.mjs": "15e0afb8f1bb4c69e846a4c6fdd231108448b30ed6a27da328358c8e2b4ae2a2",
+    "tattica/estesa.mjs": "bfe31d07e884d472200ba532d85501d98ea32d73c776f38116e1670f585914a4",
+    "tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+    "risultati/tattica-matto.jsonl.gz": "38ca52448679ef451209df308465d66a66b24ee6670c96b802d0320b791a4c76",
+    "risultati/tattica-vantaggio.jsonl.gz": "85d80a00521fc918a0a476f3aec8dfcdd11a3646f8391c51d078007628f739c0",
+    "risultati/tattica-replica.jsonl.gz": "c46c83b54f1c4aa0340bb995edb6561d1edd01b4bb4e90f522c78687d118c36f",
+    "risultati/tattica-matto3.jsonl.gz": "027238c97f7fd5bf4b39e3e45964bceb00c81ac8386c35c898ef6224cdd901a7"
+  },
+  "fixed": [
+    {
+      "set": "breve",
+      "cap": 1024,
+      "n": 200,
+      "summary": [
+        {
+          "m": "ordered",
+          "opt": 46,
+          "visits": 1024,
+          "fallback": 0
+        },
+        {
+          "m": "q",
+          "opt": 79,
+          "visits": 1024,
+          "fallback": 6
+        },
+        {
+          "m": "noShare",
+          "opt": 63,
+          "visits": 986.36,
+          "fallback": 0
+        },
+        {
+          "m": "shared",
+          "opt": 61.5,
+          "visits": 986.71,
+          "fallback": 0
+        }
+      ],
+      "diff": [
+        {
+          "x": "shared",
+          "y": "ordered",
+          "pp": 15.5,
+          "lo": 9,
+          "hi": 22,
+          "better": 41,
+          "worse": 10
+        },
+        {
+          "x": "shared",
+          "y": "q",
+          "pp": -17.5,
+          "lo": -24.5,
+          "hi": -10.5,
+          "better": 10,
+          "worse": 45
+        },
+        {
+          "x": "shared",
+          "y": "noShare",
+          "pp": -1.5,
+          "lo": -4,
+          "hi": 0.5,
+          "better": 1,
+          "worse": 4
+        }
+      ]
+    },
+    {
+      "set": "breve",
+      "cap": 4096,
+      "n": 200,
+      "summary": [
+        {
+          "m": "ordered",
+          "opt": 70,
+          "visits": 4096,
+          "fallback": 0
+        },
+        {
+          "m": "q",
+          "opt": 85,
+          "visits": 4096,
+          "fallback": 0
+        },
+        {
+          "m": "noShare",
+          "opt": 68.5,
+          "visits": 3447.465,
+          "fallback": 0
+        },
+        {
+          "m": "shared",
+          "opt": 69,
+          "visits": 3450.455,
+          "fallback": 0
+        }
+      ],
+      "diff": [
+        {
+          "x": "shared",
+          "y": "ordered",
+          "pp": -1,
+          "lo": -4.5,
+          "hi": 2.5,
+          "better": 6,
+          "worse": 8
+        },
+        {
+          "x": "shared",
+          "y": "q",
+          "pp": -16,
+          "lo": -22,
+          "hi": -10,
+          "better": 7,
+          "worse": 39
+        },
+        {
+          "x": "shared",
+          "y": "noShare",
+          "pp": 0.5,
+          "lo": -1.5,
+          "hi": 2.5,
+          "better": 3,
+          "worse": 2
+        }
+      ]
+    },
+    {
+      "set": "lunga",
+      "cap": 1024,
+      "n": 200,
+      "summary": [
+        {
+          "m": "ordered",
+          "opt": 45.5,
+          "visits": 1024,
+          "fallback": 0
+        },
+        {
+          "m": "q",
+          "opt": 52.5,
+          "visits": 1024,
+          "fallback": 3
+        },
+        {
+          "m": "noShare",
+          "opt": 52.5,
+          "visits": 991.325,
+          "fallback": 0
+        },
+        {
+          "m": "shared",
+          "opt": 53.5,
+          "visits": 991.6,
+          "fallback": 0
+        }
+      ],
+      "diff": [
+        {
+          "x": "shared",
+          "y": "ordered",
+          "pp": 8,
+          "lo": 2.5,
+          "hi": 13.5,
+          "better": 26,
+          "worse": 10
+        },
+        {
+          "x": "shared",
+          "y": "q",
+          "pp": 1,
+          "lo": -6,
+          "hi": 8.5,
+          "better": 29,
+          "worse": 27
+        },
+        {
+          "x": "shared",
+          "y": "noShare",
+          "pp": 1,
+          "lo": -1,
+          "hi": 3,
+          "better": 3,
+          "worse": 1
+        }
+      ]
+    },
+    {
+      "set": "lunga",
+      "cap": 4096,
+      "n": 200,
+      "summary": [
+        {
+          "m": "ordered",
+          "opt": 52.5,
+          "visits": 4096,
+          "fallback": 0
+        },
+        {
+          "m": "q",
+          "opt": 62.5,
+          "visits": 4096,
+          "fallback": 0
+        },
+        {
+          "m": "noShare",
+          "opt": 53,
+          "visits": 3527,
+          "fallback": 0
+        },
+        {
+          "m": "shared",
+          "opt": 52.5,
+          "visits": 3544.435,
+          "fallback": 0
+        }
+      ],
+      "diff": [
+        {
+          "x": "shared",
+          "y": "ordered",
+          "pp": 0,
+          "lo": -2.5,
+          "hi": 2.5,
+          "better": 3,
+          "worse": 3
+        },
+        {
+          "x": "shared",
+          "y": "q",
+          "pp": -10,
+          "lo": -18,
+          "hi": -1.5,
+          "better": 26,
+          "worse": 46
+        },
+        {
+          "x": "shared",
+          "y": "noShare",
+          "pp": -0.5,
+          "lo": -1.5,
+          "hi": 0,
+          "better": 0,
+          "worse": 1
+        }
+      ]
+    }
+  ],
+  "timed": [
+    {
+      "set": "breve",
+      "ms": 50,
+      "n": 80,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "shared",
+          "opt": 66.25,
+          "visits": 587.84375,
+          "emergency": 0,
+          "avg": 48.56432,
+          "p95": 50.1727,
+          "over10": 2
+        },
+        {
+          "m": "q",
+          "opt": 84.375,
+          "visits": 800.70625,
+          "emergency": 0,
+          "avg": 50.29634,
+          "p95": 50.1532,
+          "over10": 2
+        }
+      ],
+      "diff": {
+        "x": "shared",
+        "y": "q",
+        "pp": -18.125,
+        "lo": -27.5,
+        "hi": -8.75,
+        "better": 2,
+        "worse": 18
+      }
+    },
+    {
+      "set": "breve",
+      "ms": 200,
+      "n": 40,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "shared",
+          "opt": 67.5,
+          "visits": 2252.5875,
+          "emergency": 0,
+          "avg": 184.44471,
+          "p95": 200.7636,
+          "over10": 0
+        },
+        {
+          "m": "q",
+          "opt": 85,
+          "visits": 3241.65,
+          "emergency": 0,
+          "avg": 200.21273,
+          "p95": 201.3744,
+          "over10": 0
+        }
+      ],
+      "diff": {
+        "x": "shared",
+        "y": "q",
+        "pp": -17.5,
+        "lo": -32.5,
+        "hi": -2.5,
+        "better": 2,
+        "worse": 9
+      }
+    },
+    {
+      "set": "lunga",
+      "ms": 50,
+      "n": 80,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "shared",
+          "opt": 54.375,
+          "visits": 605.6375,
+          "emergency": 0,
+          "avg": 49.11482,
+          "p95": 50.1973,
+          "over10": 1
+        },
+        {
+          "m": "q",
+          "opt": 48.75,
+          "visits": 805.1875,
+          "emergency": 0,
+          "avg": 50.19358,
+          "p95": 50.2207,
+          "over10": 1
+        }
+      ],
+      "diff": {
+        "x": "shared",
+        "y": "q",
+        "pp": 5.625,
+        "lo": -3.75,
+        "hi": 15.625,
+        "better": 11,
+        "worse": 7
+      }
+    },
+    {
+      "set": "lunga",
+      "ms": 200,
+      "n": 40,
+      "reps": 2,
+      "summary": [
+        {
+          "m": "shared",
+          "opt": 47.5,
+          "visits": 2242.6125,
+          "emergency": 0,
+          "avg": 184.75924,
+          "p95": 200.2262,
+          "over10": 0
+        },
+        {
+          "m": "q",
+          "opt": 61.25,
+          "visits": 3101.875,
+          "emergency": 0,
+          "avg": 200.09518,
+          "p95": 200.1216,
+          "over10": 0
+        }
+      ],
+      "diff": {
+        "x": "shared",
+        "y": "q",
+        "pp": -13.75,
+        "lo": -26.25,
+        "hi": -2.5,
+        "better": 1,
+        "worse": 7
+      }
+    }
+  ]
+}

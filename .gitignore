@@ -1,0 +1,14 @@
+# Archivi locali e materiali del progetto separato
+*.zip
+*.exe
+/PROMPT_MOTORE.md
+
+# Output riproducibili e configurazioni locali
+node_modules/
+/ricerca/.tools/
+/ricerca/build/
+.env
+.env.*
+!.env.example
+Thumbs.db
+Desktop.ini

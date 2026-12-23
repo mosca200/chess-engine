@@ -1,0 +1,185 @@
+{
+  "hash": {
+    "alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed",
+    "finali.mjs": "6b48eb017fa1eee9223e08b8c7681e7f79b788fd69255b7fbd436bf95684f094",
+    "pedone.mjs": "b77d6166b609582a437960c42346ce5b339bffcc87719418f0a4fd43cc4a38f9",
+    "ricerche.mjs": "7cb3552952d255b0d41199a5e3b3857ceb7f1438c5a9961849df55e0ecfd75bc",
+    "incrementale.mjs": "2b24346e3e19e38a439db788a525f4adc57f658ab1ef9b85f1149f882d0012c3",
+    "modello.mjs": "fc309c8517c68afec725d42109ec55887715ffc7225a117b6ef4e61c4e9ef7f9",
+    "autoapprendimento.mjs": "ab0a4e69ece0e8e0191a6f492a61d425078de11e005366a8ebe18ebceac43fd0",
+    "confronto.mjs": "1c520b2da09508862382b28aeae21c839a2433aa4a4f54f5e44a8b1bdf4abc4d"
+  },
+  "training": [
+    {
+      "k": "Q",
+      "paired": 2000,
+      "unfinished": 9,
+      "tied": 402,
+      "bWins": 666,
+      "aWins": 923
+    },
+    {
+      "k": "R",
+      "paired": 2000,
+      "unfinished": 28,
+      "tied": 383,
+      "bWins": 610,
+      "aWins": 979
+    },
+    {
+      "k": "P",
+      "paired": 2000,
+      "unfinished": 1369,
+      "tied": 508,
+      "bWins": 18,
+      "aWins": 105
+    }
+  ],
+  "validation": [
+    {
+      "k": "Q",
+      "n": 500,
+      "base": 69,
+      "learned": 71,
+      "swaps": 17,
+      "better": 11,
+      "worse": 1,
+      "ceiling": 87,
+      "pp": 2,
+      "lo": 0.8,
+      "hi": 3.4000000000000004
+    },
+    {
+      "k": "R",
+      "n": 500,
+      "base": 72,
+      "learned": 72.6,
+      "swaps": 12,
+      "better": 6,
+      "worse": 3,
+      "ceiling": 86.2,
+      "pp": 0.6,
+      "lo": -0.6,
+      "hi": 1.7999999999999998
+    },
+    {
+      "k": "P",
+      "n": 500,
+      "base": 93.6,
+      "learned": 93.6,
+      "swaps": 2,
+      "better": 0,
+      "worse": 0,
+      "ceiling": 96.8,
+      "pp": 0,
+      "lo": 0,
+      "hi": 0
+    }
+  ],
+  "test": [
+    {
+      "k": "Q",
+      "n": 1000,
+      "base": 70.1,
+      "learned": 71,
+      "swaps": 21,
+      "better": 11,
+      "worse": 2,
+      "ceiling": 87.9,
+      "pp": 0.9,
+      "lo": 0.2,
+      "hi": 1.6
+    },
+    {
+      "k": "R",
+      "n": 1000,
+      "base": 71.8,
+      "learned": 73.3,
+      "swaps": 33,
+      "better": 19,
+      "worse": 4,
+      "ceiling": 87.1,
+      "pp": 1.5,
+      "lo": 0.6,
+      "hi": 2.5
+    },
+    {
+      "k": "P",
+      "n": 1000,
+      "base": 92.2,
+      "learned": 92.2,
+      "swaps": 11,
+      "better": 0,
+      "worse": 0,
+      "ceiling": 96.3,
+      "pp": 0,
+      "lo": 0,
+      "hi": 0
+    }
+  ],
+  "model": {
+    "names": [
+      "stimaIniziale",
+      "stimaFinale",
+      "estremoBasso",
+      "estremoAlto",
+      "dispersione",
+      "logVisite",
+      "risposte",
+      "mediaRisposte",
+      "margineSecondaDifesa",
+      "risposteVicine",
+      "varianzaRisposte",
+      "quotaApprofondite",
+      "conclusa"
+    ],
+    "mu": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sd": [
+      0.04786154252569193,
+      0.04262443434386574,
+      0.051121518607923015,
+      0.049961565550090015,
+      0.024692730780889807,
+      1.603542917620302,
+      1.831733051786824,
+      0.03637713433011623,
+      0.021735913477409594,
+      1.8695483799494739,
+      0.001175590530549096,
+      0.47366163692673385,
+      0.19794327758380226
+    ],
+    "w": [
+      -0.03307570327587095,
+      0.053083119926320345,
+      0.027326599783229755,
+      0.06416393290120506,
+      -0.06978968166523793,
+      -0.07175360440521981,
+      -0.011777098724307735,
+      0.05425265490224514,
+      0.028370931697979426,
+      0.010289692073741865,
+      0.0012049882467712746,
+      0.05935013031724182,
+      -0.04384286538603149
+    ],
+    "offset": 0,
+    "lambda": 0.1,
+    "n": 9188
+  }
+}

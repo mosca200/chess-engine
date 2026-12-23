@@ -1,0 +1,120 @@
+<div id="kpk-casi">
+  <style>
+    #kpk-casi {display:grid; gap:14px; container-type:inline-size}
+    #kpk-casi .bodyk {display:grid; grid-template-columns:minmax(210px, 1fr) minmax(178px, .92fr); gap:22px; align-items:center}
+    #kpk-casi .chess {width:100%; display:block; min-width:0; max-width:342px; justify-self:center}
+    #kpk-casi .board {width:100%; display:block; aspect-ratio:1}
+    #kpk-casi .read {display:grid; gap:12px}
+    #kpk-casi .key {display:grid; gap:4px}
+    #kpk-casi .mark {display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+    #kpk-casi .good {background:var(--green)}
+    #kpk-casi .bad {background:var(--red)}
+    #kpk-casi .result {display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px}
+    #kpk-casi .result b {font-weight:500; font-size:1.15em}
+    #kpk-casi .coord {font-size:3.1px; fill:var(--foreground)}
+    #kpk-casi .chessman {font:8.8px "Segoe UI Symbol","DejaVu Sans","Noto Sans Symbols 2",serif; fill:var(--foreground)}
+    @container(max-width:475px) {
+      #kpk-casi .bodyk {grid-template-columns:1fr; gap:12px}
+      #kpk-casi .chess {max-width:290px}
+      #kpk-casi .read {grid-template-columns:1fr 1fr; gap:12px}
+      #kpk-casi .both {grid-column:1/-1}
+    }
+  </style>
+  <div>
+    <h3>Due finali di pedone, una sola mossa vincente</h3>
+    <div class="text-small text-muted">Bianco al tratto · Esito con difesa perfetta</div>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">Posizione
+      <select class="form-select" data-field="example">
+        <option value="0">Corsa alla promozione</option>
+        <option value="1">Direzione del re</option>
+      </select>
+    </label>
+    <label class="form-label">Limite di visite
+      <select class="form-select" data-field="limit">
+        <option value="128">128</option>
+        <option value="512" selected>512</option>
+        <option value="2048">2.048</option>
+      </select>
+    </label>
+  </div>
+  <div class="bodyk">
+    <div class="chess"><svg class="board" viewBox="0 0 86 86" role="img"></svg></div>
+    <div class="read" aria-live="polite">
+      <div class="key"><h3>Alpha-beta</h3><div data-label="ab" class="result"></div></div>
+      <div class="key"><h3>Costo di confutazione</h3><div data-label="cost" class="result"></div></div>
+      <div class="both key"><div class="text-muted text-small">Unica mossa vincente</div><strong data-label="win"></strong></div>
+    </div>
+  </div>
+</div>
+<script>
+(()=>{
+  const root=document.getElementById('kpk-casi');
+  const board=root.querySelector('svg');
+  const which=root.querySelector('[data-field=example]');
+  const limit=root.querySelector('[data-field=limit]');
+  const data=[
+    {pieces:{h3:'♔',a5:'♙',e7:'♚'},alt:'Re bianco h3, pedone bianco a5, re nero e7',win:'a5a6',
+      128:['h3g2','h3g2'],512:['h3g2','a5a6'],2048:['a5a6','a5a6']},
+    {pieces:{e3:'♔',c4:'♙',f6:'♚'},alt:'Re bianco e3, pedone bianco c4, re nero f6',win:'e3d4',
+      128:['e3d4','e3d4'],512:['e3d4','e3e4'],2048:['e3d4','e3d4']}
+  ];
+  const name=m=>m.slice(0,2)+' → '+m.slice(2);
+  const point=s=>[10+'abcdefgh'.indexOf(s[0])*10,5+(8-Number(s[1]))*10];
+  const svg=(tag,attrs,text)=>{
+    const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for (const [k,v] of Object.entries(attrs)) el.setAttribute(k,String(v));
+    if(text!=null) el.textContent=text;
+    board.append(el);
+  };
+  function draw(){
+    const p=data[Number(which.value)], moves=p[limit.value];
+    board.replaceChildren();
+    board.setAttribute('aria-label',p.alt+'. Alpha-beta '+name(moves[0])+'. Costo di confutazione '+name(moves[1]));
+    for(let i=0;i<8;i++){
+      svg('text',{x:10+i*10,y:84.2,class:'coord','text-anchor':'middle'},'abcdefgh'[i]);
+      svg('text',{x:2,y:6+i*10,class:'coord','text-anchor':'middle'},8-i);
+      for(let j=0;j<8;j++){
+        const tint=(i+j)%2?25:6;
+        svg('rect',{x:5+i*10,y:j*10,width:10,height:10,fill:'color-mix(in srgb,var(--foreground) '+tint+'%,var(--background))'});
+      }
+    }
+    for(const move of new Set(moves)){
+      const [x,y]=point(move), [u,v]=point(move.slice(2)), angle=Math.atan2(v-y,u-x)*180/Math.PI;
+      const ink=move===p.win?'var(--green)':'var(--red)';
+      const d=Math.hypot(u-x,v-y);
+      svg('path',{d:'M 4 0 H '+(d-2),transform:'translate('+x+' '+y+') rotate('+angle+')',stroke:ink,'stroke-width':1.35});
+      svg('path',{d:'M0 0 L-3.5 -2.35 L-3.5 2.35 Z',transform:'translate('+u+' '+v+') rotate('+angle+')',fill:ink});
+    }
+    for(const [s,piece] of Object.entries(p.pieces)){
+      const [x,y]=point(s);
+      svg('text',{x,y:y+3.1,class:'chessman','text-anchor':'middle'},piece);
+    }
+    ['ab','cost'].forEach((key,i)=>{
+      const el=root.querySelector('[data-label='+key+']');
+      const a=document.createElement('b'), b=document.createElement('span'), dot=document.createElement('span');
+      const ok=moves[i]===p.win;
+      a.textContent=name(moves[i]);
+      dot.className='mark '+(ok?'good':'bad');
+      b.append(dot,ok?'Vittoria':'Patta');
+      el.replaceChildren(a,b);
+    });
+    root.querySelector('[data-label=win]').textContent=(p.pieces[p.win.slice(0,2)]==='♙'?'Pedone ':'Re ')+name(p.win);
+  }
+  function restore(state){
+    const v=state?.modelContent;
+    which.value=v?.esempio===2?'1':'0';
+    limit.value=[128,512,2048].includes(v?.visite)?String(v.visite):'512';
+    draw();
+  }
+  function change(){
+    draw();
+    window.openai?.setWidgetState?.({modelContent:{esempio:1+Number(which.value),visite:Number(limit.value)},privateContent:null}).catch(()=>{});
+  }
+  which.addEventListener('change',change);
+  limit.addEventListener('change',change);
+  window.addEventListener('openai:set_globals',e=>{if(e.detail?.globals && 'widgetState' in e.detail.globals)restore(e.detail.globals.widgetState)});
+  restore(window.openai?.widgetState);
+})();
+</script>
