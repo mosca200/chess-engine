@@ -1,61 +1,48 @@
 # Istruzioni dell’orchestratore
 
-**Incarico attivo `T03-02` · Conviene verificare ancora la favorita prima di esaminare le rivali?**
+**Incarico attivo `T03-03` · Il risparmio della conferma si ripete su 960 posizioni nuove?**
 
-Lavora nel repository [mosca200/chess-engine](https://github.com/mosca200/chess-engine). Rispondi in italiano. Esegui un solo esperimento della tappa 3. La decisione da studiare è se spendere una domanda sulla favorita oppure passare subito alla prima rivale. Misura il costo fino alla chiusura del livello, compresi i tentativi inutili.
+Lavora nel repository [mosca200/chess-engine](https://github.com/mosca200/chess-engine). Rispondi in italiano. **Esegui una sola replica a profondità 4 con il motore invariato.** Cambia il campione. Mantieni fissi i metodi, la profondità e il criterio di decisione.
 
-## Riesame di T03-01
+## Riesame di T03-02
 
-Approvo la consegna [46e50e9](https://github.com/mosca200/chess-engine/commit/46e50e9deef978fd2cbdd827ef7186151424aac4). Il [rapporto](ricerca/runs/20261223T222011512Z-T03-01-d4/risultati.md) documenta 2.880 ricerche complete e nessuna divergenza di mossa nei 3.840 confronti per livello. Al quarto livello SogliaU3 aggiunge 670 visite rispetto a Soglia, pari a +0,0182% con intervallo al 95% da −0,3258% a +0,4280%. L’esito è inconcludente. **U3 resta disattivata e non viene estesa.**
+Approvo la [consegna e0cf428](https://github.com/mosca200/chess-engine/commit/e0cf4288832bb07e155dcabf8f8004ee9c0e6a80) e autorizzo la replica. Il [rapporto](ricerca/runs/20261223T224025893Z-T03-02-d4/risultati.md) documenta 2.880 ricerche complete e 3.840 confronti per livello senza divergenze di mossa. Rispetto a Soglia, la conferma ha risparmiato 40.441 visite al quarto livello (−1,1006%, IC 95% da −2,2231% a −0,0336%). Il tempo esterno totale fino a d4 è sceso dello 0,7073%.
 
-In 175 delle 271 posizioni in cui cambia l’ordine delle domande il costo in visite resta identico. Proviamo a cambiare la soglia che le rivali devono superare. Se la favorita dimostra un valore minimo più alto, alcune rivali potrebbero diventare meno costose da escludere. La domanda in più potrebbe anche costare più del lavoro risparmiato.
+Il risultato supera il criterio stabilito, ma il costo aumenta in 186 FEN su 320. Anche quando la conferma alza il minimo della favorita, solo 82 casi su 207 risparmiano visite. **SogliaConferma rimane disattivata.** La nuova prova deve chiarire quanto sia ripetibile il vantaggio e quanto spazio esista per un futuro selettore.
 
-## Prima di cominciare
+## Avvio e perimetro
 
-1. Controlla lo stato di Git, esegui `git fetch origin` e leggi `git show origin/main:ORCHESTRATORE.md`. Se l’identificativo attivo è diverso da quello ricevuto, segnala il cambio e fermati.
-2. Aggiorna la copia di lavoro preservando le modifiche locali. Leggi [STATO.md](ricerca/STATO.md), [le convenzioni del motore](ricerca/README.md) e la tappa 3 del [piano](PROMPT_ALGORITMO.md). Questo incarico autorizza il passo successivo al riesame e ne delimita il contenuto.
-3. Se `T03-02` è già consegnato, restituisci il link al commit e i risultati. Se è in corso riparti dalla prima verifica aperta.
+1. Controlla lo stato di Git, esegui `git fetch origin` e leggi `git show origin/main:ORCHESTRATORE.md`. Se l’incarico attivo è cambiato, segnala il cambio e fermati. Aggiorna la copia preservando il lavoro locale. Se `T03-03` è già consegnato, restituisci il link al commit e i risultati. Altrimenti riprendi dalla prima verifica aperta.
+2. Leggi [STATO.md](ricerca/STATO.md), [le istruzioni di misura](ricerca/README.md), il [piano](PROMPT_ALGORITMO.md) e il [campionamento del pilota](laboratorio/tattica/misura-sfida.mjs). Questo incarico autorizza solo la replica descritta qui.
+3. Mantieni `ricerca/src/`, configurazione del motore e parametri di ricerca identici a `e0cf428`. Verifica i sorgenti contro Git e registra hash del binario e della suite Release superata. Riutilizza la build verificata se corrisponde, altrimenti ricompila e ripeti la suite. Sono ammesse modifiche agli strumenti di campionamento, verifica e misura e alla loro documentazione in `ricerca/`. Conserva la riproducibilità degli archivi precedenti. Nessuna nuova euristica, addestramento o modifica ai valori predefiniti.
 
-## Unica modifica alla ricerca
+## Congela il campione prima delle misure
 
-Aggiungi una modalità UCI sperimentale separata, `SogliaConferma`, derivata da Soglia originale. Mantieni AlphaBeta predefinito, Soglia come controllo e PVS come riferimento. Lascia riproducibili le prove precedenti. Nessuna combinazione con U3, nessuna regolazione sul campione e nessun addestramento in questo incarico.
+- Seleziona **480 problemi brevi e 480 lunghi** dal database di problemi Lichess con gli stessi criteri tattici del pilota. Richiedi `middlegame`, almeno uno fra `advantage` e `crushing`, assenza di `mate`, 4 semimosse nel campo originale per le brevi o almeno 6 per le lunghe. Applica la prima mossa del file, verifica la legalità della sequenza e usa la posizione dopo la prima mossa, con almeno dieci pezzi e due mosse legali. Passa al motore solo la FEN.
+- Ricostruisci l’elenco dei **1.760 problemi storici** dai registri del laboratorio, comprese le 320 FEN di sviluppo. Ricava gli identificativi delle partite dal frammento originale. Escludi problemi, partite e posizioni già usati. Nel nuovo campione una sola radice per partita. Elimina anche trasposizioni e simmetrie che preservano le regole, confrontando i primi quattro campi della FEN normalizzata. Registra colori al tratto, famiglie di apertura se disponibili, esclusioni e controlli di sovrapposizione.
+- Parti da `laboratorio/lichess-inizio.zst`. Se insufficiente, usa un prefisso più ampio della [stessa fonte pubblica](https://database.lichess.org/#puzzles) in una cartella separata, senza sovrascrivere il frammento storico. Leggi solo righe complete. Fissa come bacino le prime 32.768 righe di dati del prefisso ampliato, estendendolo per blocchi di altrettante righe solo se mancano casi idonei. Registra fonte, licenza, data, dimensione e hash. Conserva i dati necessari a ricostruire l’estrazione senza dipendere da futuri aggiornamenti della fonte.
+- Ordina i candidati per ID, applica una permutazione riproducibile con seme `30303` e prendi i primi casi idonei fino alle due quote. Prima di avviare le ricerche salva il manifesto con ID, partita, gruppo, FEN, calendario e hash. Controlla le mosse legali con il generatore indipendente già usato. Non scegliere o sostituire posizioni in base a risultati, tempi o attivazione della conferma. Se la fonte è inaccessibile e mancano casi, conserva il campione disponibile e indica il limite. Una prova parziale non vale come replica completa.
 
-1. **Solo a profondità 4**, segui Soglia fino alla prima volta in cui interrogherebbe una rivale. Chiama A la favorita secondo le regole originali e B la rivale che il controllo sceglierebbe. Se il livello si chiude prima, non intervenire.
-2. In quel solo momento conta le rivali ammissibili. Una rivale che precede A nello spareggio deve poter raggiungere `L(A)`, le altre devono poter raggiungere `L(A)+1`. Intervieni se restano almeno due rivali ammissibili, A ha già alzato il proprio limite inferiore con una risposta completa in questo livello e `L(A) < U(A)`. Se manca una condizione, prosegui con Soglia per tutto il livello.
-3. Quando le condizioni valgono, prima di B chiedi una volta **«A vale almeno L(A)+1?»** con la consueta finestra unitaria. Se la risposta è positiva, aggiorna L con il valore restituito. Se è negativa, U deve scendere a L, dato che i valori sono interi. Usa i normali controlli sui limiti e tratta ogni contraddizione come errore.
-4. Ricalcola la decisione con Soglia originale. B può anche essere ormai esclusa. Nessuna seconda conferma, neppure se cambia la favorita. Conserva gli effetti ordinari della domanda sulla tabella delle trasposizioni. Non cambiare precedenze, stima iniziale, trattamento dei reclami, valutatore, quiescenza, memoria o gestione del tempo. Azzera lo stato della variante a ogni `go`.
+## Protocollo congelato
 
-## Correttezza prima delle misure
+Riprendi T03-02 con `Soglia`, `SogliaConferma` e `PVS`. Un solo eseguibile, un thread, TT da 120 MiB con generazione nuova per ricerca, riscaldamento fuori campione e `go depth 4`. Tre repliche appaiate per posizione e metodo con rotazione bilanciata come in T03-02, seme `20261223`. Sono previste **8.640 ricerche cronometrate** e **1.920 tracce separate** dei due metodi a soglia. Misura da `go` a `bestmove`, includendo selezione e conferma, senza scritture su disco nell’intervallo.
 
-- Aggiungi casi piccoli a d4 con conferma riuscita e fallita, verifica l’assenza di conferma con una sola rivale o con intervallo chiuso e copri lo spareggio. Usa minimax esaustivo con e senza TT per controllare mossa, intervalli e risposte. Per le condizioni difficili da raggiungere sulla scacchiera sono ammessi anche test diretti del selettore.
-- Interrompi durante la conferma e verifica che resti disponibile la decisione completa di d3. Verifica anche il limite di una sola conferma, l’isolamento tra ricerche e l’assenza di nuove conferme agli altri livelli.
-- Ricompila in Release e supera la suite completa. Sulle 320 FEN richiedi stessi nodi, mosse e intervalli fra Soglia e variante fino a d3. A d4 verifica con tracce separate il prefisso identico fino al punto di scelta, incluse soglie, risposte e visite. Quando la variante non interviene, richiedi identità per tutto il livello.
-- A ogni profondità completata la mossa deve coincidere con quella di PVS e il punteggio PVS deve rientrare in entrambi gli intervalli. Verifica i riferimenti contro T03-01. Isola e correggi eventuali divergenze prima di interpretare i costi.
+Verifica la riproducibilità dei conteggi. A ogni livello richiedi stessa mossa dei tre metodi e punteggio PVS contenuto nei due intervalli. Fino a d3 i metodi a soglia devono avere stessi nodi e limiti. A d4 controlla il prefisso comune fino all’intervento, l’intero livello quando manca e il saldo `C − Q − V` quando avviene. Conserva le anomalie e i casi incompleti. Se emerge un difetto del motore, isola la posizione e documentalo senza cambiare il candidato durante la replica.
 
-## Prova appaiata e criterio di decisione
+## Decisione fissata prima della raccolta
 
-Riusa il protocollo di T03-01 con `SogliaConferma` al posto di `SogliaU3`. Tutte le 320 FEN, 160 brevi e 160 lunghe, stesso eseguibile, un thread, TT da 120 MiB con generazione nuova, riscaldamento esterno e tre repliche appaiate con rotazione bilanciata dei tre metodi. Esegui `go depth 4`. Cronometra da `go` a `bestmove` includendo selezione e conferma. Tieni scritture e tracce diagnostiche fuori dai tempi.
+**Misura primaria sulle sole 960 nuove FEN.** Per ciascuna conta una volta le visite aggiuntive d4, pari al cumulativo d4 meno il cumulativo d3. Includi anche le posizioni senza conferma. Calcola `100 × (Σ SogliaConferma − Σ Soglia) / Σ Soglia`. Replica l’intervallo percentile al 95% di T03-02 con 10.000 ricampionamenti appaiati per FEN, seme `123456789`, ricalcolando il rapporto delle somme. Tieni separati tutti i risultati storici.
 
-**Misura primaria.** Usa le visite del solo quarto livello, cumulativo d4 meno cumulativo d3. Verifica la riproducibilità delle repliche e conta ogni FEN una volta, incluse quelle senza intervento. Calcola `100 × (Σ variante − Σ Soglia) / Σ Soglia` e l’intervallo al 95% con gli stessi 10.000 ricampionamenti appaiati per FEN di T03-01, ricalcolando il rapporto delle somme. Intervallo sotto zero significa risparmio, sopra zero aggravio, se include zero esito inconcludente.
+- Considera replicato il risparmio in visite se l’intero intervallo è sotto zero. Se include zero l’esito è inconcludente, se è sopra zero c’è un aggravio.
+- Raccomanda di proseguire con questa variante solo a campione completo, con controlli superati, risparmio replicato e tempo esterno totale fino a d4 non superiore a Soglia. Riporta a parte l’incertezza del tempo totale relativo, ricampionando FEN con le tre repliche appaiate insieme. Distingui il segno osservato dall’evidenza di un vantaggio temporale.
+- Riporta nodi cumulativi, tempi appaiati, mediana, p95, confronto con PVS, conteggi di miglioramenti, parità e peggioramenti, risultati per lunghezza, costi delle conferme riuscite e fallite e i due casi estremi. Nessuna conclusione sulla forza di gioco.
 
-**Costo pratico.** Riporta anche nodi cumulativi, tempi esterni totali, differenze appaiate, mediana, p95 e confronto con PVS. Distingui le posizioni migliorate, equivalenti e peggiorate. Raccomanda di estendere la prova solo se le verifiche sono superate, l’intervallo primario è interamente sotto zero e il tempo esterno totale osservato non aumenta rispetto a Soglia. Lascia comunque la modalità disattivata. Non dedurre Elo da queste misure.
-
-## Quanto lavoro fa risparmiare la verifica?
-
-Dividi il costo di Soglia a d4 in due parti usando le tracce. La prima comprende la visita della radice e tutte le domande che precedono la prima verifica di una rivale. La seconda va da quella verifica inclusa alla chiusura del livello. Se nessuna rivale viene interrogata, assegna tutto alla prima parte. Riporta la quota di visite di ciascuna parte sul totale e i motivi delle mancate attivazioni.
-
-Per ogni FEN con intervento conserva separatamente i dati disponibili **prima** della scelta (A, B, intervalli, soglie, precedenze, numero di rivali e visite già spese) e gli esiti osservati **dopo**. Registra di quanto sale L, quante rivali escono subito e tre costi in visite.
-
-- `C` è il costo residuo del controllo, inclusa la prima domanda a B.
-- `Q` è il costo della sola conferma.
-- `V` è il costo residuo della variante dopo la conferma.
-
-Verifica per ogni coppia che `C − Q − V` coincida con le visite d4 risparmiate rispetto al controllo. Riepiloga conferme riuscite e fallite, risparmi netti, parità e aggravi. Mostra la FEN e le domande decisive per il maggior risparmio e il maggior aggravio, se presenti. Queste distinzioni servono alla diagnosi. Non usare l’esito futuro per decidere quando intervenire.
+**Margine per l’autoapprendimento.** Come sola diagnosi calcola `Σ min(visite d4 Soglia, visite d4 SogliaConferma)`, scegliendo a posteriori il metodo meno costoso in ciascuna FEN. Confronta questo totale con entrambi i metodi fissi e PVS. È il miglior costo teorico per questa singola scelta binaria con previsione perfetta e gratuita. Sul vecchio campione si potevano risparmiare al massimo 87.528 visite rispetto a Soglia, contro 291.256 di distacco da PVS. Verifica se sul nuovo campione anche una scelta perfetta lascerebbe un divario. Non usare dati futuri nella ricerca.
 
 ## Consegna su Git
 
-Lavora in `ricerca/`. Conserva gli archivi storici e la possibilità di ricostruirne i riepiloghi. Documenta i comandi riproducibili e salva configurazione, semi, hash, misure grezze compresse, tracce, dati appaiati per FEN e rapporto in `ricerca/runs/<id>/`. Aggiorna `ricerca/STATO.md` con copertura, risultati, limiti e raccomandazione. Anche un esito negativo è valido. Se restano problemi o prove mancanti, documentali.
+Documenta comandi riproducibili, configurazione, tempi, limiti e decisione. Conserva manifesto, misure grezze compresse, tracce, dati appaiati e rapporto in `ricerca/runs/<id>/`. Verifica che il riepilogo sia ricostruibile dai file archiviati. Aggiorna `ricerca/STATO.md`. Anche un risultato negativo o inconcludente è utile.
 
-Crea un commit con `T03-02` e i soli file pertinenti. Lascia `ORCHESTRATORE.md` al direttore. Pubblica su `origin/main` senza forzare né sovrascrivere cambiamenti altrui. Verifica il commit remoto e restituisci il link con una breve sintesi. Se il push è impedito indica il motivo e dove si trova il lavoro.
+Crea un commit con `T03-03` e i soli file pertinenti. Lascia `ORCHESTRATORE.md` al direttore. Pubblica su `origin/main` senza forzare né sovrascrivere modifiche altrui. Verifica il commit remoto e restituisci il link con una breve sintesi. Se il push è impedito indica il motivo e dove si trova il lavoro.
 
 **Fermati per il riesame.**
