@@ -1,4 +1,72 @@
-# T03-02 · Consegnato per il riesame
+# T03-03 · Replica consegnata per il riesame
+
+**24 dicembre 2026 · Risparmio replicato.** Su 960 nuove posizioni SogliaConferma riduce di **268.326** le visite del quarto livello rispetto a Soglia (**−2,5051%, IC 95% da −3,6667% a −1,4675%**). Il tempo esterno totale fino a d4 scende di **1.469,094 ms (−1,6476%, IC 95% da −2,5096% a −0,8547%)**. Il campione è completo e i controlli sono superati. Secondo il [criterio del direttore](https://github.com/mosca200/chess-engine/blob/4024c727b7ee2f5d3649572261a5df1b00e3b6de/ORCHESTRATORE.md) raccomando di **proseguire con la variante**. SogliaConferma resta disattivata. AlphaBeta resta predefinito.
+
+[Rapporto](runs/20261223T230937570Z-T03-03-d4/risultati.md) · [Risultati numerici](runs/20261223T230937570Z-T03-03-d4/risultati.json) · [Dati appaiati](runs/20261223T230937570Z-T03-03-d4/coppie.csv) · [Tempi per replica](runs/20261223T230937570Z-T03-03-d4/posizioni.csv) · [Manifesto](runs/20261223T230937570Z-T03-03-d4/manifest.json) · [Riproduzione](README.md#t03-03--replica-su-960-posizioni) · [Controlli e ricostruzione](runs/20261223T230937570Z-T03-03-d4/verifica-strumenti.log)
+
+## Campione e controlli
+
+Ho ricostruito i [1.760 problemi storici](runs/20261223T230937570Z-T03-03-d4/storico.jsonl.gz) dai registri del laboratorio, comprese le 320 FEN di sviluppo. Dopo i filtri su ID, lunghezza e temi, il frammento storico conteneva solo 454 brevi. Il [prefisso di 4 MiB](replica/dati/fonte.json) dello stesso [database Lichess](https://database.lichess.org/#puzzles) coincide nei primi 512 KiB con l’originale. Dal bacino delle prime 32.768 righe complete, ordinate per ID e permutate con seme `30303`, sono bastate 4.300 righe per raggiungere 480 brevi e 480 lunghe. Ho conservato [esclusioni](runs/20261223T230937570Z-T03-03-d4/esclusioni.jsonl.gz) e [controlli di sovrapposizione](runs/20261223T230937570Z-T03-03-d4/campione.json).
+
+Le 960 radici provengono da 960 partite diverse, senza riusi interni o storici per ID, partita, posizione normalizzata o simmetria ammessa. Il Bianco è al tratto in 504 FEN, il Nero in 456. Sono note 58 famiglie di apertura per 284 problemi, di cui 53 famiglie presenti anche nello storico. chess.js 1.4.0 ha verificato tutte le sequenze e concorda con il [generatore C++](runs/20261223T230937570Z-T03-03-d4/generatore.jsonl.gz) su 34.930 mosse legali. Manifesto e [calendario](runs/20261223T230937570Z-T03-03-d4/calendario.jsonl.gz) sono stati congelati e ricontrollati prima delle ricerche. Al motore è stata passata solo la FEN.
+
+Il confronto Git con [e0cf428](https://github.com/mosca200/chess-engine/commit/e0cf4288832bb07e155dcabf8f8004ee9c0e6a80) conferma sorgenti e configurazione invariati. Tutti i 24 hash corrispondono alla [suite Release superata](runs/20261223T223835200Z-T03-02/verifica.json), riutilizzata con il suo binario. SHA-256 del resoconto della suite `b4a630fcae4fcdbb95b0dff31f7dc8e37b2486cec91bc5c29b16151675b7b42a`, del motore `bcdc3a281f09d14dcbc84a50ead76d4aa8e0e4b451197c5932cc8423556826f3`.
+
+Un thread, TT da 120 MiB rinnovata logicamente a ogni ricerca, sei riscaldamenti fuori campione, rotazione di T03-02 con seme `20261223`. Tre repliche appaiate per ciascun metodo. Cronometro da `go depth 4` a `bestmove`, comprese selezione e conferma. Nessuna scrittura del programma di misura nell’intervallo.
+
+- Tutte le [8.640 ricerche cronometrate](runs/20261223T230937570Z-T03-03-d4/misure.jsonl.gz) sono complete e riproducono i conteggi. In 11.520 terne per livello la mossa coincide e il punteggio PVS rientra in entrambi gli intervalli. Fino a d3 coincidono anche nodi e limiti degli algoritmi a soglia in tutti gli 8.640 confronti.
+- Le [1.920 tracce separate](runs/20261223T230937570Z-T03-03-d4/tracce.jsonl.gz) riproducono le misure. A d4 coincidono le 11.243 domande del prefisso, incluse soglie, risposte e visite. Nei 173 casi senza conferma coincide tutto il livello. In tutti i 787 interventi torna il saldo C − Q − V. [Nessuna anomalia](runs/20261223T230937570Z-T03-03-d4/anomalie.json).
+- L’intera [raccolta](runs/20261223T230937570Z-T03-03-d4/raccolta.json) è durata 331,955 s. Sono stati ricostruiti byte per byte i sei prodotti del riepilogo. Verificati anche gli archivi di T02-01C, T03-01 e T03-02, tenuti separati dalle stime della replica.
+
+## Confronti sulle sole nuove FEN
+
+| Metodo | Visite d1–d3 | Solo d4 | Visite d1–d4 | Esterno totale (ms) | Mediana (ms) | p95 (ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| SogliaConferma | 2.954.837 | 10.443.039 | 13.397.876 | 87.693,968 | 23,067 | 78,685 |
+| Soglia | 2.954.837 | 10.711.365 | 13.666.202 | 89.163,062 | 23,514 | 80,572 |
+| PVS | 2.946.600 | 9.924.540 | 12.871.140 | 85.049,579 | 22,723 | 78,680 |
+
+Il costo del quarto livello è il cumulativo d4 meno il cumulativo d3, una volta per FEN anche senza conferma. I tempi comprendono tutte le 2.880 ricerche per metodo. Gli intervalli percentili usano 10.000 ricampionamenti appaiati per FEN con seme `123456789`, ricalcolando il rapporto delle somme. Per il tempo si tengono insieme le tre repliche. Il criterio richiedeva che il tempo osservato non aumentasse. Anche l’intervallo del tempo resta sotto zero nelle condizioni della prova.
+
+- Rispetto a Soglia, la variante risparmia 403.950 visite in 246 FEN, pareggia in 179 e aggiunge 135.624 visite in 535. Il risparmio netto è di 201.512 visite nelle brevi (−3,9526%) e 66.814 nelle lunghe (−1,1903%). Entrambi gli intervalli per lunghezza sono sotto zero.
+- La mediana delle differenze esterne appaiate è +0,024 ms e il p95 è +2,198 ms. Sulla media delle tre repliche la variante è più rapida in 449 FEN e più lenta in 511. Il vantaggio sul totale dipende dall’entità dei risparmi.
+- PVS conserva il costo totale minore. SogliaConferma usa il 5,2244% di visite in più al quarto livello, il 4,0924% in più sul cumulativo e il 3,1092% di tempo esterno in più rispetto a PVS.
+
+## Diagnosi della scelta
+
+Le [informazioni disponibili prima della scelta](runs/20261223T230937570Z-T03-03-d4/prima.jsonl) sono separate dagli [esiti](runs/20261223T230937570Z-T03-03-d4/dopo.jsonl). C è il lavoro residuo di Soglia dalla prima rivale compresa, Q la conferma, V il lavoro successivo della variante. Nessuna rivale è esclusa immediatamente.
+
+| Esito | FEN | C | Q | V | Risparmio C − Q − V | Meno / uguali / più visite |
+|---|---:|---:|---:|---:|---:|---:|
+| Il minimo sale | 614 | 5.816.882 | 90.147 | 5.396.764 | +329.971 | 245 / 0 / 369 |
+| Il minimo resta invariato | 173 | 1.442.213 | 71.478 | 1.432.380 | −61.645 | 1 / 6 / 166 |
+| Interventi | 787 | 7.259.095 | 161.625 | 6.829.144 | +268.326 | 246 / 6 / 535 |
+
+In `08Bsg`, 57 visite alzano il minimo di `c2b3` da 27 a 351 e il risparmio netto è di 30.503 visite. In `01L4j` la conferma di `b6c4` costa 9.844 visite senza alzare il minimo di 134. Il resto della ricerca costa come in Soglia.
+
+**Una scelta perfetta e gratuita lascerebbe un divario da PVS.** Sommando a posteriori il minimo per FEN si ottengono 10.307.415 visite a d4. Sono 403.950 in meno di Soglia e 135.624 in meno di SogliaConferma. Del distacco iniziale di 786.825 visite da PVS ne restano **382.875 (+3,8579%)**. È il limite per questa sola scelta binaria. Nessun selettore addestrato o usato nella ricerca.
+
+La prova riguarda questi mediogiochi tattici a d4. Il ricampionamento assume FEN indipendenti, con possibili affinità di apertura e motivi tattici. I tempi dipendono da macchina e carico. Nessuna conclusione sulla forza di gioco. Lavoro fermo per il riesame.
+
+### Resoconto copiabile
+
+```text
+T03-03 · Replica a d4, motore e parametri di e0cf428 invariati.
+Modifica del solo campione e degli strumenti in ricerca/replica.
+File in ricerca/runs/20261223T230937570Z-T03-03-d4/, rapporto risultati.md.
+node .\ricerca\replica\riepilogo.mjs 20261223T230937570Z-T03-03-d4 --verifica
+Attese e osservate 960 nuove FEN, 8.640 misure e 1.920 tracce, zero difetti rilevati.
+SogliaConferma − Soglia a d4 = −268.326 visite (−2,5051%, IC 95% da −3,6667% a −1,4675%).
+Tempo totale −1,6476% (IC 95% da −2,5096% a −0,8547%). Raccolta 331,955 s.
+Aggravio in 535 FEN, massimo +9.844 visite in 01L4j.
+Scelta perfetta 10.307.415 visite, ancora +382.875 rispetto a PVS.
+Risparmio replicato. Raccomando di proseguire, variante disattivata.
+Prossima prova da assegnare dal direttore dopo il riesame.
+```
+
+---
+
+# T03-02 · Resoconto storico approvato in T03-03
 
 **23 dicembre 2026. A profondità 4 SogliaConferma risparmia 40.441 visite rispetto a Soglia.** La variazione del costo del solo quarto livello è **−1,1006%**, con **IC 95% da −2,2231% a −0,0336%**. Il tempo esterno totale fino a d4 diminuisce di **219,154 ms (−0,7073%)**. Le verifiche sono superate. Secondo il [criterio del direttore](https://github.com/mosca200/chess-engine/blob/6567e2359e7c8e5e9ed11aedb707cf574133ee48/ORCHESTRATORE.md) raccomando di **estendere la prova**. La variante resta disattivata in attesa del riesame.
 

@@ -15,6 +15,66 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 
 `verifica.ps1` esegue in serie regole, confronto con chess.js, minimax, interruzioni e protocollo con partita. Interrompe la suite al primo errore con stato diverso da zero. Ogni esecuzione scrive una nuova cartella in `ricerca/runs` con data UTC e millisecondi, riepilogo, hash dei file, tempi e log. I test C++ usano controlli attivi anche con `NDEBUG`. Per una copia priva del solo modulo Node, ripristinarlo dal lockfile in **una copia separata** del laboratorio con `npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund`. Il motore resta indipendente da Node e da altri motori.
 
+## T03-03 · Replica su 960 posizioni
+
+Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/4024c727b7ee2f5d3649572261a5df1b00e3b6de/ORCHESTRATORE.md) fissa la replica a d4. Il [rapporto](runs/20261223T230937570Z-T03-03-d4/risultati.md) usa unicamente le 960 nuove posizioni. Il motore e la configurazione sono quelli di [e0cf428](https://github.com/mosca200/chess-engine/commit/e0cf4288832bb07e155dcabf8f8004ee9c0e6a80).
+
+### Verificare i file pubblicati
+
+Dalla radice del repository, con Node.js 24.14.0 e i soli file versionati, questi comandi controllano l’analisi senza eseguire il motore né accedere alla rete.
+
+```powershell
+$id = '20261223T230937570Z-T03-03-d4'
+node .\ricerca\replica\test-analisi.mjs
+if ($LASTEXITCODE) { throw 'Test dei calcoli falliti' }
+node .\ricerca\replica\riepilogo.mjs $id --verifica
+if ($LASTEXITCODE) { throw 'Archivio o riepilogo non conforme' }
+```
+
+Il secondo comando verifica hash, campione, calendario, riscaldamenti e dialoghi UCI. Ricalcola i confronti e ricostruisce le domande dai candidati e dalle risposte a d3 e d4. Confronta byte per byte `prima.jsonl`, `dopo.jsonl`, `posizioni.csv`, `coppie.csv`, `risultati.json` e `risultati.md`. Senza `--verifica` riscrive questi sei prodotti. Nelle righe di `coppie.csv` prive di intervento i campi C, Q e V restano vuoti e il risparmio è zero. I tempi in questo file sommano le tre repliche, disponibili singolarmente in `posizioni.csv`.
+
+Per **ripetere l’estrazione senza nuove ricerche** serve anche chess.js 1.4.0 dal lockfile del laboratorio. Se manca, seguire le istruzioni nella sezione [Compilare e verificare](#compilare-e-verificare). Questi comandi usano i frammenti locali e non richiedono il binario.
+
+```powershell
+node .\ricerca\replica\test.mjs
+if ($LASTEXITCODE) { throw 'Test di campionamento falliti' }
+node .\ricerca\replica\congela.mjs 20261223T230937570Z-T03-03-d4 --verifica
+if ($LASTEXITCODE) { throw 'Estrazione diversa dal manifesto' }
+```
+
+### Dati e ordine di estrazione
+
+Il [database dei problemi Lichess](https://database.lichess.org/#puzzles) è pubblicato con licenza CC0. Il [prefisso di 4 MiB](replica/dati/lichess-4MiB.zst) è una risposta HTTP 206 alla richiesta dell’intervallo `0-4194303` del file indicato in [fonte.json](replica/dati/fonte.json). È un frammento di un flusso Zstandard. Lo script salta il frame iniziale, conserva solo le righe terminate da LF e scarta l’intestazione. Il prefisso contiene integralmente i 512 KiB storici. Anche se la fonte cambia, l’estrazione usa i byte archiviati.
+
+I dieci registri del laboratorio individuano 1.760 ID distinti. Si ricavano partite e radici dal frammento storico e si verifica l’appartenenza delle 320 FEN di sviluppo. Le sole 454 brevi rimaste dopo i filtri su ID, lunghezza e temi rendono necessario il prefisso ampliato. Si ordinano per ID ASCII le prime 32.768 righe di dati, si applica Fisher–Yates con Mulberry32 del laboratorio e seme `30303`, poi si esaminano i casi nell’ordine estratto fino a 480 per gruppo. Il campo `row` conta le righe di dati da 1 e `rank` indica il posto nella permutazione, anch’esso da 1. Il manifesto elenca prima le brevi e poi le lunghe, mantenendo l’ordine di estrazione in ogni gruppo. `plies` include la prima mossa già applicata alla FEN.
+
+La partita è identificata dal codice di otto caratteri nell’URL, indipendentemente da orientamento e semimossa. La chiave confronta i primi quattro campi della FEN normalizzata da chess.js. La seconda chiave è il minimo lessicografico fra le trasformazioni ammesse da pedoni, arrocco ed en passant. Le famiglie di apertura si ricavano dal primo tag, se disponibile. Le esclusioni e le appartenenze ai registri storici sono archiviate per riga.
+
+### Riprodurre il protocollo in una nuova raccolta
+
+La consegna contiene **una sola replica**. Per un’eventuale riproduzione separata usare una copia Git con la storia del commit approvato. Servono la build Release e la suite locale corrispondente. Se mancano o i rispettivi hash differiscono, eseguire prima i due comandi in [Compilare e verificare](#compilare-e-verificare). Il nome della suite prodotta dal codice invariato termina ancora in `T03-02`.
+
+```powershell
+node .\ricerca\replica\congela.mjs
+if ($LASTEXITCODE) { throw 'Campione non congelato' }
+```
+
+Questo comando confronta i sorgenti con Git, verifica i file della suite e confronta le mosse legali di chess.js con `regole.exe --legal`. Salva manifesto, calendario e hash in una nuova cartella. Solo per tale riproduzione, usare l’ID appena stampato nei comandi seguenti.
+
+```powershell
+$nuovo = Read-Host 'ID appena congelato'
+node .\ricerca\replica\congela.mjs $nuovo --verifica
+if ($LASTEXITCODE) { throw 'Estrazione non ripetibile' }
+node .\ricerca\replica\misura.mjs $nuovo
+if ($LASTEXITCODE) { throw 'Raccolta incompleta, vedere anomalie.json e raccolta.json' }
+node .\ricerca\replica\riepilogo.mjs $nuovo
+if ($LASTEXITCODE) { throw 'Riepilogo fallito' }
+node .\ricerca\replica\riepilogo.mjs $nuovo --verifica
+if ($LASTEXITCODE) { throw 'Riepilogo non riproducibile' }
+```
+
+La raccolta rifiuta il riuso dello stesso manifesto. Riprende da T03-02 il calendario bilanciato con seme `20261223`, i tre metodi, il riscaldamento, il timer e le tracce separate. Le visite aggiuntive sono il cumulativo d4 meno il cumulativo d3, una volta per FEN. I 10.000 ricampionamenti appaiati per FEN con seme `123456789` ricalcolano il rapporto delle somme. Per il tempo esterno si tengono insieme le tre repliche dei due metodi. La scelta perfetta è calcolata sui soli totali d4 per FEN a raccolta conclusa. Nessun dato successivo alla scelta è utilizzato dal motore.
+
 ## T03-02 · Conferma della favorita a profondità 4
 
 Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/6567e2359e7c8e5e9ed11aedb707cf574133ee48/ORCHESTRATORE.md) confronta SogliaConferma con Soglia e PVS. Per ripetere la raccolta, eseguire prima la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova) dalla radice del repository. In PowerShell, con Node.js 24, usare i comandi seguenti.

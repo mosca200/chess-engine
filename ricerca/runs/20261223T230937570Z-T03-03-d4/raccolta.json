@@ -1,0 +1,34 @@
+{
+  "manifestHash": "23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d",
+  "start": "2026-12-23T23:09:55.855Z",
+  "ok": true,
+  "completed": {
+    "riscaldamento": 6,
+    "misure": 8640,
+    "tracce": 1920
+  },
+  "sha256": {
+    "riscaldamento": "42aac7917bf980f5b7f39747f0e3518ca58ad3ae92ddb29a64887941a8e5203f",
+    "misure": "ff478b96c9b06e6863c8193c71eb2d4c4d5f2d2643e2723eba7c2d9b1535fafb",
+    "tracce": "3a9d2a2ca321e4fe7233ad2db0d2f2aa01f78c743be42697c751a415aa4b8a49"
+  },
+  "greetings": {
+    "misure": [
+      "id name Ricerca 0.1",
+      "id author Progetto Ricerca",
+      "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+      "option name TraceQuestions type check default false",
+      "uciok"
+    ],
+    "tracce": [
+      "id name Ricerca 0.1",
+      "id author Progetto Ricerca",
+      "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+      "option name TraceQuestions type check default false",
+      "uciok"
+    ]
+  },
+  "startTiming": "2026-12-23T23:09:56.262Z",
+  "endTiming": "2026-12-23T23:14:21.941Z",
+  "end": "2026-12-23T23:15:27.810Z"
+}

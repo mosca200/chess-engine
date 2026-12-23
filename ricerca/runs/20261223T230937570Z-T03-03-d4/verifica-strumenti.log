@@ -1,0 +1,362 @@
+T03-03 · Verifiche su Windows x64, Node.js 24.14.0
+Tutti gli orari dei file di raccolta sono UTC.
+
+Congelamento prima delle ricerche
+node .\ricerca\replica\congela.mjs
+20261223T230937570Z-T03-03-d4 campione congelato 23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d
+Storico 1760 bacino 32768 esaminate 4300 escluse 3340 sovrapposizioni { ids: 0, games: 0, fen: 0, positions: 0, orbits: 0 }
+Brevi 480 lunghe 480 mosse concordi 34930 { riscaldamento: 6, misure: 8640, tracce: 1920 }
+Uscita 0
+
+Verifica prima delle ricerche
+node .\ricerca\replica\congela.mjs 20261223T230937570Z-T03-03-d4 --verifica
+20261223T230937570Z-T03-03-d4 estrazione verificata 23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d
+Storico 1760 bacino 32768 esaminate 4300 escluse 3340 sovrapposizioni { ids: 0, games: 0, fen: 0, positions: 0, orbits: 0 }
+Brevi 480 lunghe 480 mosse concordi 34930 { riscaldamento: 6, misure: 8640, tracce: 1920 }
+Uscita 0
+
+Unica raccolta
+node .\ricerca\replica\misura.mjs 20261223T230937570Z-T03-03-d4
+20261223T230937570Z-T03-03-d4 23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d { riscaldamento: 6, misure: 8640, tracce: 1920 }
+misure 480 / 8640
+misure 960 / 8640
+misure 1440 / 8640
+misure 1920 / 8640
+misure 2400 / 8640
+misure 2880 / 8640
+misure 3360 / 8640
+misure 3840 / 8640
+misure 4320 / 8640
+misure 4800 / 8640
+misure 5280 / 8640
+misure 5760 / 8640
+misure 6240 / 8640
+misure 6720 / 8640
+misure 7200 / 8640
+misure 7680 / 8640
+misure 8160 / 8640
+misure 8640 / 8640
+Misure complete, inizio delle tracce separate
+tracce 480 / 1920
+tracce 960 / 1920
+tracce 1440 / 1920
+tracce 1920 / 1920
+20261223T230937570Z-T03-03-d4 OK { riscaldamento: 6, misure: 8640, tracce: 1920 }
+Uscita 0
+
+Controlli e riproduzione dopo la raccolta
+$ErrorActionPreference = 'Stop'
+node .\ricerca\replica\test.mjs
+if ($LASTEXITCODE) {throw 'Test T03-03 campione'}
+node .\ricerca\replica\test-analisi.mjs
+if ($LASTEXITCODE) {throw 'Test T03-03 analisi'}
+node .\ricerca\replica\congela.mjs 20261223T230937570Z-T03-03-d4 --verifica
+if ($LASTEXITCODE) {throw 'Estrazione T03-03'}
+node .\ricerca\replica\riepilogo.mjs 20261223T230937570Z-T03-03-d4
+if ($LASTEXITCODE) {throw 'Ricostruzione T03-03'}
+node .\ricerca\replica\riepilogo.mjs 20261223T230937570Z-T03-03-d4 --verifica
+if ($LASTEXITCODE) {throw 'Archivio T03-03'}
+OK · campi Lichess, filtri, partite, trasposizioni, simmetrie, arrocco, en passant e calendario
+OK · intervallo per FEN, rapporto delle somme, limite della scelta binaria e decisione
+20261223T230937570Z-T03-03-d4 estrazione verificata 23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d
+Storico 1760 bacino 32768 esaminate 4300 escluse 3340 sovrapposizioni { ids: 0, games: 0, fen: 0, positions: 0, orbits: 0 }
+Brevi 480 lunghe 480 mosse concordi 34930 { riscaldamento: 6, misure: 8640, tracce: 1920 }
+20261223T230937570Z-T03-03-d4 ricostruiti 6 file {
+  positions: 960,
+  rotations: 2880,
+  completed: 8640,
+  levels: 34560,
+  pairedLevels: 11520,
+  identicalPrefixLevels: 8640,
+  traces: 1920,
+  reconciled: 787,
+  wholeLevel: 173,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 960,
+  leftNodes: 10443039,
+  rightNodes: 10711365,
+  delta: -268326,
+  ratio: 0.9749494112094957,
+  percent: -2.5050588790504293,
+  ci95: [ -3.6666503256680407, -1.467453555802928 ],
+  verdict: 'risparmio',
+  savedNodes: 403950,
+  addedNodes: 135624,
+  fewer: 246,
+  equal: 179,
+  more: 535
+} {
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  n: 960,
+  leftNs: 87693967800,
+  rightNs: 89163061600,
+  percent: -1.6476484472803252,
+  ci95: [ -2.5096138209176573, -0.854667620454987 ]
+} {
+  n: 960,
+  best: 10307415,
+  costs: {
+    PVS: { visits: 9924540, delta: 382875, percent: 3.85786142229262 },
+    Soglia: { visits: 10711365, delta: -403950, percent: -3.7712280367628215 },
+    SogliaConferma: { visits: 10443039, delta: -135624, percent: -1.2987024179455808 }
+  },
+  gap: 786825,
+  residual: 382875
+} {
+  complete: true,
+  validated: true,
+  visits: 'risparmio',
+  noSlower: true,
+  timeEvidence: 'più rapida',
+  proceed: true
+}
+20261223T230937570Z-T03-03-d4 verificati 6 file byte per byte {
+  positions: 960,
+  rotations: 2880,
+  completed: 8640,
+  levels: 34560,
+  pairedLevels: 11520,
+  identicalPrefixLevels: 8640,
+  traces: 1920,
+  reconciled: 787,
+  wholeLevel: 173,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 960,
+  leftNodes: 10443039,
+  rightNodes: 10711365,
+  delta: -268326,
+  ratio: 0.9749494112094957,
+  percent: -2.5050588790504293,
+  ci95: [ -3.6666503256680407, -1.467453555802928 ],
+  verdict: 'risparmio',
+  savedNodes: 403950,
+  addedNodes: 135624,
+  fewer: 246,
+  equal: 179,
+  more: 535
+} {
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  n: 960,
+  leftNs: 87693967800,
+  rightNs: 89163061600,
+  percent: -1.6476484472803252,
+  ci95: [ -2.5096138209176573, -0.854667620454987 ]
+} {
+  n: 960,
+  best: 10307415,
+  costs: {
+    PVS: { visits: 9924540, delta: 382875, percent: 3.85786142229262 },
+    Soglia: { visits: 10711365, delta: -403950, percent: -3.7712280367628215 },
+    SogliaConferma: { visits: 10443039, delta: -135624, percent: -1.2987024179455808 }
+  },
+  gap: 786825,
+  residual: 382875
+} {
+  complete: true,
+  validated: true,
+  visits: 'risparmio',
+  noSlower: true,
+  timeEvidence: 'più rapida',
+  proceed: true
+}
+Uscita 0
+
+Riepilogo senza accesso a build e node_modules
+node --permission --allow-fs-read=.\ricerca\replica --allow-fs-read=.\ricerca\runs --allow-fs-read=.\ricerca\misure --allow-fs-read=.\ricerca\ordine --allow-fs-read=.\ricerca\src --allow-fs-read=.\ricerca\tests --allow-fs-read=.\ricerca\CMakeLists.txt --allow-fs-read=.\ricerca\compila.ps1 --allow-fs-read=.\ricerca\toolchain.ps1 --allow-fs-read=.\ricerca\verifica.ps1 --allow-fs-read=.\laboratorio\alberi.mjs --allow-fs-read=.\laboratorio\lichess-inizio.zst --allow-fs-read=.\laboratorio\risultati --allow-fs-read=.\laboratorio\tattica\package-lock.json .\ricerca\replica\riepilogo.mjs 20261223T230937570Z-T03-03-d4 --verifica
+20261223T230937570Z-T03-03-d4 verificati 6 file byte per byte {
+  positions: 960,
+  rotations: 2880,
+  completed: 8640,
+  levels: 34560,
+  pairedLevels: 11520,
+  identicalPrefixLevels: 8640,
+  traces: 1920,
+  reconciled: 787,
+  wholeLevel: 173,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 960,
+  leftNodes: 10443039,
+  rightNodes: 10711365,
+  delta: -268326,
+  ratio: 0.9749494112094957,
+  percent: -2.5050588790504293,
+  ci95: [ -3.6666503256680407, -1.467453555802928 ],
+  verdict: 'risparmio',
+  savedNodes: 403950,
+  addedNodes: 135624,
+  fewer: 246,
+  equal: 179,
+  more: 535
+} {
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  n: 960,
+  leftNs: 87693967800,
+  rightNs: 89163061600,
+  percent: -1.6476484472803252,
+  ci95: [ -2.5096138209176573, -0.854667620454987 ]
+} {
+  n: 960,
+  best: 10307415,
+  costs: {
+    PVS: { visits: 9924540, delta: 382875, percent: 3.85786142229262 },
+    Soglia: { visits: 10711365, delta: -403950, percent: -3.7712280367628215 },
+    SogliaConferma: { visits: 10443039, delta: -135624, percent: -1.2987024179455808 }
+  },
+  gap: 786825,
+  residual: 382875
+} {
+  complete: true,
+  validated: true,
+  visits: 'risparmio',
+  noSlower: true,
+  timeEvidence: 'più rapida',
+  proceed: true
+}
+Uscita 0
+
+Ulteriore verifica da stdin sui dati grezzi, senza rieseguire il motore
+visite -2.5050588790504293 [ -3.6666503256680407, -1.467453555802928 ]
+tempo -1.6476484472803252 [ -2.5096138209176573, -0.854667620454987 ]
+totali [d4, ns, cumulativo] in ordine SogliaConferma, Soglia, PVS [
+  [ 10443039, 87693967800, 13397876 ],
+  [ 10711365, 89163061600, 13666202 ],
+  [ 9924540, 85049579100, 12871140 ]
+] minimo 10307415
+OK: 960 saldi e dati appaiati verificati sui dialoghi UCI
+Conferma Git e build post-raccolta {
+  approved: 'e0cf4288832bb07e155dcabf8f8004ee9c0e6a80',
+  directive: '4024c727b7ee2f5d3649572261a5df1b00e3b6de',
+  tree: '6b0204b27192d843154bd44d54dc2bb79ccf2d09',
+  suite: '20261223T223835200Z-T03-02',
+  suiteHash: 'b4a630fcae4fcdbb95b0dff31f7dc8e37b2486cec91bc5c29b16151675b7b42a',
+  binary: 'bcdc3a281f09d14dcbc84a50ead76d4aa8e0e4b451197c5932cc8423556826f3',
+  generator: '3dea0b19a0a12326e8c76bf090673b5d32886a2d4f5b55492a0b941d321bcf51',
+  verifiedFiles: 24,
+  groups: [ 'regole', 'generatore', 'minimax', 'controllo', 'protocollo' ],
+  flags: 'Release -O3 -DNDEBUG C++20'
+}
+OK: respinti in memoria un conteggio diverso, una prova incompleta e una traccia con costo alterato
+Uscita 0 per entrambi i controlli
+
+Verifica separata degli archivi storici · risultati esclusi dalla replica
+$ErrorActionPreference = 'Stop'
+node .\ricerca\misure\test.mjs
+if ($LASTEXITCODE) {throw 'Test T02-01C'}
+node .\ricerca\misure\riepilogo.mjs 20261223T214130553Z-T02-01C --verifica
+if ($LASTEXITCODE) {throw 'Archivio T02-01C'}
+node .\ricerca\ordine\test.mjs
+if ($LASTEXITCODE) {throw 'Test T03'}
+node .\ricerca\ordine\riepilogo.mjs 20261223T222011512Z-T03-01-d4 --verifica
+if ($LASTEXITCODE) {throw 'Archivio T03-01'}
+node .\ricerca\ordine\riepilogo.mjs 20261223T224025893Z-T03-02-d4 --verifica
+if ($LASTEXITCODE) {throw 'Archivio T03-02'}
+OK · dialoghi UCI, errori intenzionali, rotazioni, ricampionamento, tempi e visite appaiate
+20261223T214130553Z-T02-01C verificato 7680 ricerche
+{
+  rotations: 1920,
+  fixedPairs: 960,
+  fixedCommonLevels: 1692,
+  noCommonLevel: 22,
+  commonRefs: 1611,
+  commonThree: 1606,
+  rootsWithoutTriple: 0,
+  iterations: 30397
+}
+{
+  group: 'totale',
+  budget: 't50',
+  left: 'Soglia',
+  right: 'PVS',
+  positions: 320,
+  reps: 3,
+  trials: 960,
+  leftDepth: 3.9895833333333335,
+  rightDepth: 4.003125,
+  mean: -0.013541666666666667,
+  ci95: [ -0.04791666666666667, 0.020833333333333332 ],
+  positive: 26,
+  zero: 264,
+  negative: 30,
+  verdict: 'inconcludente',
+  differentMoves: 14,
+  differentPositions: 8
+}
+OK · visite marginali, bootstrap appaiato, tempi, repliche e discordanza nei prefissi
+OK · prefisso, esiti della conferma, esclusione con rivale unica, saldi C − Q − V ed errori intenzionali
+20261223T222011512Z-T03-01-d4 verificato {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaU3',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3675249,
+  rightNodes: 3674579,
+  delta: 670,
+  ratio: 1.0001823338129348,
+  percent: 0.01823338129347607,
+  ci95: [ -0.32577225722796876, 0.4279877680330415 ],
+  verdict: 'inconcludente',
+  savedNodes: 8185,
+  addedNodes: 8855,
+  fewer: 65,
+  equal: 224,
+  more: 31
+}
+20261223T224025893Z-T03-02-d4 verificato {
+  positions: 320,
+  rotations: 960,
+  completed: 2880,
+  levels: 11520,
+  pairedLevels: 3840,
+  identicalPrefixLevels: 2880,
+  historicalLevels: 2560,
+  traces: 640,
+  mismatches: 0,
+  incomplete: 0
+} {
+  group: 'totale',
+  left: 'SogliaConferma',
+  right: 'Soglia',
+  positions: 320,
+  leftNodes: 3634138,
+  rightNodes: 3674579,
+  delta: -40441,
+  ratio: 0.9889943854792617,
+  percent: -1.1005614520738294,
+  ci95: [ -2.2230714489158436, -0.03363365867816978 ],
+  verdict: 'risparmio',
+  savedNodes: 87528,
+  addedNodes: 47087,
+  fewer: 83,
+  equal: 51,
+  more: 186
+}
+Uscita 0

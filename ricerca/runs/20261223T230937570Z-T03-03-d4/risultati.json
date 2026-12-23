@@ -1,0 +1,2707 @@
+{
+  "id": "20261223T230937570Z-T03-03-d4",
+  "manifestHash": "23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d",
+  "collectionHash": "db57ea236cbffa0e28cbe264a7cee453f936d33cf6dac0a35d9666b4120a73c1",
+  "analysis": {
+    "replica/analisi.mjs": "c46478f5662b1d16c384e28571c5bb281944f74197288b65218ba0ab30a1db4c",
+    "replica/riepilogo.mjs": "50ce9c0a091a89e8ec278c28c4a3d00e45b15e3f64a06babf5d523767f0b8842",
+    "replica/rapporto.mjs": "43e26cbcf76c555b213c64f3e1945f183d021df1491b196827556486eab82173",
+    "ordine/statistiche.mjs": "c001b528c105adfc38a92087b183dbd3d7ea89ed8396948608a488f8ec890f59",
+    "ordine/diagnosi.mjs": "a31852c02d0d0269d1f03f211de85f6d9c961958f29f23ff726c9b0ea398cf8c",
+    "ordine/conferma.mjs": "e9b73f452ff179dee8d6bf964755f19cda596343ad35e2878ae7289b873ed6d2",
+    "../laboratorio/alberi.mjs": "dc5252edb74818a2da2019de101e7e9bbb353b776057d449fab9adae44fe2eed"
+  },
+  "coverage": {
+    "positions": 960,
+    "rotations": 2880,
+    "completed": 8640,
+    "levels": 34560,
+    "pairedLevels": 11520,
+    "identicalPrefixLevels": 8640,
+    "traces": 1920,
+    "reconciled": 787,
+    "wholeLevel": 173,
+    "mismatches": 0,
+    "incomplete": 0
+  },
+  "positions": 960,
+  "searches": 8640,
+  "seed": 123456789,
+  "generator": "Mulberry32",
+  "resamples": 10000,
+  "primary": {
+    "group": "totale",
+    "left": "SogliaConferma",
+    "right": "Soglia",
+    "positions": 960,
+    "leftNodes": 10443039,
+    "rightNodes": 10711365,
+    "delta": -268326,
+    "ratio": 0.9749494112094957,
+    "percent": -2.5050588790504293,
+    "ci95": [
+      -3.6666503256680407,
+      -1.467453555802928
+    ],
+    "verdict": "risparmio",
+    "savedNodes": 403950,
+    "addedNodes": 135624,
+    "fewer": 246,
+    "equal": 179,
+    "more": 535
+  },
+  "comparisons": [
+    {
+      "group": "totale",
+      "left": "SogliaConferma",
+      "right": "Soglia",
+      "positions": 960,
+      "incremental": {
+        "leftNodes": 10443039,
+        "rightNodes": 10711365,
+        "delta": -268326,
+        "ratio": 0.9749494112094957,
+        "percent": -2.5050588790504293,
+        "ci95": [
+          -3.6666503256680407,
+          -1.467453555802928
+        ],
+        "verdict": "risparmio",
+        "savedNodes": 403950,
+        "addedNodes": 135624,
+        "fewer": 246,
+        "equal": 179,
+        "more": 535
+      },
+      "cumulative": {
+        "leftNodes": 13397876,
+        "rightNodes": 13666202,
+        "delta": -268326,
+        "ratio": 0.9803657226784736,
+        "percent": -1.9634277321526492,
+        "ci95": [
+          -2.8824155368009166,
+          -1.1481126187931452
+        ],
+        "verdict": "risparmio",
+        "savedNodes": 403950,
+        "addedNodes": 135624,
+        "fewer": 246,
+        "equal": 179,
+        "more": 535
+      },
+      "wallMs": {
+        "n": 2880,
+        "total": -1469.0938,
+        "mean": -0.5101020138888889,
+        "median": 0.02415,
+        "p95": 2.1975,
+        "fewer": 1401,
+        "equal": 0,
+        "more": 1479,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": -349.05,
+            "mean": -0.36359375,
+            "median": 0.0435,
+            "p95": 2.2641,
+            "fewer": 457,
+            "equal": 0,
+            "more": 503
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": -691.8424,
+            "mean": -0.7206691666666667,
+            "median": -0.00585,
+            "p95": 2.3184,
+            "fewer": 488,
+            "equal": 0,
+            "more": 472
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": -428.2014,
+            "mean": -0.446043125,
+            "median": 0.05395,
+            "p95": 2.0903,
+            "fewer": 456,
+            "equal": 0,
+            "more": 504
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": -489.6979333333333,
+          "mean": -0.5101020138888889,
+          "median": 0.052566666666666664,
+          "p95": 1.8917333333333333,
+          "fewer": 449,
+          "equal": 0,
+          "more": 511
+        },
+        "percent": -1.6476484472803279
+      },
+      "timeMs": {
+        "n": 2880,
+        "total": -1504,
+        "mean": -0.5222222222222223,
+        "median": 0,
+        "p95": 2,
+        "fewer": 853,
+        "equal": 1213,
+        "more": 814,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": -372,
+            "mean": -0.3875,
+            "median": 0,
+            "p95": 2,
+            "fewer": 287,
+            "equal": 404,
+            "more": 269
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": -704,
+            "mean": -0.7333333333333333,
+            "median": 0,
+            "p95": 2,
+            "fewer": 289,
+            "equal": 414,
+            "more": 257
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": -428,
+            "mean": -0.44583333333333336,
+            "median": 0,
+            "p95": 2,
+            "fewer": 277,
+            "equal": 395,
+            "more": 288
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": -501.3333333333333,
+          "mean": -0.5222222222222223,
+          "median": 0,
+          "p95": 2,
+          "fewer": 383,
+          "equal": 196,
+          "more": 381
+        },
+        "percent": -1.7220651041368493
+      }
+    },
+    {
+      "group": "totale",
+      "left": "SogliaConferma",
+      "right": "PVS",
+      "positions": 960,
+      "incremental": {
+        "leftNodes": 10443039,
+        "rightNodes": 9924540,
+        "delta": 518499,
+        "ratio": 1.052244134236952,
+        "percent": 5.2244134236952045,
+        "ci95": [
+          1.0251160653754636,
+          9.814646469990322
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 892519,
+        "addedNodes": 1411018,
+        "fewer": 455,
+        "equal": 4,
+        "more": 501
+      },
+      "cumulative": {
+        "leftNodes": 13397876,
+        "rightNodes": 12871140,
+        "delta": 526736,
+        "ratio": 1.0409238031751655,
+        "percent": 4.092380317516553,
+        "ci95": [
+          0.6830422547460931,
+          7.7539117566778435
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 1031680,
+        "addedNodes": 1558416,
+        "fewer": 556,
+        "equal": 2,
+        "more": 402
+      },
+      "wallMs": {
+        "n": 2880,
+        "total": 2644.3887,
+        "mean": 0.9181905208333333,
+        "median": -0.1639,
+        "p95": 13.0274,
+        "fewer": 1553,
+        "equal": 0,
+        "more": 1327,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 912.1518,
+            "mean": 0.950158125,
+            "median": -0.21585,
+            "p95": 14.4257,
+            "fewer": 529,
+            "equal": 0,
+            "more": 431
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 842.5065,
+            "mean": 0.8776109375,
+            "median": -0.131,
+            "p95": 12.8171,
+            "fewer": 514,
+            "equal": 0,
+            "more": 446
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 889.7304,
+            "mean": 0.9268025000000001,
+            "median": -0.14685,
+            "p95": 12.7742,
+            "fewer": 510,
+            "equal": 0,
+            "more": 450
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 881.4629,
+          "mean": 0.9181905208333333,
+          "median": -0.18536666666666668,
+          "p95": 12.6758,
+          "fewer": 537,
+          "equal": 0,
+          "more": 423
+        },
+        "percent": 3.1092319656170946
+      },
+      "timeMs": {
+        "n": 2880,
+        "total": 2629,
+        "mean": 0.9128472222222223,
+        "median": 0,
+        "p95": 13,
+        "fewer": 1225,
+        "equal": 602,
+        "more": 1053,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 909,
+            "mean": 0.946875,
+            "median": 0,
+            "p95": 14,
+            "fewer": 421,
+            "equal": 193,
+            "more": 346
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 823,
+            "mean": 0.8572916666666667,
+            "median": 0,
+            "p95": 13,
+            "fewer": 405,
+            "equal": 209,
+            "more": 346
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 897,
+            "mean": 0.934375,
+            "median": 0,
+            "p95": 13,
+            "fewer": 399,
+            "equal": 200,
+            "more": 361
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 876.3333333333334,
+          "mean": 0.9128472222222223,
+          "median": 0,
+          "p95": 12.333333333333334,
+          "fewer": 476,
+          "equal": 93,
+          "more": 391
+        },
+        "percent": 3.1597038603913274
+      }
+    },
+    {
+      "group": "totale",
+      "left": "Soglia",
+      "right": "PVS",
+      "positions": 960,
+      "incremental": {
+        "leftNodes": 10711365,
+        "rightNodes": 9924540,
+        "delta": 786825,
+        "ratio": 1.0792807525588088,
+        "percent": 7.928075255880877,
+        "ci95": [
+          3.394420754406078,
+          12.792418145679243
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 935209,
+        "addedNodes": 1722034,
+        "fewer": 521,
+        "equal": 2,
+        "more": 437
+      },
+      "cumulative": {
+        "leftNodes": 13666202,
+        "rightNodes": 12871140,
+        "delta": 795062,
+        "ratio": 1.0617709076274517,
+        "percent": 6.1770907627451805,
+        "ci95": [
+          2.4824564123234016,
+          10.092495392961355
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 1078336,
+        "addedNodes": 1873398,
+        "fewer": 558,
+        "equal": 1,
+        "more": 401
+      },
+      "wallMs": {
+        "n": 2880,
+        "total": 4113.4825,
+        "mean": 1.4282925347222222,
+        "median": -0.2325,
+        "p95": 16.8674,
+        "fewer": 1615,
+        "equal": 0,
+        "more": 1265,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 1261.2018,
+            "mean": 1.3137518750000001,
+            "median": -0.2649,
+            "p95": 16.3495,
+            "fewer": 537,
+            "equal": 0,
+            "more": 423
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 1534.3489,
+            "mean": 1.5982801041666665,
+            "median": -0.2103,
+            "p95": 18.1439,
+            "fewer": 540,
+            "equal": 0,
+            "more": 420
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 1317.9318,
+            "mean": 1.372845625,
+            "median": -0.25485,
+            "p95": 15.685,
+            "fewer": 538,
+            "equal": 0,
+            "more": 422
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 1371.1608333333334,
+          "mean": 1.4282925347222222,
+          "median": -0.2680666666666667,
+          "p95": 15.8679,
+          "fewer": 541,
+          "equal": 0,
+          "more": 419
+        },
+        "percent": 4.836570084801275
+      },
+      "timeMs": {
+        "n": 2880,
+        "total": 4133,
+        "mean": 1.4350694444444445,
+        "median": 0,
+        "p95": 17,
+        "fewer": 1285,
+        "equal": 531,
+        "more": 1064,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 1281,
+            "mean": 1.334375,
+            "median": 0,
+            "p95": 16,
+            "fewer": 432,
+            "equal": 177,
+            "more": 351
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 1527,
+            "mean": 1.590625,
+            "median": 0,
+            "p95": 18,
+            "fewer": 427,
+            "equal": 177,
+            "more": 356
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 1325,
+            "mean": 1.3802083333333333,
+            "median": 0,
+            "p95": 16,
+            "fewer": 426,
+            "equal": 177,
+            "more": 357
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 1377.6666666666667,
+          "mean": 1.4350694444444445,
+          "median": -0.3333333333333333,
+          "p95": 16,
+          "fewer": 505,
+          "equal": 65,
+          "more": 390
+        },
+        "percent": 4.967309263977693
+      }
+    },
+    {
+      "group": "breve",
+      "left": "SogliaConferma",
+      "right": "Soglia",
+      "positions": 480,
+      "incremental": {
+        "leftNodes": 4896716,
+        "rightNodes": 5098228,
+        "delta": -201512,
+        "ratio": 0.9604741098279638,
+        "percent": -3.9525890172036244,
+        "ci95": [
+          -6.140567825735599,
+          -2.051891488086783
+        ],
+        "verdict": "risparmio",
+        "savedNodes": 263291,
+        "addedNodes": 61779,
+        "fewer": 133,
+        "equal": 87,
+        "more": 260
+      },
+      "cumulative": {
+        "leftNodes": 6296050,
+        "rightNodes": 6497562,
+        "delta": -201512,
+        "ratio": 0.9689865214060289,
+        "percent": -3.101347859397109,
+        "ci95": [
+          -4.830800567912447,
+          -1.6009915794881908
+        ],
+        "verdict": "risparmio",
+        "savedNodes": 263291,
+        "addedNodes": 61779,
+        "fewer": 133,
+        "equal": 87,
+        "more": 260
+      },
+      "wallMs": {
+        "n": 1440,
+        "total": -1115.0491,
+        "mean": -0.7743396527777777,
+        "median": 0.00055,
+        "p95": 2.0116,
+        "fewer": 720,
+        "equal": 0,
+        "more": 720,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": -321.7211,
+            "mean": -0.6702522916666667,
+            "median": 0.0079,
+            "p95": 1.9556,
+            "fewer": 238,
+            "equal": 0,
+            "more": 242
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": -450.3162,
+            "mean": -0.9381587499999999,
+            "median": -0.024,
+            "p95": 1.871,
+            "fewer": 248,
+            "equal": 0,
+            "more": 232
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": -343.0118,
+            "mean": -0.7146079166666667,
+            "median": 0.02735,
+            "p95": 2.0604,
+            "fewer": 234,
+            "equal": 0,
+            "more": 246
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": -371.68303333333336,
+          "mean": -0.7743396527777778,
+          "median": 0.05358333333333333,
+          "p95": 1.4675333333333334,
+          "fewer": 225,
+          "equal": 0,
+          "more": 255
+        },
+        "percent": -2.5997111621927935
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": -1143,
+        "mean": -0.79375,
+        "median": 0,
+        "p95": 2,
+        "fewer": 444,
+        "equal": 613,
+        "more": 383,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": -335,
+            "mean": -0.6979166666666666,
+            "median": 0,
+            "p95": 2,
+            "fewer": 153,
+            "equal": 202,
+            "more": 125
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": -459,
+            "mean": -0.95625,
+            "median": 0,
+            "p95": 2,
+            "fewer": 145,
+            "equal": 215,
+            "more": 120
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": -349,
+            "mean": -0.7270833333333333,
+            "median": 0,
+            "p95": 2,
+            "fewer": 146,
+            "equal": 196,
+            "more": 138
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": -381,
+          "mean": -0.79375,
+          "median": 0,
+          "p95": 1.6666666666666667,
+          "fewer": 202,
+          "equal": 89,
+          "more": 189
+        },
+        "percent": -2.7232440674735536
+      }
+    },
+    {
+      "group": "breve",
+      "left": "SogliaConferma",
+      "right": "PVS",
+      "positions": 480,
+      "incremental": {
+        "leftNodes": 4896716,
+        "rightNodes": 4569674,
+        "delta": 327042,
+        "ratio": 1.0715679061569818,
+        "percent": 7.1567906156981875,
+        "ci95": [
+          2.960312222910104,
+          11.992916568119734
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 298381,
+        "addedNodes": 625423,
+        "fewer": 225,
+        "equal": 2,
+        "more": 253
+      },
+      "cumulative": {
+        "leftNodes": 6296050,
+        "rightNodes": 5926835,
+        "delta": 369215,
+        "ratio": 1.062295474734829,
+        "percent": 6.229547473482896,
+        "ci95": [
+          2.5791625866053702,
+          10.256335767145897
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 361389,
+        "addedNodes": 730604,
+        "fewer": 276,
+        "equal": 1,
+        "more": 203
+      },
+      "wallMs": {
+        "n": 1440,
+        "total": 2180.9844,
+        "mean": 1.5145724999999999,
+        "median": -0.09915,
+        "p95": 12.773,
+        "fewer": 761,
+        "equal": 0,
+        "more": 679,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 742.645,
+            "mean": 1.5471770833333334,
+            "median": -0.1655,
+            "p95": 14.5193,
+            "fewer": 257,
+            "equal": 0,
+            "more": 223
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 721.9887,
+            "mean": 1.504143125,
+            "median": -0.0662,
+            "p95": 12.773,
+            "fewer": 252,
+            "equal": 0,
+            "more": 228
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 716.3507,
+            "mean": 1.4923972916666666,
+            "median": -0.06685,
+            "p95": 11.8217,
+            "fewer": 252,
+            "equal": 0,
+            "more": 228
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 726.9948,
+          "mean": 1.5145725,
+          "median": -0.17356666666666667,
+          "p95": 12.6758,
+          "fewer": 262,
+          "equal": 0,
+          "more": 218
+        },
+        "percent": 5.508199127959704
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 2152,
+        "mean": 1.4944444444444445,
+        "median": 0,
+        "p95": 13,
+        "fewer": 595,
+        "equal": 302,
+        "more": 543,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 737,
+            "mean": 1.5354166666666667,
+            "median": 0,
+            "p95": 15,
+            "fewer": 204,
+            "equal": 98,
+            "more": 178
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 696,
+            "mean": 1.45,
+            "median": 0,
+            "p95": 12,
+            "fewer": 200,
+            "equal": 103,
+            "more": 177
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 719,
+            "mean": 1.4979166666666666,
+            "median": 0,
+            "p95": 12,
+            "fewer": 191,
+            "equal": 101,
+            "more": 188
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 717.3333333333334,
+          "mean": 1.4944444444444445,
+          "median": 0,
+          "p95": 12.333333333333334,
+          "fewer": 229,
+          "equal": 55,
+          "more": 196
+        },
+        "percent": 5.564030302246813
+      }
+    },
+    {
+      "group": "breve",
+      "left": "Soglia",
+      "right": "PVS",
+      "positions": 480,
+      "incremental": {
+        "leftNodes": 5098228,
+        "rightNodes": 4569674,
+        "delta": 528554,
+        "ratio": 1.1156655813959595,
+        "percent": 11.566558139595953,
+        "ci95": [
+          6.383822116203216,
+          17.397151375396174
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 312594,
+        "addedNodes": 841148,
+        "fewer": 254,
+        "equal": 0,
+        "more": 226
+      },
+      "cumulative": {
+        "leftNodes": 6497562,
+        "rightNodes": 5926835,
+        "delta": 570727,
+        "ratio": 1.0962954089324235,
+        "percent": 9.629540893242346,
+        "ci95": [
+          5.2721044263197925,
+          14.287250596719392
+        ],
+        "verdict": "aggravio",
+        "savedNodes": 377516,
+        "addedNodes": 948243,
+        "fewer": 278,
+        "equal": 1,
+        "more": 201
+      },
+      "wallMs": {
+        "n": 1440,
+        "total": 3296.0335,
+        "mean": 2.288912152777778,
+        "median": -0.19385,
+        "p95": 19.3896,
+        "fewer": 793,
+        "equal": 0,
+        "more": 647,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 1064.3661,
+            "mean": 2.217429375,
+            "median": -0.2454,
+            "p95": 20.2141,
+            "fewer": 266,
+            "equal": 0,
+            "more": 214
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 1172.3049,
+            "mean": 2.442301875,
+            "median": -0.14975,
+            "p95": 19.3896,
+            "fewer": 265,
+            "equal": 0,
+            "more": 215
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 1059.3625,
+            "mean": 2.2070052083333334,
+            "median": -0.19385,
+            "p95": 17.7966,
+            "fewer": 262,
+            "equal": 0,
+            "more": 218
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 1098.6778333333334,
+          "mean": 2.288912152777778,
+          "median": -0.2667,
+          "p95": 16.561666666666667,
+          "fewer": 272,
+          "equal": 0,
+          "more": 208
+        },
+        "percent": 8.324318528104103
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 3295,
+        "mean": 2.2881944444444446,
+        "median": 0,
+        "p95": 19,
+        "fewer": 621,
+        "equal": 265,
+        "more": 554,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 1072,
+            "mean": 2.2333333333333334,
+            "median": 0,
+            "p95": 20,
+            "fewer": 209,
+            "equal": 90,
+            "more": 181
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 1155,
+            "mean": 2.40625,
+            "median": 0,
+            "p95": 19,
+            "fewer": 212,
+            "equal": 86,
+            "more": 182
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 1068,
+            "mean": 2.225,
+            "median": 0,
+            "p95": 18,
+            "fewer": 200,
+            "equal": 89,
+            "more": 191
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 1098.3333333333333,
+          "mean": 2.288194444444444,
+          "median": -0.3333333333333333,
+          "p95": 16.666666666666668,
+          "fewer": 251,
+          "equal": 28,
+          "more": 201
+        },
+        "percent": 8.519275021330506
+      }
+    },
+    {
+      "group": "lunga",
+      "left": "SogliaConferma",
+      "right": "Soglia",
+      "positions": 480,
+      "incremental": {
+        "leftNodes": 5546323,
+        "rightNodes": 5613137,
+        "delta": -66814,
+        "ratio": 0.988096852081109,
+        "percent": -1.1903147918890988,
+        "ci95": [
+          -2.1417916881284125,
+          -0.33277453716603556
+        ],
+        "verdict": "risparmio",
+        "savedNodes": 140659,
+        "addedNodes": 73845,
+        "fewer": 113,
+        "equal": 92,
+        "more": 275
+      },
+      "cumulative": {
+        "leftNodes": 7101826,
+        "rightNodes": 7168640,
+        "delta": -66814,
+        "ratio": 0.9906796826176234,
+        "percent": -0.9320317382376574,
+        "ci95": [
+          -1.6769760303590147,
+          -0.26104787192092327
+        ],
+        "verdict": "risparmio",
+        "savedNodes": 140659,
+        "addedNodes": 73845,
+        "fewer": 113,
+        "equal": 92,
+        "more": 275
+      },
+      "wallMs": {
+        "n": 1440,
+        "total": -354.0447,
+        "mean": -0.245864375,
+        "median": 0.0466,
+        "p95": 2.4112,
+        "fewer": 681,
+        "equal": 0,
+        "more": 759,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": -27.3289,
+            "mean": -0.056935208333333334,
+            "median": 0.099,
+            "p95": 2.6731,
+            "fewer": 219,
+            "equal": 0,
+            "more": 261
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": -241.5262,
+            "mean": -0.5031795833333333,
+            "median": 0.00085,
+            "p95": 2.3936,
+            "fewer": 240,
+            "equal": 0,
+            "more": 240
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": -85.1896,
+            "mean": -0.17747833333333332,
+            "median": 0.08865,
+            "p95": 2.1183,
+            "fewer": 222,
+            "equal": 0,
+            "more": 258
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": -118.0149,
+          "mean": -0.245864375,
+          "median": 0.044333333333333336,
+          "p95": 2.1666333333333334,
+          "fewer": 224,
+          "equal": 0,
+          "more": 256
+        },
+        "percent": -0.7651415210237046
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": -361,
+        "mean": -0.25069444444444444,
+        "median": 0,
+        "p95": 2,
+        "fewer": 409,
+        "equal": 600,
+        "more": 431,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": -37,
+            "mean": -0.07708333333333334,
+            "median": 0,
+            "p95": 2,
+            "fewer": 134,
+            "equal": 202,
+            "more": 144
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": -245,
+            "mean": -0.5104166666666666,
+            "median": 0,
+            "p95": 2,
+            "fewer": 144,
+            "equal": 199,
+            "more": 137
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": -79,
+            "mean": -0.16458333333333333,
+            "median": 0,
+            "p95": 2,
+            "fewer": 131,
+            "equal": 199,
+            "more": 150
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": -120.33333333333333,
+          "mean": -0.25069444444444444,
+          "median": 0,
+          "p95": 2,
+          "fewer": 181,
+          "equal": 107,
+          "more": 192
+        },
+        "percent": -0.7957676622947206
+      }
+    },
+    {
+      "group": "lunga",
+      "left": "SogliaConferma",
+      "right": "PVS",
+      "positions": 480,
+      "incremental": {
+        "leftNodes": 5546323,
+        "rightNodes": 5354866,
+        "delta": 191457,
+        "ratio": 1.0357538358569571,
+        "percent": 3.5753835856957017,
+        "ci95": [
+          -3.0806206119066863,
+          11.2900149058177
+        ],
+        "verdict": "inconcludente",
+        "savedNodes": 594138,
+        "addedNodes": 785595,
+        "fewer": 230,
+        "equal": 2,
+        "more": 248
+      },
+      "cumulative": {
+        "leftNodes": 7101826,
+        "rightNodes": 6944305,
+        "delta": 157521,
+        "ratio": 1.022683479484268,
+        "percent": 2.2683479484268045,
+        "ci95": [
+          -3.030697041706784,
+          8.353850944773155
+        ],
+        "verdict": "inconcludente",
+        "savedNodes": 670291,
+        "addedNodes": 827812,
+        "fewer": 280,
+        "equal": 1,
+        "more": 199
+      },
+      "wallMs": {
+        "n": 1440,
+        "total": 463.4043,
+        "mean": 0.32180854166666667,
+        "median": -0.2101,
+        "p95": 13.418,
+        "fewer": 792,
+        "equal": 0,
+        "more": 648,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 169.5068,
+            "mean": 0.35313916666666667,
+            "median": -0.2403,
+            "p95": 14.2638,
+            "fewer": 272,
+            "equal": 0,
+            "more": 208
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 120.5178,
+            "mean": 0.25107874999999996,
+            "median": -0.1954,
+            "p95": 12.8171,
+            "fewer": 262,
+            "equal": 0,
+            "more": 218
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 173.3797,
+            "mean": 0.3612077083333334,
+            "median": -0.1869,
+            "p95": 13.0274,
+            "fewer": 258,
+            "equal": 0,
+            "more": 222
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 154.4681,
+          "mean": 0.32180854166666667,
+          "median": -0.21596666666666667,
+          "p95": 12.162066666666666,
+          "fewer": 275,
+          "equal": 0,
+          "more": 205
+        },
+        "percent": 1.0194939806402132
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 477,
+        "mean": 0.33125,
+        "median": 0,
+        "p95": 14,
+        "fewer": 630,
+        "equal": 300,
+        "more": 510,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 172,
+            "mean": 0.35833333333333334,
+            "median": 0,
+            "p95": 14,
+            "fewer": 217,
+            "equal": 95,
+            "more": 168
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 127,
+            "mean": 0.26458333333333334,
+            "median": 0,
+            "p95": 13,
+            "fewer": 205,
+            "equal": 106,
+            "more": 169
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 178,
+            "mean": 0.37083333333333335,
+            "median": 0,
+            "p95": 13,
+            "fewer": 208,
+            "equal": 99,
+            "more": 173
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 159,
+          "mean": 0.33125,
+          "median": -0.3333333333333333,
+          "p95": 12.333333333333334,
+          "fewer": 247,
+          "equal": 38,
+          "more": 195
+        },
+        "percent": 1.0712601343005368
+      }
+    },
+    {
+      "group": "lunga",
+      "left": "Soglia",
+      "right": "PVS",
+      "positions": 480,
+      "incremental": {
+        "leftNodes": 5613137,
+        "rightNodes": 5354866,
+        "delta": 258271,
+        "ratio": 1.0482310855210943,
+        "percent": 4.823108552109427,
+        "ci95": [
+          -2.0192008141304005,
+          12.701485122450961
+        ],
+        "verdict": "inconcludente",
+        "savedNodes": 622615,
+        "addedNodes": 880886,
+        "fewer": 267,
+        "equal": 2,
+        "more": 211
+      },
+      "cumulative": {
+        "leftNodes": 7168640,
+        "rightNodes": 6944305,
+        "delta": 224335,
+        "ratio": 1.0323048886821646,
+        "percent": 3.2304888682164736,
+        "ci95": [
+          -2.229672034965047,
+          9.45593972347562
+        ],
+        "verdict": "inconcludente",
+        "savedNodes": 700820,
+        "addedNodes": 925155,
+        "fewer": 280,
+        "equal": 0,
+        "more": 200
+      },
+      "wallMs": {
+        "n": 1440,
+        "total": 817.449,
+        "mean": 0.5676729166666666,
+        "median": -0.2702,
+        "p95": 14.0336,
+        "fewer": 822,
+        "equal": 0,
+        "more": 618,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 196.8357,
+            "mean": 0.410074375,
+            "median": -0.29915,
+            "p95": 13.7935,
+            "fewer": 271,
+            "equal": 0,
+            "more": 209
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 362.044,
+            "mean": 0.7542583333333333,
+            "median": -0.2209,
+            "p95": 17.1343,
+            "fewer": 275,
+            "equal": 0,
+            "more": 205
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 258.5693,
+            "mean": 0.5386860416666667,
+            "median": -0.3325,
+            "p95": 13.7743,
+            "fewer": 276,
+            "equal": 0,
+            "more": 204
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 272.483,
+          "mean": 0.5676729166666666,
+          "median": -0.2693833333333333,
+          "p95": 14.1372,
+          "fewer": 269,
+          "equal": 0,
+          "more": 211
+        },
+        "percent": 1.7983957744465442
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 838,
+        "mean": 0.5819444444444445,
+        "median": 0,
+        "p95": 14,
+        "fewer": 664,
+        "equal": 266,
+        "more": 510,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 209,
+            "mean": 0.4354166666666667,
+            "median": 0,
+            "p95": 14,
+            "fewer": 223,
+            "equal": 87,
+            "more": 170
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 372,
+            "mean": 0.775,
+            "median": 0,
+            "p95": 17,
+            "fewer": 215,
+            "equal": 91,
+            "more": 174
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 257,
+            "mean": 0.5354166666666667,
+            "median": 0,
+            "p95": 14,
+            "fewer": 226,
+            "equal": 88,
+            "more": 166
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 279.3333333333333,
+          "mean": 0.5819444444444444,
+          "median": -0.3333333333333333,
+          "p95": 14,
+          "fewer": 254,
+          "equal": 37,
+          "more": 189
+        },
+        "percent": 1.8820041772407752
+      }
+    }
+  ],
+  "methods": [
+    {
+      "group": "totale",
+      "mode": "SogliaConferma",
+      "positions": 960,
+      "d3": 2954837,
+      "incremental": 10443039,
+      "nodes": 13397876,
+      "qnodes": 11895184,
+      "evaluations": 10022342,
+      "hits": 813720,
+      "decisions": 3840,
+      "open": 3240,
+      "questions": 148808,
+      "interrupted": 0,
+      "probes": 0,
+      "researches": 0,
+      "wallMs": {
+        "n": 2880,
+        "total": 87693.9678,
+        "mean": 30.449294375,
+        "median": 23.06735,
+        "p95": 78.6845,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 29423.0395,
+            "mean": 30.648999479166665,
+            "median": 23.147,
+            "p95": 80.2823
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 29218.5553,
+            "mean": 30.43599510416667,
+            "median": 23.0861,
+            "p95": 77.8152
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 29052.373,
+            "mean": 30.262888541666666,
+            "median": 22.9774,
+            "p95": 78.1987
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 29231.3226,
+          "mean": 30.449294375,
+          "median": 23.0511,
+          "p95": 78.35266666666666
+        }
+      },
+      "timeMs": {
+        "n": 2880,
+        "total": 85833,
+        "mean": 29.803125,
+        "median": 22,
+        "p95": 78,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 28786,
+            "mean": 29.985416666666666,
+            "median": 22,
+            "p95": 80
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 28595,
+            "mean": 29.786458333333332,
+            "median": 22,
+            "p95": 77
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 28452,
+            "mean": 29.6375,
+            "median": 22,
+            "p95": 78
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 28611,
+          "mean": 29.803125,
+          "median": 22.333333333333332,
+          "p95": 77.66666666666667
+        }
+      }
+    },
+    {
+      "group": "totale",
+      "mode": "Soglia",
+      "positions": 960,
+      "d3": 2954837,
+      "incremental": 10711365,
+      "nodes": 13666202,
+      "qnodes": 12177166,
+      "evaluations": 10266937,
+      "hits": 809075,
+      "decisions": 3840,
+      "open": 3399,
+      "questions": 148085,
+      "interrupted": 0,
+      "probes": 0,
+      "researches": 0,
+      "wallMs": {
+        "n": 2880,
+        "total": 89163.0616,
+        "mean": 30.95939638888889,
+        "median": 23.51375,
+        "p95": 80.5721,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 29772.0895,
+            "mean": 31.012593229166665,
+            "median": 23.49605,
+            "p95": 81.4006
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 29910.3977,
+            "mean": 31.156664270833335,
+            "median": 23.55775,
+            "p95": 80.5721
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 29480.5744,
+            "mean": 30.70893166666667,
+            "median": 23.4507,
+            "p95": 80.1146
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 29721.020533333332,
+          "mean": 30.959396388888887,
+          "median": 23.499766666666666,
+          "p95": 81.8045
+        }
+      },
+      "timeMs": {
+        "n": 2880,
+        "total": 87337,
+        "mean": 30.325347222222224,
+        "median": 23,
+        "p95": 80,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 29158,
+            "mean": 30.372916666666665,
+            "median": 23,
+            "p95": 81
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 29299,
+            "mean": 30.519791666666666,
+            "median": 23,
+            "p95": 80
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 28880,
+            "mean": 30.083333333333332,
+            "median": 23,
+            "p95": 79
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 29112.333333333332,
+          "mean": 30.32534722222222,
+          "median": 23,
+          "p95": 81
+        }
+      }
+    },
+    {
+      "group": "totale",
+      "mode": "PVS",
+      "positions": 960,
+      "d3": 2946600,
+      "incremental": 9924540,
+      "nodes": 12871140,
+      "qnodes": 11507418,
+      "evaluations": 9691124,
+      "hits": 662731,
+      "decisions": 3840,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "probes": 378324,
+      "researches": 7467,
+      "wallMs": {
+        "n": 2880,
+        "total": 85049.5791,
+        "mean": 29.531103854166666,
+        "median": 22.7234,
+        "p95": 78.6799,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 28510.8877,
+            "mean": 29.698841354166667,
+            "median": 22.81325,
+            "p95": 78.4987
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 28376.0488,
+            "mean": 29.558384166666666,
+            "median": 22.8361,
+            "p95": 78.8025
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 28162.6426,
+            "mean": 29.336086041666665,
+            "median": 22.56565,
+            "p95": 78.6171
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 28349.8597,
+          "mean": 29.531103854166666,
+          "median": 22.75695,
+          "p95": 78.25423333333333
+        }
+      },
+      "timeMs": {
+        "n": 2880,
+        "total": 83204,
+        "mean": 28.89027777777778,
+        "median": 22,
+        "p95": 78,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 960,
+            "total": 27877,
+            "mean": 29.038541666666667,
+            "median": 22,
+            "p95": 78
+          },
+          {
+            "rep": 2,
+            "n": 960,
+            "total": 27772,
+            "mean": 28.929166666666667,
+            "median": 22,
+            "p95": 78
+          },
+          {
+            "rep": 3,
+            "n": 960,
+            "total": 27555,
+            "mean": 28.703125,
+            "median": 22,
+            "p95": 78
+          }
+        ],
+        "perFen": {
+          "n": 960,
+          "total": 27734.666666666668,
+          "mean": 28.89027777777778,
+          "median": 22,
+          "p95": 77.66666666666667
+        }
+      }
+    },
+    {
+      "group": "breve",
+      "mode": "SogliaConferma",
+      "positions": 480,
+      "d3": 1399334,
+      "incremental": 4896716,
+      "nodes": 6296050,
+      "qnodes": 5561870,
+      "evaluations": 4747156,
+      "hits": 354670,
+      "decisions": 1920,
+      "open": 1674,
+      "questions": 73710,
+      "interrupted": 0,
+      "probes": 0,
+      "researches": 0,
+      "wallMs": {
+        "n": 1440,
+        "total": 41776.2196,
+        "mean": 29.011263611111108,
+        "median": 21.8886,
+        "p95": 74.2925,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 14007.3636,
+            "mean": 29.1820075,
+            "median": 22.1296,
+            "p95": 74.8229
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 13915.4251,
+            "mean": 28.990468958333334,
+            "median": 21.90365,
+            "p95": 74.4277
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 13853.4309,
+            "mean": 28.861314375,
+            "median": 21.65725,
+            "p95": 72.5225
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 13925.406533333333,
+          "mean": 29.01126361111111,
+          "median": 21.987916666666667,
+          "p95": 72.5305
+        }
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 40829,
+        "mean": 28.353472222222223,
+        "median": 21,
+        "p95": 74,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 13682,
+            "mean": 28.504166666666666,
+            "median": 21.5,
+            "p95": 74
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 13596,
+            "mean": 28.325,
+            "median": 21,
+            "p95": 74
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 13551,
+            "mean": 28.23125,
+            "median": 21,
+            "p95": 72
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 13609.666666666666,
+          "mean": 28.35347222222222,
+          "median": 21.333333333333332,
+          "p95": 72
+        }
+      }
+    },
+    {
+      "group": "breve",
+      "mode": "Soglia",
+      "positions": 480,
+      "d3": 1399334,
+      "incremental": 5098228,
+      "nodes": 6497562,
+      "qnodes": 5768044,
+      "evaluations": 4927041,
+      "hits": 354062,
+      "decisions": 1920,
+      "open": 1739,
+      "questions": 73333,
+      "interrupted": 0,
+      "probes": 0,
+      "researches": 0,
+      "wallMs": {
+        "n": 1440,
+        "total": 42891.2687,
+        "mean": 29.785603263888888,
+        "median": 22.70565,
+        "p95": 78.5976,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 14329.0847,
+            "mean": 29.852259791666665,
+            "median": 22.80665,
+            "p95": 78.5976
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 14365.7413,
+            "mean": 29.928627708333334,
+            "median": 22.57785,
+            "p95": 76.183
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 14196.4427,
+            "mean": 29.575922291666664,
+            "median": 22.49405,
+            "p95": 76.3261
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 14297.089566666667,
+          "mean": 29.78560326388889,
+          "median": 22.45778333333333,
+          "p95": 75.59793333333333
+        }
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 41972,
+        "mean": 29.147222222222222,
+        "median": 22,
+        "p95": 78,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 14017,
+            "mean": 29.202083333333334,
+            "median": 22,
+            "p95": 78
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 14055,
+            "mean": 29.28125,
+            "median": 22,
+            "p95": 76
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 13900,
+            "mean": 28.958333333333332,
+            "median": 22,
+            "p95": 76
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 13990.666666666666,
+          "mean": 29.147222222222222,
+          "median": 22,
+          "p95": 75
+        }
+      }
+    },
+    {
+      "group": "breve",
+      "mode": "PVS",
+      "positions": 480,
+      "d3": 1357161,
+      "incremental": 4569674,
+      "nodes": 5926835,
+      "qnodes": 5251314,
+      "evaluations": 4476306,
+      "hits": 298476,
+      "decisions": 1920,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "probes": 180656,
+      "researches": 3269,
+      "wallMs": {
+        "n": 1440,
+        "total": 39595.2352,
+        "mean": 27.49669111111111,
+        "median": 21.2813,
+        "p95": 64.1769,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 13264.7186,
+            "mean": 27.634830416666667,
+            "median": 21.3701,
+            "p95": 67.5132
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 13193.4364,
+            "mean": 27.486325833333336,
+            "median": 21.34705,
+            "p95": 64.1477
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 13137.0802,
+            "mean": 27.368917083333333,
+            "median": 21.08395,
+            "p95": 63.6363
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 13198.411733333332,
+          "mean": 27.496691111111108,
+          "median": 21.29085,
+          "p95": 64.41813333333333
+        }
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 38677,
+        "mean": 26.85902777777778,
+        "median": 21,
+        "p95": 64,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 12945,
+            "mean": 26.96875,
+            "median": 21,
+            "p95": 67
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 12900,
+            "mean": 26.875,
+            "median": 21,
+            "p95": 63
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 12832,
+            "mean": 26.733333333333334,
+            "median": 20,
+            "p95": 63
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 12892.333333333334,
+          "mean": 26.85902777777778,
+          "median": 20.666666666666668,
+          "p95": 64
+        }
+      }
+    },
+    {
+      "group": "lunga",
+      "mode": "SogliaConferma",
+      "positions": 480,
+      "d3": 1555503,
+      "incremental": 5546323,
+      "nodes": 7101826,
+      "qnodes": 6333314,
+      "evaluations": 5275186,
+      "hits": 459050,
+      "decisions": 1920,
+      "open": 1566,
+      "questions": 75098,
+      "interrupted": 0,
+      "probes": 0,
+      "researches": 0,
+      "wallMs": {
+        "n": 1440,
+        "total": 45917.7482,
+        "mean": 31.88732513888889,
+        "median": 24.06155,
+        "p95": 81.926,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 15415.6759,
+            "mean": 32.11599145833333,
+            "median": 24.1712,
+            "p95": 82.5804
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 15303.1302,
+            "mean": 31.88152125,
+            "median": 24.08935,
+            "p95": 80.7091
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 15198.9421,
+            "mean": 31.664462708333335,
+            "median": 23.85285,
+            "p95": 80.7524
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 15305.916066666667,
+          "mean": 31.88732513888889,
+          "median": 23.812283333333333,
+          "p95": 82.42943333333334
+        }
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 45004,
+        "mean": 31.252777777777776,
+        "median": 23,
+        "p95": 81,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 15104,
+            "mean": 31.466666666666665,
+            "median": 23.5,
+            "p95": 82
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 14999,
+            "mean": 31.247916666666665,
+            "median": 23,
+            "p95": 80
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 14901,
+            "mean": 31.04375,
+            "median": 23,
+            "p95": 80
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 15001.333333333334,
+          "mean": 31.25277777777778,
+          "median": 23.166666666666668,
+          "p95": 81.66666666666667
+        }
+      }
+    },
+    {
+      "group": "lunga",
+      "mode": "Soglia",
+      "positions": 480,
+      "d3": 1555503,
+      "incremental": 5613137,
+      "nodes": 7168640,
+      "qnodes": 6409122,
+      "evaluations": 5339896,
+      "hits": 455013,
+      "decisions": 1920,
+      "open": 1660,
+      "questions": 74752,
+      "interrupted": 0,
+      "probes": 0,
+      "researches": 0,
+      "wallMs": {
+        "n": 1440,
+        "total": 46271.7929,
+        "mean": 32.13318951388889,
+        "median": 24.1516,
+        "p95": 82.001,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 15443.0048,
+            "mean": 32.17292666666667,
+            "median": 23.927,
+            "p95": 82.2784
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 15544.6564,
+            "mean": 32.38470083333333,
+            "median": 24.3602,
+            "p95": 82.2741
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 15284.1317,
+            "mean": 31.841941041666665,
+            "median": 24.15245,
+            "p95": 80.5625
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 15423.930966666667,
+          "mean": 32.13318951388889,
+          "median": 24.097933333333334,
+          "p95": 82.54613333333333
+        }
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 45365,
+        "mean": 31.50347222222222,
+        "median": 23.5,
+        "p95": 81,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 15141,
+            "mean": 31.54375,
+            "median": 23,
+            "p95": 82
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 15244,
+            "mean": 31.758333333333333,
+            "median": 24,
+            "p95": 82
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 14980,
+            "mean": 31.208333333333332,
+            "median": 23.5,
+            "p95": 80
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 15121.666666666666,
+          "mean": 31.50347222222222,
+          "median": 23.5,
+          "p95": 81.66666666666667
+        }
+      }
+    },
+    {
+      "group": "lunga",
+      "mode": "PVS",
+      "positions": 480,
+      "d3": 1589439,
+      "incremental": 5354866,
+      "nodes": 6944305,
+      "qnodes": 6256104,
+      "evaluations": 5214818,
+      "hits": 364255,
+      "decisions": 1920,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "probes": 197668,
+      "researches": 4198,
+      "wallMs": {
+        "n": 1440,
+        "total": 45454.3439,
+        "mean": 31.56551659722222,
+        "median": 24.491,
+        "p95": 85.2156,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 15246.1691,
+            "mean": 31.762852291666665,
+            "median": 24.39225,
+            "p95": 82.8631
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 15182.6124,
+            "mean": 31.6304425,
+            "median": 24.54225,
+            "p95": 85.2156
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 15025.5624,
+            "mean": 31.303255,
+            "median": 24.5785,
+            "p95": 85.3958
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 15151.447966666667,
+          "mean": 31.56551659722222,
+          "median": 24.473566666666667,
+          "p95": 85.26756666666667
+        }
+      },
+      "timeMs": {
+        "n": 1440,
+        "total": 44527,
+        "mean": 30.92152777777778,
+        "median": 24,
+        "p95": 85,
+        "byRep": [
+          {
+            "rep": 1,
+            "n": 480,
+            "total": 14932,
+            "mean": 31.108333333333334,
+            "median": 24,
+            "p95": 82
+          },
+          {
+            "rep": 2,
+            "n": 480,
+            "total": 14872,
+            "mean": 30.983333333333334,
+            "median": 24,
+            "p95": 85
+          },
+          {
+            "rep": 3,
+            "n": 480,
+            "total": 14723,
+            "mean": 30.672916666666666,
+            "median": 24,
+            "p95": 85
+          }
+        ],
+        "perFen": {
+          "n": 480,
+          "total": 14842.333333333334,
+          "mean": 30.92152777777778,
+          "median": 24,
+          "p95": 84.66666666666667
+        }
+      }
+    }
+  ],
+  "savings": [
+    "08Bsg",
+    "0K2l3",
+    "0D0Yf"
+  ],
+  "increases": [
+    "01L4j",
+    "04E6r",
+    "08GJV"
+  ],
+  "diagnosis": {
+    "total": 10711365,
+    "spent": 3450789,
+    "tail": 7260576,
+    "spentPct": 32.2161461214327,
+    "tailPct": 67.7838538785673,
+    "prefixQuestions": 11243,
+    "noIntervention": 173,
+    "why": {
+      "nessuna": 159,
+      "unica": 14,
+      "minimoIniziale": 0,
+      "chiusa": 0
+    },
+    "multipleReasons": 0,
+    "confirmed": {
+      "count": 787,
+      "C": 7259095,
+      "Q": 161625,
+      "V": 6829144,
+      "saved": 268326,
+      "fewer": 246,
+      "equal": 6,
+      "more": 535,
+      "savedNodes": 403950,
+      "addedNodes": 135624,
+      "gain": 24311,
+      "removed": 0,
+      "removedPositions": 0,
+      "removedB": 0
+    },
+    "success": {
+      "count": 614,
+      "C": 5816882,
+      "Q": 90147,
+      "V": 5396764,
+      "saved": 329971,
+      "fewer": 245,
+      "equal": 0,
+      "more": 369,
+      "savedNodes": 403948,
+      "addedNodes": 73977,
+      "gain": 24311,
+      "removed": 0,
+      "removedPositions": 0,
+      "removedB": 0
+    },
+    "untouchedUpper": 787,
+    "failure": {
+      "count": 173,
+      "C": 1442213,
+      "Q": 71478,
+      "V": 1432380,
+      "saved": -61645,
+      "fewer": 1,
+      "equal": 6,
+      "more": 166,
+      "savedNodes": 2,
+      "addedNodes": 61647,
+      "gain": 0,
+      "removed": 0,
+      "removedPositions": 0,
+      "removedB": 0
+    }
+  },
+  "byLength": {
+    "breve": {
+      "total": 5098228,
+      "spent": 1607315,
+      "tail": 3490913,
+      "spentPct": 31.526934456442515,
+      "tailPct": 68.47306554355748,
+      "prefixQuestions": 5170,
+      "noIntervention": 86,
+      "why": {
+        "nessuna": 78,
+        "unica": 8,
+        "minimoIniziale": 0,
+        "chiusa": 0
+      },
+      "multipleReasons": 0,
+      "confirmed": {
+        "count": 394,
+        "C": 3490003,
+        "Q": 72274,
+        "V": 3216217,
+        "saved": 201512,
+        "fewer": 133,
+        "equal": 1,
+        "more": 260,
+        "savedNodes": 263291,
+        "addedNodes": 61779,
+        "gain": 14091,
+        "removed": 0,
+        "removedPositions": 0,
+        "removedB": 0
+      },
+      "success": {
+        "count": 324,
+        "C": 2974849,
+        "Q": 37146,
+        "V": 2705132,
+        "saved": 232571,
+        "fewer": 132,
+        "equal": 0,
+        "more": 192,
+        "savedNodes": 263289,
+        "addedNodes": 30718,
+        "gain": 14091,
+        "removed": 0,
+        "removedPositions": 0,
+        "removedB": 0
+      },
+      "untouchedUpper": 394,
+      "failure": {
+        "count": 70,
+        "C": 515154,
+        "Q": 35128,
+        "V": 511085,
+        "saved": -31059,
+        "fewer": 1,
+        "equal": 1,
+        "more": 68,
+        "savedNodes": 2,
+        "addedNodes": 31061,
+        "gain": 0,
+        "removed": 0,
+        "removedPositions": 0,
+        "removedB": 0
+      }
+    },
+    "lunga": {
+      "total": 5613137,
+      "spent": 1843474,
+      "tail": 3769663,
+      "spentPct": 32.842134442825824,
+      "tailPct": 67.15786555717418,
+      "prefixQuestions": 6073,
+      "noIntervention": 87,
+      "why": {
+        "nessuna": 81,
+        "unica": 6,
+        "minimoIniziale": 0,
+        "chiusa": 0
+      },
+      "multipleReasons": 0,
+      "confirmed": {
+        "count": 393,
+        "C": 3769092,
+        "Q": 89351,
+        "V": 3612927,
+        "saved": 66814,
+        "fewer": 113,
+        "equal": 5,
+        "more": 275,
+        "savedNodes": 140659,
+        "addedNodes": 73845,
+        "gain": 10220,
+        "removed": 0,
+        "removedPositions": 0,
+        "removedB": 0
+      },
+      "success": {
+        "count": 290,
+        "C": 2842033,
+        "Q": 53001,
+        "V": 2691632,
+        "saved": 97400,
+        "fewer": 113,
+        "equal": 0,
+        "more": 177,
+        "savedNodes": 140659,
+        "addedNodes": 43259,
+        "gain": 10220,
+        "removed": 0,
+        "removedPositions": 0,
+        "removedB": 0
+      },
+      "untouchedUpper": 393,
+      "failure": {
+        "count": 103,
+        "C": 927059,
+        "Q": 36350,
+        "V": 921295,
+        "saved": -30586,
+        "fewer": 0,
+        "equal": 5,
+        "more": 98,
+        "savedNodes": 0,
+        "addedNodes": 30586,
+        "gain": 0,
+        "removed": 0,
+        "removedPositions": 0,
+        "removedB": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "group": "totale",
+      "minimum": {
+        "n": 960,
+        "best": 10307415,
+        "costs": {
+          "PVS": {
+            "visits": 9924540,
+            "delta": 382875,
+            "percent": 3.85786142229262
+          },
+          "Soglia": {
+            "visits": 10711365,
+            "delta": -403950,
+            "percent": -3.7712280367628215
+          },
+          "SogliaConferma": {
+            "visits": 10443039,
+            "delta": -135624,
+            "percent": -1.2987024179455808
+          }
+        },
+        "gap": 786825,
+        "residual": 382875
+      },
+      "time": [
+        {
+          "left": "SogliaConferma",
+          "right": "Soglia",
+          "n": 960,
+          "leftNs": 87693967800,
+          "rightNs": 89163061600,
+          "percent": -1.6476484472803252,
+          "ci95": [
+            -2.5096138209176573,
+            -0.854667620454987
+          ]
+        },
+        {
+          "left": "SogliaConferma",
+          "right": "PVS",
+          "n": 960,
+          "leftNs": 87693967800,
+          "rightNs": 85049579100,
+          "percent": 3.1092319656170995,
+          "ci95": [
+            0.2829451642393944,
+            6.130247015089113
+          ]
+        },
+        {
+          "left": "Soglia",
+          "right": "PVS",
+          "n": 960,
+          "leftNs": 89163061600,
+          "rightNs": 85049579100,
+          "percent": 4.836570084801278,
+          "ci95": [
+            1.7821085810639927,
+            8.054355219661318
+          ]
+        }
+      ]
+    },
+    {
+      "group": "breve",
+      "minimum": {
+        "n": 480,
+        "best": 4834937,
+        "costs": {
+          "PVS": {
+            "visits": 4569674,
+            "delta": 265263,
+            "percent": 5.804856101332392
+          },
+          "Soglia": {
+            "visits": 5098228,
+            "delta": -263291,
+            "percent": -5.164362990435108
+          },
+          "SogliaConferma": {
+            "visits": 4896716,
+            "delta": -61779,
+            "percent": -1.2616414756338739
+          }
+        },
+        "gap": 528554,
+        "residual": 265263
+      },
+      "time": [
+        {
+          "left": "SogliaConferma",
+          "right": "Soglia",
+          "n": 480,
+          "leftNs": 41776219600,
+          "rightNs": 42891268700,
+          "percent": -2.5997111621927846,
+          "ci95": [
+            -4.132258023195665,
+            -1.2365744182733174
+          ]
+        },
+        {
+          "left": "SogliaConferma",
+          "right": "PVS",
+          "n": 480,
+          "leftNs": 41776219600,
+          "rightNs": 39595235200,
+          "percent": 5.5081991279597196,
+          "ci95": [
+            2.3832987461832844,
+            9.001354049501959
+          ]
+        },
+        {
+          "left": "Soglia",
+          "right": "PVS",
+          "n": 480,
+          "leftNs": 42891268700,
+          "rightNs": 39595235200,
+          "percent": 8.32431852810411,
+          "ci95": [
+            4.649915485648185,
+            12.238485195590794
+          ]
+        }
+      ]
+    },
+    {
+      "group": "lunga",
+      "minimum": {
+        "n": 480,
+        "best": 5472478,
+        "costs": {
+          "PVS": {
+            "visits": 5354866,
+            "delta": 117612,
+            "percent": 2.1963574812142825
+          },
+          "Soglia": {
+            "visits": 5613137,
+            "delta": -140659,
+            "percent": -2.505889309311353
+          },
+          "SogliaConferma": {
+            "visits": 5546323,
+            "delta": -73845,
+            "percent": -1.3314226380252285
+          }
+        },
+        "gap": 258271,
+        "residual": 117612
+      },
+      "time": [
+        {
+          "left": "SogliaConferma",
+          "right": "Soglia",
+          "n": 480,
+          "leftNs": 45917748200,
+          "rightNs": 46271792900,
+          "percent": -0.7651415210237077,
+          "ci95": [
+            -1.5354973393109896,
+            -0.013378341537394067
+          ]
+        },
+        {
+          "left": "SogliaConferma",
+          "right": "PVS",
+          "n": 480,
+          "leftNs": 45917748200,
+          "rightNs": 45454343900,
+          "percent": 1.019493980640209,
+          "ci95": [
+            -3.28921315536054,
+            5.925663094395743
+          ]
+        },
+        {
+          "left": "Soglia",
+          "right": "PVS",
+          "n": 480,
+          "leftNs": 46271792900,
+          "rightNs": 45454343900,
+          "percent": 1.798395774446543,
+          "ci95": [
+            -2.6957179584729296,
+            6.853184725658675
+          ]
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "complete": true,
+    "validated": true,
+    "visits": "risparmio",
+    "noSlower": true,
+    "timeEvidence": "più rapida",
+    "proceed": true
+  }
+}
