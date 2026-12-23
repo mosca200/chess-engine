@@ -1,4 +1,4 @@
-# Ricerca 0.1 · Alpha-beta e PVS
+# Ricerca 0.1 · Alpha-beta, PVS e Soglia
 
 Motore UCI di scacchi classici per CPU. Il generatore, la ricerca e la valutazione sono in C++20. Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Il [resoconto della tappa](STATO.md) identifica la build e le misure.
 
@@ -25,10 +25,11 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 - Il materiale è certamente morto con i soli re, con un unico cavallo oltre ai re o con soli alfieri tutti su case dello stesso colore oltre ai re. Due cavalli contro re non bastano per concludere che il matto sia impossibile.
 - Dopo il controllo di matto e stallo, il motore riconosce la patta anche quando **tutte** le mosse legali lasciano subito uno dei materiali morti elencati. Il criterio usa la lista completa prima di selezionare le mosse di quiescenza. Basta escludere dal conteggio il pezzo catturato, poiché un alfiere resta su case dello stesso colore. Una mossa tranquilla conserva il materiale, una presa en passant lascia un pedone e una promozione offre anche la donna. La prova si ferma a una semimossa. Può non riconoscere blocchi, stalli forzati o sequenze più lunghe. Perft continua a usare `legal`, `make` e `undo` anche quando `play` rifiuta la continuazione della partita.
 - Un comando UCI `position` errato invalida la posizione precedente. Il motore diagnostica l'errore e rifiuta ogni `go` senza avviare la ricerca, emettendo una diagnostica e un solo `bestmove 0000`. `isready` rimane disponibile. Un nuovo `position` valido ripristina il gioco e `ucinewgame` reimposta la posizione iniziale.
+- Un `go` rifiutato per parametro mancante o numerico non valido, per esempio `go nodes xyz`, riceve una diagnostica e un solo `bestmove 0000`. La posizione e la modalità selezionata restano disponibili.
 
 ## Modalità di ricerca UCI
 
-Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
+Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
 
 ```text
 setoption name SearchMode value PVS
@@ -44,11 +45,34 @@ go depth 1
 
 Il risultato atteso è `bestmove g6g7`. Per tornare alla modalità predefinita usare `setoption name SearchMode value AlphaBeta`. Un valore sconosciuto produce una diagnostica e lascia invariata la selezione. Ogni `go` riceve una copia della modalità corrente, quindi un cambio durante il calcolo vale dalla ricerca successiva.
 
+Per provare una decisione con punteggio ancora aperto, attendere `bestmove` e inviare le righe seguenti.
+
+```text
+setoption name SearchMode value Soglia
+position startpos
+go depth 1
+```
+
+Il motore sceglie `bestmove b1c3`. La riga `info string interval depth 1 lower 24 upper 29999` contiene gli estremi inclusivi nella scala interna della radice. La riga di ricerca riporta `score cp 24 lowerbound`. Il suffisso `lowerbound` indica un minimo garantito alla profondità indicata, `upperbound` un massimo. Il motore preferisce il limite inferiore e usa quello superiore se più informativo nella zona di matto negativo. Quando i due estremi coincidono, pubblica il punteggio esatto senza suffisso. Con la sola mossa obbligata e l'intervallo iniziale intatto, omette il campo `score`.
+
+Per i matti resta la convenzione UCI in mosse. Ad esempio `score mate 3 lowerbound` con intervallo `[29995,29999]` dimostra una vittoria entro tre mosse e lascia aperta la possibilità di un matto più rapido. Con `[29999,29999]` il motore scrive `score mate 1`.
+
 ## Ricerca e spareggio
 
-`src/search.*` usa negamax con approfondimento iterativo da profondità 1. Alla radice l'ordine iniziale è stabile e tiene conto di promozioni, catture ordinate per vittima e attaccante e guadagno di centralità. A parità prevale la prima ottima in quest'ordine, salvo quando la scelta dell'ultima iterazione completa è ancora ottima. Nei nodi interni può avere precedenza il suggerimento della tabella. Una candidata sostituisce la favorita solo con un punteggio strettamente maggiore.
+`src/search.*` usa negamax con approfondimento iterativo da profondità 1. Alla radice l'ordine iniziale è stabile e tiene conto di promozioni, catture ordinate per vittima e attaccante e guadagno di centralità. A parità prevale la prima ottima in quest'ordine, salvo quando la scelta dell'ultima iterazione completa è ancora ottima. Nei nodi interni può avere precedenza il suggerimento della tabella. In AlphaBeta e PVS una candidata sostituisce la favorita solo con un punteggio strettamente maggiore.
 
-In [PVS](https://chessprogramming.org/Principal_Variation_Search) il primo figlio usa la finestra corrente negata `[-β, −α]`. Per i figli successivi, se `β − α > 1`, il motore sonda `[-α−1, −α]`. Se il risultato visto dal genitore è strettamente compreso fra α e β, ripete la ricerca con `[-β, −α]` prima di aggiornare la favorita. I limiti in tabella mantengono il proprio verso. La quiescenza usa lo stesso alpha-beta per entrambe le modalità.
+In [PVS](https://chessprogramming.org/Principal_Variation_Search) il primo figlio usa la finestra corrente negata `[-β, −α]`. Per i figli successivi, se `β − α > 1`, il motore sonda `[-α−1, −α]`. Se il risultato visto dal genitore è strettamente compreso fra α e β, ripete la ricerca con `[-β, −α]` prima di aggiornare la favorita. I limiti in tabella mantengono il proprio verso. La quiescenza usa lo stesso alpha-beta per le tre modalità.
+
+### Decisione a soglia
+
+1. A ogni profondità la radice fissa la precedenza e assegna a ciascuna mossa `[L,U] = [−29998,29999]`. Una radice giocabile può subire matto al più presto alla seconda semimossa e darlo alla prima. La facoltà di reclamare dichiarando una mossa alza a zero il suo minimo. La soglia iniziale è la valutazione statica a d1, poi il limite inferiore dell'ultima decisione. I vecchi intervalli decadono.
+2. Se serve ancora un confronto, si cerca una mossa che raggiunga la stima. Quando tutte falliscono, la soglia scende al massimo U residuo. Raggiunta la soglia, la favorita è la prima mossa con L massimo. Una rivale che la precede deve raggiungere quel valore, le altre devono superarlo di almeno un punto.
+3. La domanda `V ≥ t` richiede `L < t ≤ U`. La finestra `[t−1,t]` alla radice diventa `[−t,1−t]` nel figlio negamax. Il valore restituito a segno invertito sostituisce L se raggiunge t, altrimenti U. Ogni risposta completa riduce l'intervallo e riapre la scelta della favorita. La ricerca si ferma appena nessuna rivale può prevalere. Non occorrono domande in una posizione terminale o con una sola mossa.
+4. Solo dopo aver scelto la migliore continuazione, il motore applica l'eventuale reclamo già disponibile alla radice, alzando a zero gli estremi negativi. Salva insieme profondità, intervallo e mossa. Una domanda interrotta lascia intatta l'ultima decisione completa. Senza decisioni resta la riserva legale.
+
+I limiti valgono per la posizione, la storia e la profondità esaminate, con le regole di quiescenza comuni. Nei test `minimax.cpp` calcola separatamente il valore di ogni mossa. Dalla sequenza delle domande ricostruisce i limiti e verifica lo spareggio e l'esclusione di tutte le rivali. Il motore UCI non carica l'oracolo né conserva questa traccia.
+
+### Nucleo comune, contatori e limiti
 
 Alla frontiera si esaminano catture e promozioni. In scacco si cercano tutte le evasioni legali con i normali tagli alpha-beta, senza valutazione statica come alternativa. Si controllano anche le mosse tranquille che permettono di reclamare. Il punteggio di matto è ±30.000 corretto per la distanza in semimosse.
 
@@ -57,6 +81,8 @@ La tabella delle trasposizioni (TT) è a indirizzamento diretto, 120 MiB. Una nu
 Il valutatore esprime centipedoni dal lato al tratto. Pedone 100, cavallo 320, alfiere 330, torre 500, donna 900. La centralità C vale 14 meno le distanze assolute dal centro raddoppiate sui due assi, da 0 a 12. Il pedone riceve 7 per traversa dalla propria base più C, il cavallo 4C, l'alfiere 2C, la torre 14 in settima. Il re riceve 4C se il materiale totale esclusi re e pedoni è al massimo 1.800, altrimenti −2C. La valutazione è limitata a ±28.000, separata dai matti.
 
 La riga finale `info string total nodes` indica anche `mode`, `probes` (sondaggi) e `researches` (seconde ricerche). Ogni fase conta quando visita almeno un nodo, anche se interrotta. Il totale dei nodi include tutte le visite ripetute. In caso di interruzione dentro una fase, `info string pvs interrupted probe` o `research` identifica quella più interna. I contatori comprendono il lavoro parziale, mentre la decisione conserva solo i livelli completi.
+
+`evaluations` conta le chiamate al valutatore, inclusa la stima iniziale di Soglia. `decisions` conta i livelli conclusi e `open` quelli con punteggio ancora aperto. `questions` conta le domande completate, anche durante un livello poi scartato. `interrupted` vale 1 se una domanda ha consumato visite senza produrre una risposta valida, 0 anche se lo stop cade tra due domande. Nel log minimax `selectionNs` misura il tempo cumulativo per scegliere la domanda o constatare la decisione, esclusi il calcolo della risposta e i controlli dell'oracolo.
 
 `src/uci.cpp` mantiene disponibile l'ingresso durante la ricerca. Un solo thread effettua il calcolo. `stop` usa un flag atomico e attende la fine del lavoro. Una ricerca interrotta conserva l'ultima iterazione completa o la riserva legale. La variante UCI mostra la prima mossa. Il limite di profondità nominale è 128. A 256 semimosse totali la ricerca scarta il livello in corso e segnala il limite, senza inventare una foglia in scacco. `go infinite` aspetta sempre `stop` o la chiusura della ricerca, anche in posizione terminale.
 

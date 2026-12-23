@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <array>
 #include <iostream>
+#include <sstream>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -12,7 +13,7 @@ using namespace chess;
 
 struct Counters {
     std::uint64_t nodes = 0, qChecks = 0, wrongStandPat = 0, quietClaims = 0;
-    int pairs = 0, ties = 0, retainedOverFirst = 0, positions = 0;
+    int pairs = 0, ties = 0, retainedOverFirst = 0, positions = 0, candidates = 0;
 };
 
 struct Variant {
@@ -20,10 +21,13 @@ struct Variant {
     Search& engine;
     int comparisons = 0, ties = 0;
     std::uint64_t nodes = 0, qnodes = 0, hits = 0, probes = 0, researches = 0;
+    std::uint64_t evaluations = 0, questions = 0, interrupted = 0, open = 0, selectionNs = 0;
+    int openMultiple = 0, lowered = 0;
 
     std::string label() const {
-        return std::string(mode == SearchMode::AlphaBeta ? "metodo=AlphaBeta" : "metodo=PVS")
-             + (engine.bytes() ? " tt=1" : " tt=0");
+        const char* method = mode == SearchMode::AlphaBeta ? "AlphaBeta"
+                           : mode == SearchMode::PVS ? "PVS" : "Soglia";
+        return std::string("metodo=") + method + (engine.bytes() ? " tt=1" : " tt=0");
     }
 
     // Un solo rapporto finale per radice. I rapporti intermedi sono cumulativi.
@@ -33,12 +37,25 @@ struct Variant {
         hits += r.hits;
         probes += r.probes;
         researches += r.researches;
+        evaluations += r.evaluations;
+        questions += r.questions;
+        interrupted += r.interruptedQuestions;
+        open += r.openDecisions;
+        selectionNs += r.selectionNs;
     }
+};
+
+struct Candidate {
+    Move move;
+    int score;  // Prospettiva della radice, prima del reclamo corrente.
+    bool declared;
+    Interval bounds{-Mate + 2, Mate - 1};
 };
 
 struct Answer {
     int score = 0;
     std::vector<Move> optimal;
+    std::vector<Candidate> candidates;
     Move best;
 };
 
@@ -107,6 +124,9 @@ int minimax(Board& b, int depth, int ply, Counters& count, Answer* root = nullpt
         b.undo();
         const int next = better(best, value);
         if (root) {
+            Candidate candidate{mv, sign * value, declared};
+            if (declared) candidate.bounds.lower = 0;
+            root->candidates.push_back(candidate);
             if (next != best) root->optimal.clear();
             if (next == value) root->optimal.push_back(mv);
         }
@@ -128,7 +148,104 @@ void check(bool valid, const std::string& msg) {
     if (!valid) throw std::runtime_error(msg);
 }
 
-void compare(const std::string& name, Board b, std::array<Variant, 4>& variants, Counters& count) {
+std::string range(Interval i) {
+    return "[" + std::to_string(i.lower) + "," + std::to_string(i.upper) + "]";
+}
+
+bool contains(Interval i, int score) {
+    return i.lower <= score && score <= i.upper;
+}
+
+// Ricostruzione dalla sola traccia pubblica. Ogni livello prende una copia
+// nuova delle candidate dell'oracolo, gia' in ordine di precedenza.
+struct Proof {
+    std::vector<Candidate> moves;
+    int guess;
+    bool lowered = false;
+
+    void accept(const Question& q, int depth, const std::string& mode, const std::string& fen) {
+        std::ostringstream line;
+        line << "Domanda " << mode << " d=" << q.depth << " mossa=" << q.move.uci()
+             << " t=" << q.threshold << " risposta=" << q.value
+             << " prima=" << range(q.before) << " dopo=" << range(q.after);
+        const auto it = std::find_if(moves.begin(), moves.end(), [&](const auto& c) { return c.move == q.move; });
+        if (it != moves.end()) line << " minimax=" << it->score;
+        const auto detail = line.str() + " FEN=" + fen;
+        check(q.depth == depth && it != moves.end(), "Livello o mossa errati " + detail);
+        check(q.before == it->bounds && contains(q.before, it->score), "Limiti iniziali errati " + detail);
+        check(q.before.lower < q.threshold && q.threshold <= q.before.upper, "Soglia fuori intervallo " + detail);
+
+        const auto leader = std::max_element(moves.begin(), moves.end(), [](const auto& a, const auto& b) {
+            return a.bounds.lower < b.bounds.lower;
+        });
+        int target = -Infinity;
+        bool decided = true;
+        for (auto rival = moves.begin(); rival != moves.end(); ++rival) {
+            target = std::max(target, rival->bounds.upper);
+            if (rival != leader && rival->bounds.upper >= leader->bounds.lower + (rival > leader))
+                decided = false;
+        }
+        check(!decided, "Domanda a decisione conclusa " + detail);
+        if (target < guess) lowered = true;
+        target = std::min(target, guess);
+        if (leader->bounds.lower >= target) {
+            check(it != leader, "Domanda sulla favorita " + detail);
+            target = leader->bounds.lower + (it > leader);
+        }
+        check(q.threshold == target, "Soglia attesa=" + std::to_string(target) + " " + detail);
+
+        // Il valore fail-soft deve fornire un limite nella direzione corretta.
+        // Il solo segno della risposta non basta a giustificare il nuovo estremo.
+        Interval next = it->bounds;
+        if (q.value >= q.threshold) {
+            check(q.value <= it->score, "Limite inferiore eccessivo " + detail);
+            next.lower = q.value;
+        } else {
+            check(q.value >= it->score, "Limite superiore insufficiente " + detail);
+            next.upper = q.value;
+        }
+        check(q.after == next && q.before != next && contains(next, it->score),
+              "Aggiornamento errato " + detail);
+        it->bounds = next;
+        std::cout << line.str() << '\n';
+    }
+
+    void finish(const Report& r, bool claim, Variant& variant, const std::string& mode,
+                const std::string& fen) const {
+        const auto winner = std::find_if(moves.begin(), moves.end(), [&](const auto& c) { return c.move == r.best; });
+        const auto detail = mode + " d=" + std::to_string(r.depth) + " mossa=" + r.best.uci() + " FEN=" + fen;
+        check(winner != moves.end(), "Scelta illegale " + detail);
+        Interval final = winner->bounds;
+        if (claim) {
+            final.lower = std::max(final.lower, 0);
+            final.upper = std::max(final.upper, 0);
+        }
+        check(r.interval == final, "Limiti della decisione attesi=" + range(final)
+              + " osservati=" + range(r.interval) + " " + detail);
+        std::cout << "Prova " << mode << " d=" << r.depth
+                  << " stima=" << (moves.size() == 1 ? "nessuna" : std::to_string(guess)) << " abbassata=" << lowered
+                  << " mossa=" << r.best.uci() << " giocabile=" << range(winner->bounds)
+                  << " minimaxMossa=" << winner->score << " dichiarabile=" << winner->declared
+                  << " reclamo=" << claim << " finale=" << range(final) << " legali=" << moves.size()
+                  << " FEN=" << fen << '\n';
+        for (auto rival = moves.begin(); rival != moves.end(); ++rival) {
+            check(contains(rival->bounds, rival->score),
+                  "Limiti non validi " + rival->move.uci() + range(rival->bounds) + " " + detail);
+            if (rival == winner) continue;
+            const int needed = winner->bounds.lower + (rival > winner);
+            check(rival->bounds.upper < needed,
+                  "Rivale non esclusa " + rival->move.uci() + range(rival->bounds)
+                  + " t=" + std::to_string(needed) + " " + detail);
+            std::cout << "  Esclusa " << rival->move.uci() << " limiti=" << range(rival->bounds)
+                      << " minimax=" << rival->score << " dichiarabile=" << rival->declared
+                      << " precede=" << (rival < winner) << " richiesta=" << needed << '\n';
+        }
+        if (!final.exact() && moves.size() > 1) ++variant.openMultiple;
+        if (lowered) ++variant.lowered;
+    }
+};
+
+void compare(const std::string& name, Board b, std::array<Variant, 6>& variants, Counters& count) {
     check(b.result(b.legal()) == Result::Ongoing, "Radice terminale " + name);
     ++count.positions;
     // L'albero esaustivo di apertura con tutti gli scambi e le evasioni
@@ -145,6 +262,11 @@ void compare(const std::string& name, Board b, std::array<Variant, 4>& variants,
         const Move previous = expected[d - 1].best;
         const auto end = ref.optimal.end();
         ref.best = std::find(ref.optimal.begin(), end, previous) != end ? previous : first;
+        std::stable_sort(ref.candidates.begin(), ref.candidates.end(), [&](const auto& a, const auto& c) {
+            if ((a.move == previous) != (c.move == previous)) return a.move == previous;
+            return initialPriority(b, a.move) > initialPriority(b, c.move);
+        });
+        count.candidates += static_cast<int>(ref.candidates.size());
         ++count.pairs;
         if (ref.optimal.size() > 1) ++count.ties;
         if (ref.best != first) ++count.retainedOverFirst;
@@ -170,34 +292,60 @@ void compare(const std::string& name, Board b, std::array<Variant, 4>& variants,
     }
 
     const std::atomic_bool stop{false};
+    const auto fen = b.fen();
     for (auto& variant : variants) {
         const std::string mode = "caso=" + name + " " + variant.label();
         Limits limits;
         limits.depth = depth;
         limits.mode = variant.mode;
+        const bool threshold = limits.mode == SearchMode::Soglia;
         int completed = 0;
+        std::uint64_t questions = 0, open = 0;
+        Proof proof{expected[1].candidates, expected[1].candidates.size() > 1 ? evaluate(b) : 0};
+        auto onQuestion = [&](const Question& q) {
+            if (!threshold || completed >= depth)
+                throw std::runtime_error(mode + " domanda inattesa FEN=" + fen + " d=" + std::to_string(q.depth)
+                    + " mossa=" + q.move.uci() + " t=" + std::to_string(q.threshold)
+                    + " prima=" + range(q.before) + " dopo=" + range(q.after));
+            proof.accept(q, completed + 1, mode, fen);
+            ++questions;
+        };
+        Report last;
         auto validate = [&](const Report& r) {
             const int d = ++completed;
             check(d <= depth && r.depth == d && !r.plyLimit, mode + " iterazione incompleta");
             const auto& ref = expected[d];
-            if (ref.score != r.score || ref.best != r.best) {
-                throw std::runtime_error(mode + " d=" + std::to_string(d) + " FEN=" + b.fen() +
+            if (!contains(r.interval, ref.score) || (!threshold && !r.interval.exact()) || ref.best != r.best) {
+                throw std::runtime_error(mode + " d=" + std::to_string(d) + " FEN=" + fen +
                     " atteso=" + std::to_string(ref.score) + " " + ref.best.uci() + " ottenuto=" +
-                    std::to_string(r.score) + " " + r.best.uci());
+                    range(r.interval) + " " + r.best.uci());
             }
+            if (threshold) {
+                proof.finish(r, b.claimable(), variant, mode, fen);
+                if (!r.interval.exact()) ++open;
+                if (d < depth) proof = Proof{expected[d + 1].candidates, r.interval.lower};
+            }
+            check(r.questions == questions && !r.interruptedQuestions && r.openDecisions == open,
+                  mode + " conteggio domande o decisioni errato FEN=" + fen);
             check(variant.engine.bytes() || !r.hits, mode + " accesso inatteso alla TT");
             check(variant.mode == SearchMode::PVS || !r.probes, mode + " sondaggio inatteso");
-            check(r.researches <= r.probes && r.qnodes <= r.nodes && r.hits <= r.nodes,
-                  mode + " contatori incoerenti");
+            check(r.researches <= r.probes && r.qnodes <= r.nodes && r.hits <= r.nodes &&
+                  r.questions <= r.nodes && r.nodes > last.nodes && r.evaluations >= last.evaluations,
+                  mode + " contatori incoerenti FEN=" + fen);
+            last = r;
             ++variant.comparisons;
             if (ref.optimal.size() > 1) ++variant.ties;
-            std::cout << "Cumulativo " << mode << " d=" << d << " mossa=" << r.best.uci()
-                      << " punteggio=" << r.score << " nodi=" << r.nodes << " qnodes=" << r.qnodes
-                      << " hits=" << r.hits << " probes=" << r.probes << " researches=" << r.researches << '\n';
+            std::cout << "Cumulativo " << mode << " d=" << d << " mossa=" << r.best.uci();
+            if (r.interval.exact()) std::cout << " punteggio=" << r.interval.lower;
+            std::cout << " limiti=" << range(r.interval) << " nodi=" << r.nodes << " qnodes=" << r.qnodes
+                      << " hits=" << r.hits << " probes=" << r.probes << " researches=" << r.researches
+                      << " valutazioni=" << r.evaluations << " domande=" << r.questions
+                      << " interrotte=" << r.interruptedQuestions << " aperte=" << r.openDecisions << '\n';
         };
-        const auto result = variant.engine.run(b, limits, stop, validate);
-        check(completed == depth && result.depth == depth && result.score == expected[depth].score &&
-              result.best == expected[depth].best, mode + " esito finale incoerente");
+        const auto result = variant.engine.run(b, limits, stop, validate, onQuestion);
+        check(completed == depth && result.depth == depth && result.interval == last.interval &&
+              result.best == last.best && result.questions == questions && result.openDecisions == open &&
+              !result.interruptedQuestions && result.nodes == last.nodes, mode + " esito finale incoerente FEN=" + fen);
         variant.add(result);
     }
 }
@@ -205,9 +353,10 @@ void compare(const std::string& name, Board b, std::array<Variant, 4>& variants,
 void runTests() {
     Search tt, plain(0);
     Counters count;
-    std::array<Variant, 4> variants{{
+    std::array<Variant, 6> variants{{
         {SearchMode::AlphaBeta, plain}, {SearchMode::AlphaBeta, tt},
-        {SearchMode::PVS, plain}, {SearchMode::PVS, tt}
+        {SearchMode::PVS, plain}, {SearchMode::PVS, tt},
+        {SearchMode::Soglia, plain}, {SearchMode::Soglia, tt}
     }};
     auto test = [&](const std::string& name, Board b) { compare(name, b, variants, count); };
     test("iniziale", Board());
@@ -242,18 +391,35 @@ void runTests() {
     std::cout << "Campione originale coppie=" << count.pairs << " parita=" << count.ties
               << " confronti=" << variants.size() * count.pairs << " differenze=0\n";
     test("spareggio", Board("8/7k/8/8/8/1K6/8/Q7 w - - 0 1"));
-    int comparisons = 0;
+    check(count.pairs == 54 && count.ties == 15 && count.retainedOverFirst == 2, "Copertura spareggi cambiata");
+    int exact = 0, threshold = 0;
+    std::uint64_t questions = 0, open = 0;
     for (const auto& v : variants) {
         check(v.comparisons == count.pairs && v.ties == count.ties, v.label() + " copertura incompleta");
         if (v.mode == SearchMode::PVS)
             check(v.probes && v.researches, v.label() + " mancano sondaggi o seconde ricerche");
-        comparisons += v.comparisons;
+        if (v.mode == SearchMode::Soglia) {
+            check(v.openMultiple && v.lowered && v.questions,
+                  v.label() + " manca una decisione aperta con rivali o una soglia troppo alta");
+            threshold += v.comparisons;
+            questions += v.questions;
+            open += v.open;
+        } else {
+            exact += v.comparisons;
+        }
         std::cout << "Totale " << v.label() << " confronti=" << v.comparisons << " parita=" << v.ties
                   << " nodi=" << v.nodes << " qnodes=" << v.qnodes << " hits=" << v.hits
-                  << " probes=" << v.probes << " researches=" << v.researches << '\n';
+                  << " probes=" << v.probes << " researches=" << v.researches
+                  << " valutazioni=" << v.evaluations << " domande=" << v.questions
+                  << " interrotte=" << v.interrupted << " aperte=" << v.open
+                  << " aperteConRivali=" << v.openMultiple << " soglieAbbassate=" << v.lowered
+                  << " selectionNs=" << v.selectionNs << '\n';
     }
+    check(exact == 216 && threshold == 108, "Configurazioni mancanti");
     std::cout << "Minimax radici=" << count.positions << " profondita=1,2,3 coppie=" << count.pairs
-              << " confronti=" << comparisons << " differenze=0 parita=" << count.ties
+              << " candidate=" << count.candidates << " confronti=" << exact + threshold
+              << " riferimenti=" << exact << " soglia=" << threshold << " domande=" << questions
+              << " aperte=" << open << " differenze=0 parita=" << count.ties
               << " precedenze=" << count.retainedOverFirst << " nodiMinimax=" << count.nodes
               << " scacchiQ=" << count.qChecks << " standPatErratiEvitati=" << count.wrongStandPat
               << " reclamiTranquilliQ=" << count.quietClaims << '\n';

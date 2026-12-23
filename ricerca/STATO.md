@@ -1,4 +1,89 @@
-# T02-01A · Consegnato per il riesame
+# T02-01B · Consegnato per il riesame
+
+**23 dicembre 2026.** Il direttore ha approvato T02-01A e assegnato T02-01B su [`8f977e1`](https://github.com/mosca200/chess-engine/commit/8f977e114b25f7494d39ec11891d4af593dc9bf3). La nuova modalità [Soglia](README.md#decisione-a-soglia) ha scelto la stessa mossa di minimax in **108 confronti su 108**. In 84 il punteggio è rimasto aperto, in 24 è risultato esatto. Tutte le 1.200 risposte controllate hanno ristretto correttamente l'intervallo. Restano superati i 216 confronti di AlphaBeta e PVS. AlphaBeta rimane la modalità predefinita.
+
+## Riproduzione
+
+Comandi eseguiti dalla radice con uscita 0 su Windows x64, Ryzen 3 7320U, un thread di calcolo. Node.js 24.14.0, chess.js 1.4.0, Clang e LLD 23.1.8, CMake 4.5.2 e Ninja 1.13.2.
+
+```powershell
+npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund
+if ($LASTEXITCODE) { throw 'Ripristino delle dipendenze fallito' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+if ($LASTEXITCODE) { throw 'Compilazione fallita' }
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+```
+
+La [verifica finale](runs/20261223T212825939Z-T02-01B/verifica.json) è durata 5,194 s, esclusa la [compilazione](runs/20261223T212825939Z-T02-01B/compilazione.log). Eseguibile `ricerca/build/motore.exe` con SHA-256 `fc5391cba886705bacd20cf4edf4f6ea7c77a5af847c1b6d83a15351c3ef1a38`. I cinque gruppi sono passati. La TT occupa 120 MiB. Il picco del working set UCI è stato di 130.478.080 byte.
+
+## Atteso e osservato
+
+| Prova | Atteso | Osservato |
+|---|---|---|
+| [Riferimenti e Soglia](runs/20261223T212825939Z-T02-01B/minimax.log#L2846-L2852) | Stessa mossa, inclusi gli spareggi. Valore esatto per i riferimenti e contenuto nei limiti per Soglia | 324/324 su 54 coppie posizione/profondità in sei configurazioni. 15 parità, di cui due decise dalla precedenza della scelta precedente |
+| Singole domande | Soglia utile, verso corretto della risposta, intervallo più stretto e ancora valido | 601/601 senza TT e 599/599 con TT. Verificata anche l'esclusione di ogni rivale alla chiusura del livello |
+| [Arresti e casi limite](runs/20261223T212825939Z-T02-01B/controllo.log) | Ultima decisione integra o riserva. Zero domande per terminali e mossa unica | Superati prima, durante e dopo una domanda a d1 e d2, con e senza TT. Quattro terminali e due evasioni uniche per configurazione |
+| [Protocollo](runs/20261223T212825939Z-T02-01B/protocollo.log) | Una sola risposta per ogni `go`, anche rifiutato | 73 `go`, 73 `bestmove`, 71 ricerche, due rifiuti, zero mosse illegali, duplicati o blocchi. [PGN](runs/20261223T212825939Z-T02-01B/partita.pgn) riletto e validato |
+| [Regole](runs/20261223T212825939Z-T02-01B/regole.log) e [generatore](runs/20261223T212825939Z-T02-01B/generatore.log) | Conservare perft, annullamenti, regressioni T01-REV1 e accordo con chess.js | 17 perft, 3.072 annullamenti e 33.932 mosse in 1.024 posizioni senza differenze |
+
+L'[oracolo](tests/minimax.cpp) ha esaminato 66.142 nodi e conservato 633 valori di mosse giocabili sulle 54 coppie. Per ogni profondità ricostruisce le precedenze e gli intervalli dal principio. Verifica le risposte rispetto ai valori esaustivi anche quando alpha-beta restituisce un limite distante dal punteggio vero. Il campione comprende 19 radici, fino a d2 per la posizione iniziale, d1 dopo e4 e d3 sulle altre 17. Nessuna esclusione aggiuntiva.
+
+## Una scelta conclusa con valore ancora aperto
+
+Nell'[infilata a d1](runs/20261223T212825939Z-T02-01B/minimax.log#L381-L416), `4q3/8/8/4k3/8/8/8/R6K w - - 0 1`, Soglia sceglie **`a1e1` con [−432, 29999]**. Minimax trova +452. La risposta alla soglia −432 basta per riprendere la precedenza su `h1g2`. La tabella riunisce tutte le 15 rivali per limite superiore finale e soglia necessaria rispetto alla vincitrice.
+
+| Rivali | U | Minimo necessario per prevalere |
+|---|---:|---:|
+| `a1d1`, prima di `a1e1` nell'ordine stabile | −448 | −432 |
+| `h1g2` | −432 | −431 |
+| `a1a7` | −434 | −431 |
+| `h1g1`, `h1h2` | −440 | −431 |
+| `a1a4`, `a1a5`, `a1c1`, `a1f1`, `a1a3`, `a1a6`, `a1b1`, `a1g1`, `a1a2`, `a1a8` | −448 | −431 |
+
+In ciascuna riga U è inferiore al minimo richiesto. Per `h1g2` il valore esatto è −432 e lo spareggio favorisce `a1e1`. Il limite della vincitrice è quindi sufficiente anche se ha segno diverso dal valore esaustivo.
+
+- **Precedenza.** Nello [spareggio a d2](runs/20261223T212825939Z-T02-01B/minimax.log#L2726-L2785), `a1f6` precederebbe `b3c4` nell'ordine iniziale. Entrambe valgono +916. Vince `b3c4` grazie alla scelta a d1. A d3 vince `a1f6` da sola.
+- **Stima troppo alta.** Nell'[inchiodatura a d1](runs/20261223T212825939Z-T02-01B/minimax.log#L1038-L1051) falliscono tutte e sei le prove a −469. Il massimo U scende a −477. La risposta −617 su `e1f1` lo porta a −593. A questa soglia `e1e2` chiude a [−593, −593]. La stima è stata abbassata in nove decisioni per configurazione.
+- **Reclamo dichiarato.** Con la [storia della triplice](runs/20261223T212825939Z-T02-01B/minimax.log#L2073-L2081), solo `h7h8` garantisce almeno zero. Le quattro alternative hanno massimi negativi. Dalla [stessa FEN senza storia](runs/20261223T212825939Z-T02-01B/minimax.log#L2154-L2163) il Nero sceglie `h7g6` con minimo −500.
+- **Reclamo corrente.** In `8/8/1n6/1n6/8/8/P7/K1k5 w - - 100 51` entrambe le spinte azzerano il contatore. Le [tre modalità](runs/20261223T212825939Z-T02-01B/controllo.log) scelgono `a2a3` (−696) anziché `a2a4` (−712) e solo dopo portano il risultato a [0, 0]. Con contatore iniziale zero conservano la mossa e −696.
+- **Matto.** [Alla semimossa 150](runs/20261223T212825939Z-T02-01B/minimax.log#L1954) `g6g7` prevale sul reclamo e sulla patta automatica. [UCI](runs/20261223T212825939Z-T02-01B/uci.log#L503-L525) riporta `score mate 1` per [29999, 29999]. Nel finale di collaudo a d5 `b1b7` ottiene [29995, 29999] e `score mate 3 lowerbound`, matto entro tre mosse.
+
+## Costo sul campione minimax
+
+Ogni riga somma i 19 rapporti finali cumulativi. Le visite comprendono tutte le iterazioni, le ripetizioni, la quiescenza e i riusi risolutivi della TT. Le domande sono i confronti a soglia alla radice. I sondaggi PVS restano separati nel [log](runs/20261223T212825939Z-T02-01B/minimax.log#L2846-L2852).
+
+| Metodo | TT | Decisioni | Aperte | Domande complete | Interrotte | Visite | Quiescenza | Valutazioni | Riusi TT |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| AlphaBeta | Spenta | 54 | 0 | 0 | 0 | 4.596 | 3.858 | 3.300 | 0 |
+| PVS | Spenta | 54 | 0 | 0 | 0 | 4.701 | 3.952 | 3.383 | 0 |
+| Soglia | Spenta | 54 | 42 | 601 | 0 | 4.402 | 3.721 | 3.224 | 0 |
+| AlphaBeta | 120 MiB | 54 | 0 | 0 | 0 | 4.450 | 3.720 | 3.115 | 96 |
+| PVS | 120 MiB | 54 | 0 | 0 | 0 | 4.515 | 3.778 | 3.160 | 110 |
+| Soglia | 120 MiB | 54 | 42 | 599 | 0 | 4.226 | 3.555 | 3.008 | 119 |
+
+Per ciascuna configurazione di Soglia, 39 decisioni aperte hanno più mosse legali e tre riguardano l'evasione unica. Il tempo cumulativo misurato per selezionare le domande e riconoscere la decisione è stato 41,4 µs senza TT e 39,3 µs con TT. Questi tempi brevi includono il costo della strumentazione e dipendono dal carico.
+
+Con TT Soglia ha visitato 224 nodi in meno di AlphaBeta e 289 in meno di PVS sul totale. Parte del risparmio viene dai casi semplici. L'evasione unica costa tre visite contro 67 e 69. La [ricattura](runs/20261223T212825939Z-T02-01B/minimax.log#L1317-L1521) è il caso più costoso rispetto ai riferimenti. Con TT richiede 484 visite contro 421 e 418, senza TT 601 contro 462 e 445. Il campione a piccola profondità verifica la correttezza. Non permette conclusioni sulla velocità generale o sulla forza di gioco.
+
+## Interruzioni e protocollo
+
+I [controlli C++](runs/20261223T212825939Z-T02-01B/controllo.log) ripetono gli arresti con TT spenta e accesa. La sequenza delle domande completate deve essere un prefisso identico a quella della ricerca integra. Un solo nodo mancante alla fine del livello lascia in vigore la decisione precedente. L'ultimo nodo sufficiente permette di pubblicare quella nuova.
+
+| Domanda | Nodi prima, durante, dopo | Completate nei tre arresti | Mossa conservata | A livello completo |
+|---|---|---|---|---|
+| Infilata d1, `a1e1` a −447 | 2, 10, 11 | 1, 1, 2 | Riserva `a1d1`, d0 | `a1e1` |
+| Sottopromozione d2, `c7c8r` a 524 | 11, 12, 13 | 9, 9, 10 | `c7c8r`, d1 [524, 29999] | `c6d7` |
+
+La [prima suite](runs/20261223T212549200Z-T02-01B/verifica.json) aveva superato 71 comandi `go`. Una [prova aggiuntiva](runs/20261223T212549200Z-T02-01B/go-invalido.log) ha rilevato che `go nodes xyz` riceveva solo la diagnostica. Ho corretto il rifiuto del comando e aggiunto la regressione alla suite. Nel [dialogo finale](runs/20261223T212825939Z-T02-01B/uci.log#L411-L430) arrivano l'errore, un solo `bestmove 0000` e `readyok`. Anche dopo un valore errato di SearchMode la modalità resta Soglia. Il passaggio tra tutte e tre le modalità nello stesso processo e il cambio durante `go infinite` sono verificati.
+
+Nei [15 calcoli UCI in Soglia](runs/20261223T212825939Z-T02-01B/uci.json), separati dall'oracolo, si contano 24 decisioni, 17 aperte, 475 domande completate e quattro interrotte. Totale di 43.944 visite, 38.079 di quiescenza, 32.593 valutazioni e 894 riusi TT. [A due nodi](runs/20261223T212825939Z-T02-01B/uci.log#L433-L458) rimane la riserva `a1a7`. A 23 nodi da startpos resta `b1c3` a d1 [24, 29999]. Con [`go movetime 25`](runs/20261223T212825939Z-T02-01B/uci.log#L461-L474) il motore ha conservato d5 [18, 29999] e risposto in 23,2 ms esterni. Il [doppio stop](runs/20261223T212825939Z-T02-01B/uci.log#L542-L554) ha conservato d2 [0, 0]. Tempi e livelli raggiunti durante gli arresti asincroni possono variare.
+
+**Stato finale.** Nessun blocco aperto. Restano i [limiti del riconoscimento delle posizioni morte e della storia da FEN](README.md#posizione-e-arbitro). La prossima verifica spetta al direttore. Confronto esteso a tempo, ottimizzazione delle priorità e apprendimento non avviati.
+
+---
+
+# T02-01A · Resoconto storico del commit 57fc030
 
 **23 dicembre 2026.** Il direttore ha approvato T01-REV1 su `ac109f5`. Ho verificato l'incarico T02-01A su `origin/main` al commit `14664e0`. Alpha-beta rimane la modalità predefinita. L'opzione UCI [SearchMode](README.md#modalità-di-ricerca-uci) permette di selezionare PVS nello stesso processo. **216 confronti esatti superati su 216**. Nessuna differenza di mossa o di punteggio. Il lavoro è fermo per il riesame.
 

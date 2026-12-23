@@ -18,8 +18,23 @@ constexpr std::size_t TableBytes = 120ULL << 20;
 
 int evaluate(const Board& board);  // Centipedoni dal lato al tratto.
 
-enum class SearchMode { AlphaBeta, PVS };
+enum class SearchMode { AlphaBeta, PVS, Soglia };
 enum class PvsStep { None, Probe, Research };
+
+// Da una radice giocabile si puo' dare matto alla prima semimossa,
+// subirlo al piu' presto alla seconda. I limiti sono inclusivi.
+struct Interval {
+    int lower = -Mate + 2, upper = Mate - 1;
+    bool exact() const { return lower == upper; }
+    bool operator==(const Interval&) const = default;
+};
+
+struct Question {
+    int depth;
+    Move move;
+    int threshold, value;  // Risposta fail-soft vista dalla radice.
+    Interval before, after;
+};
 
 struct Limits {
     int depth = MaxDepth;
@@ -31,11 +46,14 @@ struct Limits {
 
 struct Report {
     Move best;
-    int score = 0;
+    Interval interval;
     int depth = 0;  // Ultima iterazione completa, 0 se manca.
     Result terminal = Result::Ongoing;
     std::uint64_t nodes = 0, qnodes = 0, hits = 0;
+    std::uint64_t evaluations = 0;
     std::uint64_t probes = 0, researches = 0;
+    std::uint64_t questions = 0, interruptedQuestions = 0, openDecisions = 0;
+    std::uint64_t selectionNs = 0;
     PvsStep interrupted = PvsStep::None;  // Fase PVS entrata e non conclusa.
     long long ms = 0;
     bool plyLimit = false;
@@ -45,7 +63,9 @@ class Search {
 public:
     explicit Search(std::size_t bytes = TableBytes);
     using Listener = std::function<void(const Report&)>;
-    Report run(Board pos, Limits limits, const std::atomic_bool& stop, Listener listener = {});
+    using Observer = std::function<void(const Question&)>;
+    Report run(Board pos, Limits limits, const std::atomic_bool& stop,
+               Listener listener = {}, Observer observer = {});
     std::size_t bytes() const { return table_.size() * sizeof(Entry); }
 
 private:

@@ -39,12 +39,36 @@ std::size_t peakBytes() {
     return 0;
 }
 
-void iteration(const Report& r) {
-    const bool mate = std::abs(r.score) >= Mate - MaxPly;
-    const int moves = (Mate - std::abs(r.score) + 1) / 2;
-    const int value = mate ? (r.score < 0 ? -moves : moves) : r.score;
-    send("info depth ", r.depth, " score ", mate ? "mate " : "cp ", value,
-         " nodes ", r.nodes, " time ", r.ms, " pv ", r.best.uci());
+const char* modeName(SearchMode mode) {
+    switch (mode) {
+        case SearchMode::AlphaBeta: return "AlphaBeta";
+        case SearchMode::PVS: return "PVS";
+        case SearchMode::Soglia: return "Soglia";
+    }
+    return "";
+}
+
+void iteration(const Report& r, SearchMode mode) {
+    const auto bounds = r.interval;
+    if (mode == SearchMode::Soglia)
+        send("info string interval depth ", r.depth, " lower ", bounds.lower, " upper ", bounds.upper);
+    std::ostringstream line;
+    line << "info depth " << r.depth;
+    // Per una mossa obbligata puo' mancare qualunque informazione sul valore.
+    // Se L e' ancora nell'estremo di matto negativo, preferisci U se utile.
+    if (bounds != Interval{}) {
+        const bool upper = !bounds.exact() && bounds.lower <= -Mate + MaxPly &&
+                           bounds.upper < Interval{}.upper;
+        const int score = upper ? bounds.upper : bounds.lower;
+        if (std::abs(score) >= Mate - MaxPly) {
+            const int moves = (Mate - std::abs(score) + 1) / 2;
+            line << " score mate " << (score < 0 ? -moves : moves);
+        } else {
+            line << " score cp " << score;
+        }
+        if (!bounds.exact()) line << (upper ? " upperbound" : " lowerbound");
+    }
+    send(line.str(), " nodes ", r.nodes, " time ", r.ms, " pv ", r.best.uci());
 }
 
 Board position(std::istringstream& in) {
@@ -84,7 +108,8 @@ void setOption(std::istringstream& in, SearchMode& mode) {
         throw std::invalid_argument("opzione sconosciuta");
     if (value == "alphabeta") mode = SearchMode::AlphaBeta;
     else if (value == "pvs") mode = SearchMode::PVS;
-    else throw std::invalid_argument("SearchMode richiede AlphaBeta o PVS");
+    else if (value == "soglia") mode = SearchMode::Soglia;
+    else throw std::invalid_argument("SearchMode richiede AlphaBeta, PVS o Soglia");
 }
 
 Request readGo(std::istringstream& in, bool white) {
@@ -150,7 +175,9 @@ class Session {
     }
 
     void think(Request req) {
-        Report r = search_.run(*board_, req.limits, stop_, iteration);
+        Report r = search_.run(*board_, req.limits, stop_, [&](const Report& level) {
+            iteration(level, req.limits.mode);
+        });
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
         if (r.plyLimit) send("info string limite di sicurezza raggiunto, iterazione scartata");
@@ -165,8 +192,9 @@ class Session {
         }
         send("info string total nodes ", r.nodes, " qnodes ", r.qnodes, " time ", r.ms,
              " tthits ", r.hits, " ttbytes ", search_.bytes(), " peakbytes ", peakBytes(),
-             " mode ", req.limits.mode == SearchMode::PVS ? "PVS" : "AlphaBeta",
-             " probes ", r.probes, " researches ", r.researches);
+             " mode ", modeName(req.limits.mode), " probes ", r.probes, " researches ", r.researches,
+             " evaluations ", r.evaluations, " decisions ", r.depth, " open ", r.openDecisions,
+             " questions ", r.questions, " interrupted ", r.interruptedQuestions);
         send("bestmove ", r.best.uci());
     }
 
@@ -181,7 +209,7 @@ public:
                 if (cmd == "uci") {
                     send("id name Ricerca 0.1");
                     send("id author Progetto Ricerca");
-                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS");
+                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia");
                     send("uciok");
                 } else if (cmd == "setoption") {
                     setOption(in, mode_);
@@ -219,6 +247,8 @@ public:
                 }
             } catch (const std::invalid_argument& error) {
                 send("info string errore ", error.what());
+                // Anche un go rifiutato dal parser deve sbloccare il client.
+                if (cmd == "go") send("bestmove 0000");
             }
         }
     }

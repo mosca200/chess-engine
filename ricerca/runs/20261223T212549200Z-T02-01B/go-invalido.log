@@ -1,0 +1,11 @@
+Prova UCI aggiuntiva prima della correzione, con il binario di verifica.json
+Comandi inviati
+> setoption name SearchMode value Soglia
+> position startpos
+> go nodes xyz
+> isready
+> quit
+Risposte fino alla chiusura del processo
+< info string errore parametro non valido per nodes
+< readyok
+Attesa una risposta bestmove per il go rifiutato, osservate zero.

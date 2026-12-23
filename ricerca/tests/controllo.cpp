@@ -3,6 +3,8 @@
 #include <algorithm>
 #include <iostream>
 #include <stdexcept>
+#include <string>
+#include <vector>
 
 namespace {
 using namespace chess;
@@ -11,9 +13,15 @@ void check(bool ok, const std::string& msg) {
     if (!ok) throw std::runtime_error(msg);
 }
 
+bool sameDecision(const Report& a, const Report& b) {
+    return a.interval == b.interval && a.depth == b.depth && a.best == b.best &&
+           a.openDecisions == b.openDecisions && a.terminal == b.terminal;
+}
+
 bool identical(const Report& a, const Report& b) {
-    return a.score == b.score && a.depth == b.depth && a.best == b.best &&
+    return sameDecision(a, b) && a.evaluations == b.evaluations &&
            a.nodes == b.nodes && a.qnodes == b.qnodes && a.hits == b.hits &&
+           a.questions == b.questions && a.interruptedQuestions == b.interruptedQuestions &&
            a.probes == b.probes && a.researches == b.researches && a.interrupted == b.interrupted;
 }
 
@@ -33,10 +41,11 @@ void interruption(Search& search) {
             auto r = search.run(pos, Limits{.nodes = budget}, stop);
             check(r.nodes == budget && !r.plyLimit, "Limite nodi");
             check(std::find(legal.begin(), legal.end(), r.best) != legal.end(), "Mossa illegale");
-            if (i == 0 && budget < target.nodes) check(r.depth == 0, "Prima iterazione incompleta");
+            if (i == 0 && budget < target.nodes)
+                check(r.depth == 0 && r.interval == Interval{}, "Prima iterazione incompleta");
             else {
                 const auto& expected = budget < target.nodes ? completed[i - 1] : target;
-                check(r.depth == expected.depth && r.best == expected.best && r.score == expected.score,
+                check(sameDecision(r, expected) && r.interval.exact(),
                       "Iterazione interrotta ha alterato la decisione");
             }
             ++checks;
@@ -50,14 +59,14 @@ void interruption(Search& search) {
     auto again = search.run(pos, Limits{.depth = 4}, stop);
     check(identical(again, reference), "Riproducibilita' dopo interruzioni");
     auto noTT = Search(0).run(pos, Limits{.depth = 4}, stop);
-    check(reference.score == noTT.score && reference.best == noTT.best && !noTT.hits,
+    check(sameDecision(reference, noTT) && !noTT.hits,
           "Disaccordo con ricerca senza TT");
     std::cout << "Interruzioni=" << checks + 1 << " differenze=0, replica d4 identica\n";
     for (auto& r : completed)
-        std::cout << "startpos d=" << r.depth << " best=" << r.best.uci() << " cp=" << r.score
+        std::cout << "startpos d=" << r.depth << " best=" << r.best.uci() << " cp=" << r.interval.lower
                   << " nodes=" << r.nodes << " qnodes=" << r.qnodes << " tthits=" << r.hits
                   << " ms=" << r.ms << '\n';
-    std::cout << "Senza TT d=4 best=" << noTT.best.uci() << " cp=" << noTT.score
+    std::cout << "Senza TT d=4 best=" << noTT.best.uci() << " cp=" << noTT.interval.lower
               << " nodes=" << noTT.nodes << " ms=" << noTT.ms << '\n';
 }
 
@@ -78,8 +87,8 @@ void pvsCuts(Search& search, const Board& pos, int depth) {
     bool probe = false, research = false;
     for (auto budget = previous.nodes + 1; budget < full.nodes && !(probe && research); ++budget) {
         auto r = run(budget);
-        check(r.nodes == budget && !r.plyLimit && r.depth == previous.depth &&
-              r.best == previous.best && r.score == previous.score, "Decisione PVS parziale pubblicata");
+        check(r.nodes == budget && !r.plyLimit && sameDecision(r, previous),
+              "Decisione PVS parziale pubblicata");
         if (r.interrupted == PvsStep::None) continue;
         const bool inProbe = r.interrupted == PvsStep::Probe;
         bool& found = inProbe ? probe : research;
@@ -98,19 +107,141 @@ void pvsCuts(Search& search, const Board& pos, int depth) {
     check(identical(run(full.nodes), full), "Ricerca PVS non riproducibile dopo lo stop");
 }
 
+void thresholdCuts(Search& search, const Board& pos, int depth) {
+    const std::string where = pos.fen() + " d=" + std::to_string(depth) +
+                              (search.bytes() ? " TT " : " senza-TT ");
+    std::atomic_bool stop{false};
+    Limits limits{.depth = depth, .mode = SearchMode::Soglia};
+    std::vector<Question> trace;
+    const auto full = search.run(pos, limits, stop, {}, [&](const Question& q) { trace.push_back(q); });
+    const auto previous = search.run(pos, Limits{.depth = depth - 1, .mode = SearchMode::Soglia}, stop);
+    check(full.depth == depth && previous.depth == depth - 1 && full.best != previous.best &&
+          full.questions == trace.size() && full.questions > previous.questions &&
+          !full.interruptedQuestions && full.qnodes && full.evaluations &&
+          full.openDecisions == previous.openDecisions + !full.interval.exact(), where + "riferimento");
+    Board legal = pos;
+    check(legal.play(previous.best.uci()) && (previous.depth || previous.interval == Interval{}),
+          where + "riserva o decisione precedente");
+
+    // La traccia osservabile deve essere un prefisso esatto della prova completa.
+    // Lo stop nel callback delimita una domanda senza fissarne a priori il costo.
+    auto run = [&](std::uint64_t nodes, std::size_t stopAfter = 0) {
+        stop = false;
+        std::size_t seen = 0;
+        limits.nodes = nodes;
+        const auto r = search.run(pos, limits, stop, {}, [&](const Question& q) {
+            check(seen < trace.size(), where + "domanda in eccesso");
+            const auto& ref = trace[seen++];
+            check(q.depth == ref.depth && q.move == ref.move && q.threshold == ref.threshold &&
+                  q.value == ref.value && q.before == ref.before && q.after == ref.after,
+                  where + "traccia diversa alla domanda " + std::to_string(seen));
+            if (seen == stopAfter) stop = true;
+        });
+        check(r.questions == seen && !r.plyLimit && !r.probes && !r.researches &&
+              r.qnodes <= r.nodes && r.evaluations <= r.nodes && (search.bytes() || !r.hits) &&
+              (stopAfter ? seen == stopAfter : r.nodes == nodes), where + "contatori");
+        check(sameDecision(r, r.depth == depth ? full : previous), where + "decisione parziale");
+        return r;
+    };
+
+    auto before = run(previous.nodes + 1);  // Sola radice del nuovo livello.
+    check(!before.interruptedQuestions && before.questions == previous.questions &&
+          sameDecision(before, previous), where + "prima della prima domanda");
+    bool covered = false;
+    for (std::size_t i = previous.questions; i + 1 < trace.size(); ++i) {
+        const auto after = run(full.nodes, i + 1);
+        check(after.nodes > before.nodes && !after.interruptedQuestions && sameDecision(after, previous),
+              where + "stop tra due domande");
+        if (after.nodes > before.nodes + 1) {
+            const auto during = run(after.nodes - 1);
+            check(during.interruptedQuestions == 1 && during.questions == i &&
+                  sameDecision(during, previous), where + "stop durante la domanda");
+            check(identical(run(before.nodes), before) && identical(run(during.nodes), during) &&
+                  identical(run(after.nodes), after), where + "arresti non riproducibili");
+            const auto& q = trace[i];
+            std::cout << "Stop Soglia " << where << "mossa=" << q.move.uci() << " t=" << q.threshold
+                      << " nodi-prima/durante/dopo=" << before.nodes << '/' << during.nodes << '/' << after.nodes
+                      << " completate=" << before.questions << '/' << during.questions << '/' << after.questions
+                      << " interrotte=0/1/0 mantenuta=" << during.best.uci() << " d=" << during.depth
+                      << " [" << during.interval.lower << ',' << during.interval.upper << "]"
+                      << " a-fine-livello=" << full.best.uci() << '\n';
+            covered = true;
+            break;
+        }
+        before = after;
+    }
+    check(covered, where + "nessuna domanda interrompibile");
+    check(sameDecision(run(full.nodes - 1), previous) && identical(run(full.nodes), full) &&
+          identical(run(full.nodes, trace.size()), full),
+          where + "confine dell'ultima decisione");
+}
+
+void thresholdEdges(Search& search) {
+    const std::atomic_bool stop{false};
+    auto noQuestions = [&](const std::string& fen) {
+        const auto r = search.run(Board(fen), Limits{.depth = 3, .mode = SearchMode::Soglia},
+                                  stop, {}, [](const Question&) {
+                                      throw std::runtime_error("Domanda superflua");
+                                  });
+        check(!r.questions && !r.interruptedQuestions && !r.qnodes && !r.evaluations && !r.hits,
+              "Lavoro superfluo in " + fen);
+        return r;
+    };
+    auto terminal = [&](const std::string& fen, Result result, int score) {
+        const auto r = noQuestions(fen);
+        check(r.terminal == result && r.interval == Interval{score, score} &&
+              !r.depth && !r.openDecisions && r.nodes == 1, "Terminale errato " + fen);
+    };
+    terminal("7k/6Q1/6K1/8/8/8/8/8 b - - 0 1", Result::Mate, -Mate);
+    terminal("7k/5Q2/6K1/8/8/8/8/8 b - - 0 1", Result::Stalemate, 0);
+    terminal("8/8/8/8/8/8/r1k5/K7 w - - 0 2", Result::Dead, 0);
+    terminal("7k/8/5KQ1/8/8/8/8/8 w - - 150 76", Result::SeventyFive, 0);
+    for (bool claim : {false, true}) {
+        const auto r = noQuestions(claim ? "7k/7R/6K1/8/8/8/8/8 b - - 99 51"
+                                         : "7k/7R/6K1/8/8/8/8/8 b - - 0 1");
+        const Interval expected = claim ? Interval{0, Mate - 1} : Interval{};
+        check(r.depth == 3 && r.nodes == 3 && r.openDecisions == 3 &&
+              r.best.uci() == "h8g8" && r.interval == expected,
+              "Evasione unica con o senza reclamo dichiarato");
+    }
+    std::cout << "Soglia tt=" << (search.bytes() != 0)
+              << " terminali=4 evasioni-uniche=2 domande=0\n";
+}
+
+// Il re bianco e' bloccato. Entrambe le spinte azzerano il contatore.
+// Dopo a4 Cxa4 il Bianco vale -712, dopo a3 Cxa3 vale -696. Il reclamo
+// alla radice non deve far scegliere a4, prima nell'ordine iniziale.
+void currentClaim(Search& search) {
+    const std::atomic_bool stop{false};
+    const Board fresh("8/8/1n6/1n6/8/8/P7/K1k5 w - - 0 51");
+    const Board claim("8/8/1n6/1n6/8/8/P7/K1k5 w - - 100 51");
+    for (auto mode : {SearchMode::AlphaBeta, SearchMode::PVS, SearchMode::Soglia}) {
+        const Limits limits{.depth = 1, .mode = mode};
+        const auto plain = search.run(fresh, limits, stop);
+        const auto raised = search.run(claim, limits, stop);
+        check(plain.best.uci() == "a2a3" && plain.best == raised.best &&
+              plain.interval == Interval{-696, -696} && raised.interval == Interval{0, 0},
+              "Reclamo corrente applicato prima della scelta giocabile");
+    }
+    std::cout << "Reclamo corrente tt=" << (search.bytes() != 0)
+              << " metodi=3 scelta=a2a3 senza=-696 con=0\n";
+}
+
 void draws(Search& search) {
     const std::atomic_bool stop{false};
     auto go = [&](Board pos) { return search.run(pos, Limits{.depth = 2}, stop); };
     auto mate = go(Board("7k/8/5KQ1/8/8/8/8/8 w - - 149 76"));
-    check(mate.score == Mate - 1 && mate.best.uci() == "g6g7", "Matto prevale sulla patta");
+    check(mate.interval == Interval{Mate - 1, Mate - 1} && mate.best.uci() == "g6g7",
+          "Matto prevale sulla patta");
     auto automatic = go(Board("7k/8/5KQ1/8/8/8/8/8 w - - 150 76"));
-    check(automatic.score == 0 && automatic.terminal == Result::SeventyFive, "75 mosse");
+    check(automatic.interval == Interval{0, 0} && automatic.terminal == Result::SeventyFive, "75 mosse");
     Board pos("n6k/8/5KQ1/8/8/8/8/1N6 w - - 0 1");
     for (int i = 1; i <= 4; ++i) {
         for (auto m : {"b1c3", "a8b6", "c3b1", "b6a8"}) check(pos.play(m), m);
         const auto r = go(pos);
-        if (i == 4) check(r.terminal == Result::Fivefold && r.score == 0, "Quintupla");
-        else check(r.terminal == Result::Ongoing && r.score == Mate - 1, "Reclamo facoltativo");
+        if (i == 4) check(r.terminal == Result::Fivefold && r.interval == Interval{0, 0}, "Quintupla");
+        else check(r.terminal == Result::Ongoing && r.interval == Interval{Mate - 1, Mate - 1},
+                   "Reclamo facoltativo");
     }
     std::cout << "Ricerca: matto preferito a reclamo, patte automatiche verificate\n";
 }
@@ -125,9 +256,15 @@ int main() {
         interruption(search);
         draws(search);
         chess::Search plain(0);
-        for (auto* engine : {&search, &plain}) {
-            pvsCuts(*engine, chess::Board("4q3/8/8/4k3/8/8/8/R6K w - - 0 1"), 1);
-            pvsCuts(*engine, chess::Board("8/k1P5/2K5/8/8/8/8/8 w - - 0 1"), 2);
+        const chess::Board skewer("4q3/8/8/4k3/8/8/8/R6K w - - 0 1");
+        const chess::Board promotion("8/k1P5/2K5/8/8/8/8/8 w - - 0 1");
+        for (auto* engine : {&plain, &search}) {
+            pvsCuts(*engine, skewer, 1);
+            pvsCuts(*engine, promotion, 2);
+            thresholdCuts(*engine, skewer, 1);
+            thresholdCuts(*engine, promotion, 2);
+            thresholdEdges(*engine);
+            currentClaim(*engine);
         }
         return 0;
     } catch (const std::exception& e) {

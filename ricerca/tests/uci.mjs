@@ -24,17 +24,23 @@ const output = createInterface({ input: engine.stdout })
 const lines = output[Symbol.asyncIterator]()
 let received
 output.on('line', line => {
-  if (line.startsWith('bestmove ')) received = performance.now()
+  if (line.startsWith('bestmove ')) {
+    received = performance.now()
+    stats.bestmoves++
+  }
   trace('<', line)
 })
 engine.stderr.on('data', data => trace('!', data.toString().trimEnd()))
 engine.stdin.on('error', err => trace('!', err.message))
 engine.on('error', err => trace('!', err.message))
 const closed = new Promise(resolve => engine.once('close', (code, signal) => resolve({ code, signal })))
-const stats = { searches: [], illegal: 0, timeouts: 0 }
+const stats = { searches: [], goCommands: 0, bestmoves: 0, illegal: 0, timeouts: 0 }
 
 function send(...commands) {
-  for (const command of commands) trace('>', command)
+  for (const command of commands) {
+    if (command.startsWith('go ')) stats.goCommands++
+    trace('>', command)
+  }
   const sent = performance.now()
   engine.stdin.write(commands.join('\n') + '\n')
   return sent
@@ -86,6 +92,47 @@ function position(fen, moves = []) {
   return board
 }
 
+function uciScore(value) {
+  const mate = Math.sign(value) * Math.ceil((30000 - Math.abs(value)) / 2)
+  return Math.abs(value) >= 30000 - 256 ? 'mate ' + mate : 'cp ' + value
+}
+
+function decisionsFrom(info, legal, mode) {
+  const intervals = info.filter(line => line.startsWith('info string interval '))
+  const depths = info.filter(line => line.startsWith('info depth '))
+  assert.equal(intervals.length, mode === 'Soglia' ? depths.length : 0)
+  return depths.map((line, i) => {
+    const m = line.match(/^info depth (\d+)(?: score (cp|mate) (-?\d+)(?: (lowerbound|upperbound))?)? nodes (\d+) time \d+ pv (\S+)$/)
+    assert.ok(m, line)
+    const [, d, unit, value, bound, nodes, move] = m
+    const score = unit && unit + ' ' + value
+    const depth = +d
+    assert.equal(depth, i + 1, line)
+    assert.ok(legal.has(move), line)
+    const decision = { depth, score, nodes: +nodes, move }
+    if (mode !== 'Soglia') {
+      assert.ok(score && !bound, line)
+      return decision
+    }
+
+    const interval = intervals[i].match(/^info string interval depth (\d+) lower (-?\d+) upper (-?\d+)$/)
+    assert.ok(interval, intervals[i])
+    const [level, lower, upper] = interval.slice(1).map(Number)
+    assert.equal(level, depth)
+    assert.ok(-29998 <= lower && lower <= upper && upper <= 29999, intervals[i])
+    if (lower === upper) {
+      assert.equal(bound, undefined, line)
+      assert.equal(score, uciScore(lower), line)
+    } else if (lower === -29998 && upper === 29999) {
+      assert.equal(score, undefined, 'Punteggio privo di informazione')
+    } else {
+      assert.ok(bound, 'Limite presentato come esatto: ' + line)
+      assert.equal(score, uciScore(bound === 'lowerbound' ? lower : upper), line)
+    }
+    return { ...decision, lower, upper, bound }
+  })
+}
+
 async function search(board, go, { mode = 'AlphaBeta', stop = '', modeChange } = {}) {
   const legal = new Set(board.moves({ verbose: true }).map(m => m.lan))
   if (!legal.size) legal.add('0000')
@@ -120,13 +167,16 @@ async function search(board, go, { mode = 'AlphaBeta', stop = '', modeChange } =
   }
   const summary = info.filter(line => line.startsWith('info string total nodes '))
   assert.equal(summary.length, 1, `Contatori mancanti o duplicati per ${go}`)
-  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS) probes (\d+) researches (\d+)$/)
+  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/)
   assert.ok(totals, summary[0])
   const [nodes, qnodes, timeMs, tthits, ttBytes, peakBytes] = totals.slice(1, 7).map(Number)
   assert.equal(totals[7], mode, `Modalità inattesa per ${go}`)
-  const [probes, researches] = totals.slice(8).map(Number)
+  const [probes, researches, evaluations, decisions, open, questions, interrupted] = totals.slice(8).map(Number)
   assert.ok(researches <= probes, summary[0])
-  if (mode === 'AlphaBeta') assert.equal(probes, 0)
+  if (mode !== 'PVS') assert.equal(probes, 0)
+  if (mode !== 'Soglia') assert.equal(questions + interrupted, 0)
+  assert.ok(questions <= nodes, summary[0])
+  if (go === 'go movetime 25') assert.ok(timeMs >= 23, 'Soglia terminata prima della scadenza utile')
   if (go === 'go movetime 50') assert.ok(timeMs >= 45, 'Ricerca a tempo terminata in anticipo')
   if (go.startsWith('go wtime')) assert.ok(timeMs >= 55 && timeMs < 1200, 'Budget con incremento')
   assert.ok(ttBytes > 0 && ttBytes <= 128 * 2 ** 20)
@@ -134,20 +184,18 @@ async function search(board, go, { mode = 'AlphaBeta', stop = '', modeChange } =
   stats.peakBytes = Math.max(stats.peakBytes ?? 0, peakBytes)
   stats.ttBytes = ttBytes
   assert.ok(qnodes <= nodes && tthits <= nodes)
-  const iterations = info.filter(line => line.startsWith('info depth ')).map(line => {
-    const m = line.match(/^info depth (\d+) .*?score (cp|mate) (-?\d+) .*?nodes (\d+) .*?pv (\S+)/)
-    assert.ok(m, line)
-    assert.ok(legal.has(m[5]), line)
-    return { depth: +m[1], score: m[2] + ' ' + m[3], nodes: +m[4], move: m[5] }
-  })
+  const iterations = decisionsFrom(info, legal, mode)
+  assert.equal(decisions, iterations.length)
+  assert.equal(open, iterations.filter(it => it.lower < it.upper).length)
   const last = iterations.at(-1)
   if (last) {
     assert.equal(move, last.move, 'Scelta diversa dall’ultima iterazione completa')
     assert.ok(last.nodes <= nodes)
   }
-  const notices = info.filter(line => line.startsWith('info string ') && !line.startsWith('info string total '))
+  const notices = info.filter(line => line.startsWith('info string ') && !/^info string (total|interval) /.test(line))
   assert.ok(!notices.some(line => line.startsWith('info string errore') || line.startsWith('info string limite')), notices.join('\n'))
-  const result = { mode, move, nodes, qnodes, tthits, probes, researches, iterations, notices }
+  const result = { mode, move, nodes, qnodes, tthits, probes, researches, evaluations,
+    decisions, open, questions, interrupted, iterations, notices }
   stats.searches.push({ go, stop, modeChange, wallMs, stopMs, timeMs, ...result })
   await ready()
   return result
@@ -172,6 +220,121 @@ async function invalidPosition() {
   const recovery = await search(position(undefined, ['d2d4']), 'go depth 1')
   assert.equal(recovery.iterations.at(-1)?.depth, 1)
   stats.rejectedGo.recoveryMove = recovery.move
+}
+
+async function invalidMode() {
+  const info = []
+  send('setoption name SearchMode value Invalido', 'isready')
+  await waitFor('readyok', info)
+  assert.deepEqual(info, ['info string errore SearchMode richiede AlphaBeta, PVS o Soglia'])
+}
+
+async function invalidGo() {
+  const go = 'go nodes xyz'
+  const info = []
+  send('position startpos', go, 'isready')
+  const reply = await waitFor('bestmove', info)
+  await waitFor('readyok', info)
+  assert.equal(reply, 'bestmove 0000')
+  assert.deepEqual(info, ['info string errore parametro non valido per nodes'])
+  stats.malformedGo = { go, info, reply }
+}
+
+async function threshold(alphaBeta, pvs) {
+  const mode = { mode: 'Soglia' }
+  await ready('setoption name SearchMode value Soglia')
+  const full = await search(position(), 'go depth 3', mode)
+  assert.equal(full.decisions, 3)
+  assert.equal(full.interrupted, 0)
+  assert.ok(full.questions > 0 && full.evaluations > 0)
+  for (const [i, it] of full.iterations.entries()) {
+    const ref = alphaBeta.iterations[i]
+    assert.equal(it.move, ref.move)
+    assert.match(ref.score, /^cp -?\d+$/)
+    const exact = Number(ref.score.slice(3))
+    assert.ok(it.lower <= exact && exact <= it.upper, `startpos d${it.depth}, atteso ${exact} in [${it.lower},${it.upper}]`)
+  }
+  const first = full.iterations[0]
+  assert.ok(first.lower < first.upper)
+  assert.equal(first.bound, 'lowerbound')
+  await invalidMode()
+  await invalidGo()
+  assert.deepEqual(await search(position(), 'go depth 3', mode), full)
+
+  // La prima candidata a1a7+ obbliga a cercare un'evasione in quiescenza.
+  // Dopo radice e figlio la prima domanda è ancora in corso.
+  const check = '8/r6k/8/8/8/8/8/R6K w - - 0 1'
+  const reserve = await search(position(check), 'go nodes 0', mode)
+  assert.equal(reserve.move, 'a1a7')
+  assert.equal(reserve.nodes + reserve.decisions + reserve.questions + reserve.interrupted, 0)
+  const cut1 = await search(position(check), 'go nodes 2', mode)
+  assert.equal(cut1.nodes, 2)
+  assert.equal(cut1.interrupted, 1)
+  assert.equal(cut1.questions + cut1.decisions, 0)
+  assert.equal(cut1.move, reserve.move)
+
+  // Al livello successivo si devono conservare anche entrambi gli estremi.
+  const completed = await search(position(), 'go depth 1', mode)
+  assert.deepEqual(completed.iterations, [first])
+  const budget = first.nodes + 2
+  const cut2 = await search(position(), 'go nodes ' + budget, mode)
+  assert.equal(cut2.nodes, budget)
+  assert.equal(cut2.interrupted, 1)
+  assert.equal(cut2.questions, completed.questions)
+  assert.deepEqual(cut2.iterations, [first])
+  assert.equal(cut2.move, first.move)
+
+  // Il tempo puo' scadere a livelli diversi. Le decisioni pubblicate
+  // devono coincidere con il prefisso comune della ricerca a profondita' fissa.
+  const timed = await search(position(), 'go movetime 25', mode)
+  assert.deepEqual(timed.iterations.slice(0, 3), full.iterations.slice(0, timed.decisions))
+
+  // La stessa evasione è obbligata anche quando il reclamo sulla mossa o
+  // quello immediato garantiscono già almeno la patta senza alcuna domanda.
+  for (const [clock, lower, notices] of [
+    [0, -29998, []],
+    [99, 0, ['info string draw claim available with h8g8']],
+    [100, 0, ['info string draw claim available now']]
+  ]) {
+    const only = await search(position(`7k/7R/6K1/8/8/8/8/8 b - - ${clock} 51`), 'go depth 1', mode)
+    assert.equal(only.move, 'h8g8')
+    assert.equal(only.questions + only.interrupted, 0)
+    assert.equal(only.decisions, 1)
+    assert.equal(only.iterations[0].lower, lower)
+    assert.equal(only.iterations[0].upper, 29999)
+    assert.deepEqual(only.notices, notices)
+  }
+
+  const mateFen = '7k/8/5KQ1/8/8/8/8/8 w - - 149 76'
+  const mate = await search(position(mateFen), 'go depth 1', mode)
+  assert.equal(mate.move, 'g6g7')
+  assert.equal(mate.open, 0)
+  assert.equal(mate.iterations[0].score, 'mate 1')
+  assert.equal(mate.iterations[0].lower, 29999)
+  assert.deepEqual(mate.notices, ['info string draw claim available now'])
+  // Dal finale della partita di collaudo si dimostra il matto entro tre
+  // mosse. Il limite lascia aperta la possibilita' di un matto piu' rapido.
+  const win = await search(position('7k/8/4K3/8/8/8/8/1Q6 w - - 0 1'), 'go depth 5', mode)
+  const last = win.iterations.at(-1)
+  assert.equal(win.move, 'b1b7')
+  assert.equal(last.depth, 5)
+  assert.deepEqual([last.lower, last.upper, last.score, last.bound], [29995, 29999, 'mate 3', 'lowerbound'])
+  for (const [board, reason] of [
+    [() => position(mateFen, ['g6g7']), 'checkmate'],
+    [() => position('7k/5Q2/6K1/8/8/8/8/8 b - - 0 1'), 'stalemate']
+  ]) {
+    const terminal = await search(board(), 'go depth 2', mode)
+    assert.equal(terminal.move, '0000')
+    assert.equal(terminal.decisions + terminal.questions + terminal.interrupted, 0)
+    assert.deepEqual(terminal.notices, ['info string terminal ' + reason])
+  }
+
+  const active = await search(position(), 'go infinite', { ...mode, modeChange: 'PVS' })
+  assert.deepEqual(active.iterations[0], first)
+  assert.deepEqual(await search(position(), 'go depth 3', { mode: 'PVS' }), pvs)
+  await ready('setoption name SearchMode value AlphaBeta')
+  assert.deepEqual(await search(position(), 'go depth 3'), alphaBeta)
+  console.log(`Soglia startpos d1 ${first.move} [${first.lower},${first.upper}], interruzioni a ${cut1.nodes} e ${cut2.nodes} nodi`)
 }
 
 async function searchModes(alphaBeta) {
@@ -219,7 +382,7 @@ async function searchModes(alphaBeta) {
   assert.deepEqual(partial.iterations, full.iterations.slice(0, -1))
   assert.equal(partial.move, full.iterations.at(-2).move)
 
-  await ready('setoption name SearchMode value Invalido')
+  await invalidMode()
   assert.deepEqual(await search(position(), 'go depth 3', pvs), full)
 
   // Il cambio di modalità vale dal prossimo go. Questo doppio stop è
@@ -228,6 +391,7 @@ async function searchModes(alphaBeta) {
   assert.ok(active.probes > 0)
   assert.deepEqual(await search(position(), 'go depth 3'), alphaBeta)
   console.log(`SearchMode AlphaBeta -> PVS -> AlphaBeta, matto in uno, sondaggi=${mate.probes}, seconde ricerche=${mate.researches}`)
+  await threshold(alphaBeta, full)
 }
 
 async function protocol() {
@@ -237,7 +401,7 @@ async function protocol() {
   stats.engine = id.find(line => line.startsWith('id name '))?.slice(8)
   assert.ok(stats.engine && id.some(line => line.startsWith('id author ')))
   assert.deepEqual(id.filter(line => line.startsWith('option name SearchMode ')),
-    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS'])
+    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia'])
   await ready('ucinewgame')
   await invalidPosition()
   const fixed = await search(position(), 'go depth 3')
@@ -333,9 +497,12 @@ try {
   send('quit')
   await waitFor('EOF')
   assert.deepEqual(await watchdog(closed, 'uscita', 3000), { code: 0, signal: null })
+  assert.equal(stats.goCommands, stats.searches.length + 2) // Posizione e parametro non validi.
+  assert.equal(stats.bestmoves, stats.goCommands)
   stats.ok = true
   const stops = stats.searches.filter(s => s.stop)
   console.log(`UCI: ${stats.searches.length} ricerche, 0 illegali, 0 blocchi, 0 doppie risposte`)
+  console.log(`Comandi go=${stats.goCommands}, bestmove=${stats.bestmoves}`)
   console.log(`Stop: ${stops.length} prove, massimo ${Math.max(...stops.map(s => s.stopMs))} ms`)
   console.log(`Partita: ${stats.game.result}, ${stats.game.moves.length} semimosse, PGN verificato`)
 } catch (err) {

@@ -1,0 +1,34 @@
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin
+Configuration file: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.13.2
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./ricerca/build
+[1/2] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[2/2] Linking CXX executable motore.exe
+
+.\ricerca\build\motore.exe:	file format coff-x86-64
+    DLL Name: KERNEL32.dll
+    DLL Name: api-ms-win-crt-stdio-l1-1-0.dll
+    DLL Name: api-ms-win-crt-string-l1-1-0.dll
+    DLL Name: api-ms-win-crt-locale-l1-1-0.dll
+    DLL Name: api-ms-win-crt-runtime-l1-1-0.dll
+    DLL Name: api-ms-win-crt-heap-l1-1-0.dll
+    DLL Name: api-ms-win-crt-private-l1-1-0.dll
+    DLL Name: api-ms-win-crt-time-l1-1-0.dll
+    DLL Name: api-ms-win-crt-multibyte-l1-1-0.dll
+    DLL Name: api-ms-win-crt-convert-l1-1-0.dll
+    DLL Name: api-ms-win-crt-math-l1-1-0.dll
+    DLL Name: api-ms-win-crt-environment-l1-1-0.dll
+    DLL Name: api-ms-win-crt-filesystem-l1-1-0.dll
+
+Algorithm : SHA256
+Hash      : FC5391CBA886705BACD20CF4EDF4F6EA7C77A5AF847C1B6D83A15351C3EF1A38
+Path      : .\ricerca\build\motore.exe

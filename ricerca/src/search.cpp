@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cstdlib>
+#include <stdexcept>
 
 namespace chess {
 namespace {
@@ -31,6 +32,48 @@ int priority(const Board& pos, Move m, Move hint) {
         score += 1000 + 16 * victim - value(pos.piece(m.from));
     }
     return score + center(m.to) - center(m.from);
+}
+
+void order(const Board& pos, std::vector<Move>& moves, Move hint) {
+    std::stable_sort(moves.begin(), moves.end(), [&](Move a, Move b) {
+        return priority(pos, a, hint) > priority(pos, b, hint);
+    });
+}
+
+struct Candidate {
+    Move move;
+    Interval bounds;
+};
+
+struct Selection {
+    Candidate& candidate;
+    int threshold;
+    bool decided;
+};
+
+// L'ordine nell'array fissa la precedenza per l'intero livello.
+Selection selectQuestion(std::vector<Candidate>& moves, int estimate) {
+    auto leader = moves.begin();
+    int maxUpper = leader->bounds.upper;
+    for (auto it = moves.begin(); it != moves.end(); ++it) {
+        if (it->bounds.lower > leader->bounds.lower) leader = it;
+        maxUpper = std::max(maxUpper, it->bounds.upper);
+    }
+    const int target = std::min(estimate, maxUpper);
+    for (auto it = moves.begin(); it != moves.end(); ++it) {
+        if (it == leader) continue;
+        const int needed = leader->bounds.lower + (it > leader ? 1 : 0);
+        if (it->bounds.upper < needed) continue;
+        if (leader->bounds.lower >= target) return {*it, needed, false};
+
+        // Decisione ancora aperta e stima senza testimone. Almeno una
+        // candidata ha U >= target, anche dopo aver abbassato la stima.
+        auto witness = std::find_if(moves.begin(), moves.end(), [&](const Candidate& c) {
+            return c.bounds.upper >= target;
+        });
+        return {*witness, target, false};
+    }
+    return {*leader, 0, true};
 }
 
 // La distanza in TT e' relativa al nodo. In ricerca e' relativa alla radice.
@@ -70,12 +113,20 @@ struct Search::Traversal {
     Search& engine;
     Limits limits;
     const std::atomic_bool& stop;
+    const Observer& observer;
     Report info{};
     bool aborted = false;
 
-    bool expired() const {
-        return stop.load(std::memory_order_relaxed) || info.nodes >= limits.nodes ||
+    bool cancelled() const {
+        return stop.load(std::memory_order_relaxed) ||
                (limits.deadline != Clock::time_point::max() && Clock::now() >= limits.deadline);
+    }
+
+    bool expired() const { return info.nodes >= limits.nodes || cancelled(); }
+
+    int staticValue(const Board& pos) {
+        ++info.evaluations;
+        return evaluate(pos);
     }
 
     void timestamp() {
@@ -119,7 +170,7 @@ struct Search::Traversal {
         // Alla radice cerca anche la miglior mossa giocabile se l'arbitro
         // non reclama una patta immediatamente disponibile.
         int best = ply && claim ? 0 : -Infinity;
-        if (quietLeaf) best = std::max(best, evaluate(pos));
+        if (quietLeaf) best = std::max(best, staticValue(pos));
         alpha = std::max(alpha, best);
         if (alpha >= beta) return best;
 
@@ -140,9 +191,7 @@ struct Search::Traversal {
         }
 
         if (ply == 0) hint = info.best;
-        std::stable_sort(moves.begin(), moves.end(), [&](Move a, Move b) {
-            return priority(pos, a, hint) > priority(pos, b, hint);
-        });
+        order(pos, moves, hint);
         bool first = true;
         for (Move m : moves) {
             pos.make(m);
@@ -161,7 +210,7 @@ struct Search::Traversal {
                 if (!aborted && score < 0 && pos.claimable()) score = 0;
                 return score;
             };
-            // La quiescenza resta identica per i due metodi. Un sondaggio
+            // La quiescenza resta identica per i tre metodi. Un sondaggio
             // interno alla finestra richiede conferma prima di cambiare alpha.
             const bool probe = limits.mode == SearchMode::PVS && depth > 0 &&
                                !first && beta - alpha > 1;
@@ -186,15 +235,84 @@ struct Search::Traversal {
         }
         return best;
     }
+
+    Candidate decide(Board& pos, std::vector<Move> legal, int depth) {
+        if (expired()) {
+            aborted = true;
+            return {};
+        }
+        ++info.nodes;  // Una visita alla radice, come negli altri metodi.
+        order(pos, legal, info.best);
+        std::vector<Candidate> moves;
+        moves.reserve(legal.size());
+        for (Move m : legal) {
+            Candidate c{m, {}};
+            // Questo diritto appartiene alla sola mossa dichiarata.
+            if (pos.halfmove() >= 7) {
+                pos.make(m);
+                if (pos.claimable()) c.bounds.lower = 0;
+                pos.undo();
+            }
+            moves.push_back(c);
+        }
+        const int estimate = depth == 1 && moves.size() > 1 ? staticValue(pos) : info.interval.lower;
+        for (;;) {
+            const auto start = Clock::now();
+            auto [candidate, t, decided] = selectQuestion(moves, estimate);
+            info.selectionNs += std::chrono::duration_cast<std::chrono::nanoseconds>(
+                Clock::now() - start).count();
+            auto& bounds = candidate.bounds;
+            if (decided) {
+                // Un reclamo gia' disponibile non deve appiattire le
+                // differenze tra le mosse giocabili in caso di rinuncia.
+                if (pos.claimable()) {
+                    bounds.lower = std::max(0, bounds.lower);
+                    bounds.upper = std::max(0, bounds.upper);
+                }
+                return candidate;
+            }
+            if (expired()) {
+                aborted = true;
+                return {};
+            }
+            if (!(bounds.lower < t && t <= bounds.upper))
+                throw std::logic_error("Domanda fuori intervallo FEN=" + pos.fen() +
+                    " mossa=" + candidate.move.uci() + " d=" + std::to_string(depth) +
+                    " t=" + std::to_string(t) + " prima=dopo=[" + std::to_string(bounds.lower) +
+                    "," + std::to_string(bounds.upper) + "]");
+
+            const auto nodes = info.nodes;
+            pos.make(candidate.move);
+            Move ignored;
+            // [t-1,t] alla radice diventa [-t,1-t] nel figlio negamax.
+            int score = -visit(pos, depth - 1, 1, -t, 1 - t, ignored);
+            if (!aborted && score < 0 && pos.claimable()) score = 0;
+            pos.undo();
+            // L'ultima visita consentita puo' completare la domanda.
+            if (aborted || cancelled()) {
+                if (info.nodes > nodes) ++info.interruptedQuestions;
+                aborted = true;
+                return {};
+            }
+            const Interval before = bounds;
+            if (score >= t) bounds.lower = score;
+            else bounds.upper = score;
+            ++info.questions;
+            if (observer) observer({depth, candidate.move, t, score, before, bounds});
+            if (bounds.lower > bounds.upper)
+                throw std::logic_error("Limiti incompatibili");
+        }
+    }
 };
 
-Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop, Listener listener) {
+Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
+                   Listener listener, Observer observer) {
     // Generazioni distinte rendono riproducibili anche due go consecutivi.
     if (++generation_ == 0) {
         std::fill(table_.begin(), table_.end(), Entry{});
         ++generation_;
     }
-    Traversal tree{*this, limits, stop};
+    Traversal tree{*this, limits, stop, observer};
     Report& report = tree.info;
     const auto legal = pos.legal();
     if (!legal.empty()) {
@@ -205,18 +323,25 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop, Liste
     report.terminal = pos.result(legal);
     if (report.terminal == Result::Ongoing) {
         for (int d = 1; d <= std::min(limits.depth, MaxDepth); ++d) {
-            Move best;
-            const int score = tree.visit(pos, d, 0, -Infinity, Infinity, best);
+            Candidate decision;
+            if (limits.mode == SearchMode::Soglia) {
+                decision = tree.decide(pos, legal, d);
+            } else {
+                const int score = tree.visit(pos, d, 0, -Infinity, Infinity, decision.move);
+                decision.bounds = {score, score};
+            }
             if (tree.aborted) break;
             report.depth = d;
-            report.score = score;
-            report.best = best;
+            report.interval = decision.bounds;
+            report.best = decision.move;
+            if (!report.interval.exact()) ++report.openDecisions;
             tree.timestamp();
             if (listener) listener(report);
             if (tree.expired()) break;
         }
     } else {
-        report.score = report.terminal == Result::Mate ? -Mate : 0;
+        const int score = report.terminal == Result::Mate ? -Mate : 0;
+        report.interval = {score, score};
         report.nodes = limits.nodes ? 1 : 0;
     }
     tree.timestamp();
