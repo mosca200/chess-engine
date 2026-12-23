@@ -1,6 +1,6 @@
 # Chess Engine
 
-Motore di scacchi classici in C++20 per Windows x64, con protocollo UCI e generatore di mosse legali. La ricerca usa alpha-beta come impostazione predefinita. L'opzione [SearchMode](ricerca/README.md#modalità-di-ricerca-uci) permette di selezionare anche PVS e Soglia. Lo [stato del progetto](ricerca/STATO.md) riporta i risultati delle verifiche.
+Motore di scacchi classici in C++20 per Windows x64, con protocollo UCI e generatore di mosse legali. La ricerca usa alpha-beta come impostazione predefinita. L'opzione [SearchMode](ricerca/README.md#modalità-di-ricerca-uci) permette di selezionare anche PVS, Soglia e la variante sperimentale SogliaU3. Lo [stato del progetto](ricerca/STATO.md) riporta i risultati delle verifiche.
 
 ## Compilazione e prova
 

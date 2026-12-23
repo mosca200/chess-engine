@@ -25,6 +25,13 @@ bool identical(const Report& a, const Report& b) {
            a.probes == b.probes && a.researches == b.researches && a.interrupted == b.interrupted;
 }
 
+// Confronto indipendente dalla priorita', verificata separatamente per mossa.
+bool sameQuestion(const Question& a, const Question& b) {
+    return a.depth == b.depth && a.move == b.move && a.threshold == b.threshold &&
+           a.rival == b.rival && a.nodes == b.nodes && a.value == b.value &&
+           a.before == b.before && a.after == b.after;
+}
+
 void interruption(Search& search) {
     std::atomic_bool stop{false};
     Board pos;
@@ -132,8 +139,7 @@ void thresholdCuts(Search& search, const Board& pos, int depth) {
         const auto r = search.run(pos, limits, stop, {}, [&](const Question& q) {
             check(seen < trace.size(), where + "domanda in eccesso");
             const auto& ref = trace[seen++];
-            check(q.depth == ref.depth && q.move == ref.move && q.threshold == ref.threshold &&
-                  q.value == ref.value && q.before == ref.before && q.after == ref.after,
+            check(sameQuestion(q, ref) && q.previousUpper == ref.previousUpper,
                   where + "traccia diversa alla domanda " + std::to_string(seen));
             if (seen == stopAfter) stop = true;
         });
@@ -174,6 +180,112 @@ void thresholdCuts(Search& search, const Board& pos, int depth) {
     check(sameDecision(run(full.nodes - 1), previous) && identical(run(full.nodes), full) &&
           identical(run(full.nodes, trace.size()), full),
           where + "confine dell'ultima decisione");
+}
+
+// Il limite da usare per la priorita' proviene dall'ultima risposta della
+// mossa a d3, anche quando la sua posizione nell'ordine e' poi cambiata.
+int upperAtThree(const std::vector<Question>& trace, Move move) {
+    for (auto it = trace.rbegin(); it != trace.rend(); ++it)
+        if (it->depth == 3 && it->move == move) return it->after.upper;
+    return Interval{}.upper;
+}
+
+void reorderedCut(Search& search, const Board& pos, const Board& drawSoon) {
+    const std::string where = pos.fen() + (search.bytes() ? " TT " : " senza-TT ");
+    const std::atomic_bool stop{false};
+    struct Run {
+        std::vector<Question> trace;
+        std::vector<Report> levels;
+        Report result;
+    };
+    auto run = [&](SearchMode mode, int depth, std::uint64_t budget = Limits{}.nodes) {
+        Run out;
+        std::uint64_t visits = 0;
+        auto decision = [&](const Report& r) {
+            check(r.questions == out.trace.size() && r.nodes == visits + r.depth,
+                  where + "conteggio visite per domanda e radice");
+            out.levels.push_back(r);
+        };
+        auto priority = [&](int d, Move m) {
+            return mode == SearchMode::SogliaU3 && d == 4 ? upperAtThree(out.trace, m) : Infinity;
+        };
+        auto initial = [&](int d, Move m, Interval bounds, int upper) {
+            // Controlla anche la rivale interrotta, che non emette una risposta.
+            check(bounds == Interval{} && upper == priority(d, m),
+                  where + "limiti iniziali o priorita' errati per " + m.uci() + " d=" + std::to_string(d));
+        };
+        auto question = [&](const Question& q) {
+            check(q.previousUpper == priority(q.depth, q.move) && q.nodes > 0,
+                  where + "priorita' o costo errato per " + q.move.uci() + " d=" + std::to_string(q.depth));
+            visits += q.nodes;
+            out.trace.push_back(q);
+        };
+        out.result = search.run(pos, Limits{.depth = depth, .nodes = budget, .mode = mode},
+                                stop, decision, question, initial);
+        return out;
+    };
+
+    const auto control = run(SearchMode::Soglia, 4);
+    const auto variant = run(SearchMode::SogliaU3, 5);
+    check(control.levels.size() == 4 && variant.levels.size() == 5 &&
+          control.result.best == variant.levels[3].best &&
+          variant.result.questions > variant.levels[3].questions, where + "livelli d4/d5");
+    for (int i = 0; i < 3; ++i)
+        check(identical(control.levels[i], variant.levels[i]), where + "divergenza prima di d4");
+
+    // Prima della prima rivale diversa le due ricerche hanno risolto le
+    // stesse domande. Al loro costo aggiungiamo le quattro visite di radice.
+    std::uint64_t before = 4;
+    std::size_t n = 0;
+    while (n < control.trace.size() && n < variant.levels[3].questions) {
+        const auto& a = control.trace[n];
+        const auto& b = variant.trace[n];
+        if (a.move != b.move) break;
+        check(sameQuestion(a, b), where + "prefisso diverso prima del riordino");
+        before += b.nodes;
+        ++n;
+    }
+    check(n < control.trace.size() && n < variant.levels[3].questions, where + "riordino assente");
+    const auto& old = control.trace[n];
+    const auto& next = variant.trace[n];
+    const int oldUpper = upperAtThree(control.trace, old.move);
+    check(old.depth == 4 && next.depth == 4 && old.rival && next.rival &&
+          next.previousUpper > oldUpper && next.nodes > 1, where + "rivale non interrompibile");
+
+    // Stessi pezzi, ma a 99 semimosse la mossa del re offre il reclamo
+    // a entrambi. Il suo U3 nullo non deve sopravvivere al nuovo go.
+    int otherUpper = Infinity;
+    const auto other = search.run(drawSoon, Limits{.depth = 3, .mode = SearchMode::SogliaU3},
+                                  stop, {}, [&](const Question& q) {
+        if (q.depth == 3 && q.move == next.move) otherUpper = q.after.upper;
+    });
+    check(other.depth == 3 && otherUpper == 0 && next.previousUpper > otherUpper,
+          where + "manca una priorita' diversa nel go precedente");
+    const auto cut = run(SearchMode::SogliaU3, 4, before + 1);
+    check(cut.levels.size() == 3 && cut.trace.size() == n && cut.result.nodes == before + 1 &&
+          cut.result.questions == n && cut.result.interruptedQuestions == 1 &&
+          std::equal(cut.trace.begin(), cut.trace.end(), variant.trace.begin(), sameQuestion) &&
+          sameDecision(cut.result, control.levels[2]), where + "decisione d3 persa allo stop");
+    for (int i = 0; i < 3; ++i)
+        check(identical(cut.levels[i], control.levels[i]), where + "replica d1-d3 diversa");
+
+    // Dopo lo stop ripetiamo la ricerca completa con lo stesso osservatore,
+    // poi controlliamo la riproducibilita' senza, anche cambiando modalita'.
+    const auto fresh = run(SearchMode::SogliaU3, 4);
+    check(identical(fresh.result, variant.levels[3]) &&
+          std::equal(fresh.trace.begin(), fresh.trace.end(), variant.trace.begin(), sameQuestion),
+          where + "traccia diversa dopo lo stop");
+    auto replay = [&](SearchMode mode, std::uint64_t budget = Limits{}.nodes) {
+        return search.run(pos, Limits{.depth = 4, .nodes = budget, .mode = mode}, stop);
+    };
+    check(identical(replay(SearchMode::Soglia), control.result) &&
+          identical(replay(SearchMode::SogliaU3, before + 1), cut.result) &&
+          identical(replay(SearchMode::SogliaU3), variant.levels[3]), where + "stato residuo fra go");
+    std::cout << "Stop SogliaU3 " << where << "d4 " << old.move.uci() << " U3=" << oldUpper
+              << " -> " << next.move.uci() << " U3=" << next.previousUpper
+              << " visita=1/" << next.nodes << " budget=" << cut.result.nodes
+              << " mantenuta d3 " << cut.result.best.uci() << " [" << cut.result.interval.lower
+              << ',' << cut.result.interval.upper << "] d5 senza priorita'\n";
 }
 
 void thresholdEdges(Search& search) {
@@ -263,6 +375,7 @@ int main() {
             pvsCuts(*engine, promotion, 2);
             thresholdCuts(*engine, skewer, 1);
             thresholdCuts(*engine, promotion, 2);
+            reorderedCut(*engine, promotion, chess::Board("8/k1P5/2K5/8/8/8/8/8 w - - 99 51"));
             thresholdEdges(*engine);
             currentClaim(*engine);
         }

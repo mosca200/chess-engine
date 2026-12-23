@@ -100,7 +100,7 @@ function uciScore(value) {
 function decisionsFrom(info, legal, mode) {
   const intervals = info.filter(line => line.startsWith('info string interval '))
   const depths = info.filter(line => line.startsWith('info depth '))
-  assert.equal(intervals.length, mode === 'Soglia' ? depths.length : 0)
+  assert.equal(intervals.length, mode.startsWith('Soglia') ? depths.length : 0)
   return depths.map((line, i) => {
     const m = line.match(/^info depth (\d+)(?: score (cp|mate) (-?\d+)(?: (lowerbound|upperbound))?)? nodes (\d+) time \d+ pv (\S+)$/)
     assert.ok(m, line)
@@ -110,7 +110,7 @@ function decisionsFrom(info, legal, mode) {
     assert.equal(depth, i + 1, line)
     assert.ok(legal.has(move), line)
     const decision = { depth, score, nodes: +nodes, move }
-    if (mode !== 'Soglia') {
+    if (!mode.startsWith('Soglia')) {
       assert.ok(score && !bound, line)
       return decision
     }
@@ -167,14 +167,14 @@ async function search(board, go, { mode = 'AlphaBeta', stop = '', modeChange } =
   }
   const summary = info.filter(line => line.startsWith('info string total nodes '))
   assert.equal(summary.length, 1, `Contatori mancanti o duplicati per ${go}`)
-  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/)
+  const totals = summary[0].match(/^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia|SogliaU3) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/)
   assert.ok(totals, summary[0])
   const [nodes, qnodes, timeMs, tthits, ttBytes, peakBytes] = totals.slice(1, 7).map(Number)
   assert.equal(totals[7], mode, `Modalità inattesa per ${go}`)
   const [probes, researches, evaluations, decisions, open, questions, interrupted] = totals.slice(8).map(Number)
   assert.ok(researches <= probes, summary[0])
   if (mode !== 'PVS') assert.equal(probes, 0)
-  if (mode !== 'Soglia') assert.equal(questions + interrupted, 0)
+  if (!mode.startsWith('Soglia')) assert.equal(questions + interrupted, 0)
   assert.ok(questions <= nodes, summary[0])
   if (go === 'go movetime 25') assert.ok(timeMs >= 23, 'Soglia terminata prima della scadenza utile')
   if (go === 'go movetime 50') assert.ok(timeMs >= 45, 'Ricerca a tempo terminata in anticipo')
@@ -226,7 +226,7 @@ async function invalidMode() {
   const info = []
   send('setoption name SearchMode value Invalido', 'isready')
   await waitFor('readyok', info)
-  assert.deepEqual(info, ['info string errore SearchMode richiede AlphaBeta, PVS o Soglia'])
+  assert.deepEqual(info, ['info string errore SearchMode richiede AlphaBeta, PVS, Soglia o SogliaU3'])
 }
 
 async function invalidGo() {
@@ -394,6 +394,28 @@ async function searchModes(alphaBeta) {
   await threshold(alphaBeta, full)
 }
 
+async function orderedQuestions() {
+  const fen = '8/k1P5/2K5/8/8/8/8/8 w - - 0 1'
+  async function run(mode) {
+    await ready('setoption name SearchMode value ' + mode)
+    return search(position(fen), 'go depth 4', { mode })
+  }
+  const normal = await run('SogliaU3')
+  assert.deepEqual(normal.notices, [])
+  await ready('setoption name TraceQuestions value true')
+  const original = await run('Soglia')
+  const variant = await run('SogliaU3')
+  assert.deepEqual(original.iterations.slice(0, 3), variant.iterations.slice(0, 3))
+  assert.equal(original.move, variant.move)
+  const first = result => result.notices.find(line => /^info string question 4 \S+ -?\d+ -?\d+ 1 /.test(line))
+  assert.match(first(original), /^info string question 4 c7c8q 29998 0 1 32000 /)
+  assert.match(first(variant), /^info string question 4 c6d7 29998 \d+ 1 900 /)
+  assert.deepEqual({ ...variant, notices: [] }, normal)
+  await ready('setoption name TraceQuestions value false')
+  assert.deepEqual(await run('SogliaU3'), normal)
+  await ready('setoption name SearchMode value AlphaBeta')
+}
+
 async function protocol() {
   const id = []
   send('uci')
@@ -401,7 +423,8 @@ async function protocol() {
   stats.engine = id.find(line => line.startsWith('id name '))?.slice(8)
   assert.ok(stats.engine && id.some(line => line.startsWith('id author ')))
   assert.deepEqual(id.filter(line => line.startsWith('option name SearchMode ')),
-    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia'])
+    ['option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3'])
+  assert.ok(id.includes('option name TraceQuestions type check default false'))
   await ready('ucinewgame')
   await invalidPosition()
   const fixed = await search(position(), 'go depth 3')
@@ -492,6 +515,7 @@ async function game() {
 
 try {
   await protocol()
+  await orderedQuestions()
   await rules()
   await game()
   send('quit')

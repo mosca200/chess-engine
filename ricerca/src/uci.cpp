@@ -44,13 +44,14 @@ const char* modeName(SearchMode mode) {
         case SearchMode::AlphaBeta: return "AlphaBeta";
         case SearchMode::PVS: return "PVS";
         case SearchMode::Soglia: return "Soglia";
+        case SearchMode::SogliaU3: return "SogliaU3";
     }
     return "";
 }
 
 void iteration(const Report& r, SearchMode mode) {
     const auto bounds = r.interval;
-    if (mode == SearchMode::Soglia)
+    if (usesThreshold(mode))
         send("info string interval depth ", r.depth, " lower ", bounds.lower, " upper ", bounds.upper);
     std::ostringstream line;
     line << "info depth " << r.depth;
@@ -96,20 +97,29 @@ Board position(std::istringstream& in) {
 struct Request {
     Limits limits;
     bool infinite = false;
+    bool trace = false;
 };
 
-void setOption(std::istringstream& in, SearchMode& mode) {
+void setOption(std::istringstream& in, SearchMode& mode, bool& trace) {
     std::string nameTag, name, valueTag, value, extra;
     if (!(in >> nameTag >> name >> valueTag >> value) || in >> extra)
         throw std::invalid_argument("setoption non valido");
     for (auto* token : {&nameTag, &name, &valueTag, &value})
         for (char& c : *token) c = static_cast<char>(std::tolower(static_cast<unsigned char>(c)));
-    if (nameTag != "name" || name != "searchmode" || valueTag != "value")
+    if (nameTag != "name" || valueTag != "value")
         throw std::invalid_argument("opzione sconosciuta");
+    if (name == "tracequestions") {
+        if (value != "true" && value != "false")
+            throw std::invalid_argument("TraceQuestions richiede true o false");
+        trace = value == "true";
+        return;
+    }
+    if (name != "searchmode") throw std::invalid_argument("opzione sconosciuta");
     if (value == "alphabeta") mode = SearchMode::AlphaBeta;
     else if (value == "pvs") mode = SearchMode::PVS;
     else if (value == "soglia") mode = SearchMode::Soglia;
-    else throw std::invalid_argument("SearchMode richiede AlphaBeta, PVS o Soglia");
+    else if (value == "sogliau3") mode = SearchMode::SogliaU3;
+    else throw std::invalid_argument("SearchMode richiede AlphaBeta, PVS, Soglia o SogliaU3");
 }
 
 Request readGo(std::istringstream& in, bool white) {
@@ -166,6 +176,7 @@ class Session {
     std::optional<Board> board_{std::in_place};
     Search search_;
     SearchMode mode_ = SearchMode::AlphaBeta;
+    bool trace_ = false;
     std::thread worker_;
     std::atomic_bool stop_{false};
 
@@ -175,9 +186,23 @@ class Session {
     }
 
     void think(Request req) {
+        Search::Observer question;
+        Search::RootObserver initial;
+        if (req.trace) {
+            initial = [](int depth, Move move, Interval bounds, int u3) {
+                if (depth == 3 || depth == 4)
+                    send("info string candidate ", depth, " ", move.uci(), " ", bounds.lower,
+                         " ", bounds.upper, " ", u3);
+            };
+            question = [](const Question& q) {
+                if (q.depth == 3 || q.depth == 4)
+                    send("info string question ", q.depth, " ", q.move.uci(), " ", q.threshold,
+                         " ", q.value, " ", q.rival, " ", q.previousUpper, " ", q.nodes);
+            };
+        }
         Report r = search_.run(*board_, req.limits, stop_, [&](const Report& level) {
             iteration(level, req.limits.mode);
-        });
+        }, question, initial);
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
         if (r.plyLimit) send("info string limite di sicurezza raggiunto, iterazione scartata");
@@ -209,10 +234,11 @@ public:
                 if (cmd == "uci") {
                     send("id name Ricerca 0.1");
                     send("id author Progetto Ricerca");
-                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia");
+                    send("option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3");
+                    send("option name TraceQuestions type check default false");
                     send("uciok");
                 } else if (cmd == "setoption") {
-                    setOption(in, mode_);
+                    setOption(in, mode_, trace_);
                 } else if (cmd == "isready") {
                     send("readyok");
                 } else if (cmd == "stop") {
@@ -237,6 +263,7 @@ public:
                     auto req = readGo(in, board_->white());
                     // Solo il thread UCI legge mode_. Ogni go ne riceve una copia.
                     req.limits.mode = mode_;
+                    req.trace = trace_;
                     stop_.store(false, std::memory_order_relaxed);
                     // Budget utile nullo: la sola riserva legale non richiede
                     // il costo di creazione e schedulazione di un thread.

@@ -1,4 +1,50 @@
-# T02-01C · Consegnato per il riesame
+# T03-01 · Consegnato per il riesame
+
+**23 dicembre 2026. Esito inconcludente.** A profondità 4, dare precedenza alle rivali con limite superiore precedente più alto ha aggiunto **670 visite su 3.674.579** rispetto a Soglia, pari a **+0,0182%**. L’intervallo al 95% da **−0,3258% a +0,4280%** include zero. La variante resta disattivata. AlphaBeta è la modalità predefinita.
+
+[Incarico del direttore](https://github.com/mosca200/chess-engine/blob/66fc8764cae0759823999ddcb5accfe16118b385/ORCHESTRATORE.md) · [Rapporto e sei casi estremi](runs/20261223T222011512Z-T03-01-d4/risultati.md) · [Dati per posizione](runs/20261223T222011512Z-T03-01-d4/posizioni.csv) · [Risultati numerici e diagnosi per FEN](runs/20261223T222011512Z-T03-01-d4/risultati.json) · [Configurazione e hash](runs/20261223T222011512Z-T03-01-d4/manifest.json) · [Comandi di riproduzione](README.md#ordine-delle-rivali-a-profondità-4--t03-01)
+
+## Variante e verifiche
+
+`setoption name SearchMode value SogliaU3` attiva la variante. Al completamento di d3 salva U per ogni mossa, inclusa la promozione, prima del reclamo corrente. Solo a d4, quando la stima iniziale o abbassata è raggiunta, interroga la rivale ammissibile con U3 maggiore. A pari priorità mantiene l’ordine originale. La precedenza per lo spareggio delle mosse resta indipendente. Ogni livello riparte dagli intervalli iniziali e ogni `go` scarta i dati precedenti. Soglia rimane il controllo, PVS il riferimento esatto.
+
+[Build Release da zero](runs/20261223T221818287Z-T03-01/compilazione.log) con Clang e LLD 23.1.8, CMake 4.5.2 e Ninja 1.13.2 su Windows x64, Ryzen 3 7320U. SHA-256 del motore `8e0d2b0bb8cbee1e3115a7b30c57834a583d3d31b75aaebb316b4da004e4637e`. Superati i cinque gruppi della [suite](runs/20261223T221818287Z-T03-01/verifica.json) prima della raccolta.
+
+- Regole e perft superati, 3.072 ripristini casuali corretti. Su 1.024 posizioni e 33.932 mosse nessuna differenza rispetto a chess.js 1.4.0. [Protocollo UCI](runs/20261223T221818287Z-T03-01/protocollo.log) con 77 comandi `go`, 77 risposte, 13 arresti, nessun blocco e partita PGN verificata.
+- [Minimax esaustivo](runs/20261223T221818287Z-T03-01/minimax.log) ha confermato i 324 confronti precedenti e 80 nuovi confronti su cinque radici, da d1 a d4, con e senza TT per Soglia e SogliaU3. Verificate le singole risposte, gli intervalli e la mossa. Alle 1.200 domande precedenti si aggiungono 642 domande, di cui 178 a d4. Nessuna differenza dall’oracolo.
+- In `u3-prima` la prima rivale cambia da `c2d2` a `c2c3`. A d4 `c2c3` e `c2d3` valgono entrambe 140. Vince `c2d3` per precedenza anche se `c2c3` raggiunge prima 140. In `u3-parita`, a U3 pari a 123, `d2d3` precede `d2e3`. In `u3-reclamo` il limite salvato per `a2a3` è −704 prima che il reclamo porti l’intervallo pubblicato a [0,0].
+- [Interruzione alla prima visita della rivale riordinata](runs/20261223T221818287Z-T03-01/controllo.log) nel caso delle promozioni. Con TT si interrompe `c6d7` a 162 visite, senza TT `c6d5` a 191. Resta la scelta d3 `c7c8r` con [29997,29999]. Verificati anche l’isolamento tra ricerche e l’assenza di priorità a d5.
+
+## Campione e controlli appaiati
+
+Le stesse 320 FEN di T02-01C, 160 brevi e 160 lunghe, senza esclusioni. [Sei riscaldamenti](runs/20261223T222011512Z-T03-01-d4/riscaldamento.jsonl.gz) su due posizioni esterne. Un eseguibile, un thread di ricerca e TT da 120 MiB con generazione nuova per ogni prova. Tre repliche appaiate per FEN e metodo con `go depth 4`. Il calendario con seme `20261223` ruota i metodi in modo che ciascuno occupi una volta ogni posto. Verificate le 960 rotazioni.
+
+Le [2.880 ricerche cronometrate](runs/20261223T222011512Z-T03-01-d4/misure.jsonl.gz) hanno concluso tutti gli 11.520 livelli. In 3.840 confronti a tre la mossa coincide e il punteggio PVS è sempre contenuto in entrambi gli intervalli. Fino a d3, Soglia e variante hanno visite, mosse e intervalli identici in 2.880 confronti. Tutte le repliche riproducono i conteggi. Nessuno scostamento di mosse, limiti o visite nei 2.560 livelli di PVS e Soglia confrontati con i registri precedenti. Anche il riepilogo storico delle 7.680 prove è stato ricostruito senza differenze.
+
+## Costi osservati
+
+Per le visite ogni FEN conta una volta. Si sottrae al cumulativo d4 il cumulativo d3. Il bootstrap appaiato estrae con rimpiazzo 320 FEN per ciascuno dei 10.000 campioni, con seme `123456789`, ricalcolando ogni volta la variazione percentuale del rapporto delle somme. I tempi esterni includono tutte le 960 ricerche per metodo dall’invio di `go` alla ricezione di `bestmove`, compresa la priorità. Le scritture dei registri avvengono fuori intervallo.
+
+| Metodo | Visite d1–d3 | Solo d4 | Visite d1–d4 | Tempo totale (ms) | Mediana (ms) | p95 (ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| SogliaU3 | 1.045.921 | 3.675.249 | 4.721.170 | 32.314,579 | 26,219 | 85,913 |
+| Soglia | 1.045.921 | 3.674.579 | 4.720.500 | 32.007,020 | 26,245 | 84,232 |
+| PVS | 1.065.390 | 3.383.323 | 4.448.713 | 30.997,204 | 26,203 | 79,940 |
+
+- SogliaU3 risparmia 8.185 visite rispetto a Soglia in 65 FEN, pareggia in 224 e ne aggiunge 8.855 in 31. Il saldo è +672 nelle brevi e −2 nelle lunghe. Rispetto a PVS la variante usa l’8,6284% di visite in più nel solo quarto livello e il 6,1244% in più sul cumulativo.
+- Il tempo esterno totale della variante supera Soglia di 307,558 ms (+0,9609%) e PVS di 1.317,374 ms (+4,2500%). Sulle 960 differenze appaiate variante meno Soglia, mediana +0,005 ms e p95 +4,232 ms. Sulla media delle tre repliche per FEN la variante è più rapida di Soglia in 155 casi, uguale in zero e più lenta in 165. Rispetto a PVS i conteggi sono 183, zero e 137.
+
+## Diagnosi e raccomandazione
+
+Le [640 tracce separate](runs/20261223T222011512Z-T03-01-d4/tracce.jsonl.gz) riproducono mosse, limiti e visite delle prove cronometrate. In 271 FEN cambia almeno una domanda, in 220 già la prima rivale. **In 175 delle 271 FEN il riordino lascia invariato il numero di visite.** Fra 9.667 decisioni con almeno due rivali ammissibili, 4.185 hanno più rivali a pari priorità massima e in 69 tutte le priorità sono uguali. Su 11.910 candidate, 311 conservano U3 al massimo iniziale di 29.999. Una rivale con tale limite viene interrogata 75 volte, di cui 70 con scelta e 5 senza alternativa.
+
+Il massimo risparmio è di 2.528 visite in `025si`. L’aggravio di 5.987 in `04uI2` supera da solo i tre maggiori risparmi sommati (5.833). Le FEN, la prima domanda diversa, le priorità e i costi per domanda e per livello sono nel [dettaglio degli estremi](runs/20261223T222011512Z-T03-01-d4/risultati.md#maggiori-differenze-di-visite).
+
+**Raccomandazione al direttore.** Mantenere SogliaU3 disattivata e non estenderla oltre d4. Il riordino è frequente, ma il saldo delle visite è inconcludente e il tempo esterno totale osservato non migliora. I tempi dipendono da macchina e carico. Il ricampionamento tratta le FEN come unità indipendenti. Queste posizioni di sviluppo a profondità fissa non dimostrano alcun guadagno Elo. [Raccolta completa](runs/20261223T222011512Z-T03-01-d4/raccolta.json), [nessuna anomalia](runs/20261223T222011512Z-T03-01-d4/anomalie.json). In attesa del riesame.
+
+---
+
+# T02-01C · Resoconto storico approvato in T03-01
 
 **23 dicembre 2026. A 50 ms il vantaggio di Soglia su PVS resta inconcludente.** Soglia ha completato in media 3,9896 semimosse e PVS 4,0031. La differenza appaiata è **−0,0135 semimosse** con **IC 95% da −0,0479 a +0,0208**. Sulle 320 radici il saldo di Soglia è positivo in 26, nullo in 264 e negativo in 30. Anche a 200 ms l'intervallo comprende zero. Il motore di [`57d1db9`](https://github.com/mosca200/chess-engine/commit/57d1db927f0fbacc5d54528f18218fbf6da71702) è rimasto invariato.
 

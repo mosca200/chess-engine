@@ -52,15 +52,18 @@ export function session(exe) {
     assert.deepEqual(lines, ['readyok'])
   }
   return {
-    async init() {
+    async init({ u3 = false, trace = false } = {}) {
       const { lines } = await exchange('uci', 'uciok')
-      assert.ok(lines.includes('option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia'))
-      await ready(['ucinewgame'])
+      assert.ok(lines.includes('option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia' +
+        (u3 ? ' var SogliaU3' : '')))
+      if (u3) assert.ok(lines.includes('option name TraceQuestions type check default false'))
+      await ready(['ucinewgame', ...(trace ? ['setoption name TraceQuestions value true'] : [])])
       return lines
     },
     async search(fen, trial) {
       await ready(['setoption name SearchMode value ' + trial.mode, 'position fen ' + fen])
-      Object.assign(trial, await exchange(command(trial.budget), 'bestmove'))
+      const go = trial.budget === 'd4' ? 'go depth 4' : command(trial.budget)
+      Object.assign(trial, await exchange(go, 'bestmove'))
       await ready([]) // Intercetta anche risposte duplicate o tardive.
     },
     async quit() {

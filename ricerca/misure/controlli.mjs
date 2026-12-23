@@ -1,7 +1,7 @@
-// Protocollo emesso da Ricerca al commit 57d1db9, anche durante il riesame offline.
+// Protocollo di Ricerca, compatibile con i registri di T02-01C.
 const depthLine = /^info depth (\d+)(?: score (cp|mate) (-?\d+)(?: (lowerbound|upperbound))?)? nodes (\d+) time (\d+) pv (\S+)$/
 const intervalLine = /^info string interval depth (\d+) lower (-?\d+) upper (-?\d+)$/
-const totalLine = /^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/
+const totalLine = /^info string total nodes (\d+) qnodes (\d+) time (\d+) tthits (\d+) ttbytes (\d+) peakbytes (\d+) mode (AlphaBeta|PVS|Soglia|SogliaU3) probes (\d+) researches (\d+) evaluations (\d+) decisions (\d+) open (\d+) questions (\d+) interrupted ([01])$/
 const label = r => `${r.id} ${r.mode} ${r.budget} replica=${r.rep} ordine=${r.slot}`
 
 function score(unit, value, check) {
@@ -19,11 +19,11 @@ function score(unit, value, check) {
 export function parse(trial, position) {
   const { mode, budget, wallMs, lines } = trial
   const { legal, terminal } = position
-  const threshold = mode === 'Soglia'
+  const threshold = mode === 'Soglia' || mode === 'SogliaU3'
   function check(ok, message) {
     if (!ok) throw new Error(`${label(trial)} FEN=${position.fen} — ${message}`)
   }
-  check(trial.id === position.id && /^(n1024|n4096|t50|t200)$/.test(budget), 'Prova inattesa')
+  check(trial.id === position.id && /^(n1024|n4096|t50|t200|d4)$/.test(budget), 'Prova inattesa')
   check(Number.isFinite(wallMs) && wallMs >= 0, 'Tempo esterno non valido')
   check(Array.isArray(lines) && lines.every(s => typeof s === 'string'), 'Dialogo mancante')
   const replies = lines.filter(s => s.startsWith('bestmove '))
@@ -94,6 +94,7 @@ export function parse(trial, position) {
   check(questions + interrupted <= nodes && (threshold || !questions && !interrupted), 'Contatori Soglia')
   if (terminal || legal.length === 1) check(!questions && !interrupted, 'Domande superflue')
   if (terminal) check(nodes === 1 && !(evaluations || hits || qnodes || probes), 'Visite in posizione terminale')
+  if (budget === 'd4') check(depth === 4 && nodes === last.nodes && !interrupted && !phase, 'd4 incompleta')
   if (budget.startsWith('n')) {
     const limit = Number(budget.slice(1))
     check(nodes <= limit && (nodes === limit || terminal || depth === 128), `Attese ${limit} visite, osservate ${nodes}`)
@@ -112,8 +113,9 @@ export function comparator() {
     for (const previous of modes.values()) {
       for (let i = 0; i < Math.min(row.depth, previous.depth); i++) {
         const a = row.iterations[i], b = previous.iterations[i]
-        // Fra metodi diversi almeno un intervallo è un valore esatto.
-        const agree = row.mode === previous.mode
+        // Fino a d3 anche la variante deve riprodurre esattamente il controllo.
+        const samePrefix = i < 3 && row.mode.startsWith('Soglia') && previous.mode.startsWith('Soglia')
+        const agree = row.mode === previous.mode || samePrefix
           ? a.nodes === b.nodes && a.lower === b.lower && a.upper === b.upper
           : a.lower <= b.upper && b.lower <= a.upper
         if (agree && a.move === b.move) continue

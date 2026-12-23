@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "completed": {
+    "riscaldamento": 6,
+    "misure": 2880,
+    "tracce": 640
+  },
+  "sha256": {
+    "riscaldamento": "05ae214145b965b9a18e966d62f965e0bafce05ccf727186837b921686f531e9",
+    "misure": "16e0e7c7eb9c980bc5d6729a890e4af1d61493601ca5816a07dc9364e695a6f8",
+    "tracce": "024657611921ea3e136832c1d50689b647bbb85b9232172452aecd20a853f00f"
+  },
+  "greetings": {
+    "misure": [
+      "id name Ricerca 0.1",
+      "id author Progetto Ricerca",
+      "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3",
+      "option name TraceQuestions type check default false",
+      "uciok"
+    ],
+    "tracce": [
+      "id name Ricerca 0.1",
+      "id author Progetto Ricerca",
+      "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3",
+      "option name TraceQuestions type check default false",
+      "uciok"
+    ]
+  },
+  "endTiming": "2026-12-23T22:21:48.678Z",
+  "end": "2026-12-23T22:22:10.249Z"
+}

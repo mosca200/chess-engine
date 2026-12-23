@@ -1,0 +1,2604 @@
+{
+  "searches": [
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 3.327,
+      "timeMs": 1,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 21,
+      "qnodes": 20,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 20,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.829,
+      "timeMs": 1,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 607,
+      "qnodes": 525,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 525,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 4096",
+      "stop": "",
+      "wallMs": 8.225,
+      "timeMs": 7,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 4096,
+      "qnodes": 3311,
+      "tthits": 153,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 3026,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 31,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 147,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 1206,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 4096",
+      "stop": "",
+      "wallMs": 8.007,
+      "timeMs": 7,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 4096,
+      "qnodes": 3311,
+      "tthits": 153,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 3026,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 31,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 147,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 1206,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 4096",
+      "stop": "",
+      "wallMs": 8.479,
+      "timeMs": 7,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 4096,
+      "qnodes": 3311,
+      "tthits": 153,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 3026,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 31,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 147,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 1206,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 1",
+      "stop": "",
+      "wallMs": 0.599,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go nodes 0",
+      "stop": "",
+      "wallMs": 0.244,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.575,
+      "stopMs": 0.575,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "in corso",
+      "wallMs": 0.838,
+      "stopMs": 0.078,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 212,
+      "qnodes": 166,
+      "tthits": 1,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 165,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        },
+        {
+          "depth": 2,
+          "score": "cp -18",
+          "nodes": 97,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.544,
+      "stopMs": 0.544,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "in corso",
+      "wallMs": 0.968,
+      "stopMs": 0.084,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 312,
+      "qnodes": 252,
+      "tthits": 1,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 250,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        },
+        {
+          "depth": 2,
+          "score": "cp -18",
+          "nodes": 97,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.397,
+      "stopMs": 0.397,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "in corso",
+      "wallMs": 0.739,
+      "stopMs": 0.077,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 83,
+      "qnodes": 65,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 65,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.545,
+      "stopMs": 0.545,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "in corso",
+      "wallMs": 0.859,
+      "stopMs": 0.091,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 164,
+      "qnodes": 130,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 130,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        },
+        {
+          "depth": 2,
+          "score": "cp -18",
+          "nodes": 97,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.634,
+      "stopMs": 0.634,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "in corso",
+      "wallMs": 1.276,
+      "stopMs": 0.152,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 212,
+      "qnodes": 166,
+      "tthits": 1,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 165,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        },
+        {
+          "depth": 2,
+          "score": "cp -18",
+          "nodes": 97,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.783,
+      "stopMs": 0.783,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "in corso",
+      "wallMs": 1.084,
+      "stopMs": 0.063,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 320,
+      "qnodes": 260,
+      "tthits": 1,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 258,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        },
+        {
+          "depth": 2,
+          "score": "cp -18",
+          "nodes": 97,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.441,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "e2a6",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.416,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b4c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.455,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "e2a6",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.352,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b4c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.306,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "e2a6",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.568,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b4c3",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go movetime 50",
+      "stop": "",
+      "wallMs": 47.368,
+      "timeMs": 47,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 32056,
+      "qnodes": 26200,
+      "tthits": 1578,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 25139,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        },
+        {
+          "depth": 4,
+          "score": "cp 0",
+          "nodes": 2075,
+          "move": "b1c3"
+        },
+        {
+          "depth": 5,
+          "score": "cp 18",
+          "nodes": 12254,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+      "stop": "",
+      "wallMs": 57.601,
+      "timeMs": 57,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 37786,
+      "qnodes": 30898,
+      "tthits": 2064,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 29288,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        },
+        {
+          "depth": 4,
+          "score": "cp 0",
+          "nodes": 2075,
+          "move": "b1c3"
+        },
+        {
+          "depth": 5,
+          "score": "cp 18",
+          "nodes": 12254,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+      "stop": "",
+      "wallMs": 57.37,
+      "timeMs": 57,
+      "mode": "AlphaBeta",
+      "move": "b8c6",
+      "nodes": 34539,
+      "qnodes": 29966,
+      "tthits": 1627,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 28017,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 6",
+          "nodes": 21,
+          "move": "b8c6"
+        },
+        {
+          "depth": 2,
+          "score": "cp -18",
+          "nodes": 107,
+          "move": "b8c6"
+        },
+        {
+          "depth": 3,
+          "score": "cp 6",
+          "nodes": 663,
+          "move": "b8c6"
+        },
+        {
+          "depth": 4,
+          "score": "cp -12",
+          "nodes": 4232,
+          "move": "g8f6"
+        },
+        {
+          "depth": 5,
+          "score": "cp 0",
+          "nodes": 26638,
+          "move": "b8c6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.516,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "0000",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal checkmate"
+      ]
+    },
+    {
+      "go": "go depth 2",
+      "stop": "",
+      "wallMs": 0.62,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "0000",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal checkmate"
+      ]
+    },
+    {
+      "go": "go movetime 1",
+      "stop": "",
+      "wallMs": 0.153,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "0000",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal stalemate"
+      ]
+    },
+    {
+      "go": "go nodes 0",
+      "stop": "",
+      "wallMs": 0.499,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "g6e4",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 1.103,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "g6g7",
+      "nodes": 28,
+      "qnodes": 27,
+      "tthits": 0,
+      "probes": 22,
+      "researches": 1,
+      "evaluations": 13,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "mate 1",
+          "nodes": 28,
+          "move": "g6g7"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 27",
+      "stop": "",
+      "wallMs": 0.595,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "g6e4",
+      "nodes": 27,
+      "qnodes": 26,
+      "tthits": 0,
+      "probes": 21,
+      "researches": 1,
+      "evaluations": 12,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go nodes 3",
+      "stop": "",
+      "wallMs": 0.555,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "a1d1",
+      "nodes": 3,
+      "qnodes": 2,
+      "tthits": 0,
+      "probes": 1,
+      "researches": 0,
+      "evaluations": 1,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string pvs interrupted probe"
+      ]
+    },
+    {
+      "go": "go nodes 12",
+      "stop": "",
+      "wallMs": 0.543,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "a1d1",
+      "nodes": 12,
+      "qnodes": 11,
+      "tthits": 0,
+      "probes": 1,
+      "researches": 1,
+      "evaluations": 9,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string pvs interrupted research"
+      ]
+    },
+    {
+      "go": "go nodes 18",
+      "stop": "",
+      "wallMs": 0.411,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "c7c8r",
+      "nodes": 18,
+      "qnodes": 11,
+      "tthits": 0,
+      "probes": 12,
+      "researches": 1,
+      "evaluations": 8,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 11,
+          "move": "c7c8r"
+        }
+      ],
+      "notices": [
+        "info string pvs interrupted probe"
+      ]
+    },
+    {
+      "go": "go nodes 62",
+      "stop": "",
+      "wallMs": 0.518,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "c7c8r",
+      "nodes": 62,
+      "qnodes": 51,
+      "tthits": 0,
+      "probes": 15,
+      "researches": 2,
+      "evaluations": 30,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 11,
+          "move": "c7c8r"
+        }
+      ],
+      "notices": [
+        "info string pvs interrupted research"
+      ]
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.519,
+      "timeMs": 1,
+      "mode": "PVS",
+      "move": "b1c3",
+      "nodes": 607,
+      "qnodes": 525,
+      "tthits": 0,
+      "probes": 116,
+      "researches": 0,
+      "evaluations": 525,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 606",
+      "stop": "",
+      "wallMs": 1.239,
+      "timeMs": 1,
+      "mode": "PVS",
+      "move": "b1c3",
+      "nodes": 606,
+      "qnodes": 524,
+      "tthits": 0,
+      "probes": 116,
+      "researches": 0,
+      "evaluations": 524,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        }
+      ],
+      "notices": [
+        "info string pvs interrupted probe"
+      ]
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.589,
+      "timeMs": 1,
+      "mode": "PVS",
+      "move": "b1c3",
+      "nodes": 607,
+      "qnodes": 525,
+      "tthits": 0,
+      "probes": 116,
+      "researches": 0,
+      "evaluations": 525,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go infinite",
+      "stop": "",
+      "modeChange": "AlphaBeta",
+      "wallMs": 0.943,
+      "stopMs": 0.092,
+      "timeMs": 0,
+      "mode": "PVS",
+      "move": "b1c3",
+      "nodes": 482,
+      "qnodes": 409,
+      "tthits": 0,
+      "probes": 112,
+      "researches": 0,
+      "evaluations": 409,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        }
+      ],
+      "notices": [
+        "info string pvs interrupted probe"
+      ]
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.137,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 607,
+      "qnodes": 525,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 525,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.631,
+      "timeMs": 1,
+      "mode": "Soglia",
+      "move": "b1c3",
+      "nodes": 588,
+      "qnodes": 505,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 506,
+      "decisions": 3,
+      "open": 2,
+      "questions": 61,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 83,
+          "move": "b1c3",
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 588,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.33,
+      "timeMs": 1,
+      "mode": "Soglia",
+      "move": "b1c3",
+      "nodes": 588,
+      "qnodes": 505,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 506,
+      "decisions": 3,
+      "open": 2,
+      "questions": 61,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 83,
+          "move": "b1c3",
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 588,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 0",
+      "stop": "",
+      "wallMs": 0.219,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "a1a7",
+      "nodes": 0,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go nodes 2",
+      "stop": "",
+      "wallMs": 0.427,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "a1a7",
+      "nodes": 2,
+      "qnodes": 1,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 1,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 1,
+      "iterations": [],
+      "notices": []
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.427,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "b1c3",
+      "nodes": 21,
+      "qnodes": 20,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 21,
+      "decisions": 1,
+      "open": 1,
+      "questions": 20,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go nodes 23",
+      "stop": "",
+      "wallMs": 0.41,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "b1c3",
+      "nodes": 23,
+      "qnodes": 20,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 21,
+      "decisions": 1,
+      "open": 1,
+      "questions": 20,
+      "interrupted": 1,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go movetime 25",
+      "stop": "",
+      "wallMs": 23.374,
+      "timeMs": 23,
+      "mode": "Soglia",
+      "move": "b1c3",
+      "nodes": 14897,
+      "qnodes": 12092,
+      "tthits": 693,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 11716,
+      "decisions": 5,
+      "open": 3,
+      "questions": 103,
+      "interrupted": 1,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 83,
+          "move": "b1c3",
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 588,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 4,
+          "score": "cp 0",
+          "nodes": 2051,
+          "move": "b1c3",
+          "lower": 0,
+          "upper": 0
+        },
+        {
+          "depth": 5,
+          "score": "cp 18",
+          "nodes": 11614,
+          "move": "b1c3",
+          "lower": 18,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.386,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "h8g8",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 1,
+      "open": 1,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "nodes": 1,
+          "move": "h8g8",
+          "lower": -29998,
+          "upper": 29999
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.549,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "h8g8",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 1,
+      "open": 1,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 0",
+          "nodes": 1,
+          "move": "h8g8",
+          "lower": 0,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": [
+        "info string draw claim available with h8g8"
+      ]
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.419,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "h8g8",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 1,
+      "open": 1,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 0",
+          "nodes": 1,
+          "move": "h8g8",
+          "lower": 0,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": [
+        "info string draw claim available now"
+      ]
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.579,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "g6g7",
+      "nodes": 19,
+      "qnodes": 18,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 1,
+      "decisions": 1,
+      "open": 0,
+      "questions": 18,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "mate 1",
+          "nodes": 19,
+          "move": "g6g7",
+          "lower": 29999,
+          "upper": 29999
+        }
+      ],
+      "notices": [
+        "info string draw claim available now"
+      ]
+    },
+    {
+      "go": "go depth 5",
+      "stop": "",
+      "wallMs": 33.74,
+      "timeMs": 33,
+      "mode": "Soglia",
+      "move": "b1b7",
+      "nodes": 26329,
+      "qnodes": 23970,
+      "tthits": 56,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 18960,
+      "decisions": 5,
+      "open": 4,
+      "questions": 150,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 948",
+          "nodes": 35,
+          "move": "e6e5",
+          "lower": 948,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 932",
+          "nodes": 94,
+          "move": "e6e5",
+          "lower": 932,
+          "upper": 932
+        },
+        {
+          "depth": 3,
+          "score": "cp 940",
+          "nodes": 1012,
+          "move": "b1b2",
+          "lower": 940,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 4,
+          "score": "cp 940",
+          "nodes": 2448,
+          "move": "b1b7",
+          "lower": 940,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 5,
+          "score": "mate 3",
+          "nodes": 26329,
+          "move": "b1b7",
+          "lower": 29995,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 2",
+      "stop": "",
+      "wallMs": 0.532,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "0000",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal checkmate"
+      ]
+    },
+    {
+      "go": "go depth 2",
+      "stop": "",
+      "wallMs": 0.454,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "0000",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal stalemate"
+      ]
+    },
+    {
+      "go": "go infinite",
+      "stop": "",
+      "modeChange": "PVS",
+      "wallMs": 0.798,
+      "stopMs": 0.057,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "b1c3",
+      "nodes": 244,
+      "qnodes": 189,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 190,
+      "decisions": 2,
+      "open": 1,
+      "questions": 46,
+      "interrupted": 1,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3",
+          "lower": 24,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 83,
+          "move": "b1c3",
+          "lower": 0,
+          "upper": 0
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.34,
+      "timeMs": 1,
+      "mode": "PVS",
+      "move": "b1c3",
+      "nodes": 607,
+      "qnodes": 525,
+      "tthits": 0,
+      "probes": 116,
+      "researches": 0,
+      "evaluations": 525,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 3",
+      "stop": "",
+      "wallMs": 1.758,
+      "timeMs": 1,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 607,
+      "qnodes": 525,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 525,
+      "decisions": 3,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        },
+        {
+          "depth": 2,
+          "score": "cp 0",
+          "nodes": 81,
+          "move": "b1c3"
+        },
+        {
+          "depth": 3,
+          "score": "cp 24",
+          "nodes": 607,
+          "move": "b1c3"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 4",
+      "stop": "",
+      "wallMs": 0.785,
+      "timeMs": 0,
+      "mode": "SogliaU3",
+      "move": "c7c8r",
+      "nodes": 302,
+      "qnodes": 202,
+      "tthits": 12,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 107,
+      "decisions": 4,
+      "open": 4,
+      "questions": 37,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 10,
+          "move": "c7c8r",
+          "lower": 524,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 900",
+          "nodes": 67,
+          "move": "c6d7",
+          "lower": 900,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 3,
+          "score": "mate 2",
+          "nodes": 157,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 4,
+          "score": "mate 2",
+          "nodes": 302,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 4",
+      "stop": "",
+      "wallMs": 1.006,
+      "timeMs": 0,
+      "mode": "Soglia",
+      "move": "c7c8r",
+      "nodes": 302,
+      "qnodes": 202,
+      "tthits": 12,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 107,
+      "decisions": 4,
+      "open": 4,
+      "questions": 37,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 10,
+          "move": "c7c8r",
+          "lower": 524,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 900",
+          "nodes": 67,
+          "move": "c6d7",
+          "lower": 900,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 3,
+          "score": "mate 2",
+          "nodes": 157,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 4,
+          "score": "mate 2",
+          "nodes": 302,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": [
+        "info string candidate 3 c6d7 -29998 29999 32000",
+        "info string candidate 3 c7c8q -29998 29999 32000",
+        "info string candidate 3 c7c8r -29998 29999 32000",
+        "info string candidate 3 c7c8b -29998 29999 32000",
+        "info string candidate 3 c7c8n -29998 29999 32000",
+        "info string candidate 3 c6d5 -29998 29999 32000",
+        "info string candidate 3 c6d6 -29998 29999 32000",
+        "info string candidate 3 c6c5 -29998 29999 32000",
+        "info string candidate 3 c6b5 -29998 29999 32000",
+        "info string question 3 c6d7 900 900 0 32000 9",
+        "info string question 3 c7c8q 901 0 1 32000 1",
+        "info string question 3 c7c8r 901 29997 1 32000 15",
+        "info string question 3 c6d7 29997 900 1 32000 14",
+        "info string question 3 c7c8b 29998 0 1 32000 1",
+        "info string question 3 c7c8n 29998 0 1 32000 1",
+        "info string question 3 c6d5 29998 180 1 32000 13",
+        "info string question 3 c6d6 29998 180 1 32000 12",
+        "info string question 3 c6c5 29998 180 1 32000 12",
+        "info string question 3 c6b5 29998 516 1 32000 11",
+        "info string candidate 4 c7c8r -29998 29999 32000",
+        "info string candidate 4 c7c8q -29998 29999 32000",
+        "info string candidate 4 c7c8b -29998 29999 32000",
+        "info string candidate 4 c7c8n -29998 29999 32000",
+        "info string candidate 4 c6d5 -29998 29999 32000",
+        "info string candidate 4 c6d6 -29998 29999 32000",
+        "info string candidate 4 c6c5 -29998 29999 32000",
+        "info string candidate 4 c6d7 -29998 29999 32000",
+        "info string candidate 4 c6b5 -29998 29999 32000",
+        "info string question 4 c7c8r 29997 29997 0 32000 3",
+        "info string question 4 c7c8q 29998 0 1 32000 1",
+        "info string question 4 c7c8b 29998 0 1 32000 1",
+        "info string question 4 c7c8n 29998 0 1 32000 1",
+        "info string question 4 c6d5 29998 916 1 32000 26",
+        "info string question 4 c6d6 29998 908 1 32000 24",
+        "info string question 4 c6c5 29998 916 1 32000 24",
+        "info string question 4 c6d7 29998 908 1 32000 46",
+        "info string question 4 c6b5 29998 0 1 32000 18"
+      ]
+    },
+    {
+      "go": "go depth 4",
+      "stop": "",
+      "wallMs": 1.166,
+      "timeMs": 0,
+      "mode": "SogliaU3",
+      "move": "c7c8r",
+      "nodes": 302,
+      "qnodes": 202,
+      "tthits": 12,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 107,
+      "decisions": 4,
+      "open": 4,
+      "questions": 37,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 10,
+          "move": "c7c8r",
+          "lower": 524,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 900",
+          "nodes": 67,
+          "move": "c6d7",
+          "lower": 900,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 3,
+          "score": "mate 2",
+          "nodes": 157,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 4,
+          "score": "mate 2",
+          "nodes": 302,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": [
+        "info string candidate 3 c6d7 -29998 29999 32000",
+        "info string candidate 3 c7c8q -29998 29999 32000",
+        "info string candidate 3 c7c8r -29998 29999 32000",
+        "info string candidate 3 c7c8b -29998 29999 32000",
+        "info string candidate 3 c7c8n -29998 29999 32000",
+        "info string candidate 3 c6d5 -29998 29999 32000",
+        "info string candidate 3 c6d6 -29998 29999 32000",
+        "info string candidate 3 c6c5 -29998 29999 32000",
+        "info string candidate 3 c6b5 -29998 29999 32000",
+        "info string question 3 c6d7 900 900 0 32000 9",
+        "info string question 3 c7c8q 901 0 1 32000 1",
+        "info string question 3 c7c8r 901 29997 1 32000 15",
+        "info string question 3 c6d7 29997 900 1 32000 14",
+        "info string question 3 c7c8b 29998 0 1 32000 1",
+        "info string question 3 c7c8n 29998 0 1 32000 1",
+        "info string question 3 c6d5 29998 180 1 32000 13",
+        "info string question 3 c6d6 29998 180 1 32000 12",
+        "info string question 3 c6c5 29998 180 1 32000 12",
+        "info string question 3 c6b5 29998 516 1 32000 11",
+        "info string candidate 4 c7c8r -29998 29999 29999",
+        "info string candidate 4 c7c8q -29998 29999 0",
+        "info string candidate 4 c7c8b -29998 29999 0",
+        "info string candidate 4 c7c8n -29998 29999 0",
+        "info string candidate 4 c6d5 -29998 29999 180",
+        "info string candidate 4 c6d6 -29998 29999 180",
+        "info string candidate 4 c6c5 -29998 29999 180",
+        "info string candidate 4 c6d7 -29998 29999 900",
+        "info string candidate 4 c6b5 -29998 29999 516",
+        "info string question 4 c7c8r 29997 29997 0 29999 3",
+        "info string question 4 c6d7 29998 908 1 900 46",
+        "info string question 4 c6b5 29998 0 1 516 18",
+        "info string question 4 c6d5 29998 916 1 180 26",
+        "info string question 4 c6d6 29998 908 1 180 24",
+        "info string question 4 c6c5 29998 916 1 180 24",
+        "info string question 4 c7c8q 29998 0 1 0 1",
+        "info string question 4 c7c8b 29998 0 1 0 1",
+        "info string question 4 c7c8n 29998 0 1 0 1"
+      ]
+    },
+    {
+      "go": "go depth 4",
+      "stop": "",
+      "wallMs": 0.857,
+      "timeMs": 0,
+      "mode": "SogliaU3",
+      "move": "c7c8r",
+      "nodes": 302,
+      "qnodes": 202,
+      "tthits": 12,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 107,
+      "decisions": 4,
+      "open": 4,
+      "questions": 37,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 10,
+          "move": "c7c8r",
+          "lower": 524,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 2,
+          "score": "cp 900",
+          "nodes": 67,
+          "move": "c6d7",
+          "lower": 900,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 3,
+          "score": "mate 2",
+          "nodes": 157,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        },
+        {
+          "depth": 4,
+          "score": "mate 2",
+          "nodes": 302,
+          "move": "c7c8r",
+          "lower": 29997,
+          "upper": 29999,
+          "bound": "lowerbound"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.694,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 21,
+      "qnodes": 20,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 20,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 24",
+          "nodes": 21,
+          "move": "b1c3"
+        }
+      ],
+      "notices": [
+        "info string draw claim available now"
+      ]
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 1.164,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "b1c3",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal fivefold repetition"
+      ]
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.827,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "g6g7",
+      "nodes": 24,
+      "qnodes": 23,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 10,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "mate 1",
+          "nodes": 24,
+          "move": "g6g7"
+        }
+      ],
+      "notices": [
+        "info string draw claim available now"
+      ]
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.598,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "g6e4",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal 75 moves"
+      ]
+    },
+    {
+      "go": "go infinite",
+      "stop": "immediato",
+      "wallMs": 0.396,
+      "stopMs": 0.396,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "0000",
+      "nodes": 1,
+      "qnodes": 0,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 0,
+      "decisions": 0,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [],
+      "notices": [
+        "info string terminal checkmate"
+      ]
+    },
+    {
+      "go": "go depth 1",
+      "stop": "",
+      "wallMs": 0.404,
+      "timeMs": 0,
+      "mode": "AlphaBeta",
+      "move": "c7c8r",
+      "nodes": 10,
+      "qnodes": 9,
+      "tthits": 0,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 6,
+      "decisions": 1,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 524",
+          "nodes": 10,
+          "move": "c7c8r"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 5",
+      "stop": "",
+      "wallMs": 26.874,
+      "timeMs": 26,
+      "mode": "AlphaBeta",
+      "move": "b1b7",
+      "nodes": 26323,
+      "qnodes": 23961,
+      "tthits": 26,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 18946,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 948",
+          "nodes": 34,
+          "move": "e6e5"
+        },
+        {
+          "depth": 2,
+          "score": "cp 932",
+          "nodes": 91,
+          "move": "e6e5"
+        },
+        {
+          "depth": 3,
+          "score": "cp 940",
+          "nodes": 1025,
+          "move": "b1b2"
+        },
+        {
+          "depth": 4,
+          "score": "cp 940",
+          "nodes": 2537,
+          "move": "b1b7"
+        },
+        {
+          "depth": 5,
+          "score": "mate 3",
+          "nodes": 26323,
+          "move": "b1b7"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 5",
+      "stop": "",
+      "wallMs": 3.906,
+      "timeMs": 3,
+      "mode": "AlphaBeta",
+      "move": "h8g8",
+      "nodes": 2774,
+      "qnodes": 1845,
+      "tthits": 46,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 1519,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp -932",
+          "nodes": 2,
+          "move": "h8g8"
+        },
+        {
+          "depth": 2,
+          "score": "cp -940",
+          "nodes": 40,
+          "move": "h8g8"
+        },
+        {
+          "depth": 3,
+          "score": "cp -940",
+          "nodes": 102,
+          "move": "h8g8"
+        },
+        {
+          "depth": 4,
+          "score": "mate -2",
+          "nodes": 1214,
+          "move": "h8g8"
+        },
+        {
+          "depth": 5,
+          "score": "mate -2",
+          "nodes": 2774,
+          "move": "h8g8"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 5",
+      "stop": "",
+      "wallMs": 30.902,
+      "timeMs": 30,
+      "mode": "AlphaBeta",
+      "move": "e6f6",
+      "nodes": 27352,
+      "qnodes": 24869,
+      "tthits": 46,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 19430,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp 940",
+          "nodes": 37,
+          "move": "e6e5"
+        },
+        {
+          "depth": 2,
+          "score": "cp 940",
+          "nodes": 98,
+          "move": "b7e7"
+        },
+        {
+          "depth": 3,
+          "score": "mate 2",
+          "nodes": 1209,
+          "move": "e6f6"
+        },
+        {
+          "depth": 4,
+          "score": "mate 2",
+          "nodes": 2768,
+          "move": "e6f6"
+        },
+        {
+          "depth": 5,
+          "score": "mate 2",
+          "nodes": 27352,
+          "move": "e6f6"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 5",
+      "stop": "",
+      "wallMs": 3.535,
+      "timeMs": 3,
+      "mode": "AlphaBeta",
+      "move": "g8f8",
+      "nodes": 2387,
+      "qnodes": 1561,
+      "tthits": 34,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 1300,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "cp -916",
+          "nodes": 3,
+          "move": "g8f8"
+        },
+        {
+          "depth": 2,
+          "score": "mate -1",
+          "nodes": 55,
+          "move": "g8f8"
+        },
+        {
+          "depth": 3,
+          "score": "mate -1",
+          "nodes": 111,
+          "move": "g8f8"
+        },
+        {
+          "depth": 4,
+          "score": "mate -1",
+          "nodes": 1001,
+          "move": "g8f8"
+        },
+        {
+          "depth": 5,
+          "score": "mate -1",
+          "nodes": 2387,
+          "move": "g8f8"
+        }
+      ],
+      "notices": []
+    },
+    {
+      "go": "go depth 5",
+      "stop": "",
+      "wallMs": 24.696,
+      "timeMs": 24,
+      "mode": "AlphaBeta",
+      "move": "b7f7",
+      "nodes": 25051,
+      "qnodes": 22854,
+      "tthits": 34,
+      "probes": 0,
+      "researches": 0,
+      "evaluations": 17438,
+      "decisions": 5,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0,
+      "iterations": [
+        {
+          "depth": 1,
+          "score": "mate 1",
+          "nodes": 32,
+          "move": "b7f7"
+        },
+        {
+          "depth": 2,
+          "score": "mate 1",
+          "nodes": 85,
+          "move": "b7f7"
+        },
+        {
+          "depth": 3,
+          "score": "mate 1",
+          "nodes": 972,
+          "move": "b7f7"
+        },
+        {
+          "depth": 4,
+          "score": "mate 1",
+          "nodes": 2355,
+          "move": "b7f7"
+        },
+        {
+          "depth": 5,
+          "score": "mate 1",
+          "nodes": 25051,
+          "move": "b7f7"
+        }
+      ],
+      "notices": []
+    }
+  ],
+  "goCommands": 77,
+  "bestmoves": 77,
+  "illegal": 0,
+  "timeouts": 0,
+  "engine": "Ricerca 0.1",
+  "rejectedGo": {
+    "invalid": "position startpos moves e2e4 e7e9",
+    "go": "go movetime 1",
+    "info": [
+      "info string errore mossa illegale e7e9",
+      "info string errore go rifiutato: inviare un comando position valido"
+    ],
+    "reply": "bestmove 0000",
+    "recoveryMove": "b8c6"
+  },
+  "peakBytes": 130502656,
+  "ttBytes": 125829120,
+  "malformedGo": {
+    "go": "go nodes xyz",
+    "info": [
+      "info string errore parametro non valido per nodes"
+    ],
+    "reply": "bestmove 0000"
+  },
+  "game": {
+    "fen": "7k/8/4K3/8/8/8/8/1Q6 w - - 0 1",
+    "result": "1-0",
+    "moves": [
+      "b1b7",
+      "h8g8",
+      "e6f6",
+      "g8f8",
+      "b7f7"
+    ],
+    "final": "5k2/5Q2/5K2/8/8/8/8/8 b - - 5 3"
+  },
+  "ok": true
+}

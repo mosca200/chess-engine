@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <cstdlib>
 #include <stdexcept>
+#include <utility>
 
 namespace chess {
 namespace {
@@ -43,16 +44,18 @@ void order(const Board& pos, std::vector<Move>& moves, Move hint) {
 struct Candidate {
     Move move;
     Interval bounds;
+    int previousUpper = Infinity;
 };
 
 struct Selection {
     Candidate& candidate;
     int threshold;
     bool decided;
+    bool rival = false;
 };
 
 // L'ordine nell'array fissa la precedenza per l'intero livello.
-Selection selectQuestion(std::vector<Candidate>& moves, int estimate) {
+Selection selectQuestion(std::vector<Candidate>& moves, int estimate, bool useU3) {
     auto leader = moves.begin();
     int maxUpper = leader->bounds.upper;
     for (auto it = moves.begin(); it != moves.end(); ++it) {
@@ -60,11 +63,18 @@ Selection selectQuestion(std::vector<Candidate>& moves, int estimate) {
         maxUpper = std::max(maxUpper, it->bounds.upper);
     }
     const int target = std::min(estimate, maxUpper);
+    auto rival = moves.end();
     for (auto it = moves.begin(); it != moves.end(); ++it) {
         if (it == leader) continue;
         const int needed = leader->bounds.lower + (it > leader ? 1 : 0);
         if (it->bounds.upper < needed) continue;
-        if (leader->bounds.lower >= target) return {*it, needed, false};
+        if (leader->bounds.lower >= target) {
+            if (!useU3) return {*it, needed, false, true};
+            // A parita' di U3 resta la prima ammissibile. La precedenza
+            // per lo spareggio non cambia mai, neppure dopo una risposta.
+            if (rival == moves.end() || it->previousUpper > rival->previousUpper) rival = it;
+            continue;
+        }
 
         // Decisione ancora aperta e stima senza testimone. Almeno una
         // candidata ha U >= target, anche dopo aver abbassato la stima.
@@ -73,6 +83,8 @@ Selection selectQuestion(std::vector<Candidate>& moves, int estimate) {
         });
         return {*witness, target, false};
     }
+    if (rival != moves.end())
+        return {*rival, leader->bounds.lower + (rival > leader ? 1 : 0), false, true};
     return {*leader, 0, true};
 }
 
@@ -114,6 +126,9 @@ struct Search::Traversal {
     Limits limits;
     const std::atomic_bool& stop;
     const Observer& observer;
+    const RootObserver& rootObserver;
+    // Dura un solo go. Move distingue anche le quattro promozioni.
+    std::vector<std::pair<Move, int>> upperAtThree{};
     Report info{};
     bool aborted = false;
 
@@ -243,10 +258,17 @@ struct Search::Traversal {
         }
         ++info.nodes;  // Una visita alla radice, come negli altri metodi.
         order(pos, legal, info.best);
+        const bool useU3 = limits.mode == SearchMode::SogliaU3 && depth == 4;
         std::vector<Candidate> moves;
         moves.reserve(legal.size());
         for (Move m : legal) {
             Candidate c{m, {}};
+            if (useU3) {
+                const auto saved = std::find_if(upperAtThree.begin(), upperAtThree.end(),
+                    [m](const auto& entry) { return entry.first == m; });
+                if (saved == upperAtThree.end()) throw std::logic_error("U3 mancante per " + m.uci());
+                c.previousUpper = saved->second;
+            }
             // Questo diritto appartiene alla sola mossa dichiarata.
             if (pos.halfmove() >= 7) {
                 pos.make(m);
@@ -254,15 +276,20 @@ struct Search::Traversal {
                 pos.undo();
             }
             moves.push_back(c);
+            if (rootObserver) rootObserver(depth, m, c.bounds, c.previousUpper);
         }
         const int estimate = depth == 1 && moves.size() > 1 ? staticValue(pos) : info.interval.lower;
         for (;;) {
             const auto start = Clock::now();
-            auto [candidate, t, decided] = selectQuestion(moves, estimate);
+            auto [candidate, t, decided, rival] = selectQuestion(moves, estimate, useU3);
             info.selectionNs += std::chrono::duration_cast<std::chrono::nanoseconds>(
                 Clock::now() - start).count();
             auto& bounds = candidate.bounds;
             if (decided) {
+                if (limits.mode == SearchMode::SogliaU3 && depth == 3) {
+                    upperAtThree.reserve(moves.size());
+                    for (const auto& c : moves) upperAtThree.emplace_back(c.move, c.bounds.upper);
+                }
                 // Un reclamo gia' disponibile non deve appiattire le
                 // differenze tra le mosse giocabili in caso di rinuncia.
                 if (pos.claimable()) {
@@ -298,7 +325,8 @@ struct Search::Traversal {
             if (score >= t) bounds.lower = score;
             else bounds.upper = score;
             ++info.questions;
-            if (observer) observer({depth, candidate.move, t, score, before, bounds});
+            if (observer) observer({depth, candidate.move, t, score, before, bounds,
+                                    rival, candidate.previousUpper, info.nodes - nodes});
             if (bounds.lower > bounds.upper)
                 throw std::logic_error("Limiti incompatibili");
         }
@@ -306,13 +334,13 @@ struct Search::Traversal {
 };
 
 Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
-                   Listener listener, Observer observer) {
+                   Listener listener, Observer observer, RootObserver rootObserver) {
     // Generazioni distinte rendono riproducibili anche due go consecutivi.
     if (++generation_ == 0) {
         std::fill(table_.begin(), table_.end(), Entry{});
         ++generation_;
     }
-    Traversal tree{*this, limits, stop, observer};
+    Traversal tree{*this, limits, stop, observer, rootObserver};
     Report& report = tree.info;
     const auto legal = pos.legal();
     if (!legal.empty()) {
@@ -324,7 +352,7 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
     if (report.terminal == Result::Ongoing) {
         for (int d = 1; d <= std::min(limits.depth, MaxDepth); ++d) {
             Candidate decision;
-            if (limits.mode == SearchMode::Soglia) {
+            if (usesThreshold(limits.mode)) {
                 decision = tree.decide(pos, legal, d);
             } else {
                 const int score = tree.visit(pos, d, 0, -Infinity, Infinity, decision.move);

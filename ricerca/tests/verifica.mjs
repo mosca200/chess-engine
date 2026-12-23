@@ -6,7 +6,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
-const id = new Date().toISOString().replaceAll(/[-:.]/g, '') + '-T02-01B'
+const id = new Date().toISOString().replaceAll(/[-:.]/g, '') + '-T03-01'
 const run = join(root, 'runs', id)
 mkdirSync(run, { recursive: true })
 const start = performance.now()
@@ -18,7 +18,7 @@ const record = {
 
 function test(name, exe, args = []) {
   const t = wall()
-  const p = spawnSync(exe, args, { cwd: root, encoding: 'utf8', windowsHide: true, timeout: 60000 })
+  const p = spawnSync(exe, args, { cwd: root, encoding: 'utf8', windowsHide: true, timeout: 60000, maxBuffer: 8 * 2 ** 20 })
   const log = ((p.stdout ?? '') + (p.stderr ?? '') + (p.error ? p.error.message + '\n' : '')).replaceAll('\r\n', '\n')
   writeFileSync(join(run, name + '.log'), log)
   record.tests.push({ name, ms: wall() - t, code: p.status, signal: p.signal })

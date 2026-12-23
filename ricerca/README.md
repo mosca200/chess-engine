@@ -15,9 +15,33 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
 
 `verifica.ps1` esegue in serie regole, confronto con chess.js, minimax, interruzioni e protocollo con partita. Interrompe la suite al primo errore con stato diverso da zero. Ogni esecuzione scrive una nuova cartella in `ricerca/runs` con data UTC e millisecondi, riepilogo, hash dei file, tempi e log. I test C++ usano controlli attivi anche con `NDEBUG`. Per una copia priva del solo modulo Node, ripristinarlo dal lockfile in **una copia separata** del laboratorio con `npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund`. Il motore resta indipendente da Node e da altri motori.
 
+## Ordine delle rivali a profondità 4 · T03-01
+
+Per ripetere il [confronto](runs/20261223T222011512Z-T03-01-d4/risultati.md) tra SogliaU3, Soglia e PVS, eseguire prima la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova). Dalla radice del repository avviare la raccolta con Node.js 24.
+
+```powershell
+node .\ricerca\ordine\misura.mjs
+if ($LASTEXITCODE) { throw 'Raccolta incompleta' }
+```
+
+Il comando restituisce l’ID di una cartella in `ricerca/runs`. Per produrre il rapporto di una nuova raccolta sostituire l’ID seguente con quello stampato. Per rileggere i risultati pubblicati bastano Node.js 24 e i file versionati. Il primo comando Node ricostruisce i file, il secondo li confronta in memoria senza modificarli.
+
+```powershell
+$id = '20261223T222011512Z-T03-01-d4'
+node .\ricerca\ordine\riepilogo.mjs $id
+if ($LASTEXITCODE) { throw 'Riepilogo non riuscito' }
+node .\ricerca\ordine\riepilogo.mjs $id --verifica
+```
+
+Per controllare su casi sintetici le visite marginali, il ricampionamento, i tempi appaiati e il rifiuto di prefissi discordanti, usare `node .\ricerca\ordine\test.mjs`.
+
+- [protocollo.mjs](ordine/protocollo.mjs) richiede la suite T03-01 più recente superata, controlla gli hash prima della misura e rilegge T02-01C. Confronta gli elenchi di mosse legali delle due suite e recupera i risultati storici di d1–d4 per PVS e Soglia. Riusa la rotazione dei metodi delle prove a 50 ms, sostituendo AlphaBeta con SogliaU3. Il solo comando di ricerca è `go depth 4`.
+- [misura.mjs](ordine/misura.mjs) salva configurazione, ambiente, semi e hash in `manifest.json`. Usa un processo UCI per riscaldamento e misure e ne avvia un altro per le tracce. Le risposte UCI integrali con ID, replica, posto, metodo e tempo esterno sono in `riscaldamento.jsonl.gz`, `misure.jsonl.gz` e `tracce.jsonl.gz`. Solo il secondo archivio alimenta i confronti di costo. Le anomalie bloccano la raccolta e lasciano FEN e dialogo in `anomalie.json`. Gli esiti e gli hash dei tre archivi sono in `raccolta.json`.
+- [riepilogo.mjs](ordine/riepilogo.mjs) ricontrolla i registri e produce `posizioni.csv`, `risultati.json` e `risultati.md`. [statistiche.mjs](ordine/statistiche.mjs) calcola il rapporto dei totali di visite aggiuntive, ricampiona le FEN appaiate e confronta separatamente i tempi. [diagnosi.mjs](ordine/diagnosi.mjs) ricostruisce la precedenza dalla FEN e dalle mosse legali, verifica le domande e individua la prima divergenza per posizione.
+
 ## Confronto a parità di risorse T02-01C
 
-Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/4ed5a663c60eed8a36dd5efaa7a48c7aa0548bfa/ORCHESTRATORE.md) riguarda il motore di `57d1db9`. Gli strumenti in [misure](misure) sono esterni al motore. Dalla radice del repository, dopo la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova), avviare una sola raccolta. Sulla macchina di prova occorrono circa 12 minuti.
+Il [protocollo del direttore](https://github.com/mosca200/chess-engine/blob/4ed5a663c60eed8a36dd5efaa7a48c7aa0548bfa/ORCHESTRATORE.md) riguarda il motore di `57d1db9`. Per ripetere la raccolta storica usare la [versione approvata di T02-01C](https://github.com/mosca200/chess-engine/tree/a22d6bf399e0fdb3af216e0312cabdff0e860874) in una copia separata. Il riepilogo storico resta eseguibile anche sul ramo corrente. Dalla radice della versione storica, dopo la [compilazione e la verifica ordinarie](../README.md#compilazione-e-prova), avviare una sola raccolta. Sulla macchina di prova occorrono circa 12 minuti.
 
 ```powershell
 node .\ricerca\misure\misura.mjs
@@ -69,7 +93,7 @@ La variante `node .\ricerca\misure\riepilogo.mjs $id --verifica` confronta in me
 
 ## Modalità di ricerca UCI
 
-Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
+Il comando `uci` annuncia `option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3`. Per usare Principal Variation Search nella stessa sessione, inviare le righe seguenti dopo `uciok`.
 
 ```text
 setoption name SearchMode value PVS
@@ -97,11 +121,26 @@ Il motore sceglie `bestmove b1c3`. La riga `info string interval depth 1 lower 2
 
 Per i matti resta la convenzione UCI in mosse. Ad esempio `score mate 3 lowerbound` con intervallo `[29995,29999]` dimostra una vittoria entro tre mosse e lascia aperta la possibilità di un matto più rapido. Con `[29999,29999]` il motore scrive `score mate 1`.
 
+### Variante sperimentale SogliaU3
+
+La variante è disattivata all’avvio. Per provare il caso delle sottopromozioni con le tracce attive inviare dopo `uciok` le seguenti righe.
+
+```text
+setoption name SearchMode value SogliaU3
+setoption name TraceQuestions value true
+position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+go depth 4
+```
+
+A d3 completata, SogliaU3 registra per ogni mossa, promozione compresa, il limite superiore prima del reclamo corrente. A d4 inizializza normalmente gli intervalli. Solo dopo aver raggiunto la stima iniziale o abbassata, a ogni domanda sceglie la rivale ammissibile con U3 più alto, incluso 29.999. A parità sceglie la prima secondo la precedenza originale. La ricerca iniziale di una candidata, la favorita e lo spareggio delle mosse mantengono le regole di Soglia. Nessuna priorità U3 negli altri livelli. I dati durano un solo `go`.
+
+L’opzione `TraceQuestions` è disattivata per impostazione predefinita. Per entrambi i metodi a soglia, a d3 e d4 emette `info string candidate profondità mossa L U U3` nell’ordine iniziale e `info string question profondità mossa soglia risposta rivale U3 visite` per ogni risposta completa. Il campo rivale vale 1 nella scelta tra rivali e 0 durante la ricerca della prima candidata che raggiunge la stima. Il codice 32.000 indica priorità inattiva. Per tornare al controllo senza tracce, dopo `bestmove` inviare `setoption name TraceQuestions value false` e `setoption name SearchMode value Soglia`.
+
 ## Ricerca e spareggio
 
 `src/search.*` usa negamax con approfondimento iterativo da profondità 1. Alla radice l'ordine iniziale è stabile e tiene conto di promozioni, catture ordinate per vittima e attaccante e guadagno di centralità. A parità prevale la prima ottima in quest'ordine, salvo quando la scelta dell'ultima iterazione completa è ancora ottima. Nei nodi interni può avere precedenza il suggerimento della tabella. In AlphaBeta e PVS una candidata sostituisce la favorita solo con un punteggio strettamente maggiore.
 
-In [PVS](https://chessprogramming.org/Principal_Variation_Search) il primo figlio usa la finestra corrente negata `[-β, −α]`. Per i figli successivi, se `β − α > 1`, il motore sonda `[-α−1, −α]`. Se il risultato visto dal genitore è strettamente compreso fra α e β, ripete la ricerca con `[-β, −α]` prima di aggiornare la favorita. I limiti in tabella mantengono il proprio verso. La quiescenza usa lo stesso alpha-beta per le tre modalità.
+In [PVS](https://chessprogramming.org/Principal_Variation_Search) il primo figlio usa la finestra corrente negata `[-β, −α]`. Per i figli successivi, se `β − α > 1`, il motore sonda `[-α−1, −α]`. Se il risultato visto dal genitore è strettamente compreso fra α e β, ripete la ricerca con `[-β, −α]` prima di aggiornare la favorita. I limiti in tabella mantengono il proprio verso. La quiescenza usa lo stesso alpha-beta in tutte le modalità.
 
 ### Decisione a soglia
 

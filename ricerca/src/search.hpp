@@ -18,7 +18,10 @@ constexpr std::size_t TableBytes = 120ULL << 20;
 
 int evaluate(const Board& board);  // Centipedoni dal lato al tratto.
 
-enum class SearchMode { AlphaBeta, PVS, Soglia };
+enum class SearchMode { AlphaBeta, PVS, Soglia, SogliaU3 };
+constexpr bool usesThreshold(SearchMode mode) {
+    return mode == SearchMode::Soglia || mode == SearchMode::SogliaU3;
+}
 enum class PvsStep { None, Probe, Research };
 
 // Da una radice giocabile si puo' dare matto alla prima semimossa,
@@ -34,6 +37,9 @@ struct Question {
     Move move;
     int threshold, value;  // Risposta fail-soft vista dalla radice.
     Interval before, after;
+    bool rival;
+    int previousUpper;  // Infinity fuori da SogliaU3 a d4.
+    std::uint64_t nodes;
 };
 
 struct Limits {
@@ -64,8 +70,9 @@ public:
     explicit Search(std::size_t bytes = TableBytes);
     using Listener = std::function<void(const Report&)>;
     using Observer = std::function<void(const Question&)>;
+    using RootObserver = std::function<void(int, Move, Interval, int)>;
     Report run(Board pos, Limits limits, const std::atomic_bool& stop,
-               Listener listener = {}, Observer observer = {});
+               Listener listener = {}, Observer observer = {}, RootObserver rootObserver = {});
     std::size_t bytes() const { return table_.size() * sizeof(Entry); }
 
 private:
