@@ -1,4 +1,5 @@
 #include "search.hpp"
+#include "engine/order.hpp"
 #include "defense.hpp"
 #include "selection.hpp"
 
@@ -12,73 +13,9 @@ using detail::Candidate;
 using detail::Confirmation;
 using detail::Refutation;
 
-namespace {
+using detail::order;
 
-constexpr char kind(char c) { return c >= 'A' && c <= 'Z' ? char(c + 32) : c; }
-
-constexpr int value(char c) {
-    switch (kind(c)) {
-        case 'p': return 100;
-        case 'n': return 320;
-        case 'b': return 330;
-        case 'r': return 500;
-        case 'q': return 900;
-        default: return 0;
-    }
-}
-
-int center(int sq) {
-    return 14 - std::abs(2 * (sq % 8) - 7) - std::abs(2 * (sq / 8) - 7);
-}
-
-int priority(const Board& pos, Move m, Move hint) {
-    if (m == hint) return 100000;
-    int score = m.promotion ? 20000 + value(m.promotion) : 0;
-    if (pos.isCapture(m)) {
-        const int victim = pos.piece(m.to) == '.' ? 100 : value(pos.piece(m.to));
-        score += 1000 + 16 * victim - value(pos.piece(m.from));
-    }
-    return score + center(m.to) - center(m.from);
-}
-
-void order(const Board& pos, std::vector<Move>& moves, Move hint) {
-    std::stable_sort(moves.begin(), moves.end(), [&](Move a, Move b) {
-        return priority(pos, a, hint) > priority(pos, b, hint);
-    });
-}
-
-// La distanza in TT e' relativa al nodo. In ricerca e' relativa alla radice.
-int adjustMate(int score, int shift) {
-    if (score >= Mate - MaxPly) return score + shift;
-    if (score <= -Mate + MaxPly) return score - shift;
-    return score;
-}
-
-}  // namespace
-
-int evaluate(const Board& pos) {
-    int score = 0, nonPawn = 0, kingCenter = 0;
-    for (int sq = 0; sq < 64; ++sq) {
-        const char p = pos.piece(sq);
-        if (p == '.') continue;
-        const int sign = p <= 'Z' ? 1 : -1;
-        const int rank = sign > 0 ? sq / 8 : 7 - sq / 8;
-        int points = value(p);
-        if (kind(p) != 'p') nonPawn += points;
-        switch (kind(p)) {
-            case 'p': points += rank * 7 + center(sq); break;
-            case 'n': points += center(sq) * 4; break;
-            case 'b': points += center(sq) * 2; break;
-            case 'r': points += rank == 6 ? 14 : 0; break;
-            case 'k': kingCenter += sign * center(sq); break;
-        }
-        score += sign * points;
-    }
-    score += kingCenter * (nonPawn <= 1800 ? 4 : -2);
-    return std::clamp(pos.white() ? score : -score, -28000, 28000);
-}
-
-Search::Search(std::size_t bytes) : table_(bytes / sizeof(Entry)) {}
+Search::Search(std::size_t bytes) : table_(bytes) {}
 
 struct Search::Traversal {
     Search& engine;
@@ -162,25 +99,14 @@ struct Search::Traversal {
         const auto node = ++info.nodes;
         auto* trace = exchange ? exchange->trace : nullptr;
         if (depth == 0) ++info.qnodes;
-        const int originalAlpha = alpha;
-        Move hint;
-        Entry* slot = nullptr;
-        if (!engine.table_.empty()) {
-            slot = &engine.table_[pos.key() % engine.table_.size()];
-            if (slot->generation == engine.generation_ && slot->key == pos.key()) {
-                // Il suggerimento modifica soltanto l'ordine della lista legale.
-                hint = slot->move;
-                if (ply && slot->depth == depth && slot->history == pos.historyKey()) {
-                    const int score = adjustMate(slot->score, -ply);
-                    if (slot->bound == Exact || (slot->bound == Lower && score >= beta) ||
-                        (slot->bound == Upper && score <= alpha)) {
-                        ++info.hits;
-                        if (trace) trace->exit = ReplyExit::Table;
-                        return score;
-                    }
-                }
-            }
+        const Window original{alpha, beta};
+        const auto place = engine.table_.probe(pos, depth, ply, original);
+        if (place.score) {
+            ++info.hits;
+            if (trace) trace->exit = ReplyExit::Table;
+            return *place.score;
         }
+        Move hint = place.hint;
 
         auto moves = pos.legal();
         const Result result = pos.result(moves);
@@ -273,11 +199,7 @@ struct Search::Traversal {
             }
         }
         if (claim) best = std::max(best, 0);
-        if (slot) {
-            const Bound bound = best >= beta ? Lower : best <= originalAlpha ? Upper : Exact;
-            *slot = {pos.key(), pos.historyKey(), choice, engine.generation_,
-                     adjustMate(best, ply), static_cast<std::uint16_t>(depth), bound};
-        }
+        engine.table_.store(place, pos, depth, ply, original, choice, best);
         return best;
     }
 
@@ -375,19 +297,11 @@ struct Search::Traversal {
 Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
                    Listener listener, Observer observer, RootObserver rootObserver,
                    DefenseObserver defenseObserver) {
-    // Generazioni distinte rendono riproducibili anche due go consecutivi.
-    if (++generation_ == 0) {
-        std::fill(table_.begin(), table_.end(), Entry{});
-        ++generation_;
-    }
+    table_.beginSearch();
     Traversal tree{*this, limits, stop, observer, rootObserver, defenseObserver};
     Report& report = tree.info;
     const auto legal = pos.legal();
-    if (!legal.empty()) {
-        report.best = *std::max_element(legal.begin(), legal.end(), [&](Move a, Move b) {
-            return priority(pos, a, {}) < priority(pos, b, {});
-        });
-    }
+    report.best = detail::fallback(pos, legal);
     report.terminal = pos.result(legal);
     if (report.terminal == Result::Ongoing) {
         for (int d = 1; d <= std::min(limits.depth, MaxDepth); ++d) {

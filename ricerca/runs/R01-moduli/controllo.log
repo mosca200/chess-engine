@@ -1,0 +1,42 @@
+Tabella byte=125829120
+Interruzioni=13 differenze=0, replica d4 identica
+startpos d=1 best=b1c3 cp=24 nodes=21 qnodes=20 tthits=0 ms=0
+startpos d=2 best=b1c3 cp=0 nodes=81 qnodes=59 tthits=0 ms=0
+startpos d=3 best=b1c3 cp=24 nodes=607 qnodes=525 tthits=0 ms=1
+startpos d=4 best=b1c3 cp=0 nodes=2075 qnodes=1469 tthits=124 ms=4
+Senza TT d=4 best=b1c3 cp=0 nodes=2265 ms=4
+Ricerca: matto preferito a reclamo, patte automatiche verificate
+Selettore conferma: parita', rivale unica, intervallo chiuso, esclusione di B, cambio favorita, rinuncia definitiva
+Ordine difese: TT coincidente, prioritaria o illegale, mosse stabili, promozioni distinte
+Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=0
+Difesa tranquilla PVS tt=0 padre=199 origine=d2d3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-140 visite=2 stop=203 d3=c2d3 d5 senza interventi
+Difesa tranquilla SogliaConferma tt=0 padre=403 origine=c3d3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-140 visite=2 stop=410 d3=c2d3 d5 senza interventi
+Stessa candidata tt=0 mossa=d5d4 risposta non anticipata=d2d3
+Stop PVS tt=0 d=1 fase=sondaggio budget=3 nodes=3 probes=1 researches=0 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=0 d=1 fase=seconda-ricerca budget=12 nodes=12 probes=1 researches=1 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=0 d=2 fase=sondaggio budget=18 nodes=18 probes=12 researches=1 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop PVS tt=0 d=2 fase=seconda-ricerca budget=62 nodes=62 probes=15 researches=2 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop Soglia 4q3/8/8/4k3/8/8/8/R6K w - - 0 1 d=1 senza-TT mossa=a1e1 t=-447 nodi-prima/durante/dopo=2/10/11 completate=1/1/2 interrotte=0/1/0 mantenuta=a1d1 d=0 [-29998,29999] a-fine-livello=a1e1
+Stop Soglia 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 d=2 senza-TT mossa=c7c8r t=524 nodi-prima/durante/dopo=11/12/13 completate=9/9/10 interrotte=0/1/0 mantenuta=c7c8r d=1 [524,29999] a-fine-livello=c6d7
+Stop SogliaU3 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 senza-TT d4 c7c8q U3=0 -> c6d5 U3=924 visita=1/24 budget=191 mantenuta d3 c7c8r [29997,29999] d5 senza priorita'
+Stop SogliaConferma 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1 senza-TT d4 c2d3 t=24 risposta=31 costo=41 budget=155 mantenuta d3 c2d3 [23,29999] conferme d1-d5=0/0/0/1/0
+Stop SogliaConferma 8/8/5k2/8/8/2P5/3K4/8 w - - 0 1 senza-TT d4 c3c4 t=124 risposta=123 costo=27 budget=193 mantenuta d3 c3c4 [123,29999] conferme d1-d5=0/0/0/1/0
+Soglia tt=0 terminali=4 evasioni-uniche=2 domande=0
+Reclamo corrente tt=0 metodi=3 scelta=a2a3 senza=-696 con=0
+Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=1
+Difesa tranquilla PVS tt=1 padre=209 origine=c3d3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-140 visite=2 stop=216 d3=c2d3 d5 senza interventi
+Conflitto TT PVS origine=a1a8 sorella=e1d1 TT=h8e8 difesa=h8a8 posto=19->2 visite=11 beta=-95 valore=-474 taglio=h8d8
+Difesa tranquilla SogliaConferma tt=1 padre=381 origine=c3d3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-140 visite=2 stop=388 d3=c2d3 d5 senza interventi
+Stessa candidata tt=1 mossa=d5e4 risposta non anticipata=c2c3
+Conflitto TT SogliaConferma origine=a1a8 sorella=e1d1 TT=h8e8 difesa=h8a8 posto=19->2 visite=11 beta=-108 valore=-474 taglio=h8d8
+Stop PVS tt=1 d=1 fase=sondaggio budget=3 nodes=3 probes=1 researches=0 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=1 d=1 fase=seconda-ricerca budget=12 nodes=12 probes=1 researches=1 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=1 d=2 fase=sondaggio budget=18 nodes=18 probes=12 researches=1 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop PVS tt=1 d=2 fase=seconda-ricerca budget=62 nodes=62 probes=15 researches=2 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop Soglia 4q3/8/8/4k3/8/8/8/R6K w - - 0 1 d=1 TT mossa=a1e1 t=-447 nodi-prima/durante/dopo=2/10/11 completate=1/1/2 interrotte=0/1/0 mantenuta=a1d1 d=0 [-29998,29999] a-fine-livello=a1e1
+Stop Soglia 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 d=2 TT mossa=c7c8r t=524 nodi-prima/durante/dopo=11/12/13 completate=9/9/10 interrotte=0/1/0 mantenuta=c7c8r d=1 [524,29999] a-fine-livello=c6d7
+Stop SogliaU3 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 TT d4 c7c8q U3=0 -> c6d7 U3=900 visita=1/46 budget=162 mantenuta d3 c7c8r [29997,29999] d5 senza priorita'
+Stop SogliaConferma 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1 TT d4 c2d3 t=24 risposta=31 costo=36 budget=155 mantenuta d3 c2d3 [23,29999] conferme d1-d5=0/0/0/1/0
+Stop SogliaConferma 8/8/5k2/8/8/2P5/3K4/8 w - - 0 1 TT d4 c3c4 t=124 risposta=123 costo=20 budget=193 mantenuta d3 c3c4 [123,29999] conferme d1-d5=0/0/0/1/0
+Soglia tt=1 terminali=4 evasioni-uniche=2 domande=0
+Reclamo corrente tt=1 metodi=3 scelta=a2a3 senza=-696 con=0

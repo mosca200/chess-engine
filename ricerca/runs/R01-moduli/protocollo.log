@@ -1,0 +1,9 @@
+SearchMode AlphaBeta -> PVS -> AlphaBeta, matto in uno, sondaggi=22, seconde ricerche=1
+Soglia startpos d1 b1c3 [24,29999], interruzioni a 2 e 23 nodi
+SogliaConferma UCI, arresto durante la conferma a 155 nodi e ripetizione integra
+ReuseDefense UCI PVS · g7f6, stop a 216 nodi, d3 e ripristino verificati
+ReuseDefense UCI SogliaConferma · g7f6, stop a 388 nodi, d3 e ripristino verificati
+UCI: 90 ricerche, 0 illegali, 0 blocchi, 0 doppie risposte
+Comandi go=92, bestmove=92
+Stop: 13 prove, massimo 1.679 ms
+Partita: 1-0, 5 semimosse, PGN verificato
