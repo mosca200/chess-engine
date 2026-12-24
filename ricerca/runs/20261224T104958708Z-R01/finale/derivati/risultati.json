@@ -1,0 +1,1364 @@
+{
+  "version": 1,
+  "digest": "cb190a97aad49a2ec01eb07ee72f3e1040febf738d1fe24c438a2780155b1db7",
+  "stage": "finale",
+  "rows": {
+    "identity": 2240,
+    "trace": 28,
+    "edges": 290,
+    "mate": 2,
+    "clocks": 1,
+    "games": 1,
+    "profile": 640,
+    "warmup": 8,
+    "time": 5120
+  },
+  "differences": 0,
+  "identity": {
+    "AlphaBeta": {
+      "pairs": 320,
+      "nodes": 5541942,
+      "qnodes": 5071028,
+      "tthits": 259497,
+      "evaluations": 4228692,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    },
+    "PVS": {
+      "pairs": 320,
+      "nodes": 4448713,
+      "qnodes": 3975114,
+      "tthits": 229947,
+      "evaluations": 3334877,
+      "probes": 125995,
+      "researches": 2343,
+      "decisions": 1280,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    },
+    "Soglia": {
+      "pairs": 320,
+      "nodes": 4720500,
+      "qnodes": 4207298,
+      "tthits": 280047,
+      "evaluations": 3527869,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1154,
+      "questions": 50401,
+      "interrupted": 0
+    },
+    "SogliaU3": {
+      "pairs": 320,
+      "nodes": 4721170,
+      "qnodes": 4207961,
+      "tthits": 280016,
+      "evaluations": 3528748,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1154,
+      "questions": 50401,
+      "interrupted": 0
+    },
+    "SogliaConferma": {
+      "pairs": 320,
+      "nodes": 4680059,
+      "qnodes": 4160379,
+      "tthits": 282987,
+      "evaluations": 3488595,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1094,
+      "questions": 50648,
+      "interrupted": 0
+    },
+    "PVS+": {
+      "pairs": 320,
+      "nodes": 5039629,
+      "qnodes": 4566927,
+      "tthits": 218674,
+      "evaluations": 3887137,
+      "probes": 127130,
+      "researches": 2413,
+      "decisions": 1280,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    },
+    "SogliaConferma+": {
+      "pairs": 320,
+      "nodes": 5202072,
+      "qnodes": 4670911,
+      "tthits": 288399,
+      "evaluations": 3966199,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1094,
+      "questions": 51056,
+      "interrupted": 0
+    }
+  },
+  "traces": [
+    {
+      "id": "03SUf",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "03SUf",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2520
+    },
+    {
+      "id": "03SUf",
+      "code": "Soglia",
+      "questions": 106,
+      "candidates": 106,
+      "defenses": 0
+    },
+    {
+      "id": "03SUf",
+      "code": "SogliaU3",
+      "questions": 106,
+      "candidates": 106,
+      "defenses": 0
+    },
+    {
+      "id": "03SUf",
+      "code": "SogliaConferma",
+      "questions": 107,
+      "candidates": 106,
+      "defenses": 1777
+    },
+    {
+      "id": "03SUf",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2510
+    },
+    {
+      "id": "03SUf",
+      "code": "SogliaConferma+",
+      "questions": 107,
+      "candidates": 106,
+      "defenses": 1775
+    },
+    {
+      "id": "03eEH",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "03eEH",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2078
+    },
+    {
+      "id": "03eEH",
+      "code": "Soglia",
+      "questions": 109,
+      "candidates": 94,
+      "defenses": 0
+    },
+    {
+      "id": "03eEH",
+      "code": "SogliaU3",
+      "questions": 109,
+      "candidates": 94,
+      "defenses": 0
+    },
+    {
+      "id": "03eEH",
+      "code": "SogliaConferma",
+      "questions": 109,
+      "candidates": 94,
+      "defenses": 2452
+    },
+    {
+      "id": "03eEH",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2078
+    },
+    {
+      "id": "03eEH",
+      "code": "SogliaConferma+",
+      "questions": 174,
+      "candidates": 94,
+      "defenses": 5042
+    },
+    {
+      "id": "022Py",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "022Py",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1903
+    },
+    {
+      "id": "022Py",
+      "code": "Soglia",
+      "questions": 136,
+      "candidates": 84,
+      "defenses": 0
+    },
+    {
+      "id": "022Py",
+      "code": "SogliaU3",
+      "questions": 136,
+      "candidates": 84,
+      "defenses": 0
+    },
+    {
+      "id": "022Py",
+      "code": "SogliaConferma",
+      "questions": 136,
+      "candidates": 84,
+      "defenses": 2520
+    },
+    {
+      "id": "022Py",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1768
+    },
+    {
+      "id": "022Py",
+      "code": "SogliaConferma+",
+      "questions": 133,
+      "candidates": 84,
+      "defenses": 2390
+    },
+    {
+      "id": "02y4j",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "02y4j",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1399
+    },
+    {
+      "id": "02y4j",
+      "code": "Soglia",
+      "questions": 66,
+      "candidates": 66,
+      "defenses": 0
+    },
+    {
+      "id": "02y4j",
+      "code": "SogliaU3",
+      "questions": 66,
+      "candidates": 66,
+      "defenses": 0
+    },
+    {
+      "id": "02y4j",
+      "code": "SogliaConferma",
+      "questions": 67,
+      "candidates": 66,
+      "defenses": 1247
+    },
+    {
+      "id": "02y4j",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1399
+    },
+    {
+      "id": "02y4j",
+      "code": "SogliaConferma+",
+      "questions": 67,
+      "candidates": 66,
+      "defenses": 1247
+    }
+  ],
+  "edges": {
+    "commands": {
+      "go depth 5": {
+        "pairs": 56,
+        "nodes": 576648,
+        "qnodes": 481088,
+        "tthits": 31923,
+        "evaluations": 453489,
+        "probes": 3716,
+        "researches": 38,
+        "decisions": 280,
+        "open": 108,
+        "questions": 2763,
+        "interrupted": 0
+      },
+      "go nodes 0": {
+        "pairs": 56,
+        "nodes": 0,
+        "qnodes": 0,
+        "tthits": 0,
+        "evaluations": 0,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 1": {
+        "pairs": 56,
+        "nodes": 56,
+        "qnodes": 0,
+        "tthits": 0,
+        "evaluations": 32,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 4096": {
+        "pairs": 112,
+        "nodes": 458752,
+        "qnodes": 326196,
+        "tthits": 25516,
+        "evaluations": 295398,
+        "probes": 6972,
+        "researches": 44,
+        "decisions": 552,
+        "open": 212,
+        "questions": 5116,
+        "interrupted": 64
+      },
+      "go nodes 3": {
+        "pairs": 1,
+        "nodes": 3,
+        "qnodes": 2,
+        "tthits": 0,
+        "evaluations": 1,
+        "probes": 1,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 12": {
+        "pairs": 2,
+        "nodes": 24,
+        "qnodes": 20,
+        "tthits": 0,
+        "evaluations": 16,
+        "probes": 1,
+        "researches": 1,
+        "decisions": 1,
+        "open": 1,
+        "questions": 9,
+        "interrupted": 1
+      },
+      "go nodes 62": {
+        "pairs": 1,
+        "nodes": 62,
+        "qnodes": 51,
+        "tthits": 0,
+        "evaluations": 30,
+        "probes": 15,
+        "researches": 2,
+        "decisions": 1,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 10": {
+        "pairs": 1,
+        "nodes": 10,
+        "qnodes": 9,
+        "tthits": 0,
+        "evaluations": 9,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 1,
+        "interrupted": 1
+      },
+      "go nodes 155": {
+        "pairs": 1,
+        "nodes": 155,
+        "qnodes": 110,
+        "tthits": 2,
+        "evaluations": 109,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 3,
+        "open": 2,
+        "questions": 29,
+        "interrupted": 1
+      },
+      "go nodes 388": {
+        "pairs": 1,
+        "nodes": 388,
+        "qnodes": 288,
+        "tthits": 78,
+        "evaluations": 216,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 3,
+        "open": 2,
+        "questions": 35,
+        "interrupted": 1
+      },
+      "go nodes 20": {
+        "pairs": 1,
+        "nodes": 20,
+        "qnodes": 19,
+        "tthits": 0,
+        "evaluations": 19,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 21": {
+        "pairs": 2,
+        "nodes": 42,
+        "qnodes": 40,
+        "tthits": 0,
+        "evaluations": 40,
+        "probes": 19,
+        "researches": 0,
+        "decisions": 2,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      }
+    },
+    "consecutive": 56,
+    "targeted": [
+      {
+        "id": "infilata",
+        "code": "PVS",
+        "go": "go nodes 3",
+        "expect": "probe",
+        "move": "a1d1",
+        "depth": 0,
+        "nodes": 3,
+        "interrupted": 0
+      },
+      {
+        "id": "infilata",
+        "code": "PVS",
+        "go": "go nodes 12",
+        "expect": "research",
+        "move": "a1d1",
+        "depth": 0,
+        "nodes": 12,
+        "interrupted": 0
+      },
+      {
+        "id": "promozione",
+        "code": "PVS",
+        "go": "go nodes 62",
+        "expect": "research",
+        "move": "c7c8r",
+        "depth": 1,
+        "nodes": 62,
+        "interrupted": 0
+      },
+      {
+        "id": "infilata",
+        "code": "Soglia",
+        "go": "go nodes 10",
+        "expect": "question",
+        "move": "a1d1",
+        "depth": 0,
+        "nodes": 10,
+        "interrupted": 1
+      },
+      {
+        "id": "promozione",
+        "code": "Soglia",
+        "go": "go nodes 12",
+        "expect": "question",
+        "move": "c7c8r",
+        "depth": 1,
+        "nodes": 12,
+        "interrupted": 1
+      },
+      {
+        "id": "pedoni",
+        "code": "SogliaConferma",
+        "go": "go nodes 155",
+        "expect": "question",
+        "move": "c2d3",
+        "depth": 3,
+        "nodes": 155,
+        "interrupted": 1
+      },
+      {
+        "id": "pedoni",
+        "code": "SogliaConferma+",
+        "go": "go nodes 388",
+        "expect": "question",
+        "move": "c2d3",
+        "depth": 3,
+        "nodes": 388,
+        "interrupted": 1
+      },
+      {
+        "id": "inizio",
+        "code": "AlphaBeta",
+        "go": "go nodes 20",
+        "expect": "d0",
+        "move": "b1c3",
+        "depth": 0,
+        "nodes": 20,
+        "interrupted": 0
+      },
+      {
+        "id": "inizio",
+        "code": "AlphaBeta",
+        "go": "go nodes 21",
+        "expect": "d1",
+        "move": "b1c3",
+        "depth": 1,
+        "nodes": 21,
+        "interrupted": 0
+      },
+      {
+        "id": "inizio",
+        "code": "PVS",
+        "go": "go nodes 21",
+        "expect": "d1",
+        "move": "b1c3",
+        "depth": 1,
+        "nodes": 21,
+        "interrupted": 0
+      }
+    ]
+  },
+  "mate": {
+    "old": {
+      "go": "go mate 1",
+      "timeoutMs": 250,
+      "forcedStop": true,
+      "elapsedMs": 255.8662,
+      "depth": 6,
+      "rejected": false,
+      "recoveryMove": "b1c3"
+    },
+    "new": {
+      "go": "go mate 1",
+      "timeoutMs": 250,
+      "forcedStop": false,
+      "elapsedMs": 0.2479,
+      "depth": 0,
+      "rejected": true,
+      "recoveryMove": "b1c3"
+    }
+  },
+  "clocks": {
+    "searches": 48,
+    "errors": 0,
+    "timeouts": 0,
+    "byEngine": {
+      "old": {
+        "searches": 24,
+        "timed": 12,
+        "overBudget": 0,
+        "over10pct": 0,
+        "maxOverMs": 0,
+        "maxStopMs": 0.2804,
+        "maxReadyMs": 0.2241,
+        "recoveries": 4,
+        "details": [
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 2.1671,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go movetime 1",
+            "ms": 0.083,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 0
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go movetime 50",
+            "ms": 47.2501,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+            "ms": 57.2515,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go infinite",
+            "ms": 43.4129,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5,
+            "stopMs": 0.2211,
+            "readyMs": 0.2241
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 0.3948,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.4624,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go movetime 1",
+            "ms": 0.1003,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 0
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go movetime 50",
+            "ms": 49.3022,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+            "ms": 57.2501,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go infinite",
+            "ms": 33.5811,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "g8f6",
+            "depth": 4,
+            "stopMs": 0.2804,
+            "readyMs": 0.2238
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.7103,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 0.4158,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go movetime 1",
+            "ms": 0.0598,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 0
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go movetime 50",
+            "ms": 47.1964,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+            "ms": 57.2516,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go infinite",
+            "ms": 34.5122,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5,
+            "stopMs": 0.2211,
+            "readyMs": 0.1693
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 0.4114,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.4151,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go movetime 1",
+            "ms": 0.0585,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 0
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go movetime 50",
+            "ms": 47.1785,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "g8f6",
+            "depth": 4
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+            "ms": 57.2153,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go infinite",
+            "ms": 36.2623,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "g8f6",
+            "depth": 4,
+            "stopMs": 0.2044,
+            "readyMs": 0.1765
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.5654,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          }
+        ]
+      },
+      "new": {
+        "searches": 24,
+        "timed": 12,
+        "overBudget": 0,
+        "over10pct": 0,
+        "maxOverMs": 0,
+        "maxStopMs": 0.6489,
+        "maxReadyMs": 0.3283,
+        "recoveries": 4,
+        "details": [
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 1.5078,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go movetime 1",
+            "ms": 0.0908,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 0
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go movetime 50",
+            "ms": 47.1998,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+            "ms": 57.2469,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go infinite",
+            "ms": 33.4753,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5,
+            "stopMs": 0.1484,
+            "readyMs": 0.1748
+          },
+          {
+            "mode": "PVS",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 0.3683,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.4509,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go movetime 1",
+            "ms": 0.0749,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 0
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go movetime 50",
+            "ms": 47.1299,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+            "ms": 57.2291,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go infinite",
+            "ms": 35.8272,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "g8f6",
+            "depth": 4,
+            "stopMs": 0.1925,
+            "readyMs": 0.2438
+          },
+          {
+            "mode": "PVS",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.5122,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 0.3896,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go movetime 1",
+            "ms": 0.064,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 0
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go movetime 50",
+            "ms": 47.1893,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+            "ms": 57.2874,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go infinite",
+            "ms": 31.6853,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 5,
+            "stopMs": 0.1936,
+            "readyMs": 0.3283
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "w",
+            "go": "go depth 2",
+            "ms": 0.4523,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b1c3",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.5191,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go movetime 1",
+            "ms": 0.0786,
+            "budgetMs": 1,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 0
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go movetime 50",
+            "ms": 47.1176,
+            "budgetMs": 50,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+            "ms": 57.2168,
+            "budgetMs": 60,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 5
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go infinite",
+            "ms": 35.9135,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "g8f6",
+            "depth": 4,
+            "stopMs": 0.6489,
+            "readyMs": 0.1746
+          },
+          {
+            "mode": "SogliaConferma",
+            "turn": "b",
+            "go": "go depth 2",
+            "ms": 0.6886,
+            "budgetMs": null,
+            "overMs": 0,
+            "move": "b8c6",
+            "depth": 2
+          }
+        ]
+      }
+    }
+  },
+  "games": {
+    "games": [
+      {
+        "round": 1,
+        "white": "old",
+        "black": "new",
+        "opening": [
+          "e2e4",
+          "e7e5",
+          "g1f3",
+          "b8c6"
+        ],
+        "plies": 125,
+        "searches": 121,
+        "spent": {
+          "visits": 495616,
+          "min": 4096,
+          "max": 4096,
+          "atLimit": 121
+        },
+        "result": "1-0",
+        "reason": "matto",
+        "final": "2k4Q/4Q3/8/p3K3/P7/8/8/2q5 b - - 0 63"
+      },
+      {
+        "round": 2,
+        "white": "new",
+        "black": "old",
+        "opening": [
+          "e2e4",
+          "e7e5",
+          "g1f3",
+          "b8c6"
+        ],
+        "plies": 125,
+        "searches": 121,
+        "spent": {
+          "visits": 495616,
+          "min": 4096,
+          "max": 4096,
+          "atLimit": 121
+        },
+        "result": "1-0",
+        "reason": "matto",
+        "final": "2k4Q/4Q3/8/p3K3/P7/8/8/2q5 b - - 0 63"
+      },
+      {
+        "round": 3,
+        "white": "old",
+        "black": "new",
+        "opening": [
+          "d2d4",
+          "d7d5",
+          "c2c4",
+          "e7e6"
+        ],
+        "plies": 99,
+        "searches": 95,
+        "spent": {
+          "visits": 389120,
+          "min": 4096,
+          "max": 4096,
+          "atLimit": 95
+        },
+        "result": "1-0",
+        "reason": "matto",
+        "final": "8/k7/8/1R3p2/2KP1P2/8/8/R7 b - - 2 50"
+      },
+      {
+        "round": 4,
+        "white": "new",
+        "black": "old",
+        "opening": [
+          "d2d4",
+          "d7d5",
+          "c2c4",
+          "e7e6"
+        ],
+        "plies": 99,
+        "searches": 95,
+        "spent": {
+          "visits": 389120,
+          "min": 4096,
+          "max": 4096,
+          "atLimit": 95
+        },
+        "result": "1-0",
+        "reason": "matto",
+        "final": "8/k7/8/1R3p2/2KP1P2/8/8/R7 b - - 2 50"
+      }
+    ],
+    "pairs": [
+      {
+        "opening": [
+          "e2e4",
+          "e7e5",
+          "g1f3",
+          "b8c6"
+        ],
+        "common": 121,
+        "identical": true
+      },
+      {
+        "opening": [
+          "d2d4",
+          "d7d5",
+          "c2c4",
+          "e7e6"
+        ],
+        "common": 95,
+        "identical": true
+      }
+    ],
+    "searches": 432,
+    "completed": 4,
+    "incomplete": 0,
+    "errors": 0,
+    "timeouts": 0,
+    "pgnVerified": 4
+  },
+  "costs": {
+    "positions": 320,
+    "searches": 5120,
+    "pairs": 2560,
+    "rounds": 4,
+    "processPeakBytes": {
+      "old": 130695168,
+      "new": 130678784
+    },
+    "bootstrap": {
+      "seed": 123456789,
+      "resamples": 10000,
+      "percentile": [
+        0.025,
+        0.975
+      ],
+      "unit": "id ASCII, common draws, sum ns across all rounds"
+    },
+    "marginPercent": 3,
+    "methods": [
+      {
+        "code": "PVS",
+        "old": {
+          "count": 1280,
+          "medianMs": 26.02885,
+          "p95Ms": 76.5919,
+          "totalNs": 40176767100,
+          "totalMs": 40176.7671,
+          "meanMs": 31.388099296874998
+        },
+        "new": {
+          "count": 1280,
+          "medianMs": 23.6659,
+          "p95Ms": 72.9321,
+          "totalNs": 37296062300,
+          "totalMs": 37296.0623,
+          "meanMs": 29.137548671875
+        },
+        "delta": {
+          "count": 1280,
+          "medianMs": -1.96495,
+          "p95Ms": 0.7575,
+          "totalNs": -2880704800,
+          "totalMs": -2880.7048,
+          "meanMs": -2.250550625,
+          "faster": 1185,
+          "equal": 0,
+          "slower": 95
+        },
+        "perFen": {
+          "count": 320,
+          "medianMs": -1.9496125,
+          "p95Ms": -0.113125,
+          "faster": 309,
+          "equal": 0,
+          "slower": 11
+        },
+        "roundDeltaMs": [
+          -767.3196,
+          -834.5415,
+          -538.3257,
+          -740.518
+        ],
+        "nodesPerPass": 4448713,
+        "qnodesPerPass": 3975114,
+        "percent": -7.1700761607570955,
+        "ci95": [
+          -8.054107668429603,
+          -6.270407166732947
+        ],
+        "verdict": "superato"
+      },
+      {
+        "code": "SogliaConferma",
+        "old": {
+          "count": 1280,
+          "medianMs": 26.0454,
+          "p95Ms": 77.6729,
+          "totalNs": 41763152800,
+          "totalMs": 41763.1528,
+          "meanMs": 32.627463125000006
+        },
+        "new": {
+          "count": 1280,
+          "medianMs": 23.7921,
+          "p95Ms": 73.8348,
+          "totalNs": 38723558100,
+          "totalMs": 38723.5581,
+          "meanMs": 30.252779765625
+        },
+        "delta": {
+          "count": 1280,
+          "medianMs": -1.99355,
+          "p95Ms": 0.5503,
+          "totalNs": -3039594700,
+          "totalMs": -3039.5947,
+          "meanMs": -2.374683359375,
+          "faster": 1172,
+          "equal": 0,
+          "slower": 108
+        },
+        "perFen": {
+          "count": 320,
+          "medianMs": -1.934225,
+          "p95Ms": 0.321325,
+          "faster": 301,
+          "equal": 0,
+          "slower": 19
+        },
+        "roundDeltaMs": [
+          -813.178,
+          -644.5762,
+          -848.2006,
+          -733.6399
+        ],
+        "nodesPerPass": 4680059,
+        "qnodesPerPass": 4160379,
+        "percent": -7.278173452460227,
+        "ci95": [
+          -8.035123987205862,
+          -6.567274759471311
+        ],
+        "verdict": "superato"
+      }
+    ]
+  }
+}

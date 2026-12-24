@@ -1,0 +1,143 @@
+node ricerca/banco/prova.mjs congela 20261224T104958708Z-R01/finale ricerca/banco/piani/r01.json finale R01-finale ricerca/.tools/riferimenti/d5894d7/motore.exe
+20261224T104958708Z-R01/finale cb190a97aad49a2ec01eb07ee72f3e1040febf738d1fe24c438a2780155b1db7 0413d4829fe4bbd74a196e7f65025a067eb82c73 []
+{
+  old: {
+    path: 'ricerca/.tools/riferimenti/d5894d7/motore.exe',
+    sha256: 'decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e'
+  },
+  new: {
+    path: 'ricerca/build/motore.exe',
+    sha256: 'd75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d'
+  }
+} {
+  sha256: 'badc9eb28493bf473cf8854ed81ba51c2a617b8306283f9db6e07779b9f69684',
+  programHash: 'f41ccb67d892826420e5314e0ae35755a21662e064d1898c488af7d4fcd20d64',
+  counts: {
+    identity: 2240,
+    trace: 28,
+    edges: 290,
+    mate: 2,
+    clocks: 1,
+    games: 1,
+    profile: 640,
+    warmup: 8,
+    time: 5120
+  }
+}
+Uscita 0
+
+node ricerca/banco/prova.mjs esegui 20261224T104958708Z-R01/finale
+2026-12-24T17:07:36.659Z identity 2240
+2026-12-24T17:07:58.269Z identity 320 / 2240
+2026-12-24T17:08:18.344Z identity 640 / 2240
+2026-12-24T17:08:43.890Z identity 960 / 2240
+2026-12-24T17:09:04.498Z identity 1280 / 2240
+2026-12-24T17:09:25.661Z identity 1600 / 2240
+2026-12-24T17:09:46.445Z identity 1920 / 2240
+2026-12-24T17:10:07.429Z identity 2240 / 2240
+2026-12-24T17:10:07.579Z trace 28
+2026-12-24T17:10:13.979Z edges 290
+2026-12-24T17:10:17.337Z mate 2
+2026-12-24T17:10:17.875Z clocks 1
+2026-12-24T17:10:19.232Z games 1
+2026-12-24T17:10:26.142Z profile 640
+2026-12-24T17:10:36.903Z profile 320 / 640
+2026-12-24T17:10:46.995Z profile 640 / 640
+2026-12-24T17:10:47.113Z warmup 8
+2026-12-24T17:10:47.546Z time 5120
+2026-12-24T17:10:57.729Z time 320 / 5120
+2026-12-24T17:11:09.427Z time 640 / 5120
+2026-12-24T17:11:18.469Z time 960 / 5120
+2026-12-24T17:11:27.957Z time 1280 / 5120
+2026-12-24T17:11:38.646Z time 1600 / 5120
+2026-12-24T17:11:49.028Z time 1920 / 5120
+2026-12-24T17:11:58.684Z time 2240 / 5120
+2026-12-24T17:12:07.887Z time 2560 / 5120
+2026-12-24T17:12:18.435Z time 2880 / 5120
+2026-12-24T17:12:28.573Z time 3200 / 5120
+2026-12-24T17:12:38.600Z time 3520 / 5120
+2026-12-24T17:12:47.910Z time 3840 / 5120
+2026-12-24T17:12:56.627Z time 4160 / 5120
+2026-12-24T17:13:05.848Z time 4480 / 5120
+2026-12-24T17:13:16.233Z time 4800 / 5120
+2026-12-24T17:13:27.775Z time 5120 / 5120
+20261224T104958708Z-R01/finale raccolta completata 2026-12-24T17:13:28.040Z {
+  identity: {
+    rows: 2240,
+    bytes: 194370,
+    sha256: '0eb5ecf7568447118ca8a8ab4b387b33761071f181d5c473672a39610b9e4ba1'
+  },
+  trace: {
+    rows: 28,
+    bytes: 808668,
+    sha256: '3d5ce491a476c03ad95f968a8e31295de5445d7083148f966df6d4d769de3f4c'
+  },
+  edges: {
+    rows: 290,
+    bytes: 13867,
+    sha256: '45b5937f67477dda1b574eca2867a01a54e03cd6476d1b4d89266c87ff1b5e1f'
+  },
+  mate: {
+    rows: 2,
+    bytes: 564,
+    sha256: 'e75ff9da60f4cce6f4364fe109a09db04e6451b693e29759509a861c1b5768ff'
+  },
+  clocks: {
+    rows: 1,
+    bytes: 2470,
+    sha256: '547f54466137bac1a11fd4e7ab28ca3d53ffcca16f8214696e34cc6db39f875c'
+  },
+  games: {
+    rows: 1,
+    bytes: 31912,
+    sha256: '25e2cd888ba012ad8caf80cb5771c7451c3db35c15672200fbf894a971213d8e'
+  },
+  profile: {
+    rows: 640,
+    bytes: 357651,
+    sha256: '9de35279f3cba73aa62fa3d2185316437374fef6314d1008c75158e8d579c586'
+  },
+  warmup: {
+    rows: 8,
+    bytes: 861,
+    sha256: '7c6dd8229dd1c052c9db508a48904335f8c2b315f94526b9c338eb15823d29f5'
+  },
+  time: {
+    rows: 5120,
+    bytes: 327350,
+    sha256: '7fa4f1e4390b1c1de9bb8a8580297ced411a4e6fd42779334c8f4ca8b0f8935e'
+  }
+}
+Uscita 0
+
+node ricerca/banco/prova.mjs rapporto 20261224T104958708Z-R01/finale
+20261224T104958708Z-R01/finale ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  clocks: 1,
+  games: 1,
+  profile: 640,
+  warmup: 8,
+  time: 5120
+}
+PVS -7.1700761607570955 [ -8.054107668429603, -6.270407166732947 ] superato
+SogliaConferma -7.278173452460227 [ -8.035123987205862, -6.567274759471311 ] superato
+Uscita 0
+
+node ricerca/banco/prova.mjs verifica 20261224T104958708Z-R01/finale
+20261224T104958708Z-R01/finale ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  clocks: 1,
+  games: 1,
+  profile: 640,
+  warmup: 8,
+  time: 5120
+}
+PVS -7.1700761607570955 [ -8.054107668429603, -6.270407166732947 ] superato
+SogliaConferma -7.278173452460227 [ -8.035123987205862, -6.567274759471311 ] superato
+Uscita 0
