@@ -76,6 +76,20 @@ int main() {
         check(cancelled.halt == Halt::Stop && cancelled.nodes == last && !cancelled.depth &&
               cancelled.best == stopped.best && !published, "Stop nell'ultima foglia");
         stop = false;
+        if (usesThreshold(mode)) {
+            std::uint64_t answered = 0;
+            const auto closed = engine.run(b, Limits{.depth = 1, .nodes = last, .mode = mode}, stop,
+                {}, [&](const Question&) { if (++answered == full.questions) stop = true; });
+            check(stop && answered && closed.depth == 1 && closed.best == full.best &&
+                  closed.interval == full.interval && !closed.interruptedQuestions, "Stop dopo la risposta");
+            stop = false;
+            last = 1;
+            const Board forced("7k/7R/6K1/8/8/8/8/8 b - - 0 1");
+            const auto forcedTimeout = engine.run(forced, l, stop);
+            check(forcedTimeout.depth == 0 && forcedTimeout.halt == Halt::Deadline &&
+                  !forcedTimeout.questions && forcedTimeout.best.uci() == "h8g8", "Scadenza senza domande");
+            last = full.nodes;
+        }
         check(timed.interruptedQuestions == (usesThreshold(mode) ? 1u : 0u), "Domanda scaduta");
         std::cout << "modo=" << int(mode) << " esatto=" << last << " d" << exact.depth << " "
                   << exact.best.uci() << " scadenza=" << timed.ms << "ms alla visita " << timed.nodes

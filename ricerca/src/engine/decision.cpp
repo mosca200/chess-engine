@@ -93,7 +93,12 @@ Candidate Decision::run(Board& pos, std::vector<Move> legal) {
         auto selection = selectQuestion(moves, estimate, policy.useUpper, confirm);
         local.info.selectionNs += std::chrono::duration_cast<std::chrono::nanoseconds>(
             Clock::now() - start).count();
-        if (selection.decided) return finish(pos, selection.candidate, moves);
+        if (selection.decided) {
+            // Una sola scelta legale non richiede verifiche. Solo in questo
+            // caso non e' ancora stato controllato lo stop sull'ultima visita.
+            if (local.info.nodes == root && local.budget.cancelled()) return {};
+            return finish(pos, selection.candidate, moves);
+        }
         if (local.budget.expired()) return {};
 
         const auto q = question(pos, selection, moves.data());

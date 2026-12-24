@@ -31,13 +31,16 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
         if (policy.threshold) {
             detail::Decision state(local, policy, d, previous, observer, rootObserver, inspection);
             decision = state.run(pos, legal);
+            // Ogni risposta e' gia' convalidata prima degli osservatori.
+            // Uno stop successivo non revoca la risposta che ha chiuso d.
+            if (report.halt != Halt::None) break;
         } else {
             const int score = local.full(pos, d, decision.move);
+            // Stop e scadenza possono arrivare dentro l'ultima foglia.
+            // Il consumo esatto delle visite permette la pubblicazione.
+            if (budget.cancelled()) break;
             decision.bounds = {score, score};
         }
-        // La scadenza e lo stop possono arrivare dentro l'ultima foglia.
-        // Il consumo esatto delle visite invece permette la pubblicazione.
-        if (budget.cancelled()) break;
         report.depth = d;
         report.interval = decision.bounds;
         report.best = decision.move;

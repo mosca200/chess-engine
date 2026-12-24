@@ -1,0 +1,29 @@
+Comando .\ricerca\build\modulo_budget.exe
+Build intermedia SHA-256 dc1d021830d25b326d5edb4d5e6033f5c70804dfa37364533d72690eb54280aa
+FEN 4q3/8/8/4k3/8/8/8/R6K w - - 0 1
+Modalità AlphaBeta, PVS, Soglia, SogliaU3, SogliaConferma. D1, TT attiva, riuso spento.
+Prima anomalia nel test aggiuntivo di stop simulato al passaggio a Soglia.
+
+modo=0 esatto=32 d1 a1e1 scadenza=1ms alla visita 32 d0 a1d1 interrotte=0
+modo=1 esatto=40 d1 a1e1 scadenza=1ms alla visita 40 d0 a1d1 interrotte=0
+libc++abi: terminating due to uncaught exception of type std::runtime_error: Stop nell'ultima foglia
+
+La prima simulazione armava lo stop quando mancava una visita. A 45 visite
+il risolutore controlla anche la fine della domanda precedente. Il segnale
+non era circoscritto all'ingresso desiderato. Il test corretto osserva la
+spesa iniziale dell'ultima domanda in una ricerca completa e arma il segnale
+dal suo inizio. Sorgenti del motore invariati, controllo confermato
+su nodi, causa, intervalli e decisione. Esito della ripetizione in ../R01-confini/modulo_budget.log.
+
+Controllo originale della suite sulla build eb745044be2d35ce16746be3a33e77f9b75796a57dbb55d4259633c09098eca4
+Commit delle due correzioni prima del controllo del confine a0399e5be1666c092e3c164705a737c8877f93bd
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1 -Id R01-correzioni
+FEN 4q3/8/8/4k3/8/8/8/R6K w - - 0 1
+Modalità Soglia, d1, TT disabilitata, nessun riuso. Stop dopo la risposta
+all’ultima domanda con budget esattamente sufficiente. Atteso d1 a1e1.
+Il nuovo controllo generalizzato di stop alla fine dell'iterazione revocava
+la decisione completa. Prima differenza in controllo.log, tests/controllo.cpp
+righe 183-185. Il test indipendente è rimasto invariato. In Soglia il punto
+di controllo è dopo la verifica e prima di accettare la risposta, oppure
+prima di pubblicare l'unica mossa se non serve una domanda. In AlphaBeta
+e PVS è al rientro dalla ricerca locale. Ripetizione in ../R01-confini.
