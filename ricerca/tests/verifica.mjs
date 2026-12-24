@@ -1,19 +1,25 @@
 import { spawnSync } from 'node:child_process'
-import { createHash } from 'node:crypto'
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import assert from 'node:assert/strict'
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { cpus, totalmem, release } from 'node:os'
 import { join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { parseArgs } from 'node:util'
+import { buildFile, hash, hashes, moduleTests, root, verifyBuild } from '../build-tools/provenienza.mjs'
 
-const root = fileURLToPath(new URL('../', import.meta.url))
-const id = new Date().toISOString().replaceAll(/[-:.]/g, '') + '-T03-04'
+const { values } = parseArgs({ options: { id: { type: 'string' }, tools: { type: 'string' } } })
+const id = values.id ?? new Date().toISOString().replaceAll(/[-:.]/g, '') + '-suite'
+assert.match(id, /^[a-zA-Z0-9][a-zA-Z0-9_-]{0,95}$/, 'ID della suite non valido')
+const build = verifyBuild(values.tools)
 const run = join(root, 'runs', id)
-mkdirSync(run, { recursive: true })
+mkdirSync(join(root, 'runs'), { recursive: true })
+mkdirSync(run)
+copyFileSync(buildFile, join(run, 'build.json'))
 const start = performance.now()
 const wall = () => Math.round(performance.now() - start)
 const record = {
   id, node: process.version, os: process.platform, version: release(), arch: process.arch,
-  cpu: cpus()[0].model, ram: totalmem(), threadsRicerca: 1, sha256: {}, tests: [], ok: false
+  cpu: cpus()[0].model, ram: totalmem(), threadsRicerca: 1, sha256: {}, tests: [], ok: false,
+  buildHash: hash(join(run, 'build.json'))
 }
 
 function test(name, exe, args = []) {
@@ -33,19 +39,17 @@ function test(name, exe, args = []) {
 const exe = name => join(root, 'build', name + '.exe')
 console.log('Run ' + run)
 try {
-  const files = ['CMakeLists.txt', 'compila.ps1', 'toolchain.ps1', 'verifica.ps1',
-    ...['src', 'tests'].flatMap(dir => readdirSync(join(root, dir)).map(file => dir + '/' + file)),
-    ...['motore', 'regole', 'minimax', 'controllo'].map(name => 'build/' + name + '.exe'),
+  const files = [
     '../laboratorio/tattica/package-lock.json', '../laboratorio/tattica/node_modules/chess.js/dist/cjs/chess.js',
     ...['breve', 'lunga'].map(group => '../laboratorio/risultati/sfida-' + group + '-4096.jsonl.gz')]
-  for (const file of files) {
-    record.sha256[file] = createHash('sha256').update(readFileSync(join(root, file))).digest('hex')
-  }
+  const data = hashes(root, files)
+  record.sha256 = { ...build.inputs, ...build.artifacts, ...data }
   test('regole', exe('regole'))
   test('generatore', process.execPath, ['tests/generatore.mjs', exe('regole'), run])
   test('minimax', exe('minimax'))
   test('controllo', exe('controllo'))
   test('protocollo', process.execPath, ['tests/uci.mjs', exe('motore'), run])
+  for (const name of moduleTests(build.inputs)) test(name, exe(name))
   const uci = JSON.parse(readFileSync(join(run, 'uci.json')))
   const ms = uci.searches.filter(s => s.go === 'go movetime 1' && s.move !== '0000').map(s => s.wallMs)
   const timed = uci.searches.filter(s => s.go === 'go movetime 50' || s.go.startsWith('go wtime'))
@@ -57,6 +61,9 @@ try {
     timed: timed.map(({ go, wallMs, timeMs, nodes }) => ({ go, wallMs, timeMs, nodes }))
   }
   console.log(JSON.stringify(record.measurements))
+  assert.deepEqual(verifyBuild(values.tools), build, 'Build cambiata durante le prove')
+  assert.equal(hash(buildFile), record.buildHash, 'Registro di build cambiato durante le prove')
+  assert.deepEqual(hashes(root, files), data, 'Dati di controllo cambiati durante le prove')
   record.ok = true
 } catch (error) {
   record.error = error.message

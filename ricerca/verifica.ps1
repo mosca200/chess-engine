@@ -1,4 +1,7 @@
+param([string]$Id, [string]$Strumenti)
 $ErrorActionPreference = 'Stop'
-& node.exe "$PSScriptRoot\tests\verifica.mjs"
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-exit 0
+$options = @()
+if ($Id) { $options += @('--id', $Id) }
+if ($Strumenti) { $options += @('--tools', (Resolve-Path -LiteralPath $Strumenti).Path) }
+& node.exe "$PSScriptRoot\tests\verifica.mjs" @options
+exit $LASTEXITCODE
