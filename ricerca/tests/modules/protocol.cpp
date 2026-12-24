@@ -1,0 +1,143 @@
+#include "uci/output.hpp"
+#include "uci/parser.hpp"
+#include "uci/session.hpp"
+
+#include <iostream>
+#include <stdexcept>
+
+namespace {
+using namespace chess;
+using namespace chess::uci;
+using namespace std::chrono_literals;
+
+void check(bool ok, const char* message) {
+    if (!ok) throw std::runtime_error(message);
+}
+
+template<class F>
+void rejects(F action, std::string_view expected) {
+    try {
+        action();
+    } catch (const std::invalid_argument& error) {
+        check(expected == error.what(), error.what());
+        return;
+    }
+    throw std::runtime_error("Manca il rifiuto del comando");
+}
+
+Request go(const std::string& line, bool white = true, const Options& options = {}) {
+    std::istringstream input(line);
+    return readGo(input, white, options);
+}
+
+void catalog() {
+    Options options;
+    auto change = [&](const std::string& line) {
+        std::istringstream input(line);
+        setOption(input, options);
+    };
+    check(options.mode == SearchMode::AlphaBeta && !options.trace && !options.reuseDefense, "Default");
+    const auto lines = optionLines();
+    check(lines.at(0) == "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia"
+                         " var SogliaU3 var SogliaConferma" &&
+          lines.at(1) == "option name TraceQuestions type check default false" &&
+          lines.at(2) == "option name ReuseDefense type check default false", "Catalogo UCI");
+    for (const auto mode : {SearchMode::AlphaBeta, SearchMode::PVS, SearchMode::Soglia,
+                            SearchMode::SogliaU3, SearchMode::SogliaConferma}) {
+        change("NAME searchmode VALUE " + std::string(modeName(mode)));
+        check(options.mode == mode, "Nome non reversibile");
+    }
+    change("name TraceQuestions value True");
+    change("name ReuseDefense value TRUE");
+    const auto request = go("nodes 1", true, options);
+    change("name SearchMode value pVs");
+    change("name ReuseDefense value false");
+    check(request.limits.mode == SearchMode::SogliaConferma && request.trace && request.limits.reuseDefense,
+          "Il go non possiede una copia delle opzioni");
+    const Options saved = options;
+    rejects([&] { change("name ReuseDefense value 1"); }, "ReuseDefense richiede true o false");
+    rejects([&] { change("name foo value true"); }, "opzione sconosciuta");
+    rejects([&] { change("name SearchMode value PVS altro"); }, "setoption non valido");
+    rejects([&] { change("name SearchMode value altro"); },
+            "SearchMode richiede AlphaBeta, PVS, Soglia, SogliaU3 o SogliaConferma");
+    check(options == saved, "Comando rifiutato ha mutato le opzioni");
+}
+
+void parser() {
+    std::istringstream moves("startpos moves g1f3 g8f6 f3g1 f6g8");
+    const auto board = readPosition(moves);
+    check(board.key() == Board{}.key() && board.repetitions() == 2, "Storia UCI persa");
+    std::istringstream promotion("fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 moves c7c8r");
+    check(readPosition(promotion).piece(58) == 'R', "Sottopromozione UCI");
+    rejects([] { std::istringstream in("fen 8/8"); readPosition(in); }, "FEN incompleta");
+    rejects([] { std::istringstream in("startpos e2e4"); readPosition(in); }, "atteso moves");
+
+    const auto duration = [](const Request& req) { return req.limits.deadline - req.limits.start; };
+    check(go("nodes 0").limits.nodes == 0 && go("nodes 1").limits.nodes == 1, "Nodi 0/1");
+    check(go("nodes 18446744073709551615").limits.nodes == std::numeric_limits<std::uint64_t>::max(),
+          "Budget troncato");
+    check(go("depth 0").limits.depth == 1 && go("depth 999").limits.depth == MaxDepth, "Profondita'");
+    check(duration(go("movetime 1")) == 0ms && duration(go("movetime 50")) == 47ms, "Riserva");
+    const auto clock = "wtime 1200 btime 6000 winc 30 binc 0";
+    check(duration(go(clock)) == 57ms && duration(go(clock, false)) == 195ms, "Orologio del lato errato");
+    check(duration(go("wtime 0 winc 250")) == 0ms, "Incremento senza tempo residuo");
+    const auto forever = go("movetime 10 infinite");
+    check(forever.infinite && forever.limits.deadline == Clock::time_point::max(), "go infinite");
+    rejects([] { go("nodes"); }, "parametro mancante per nodes");
+    for (const auto value : {"-1", "12x", "18446744073709551616"})
+        rejects([&] { go(std::string("nodes ") + value); }, "parametro non valido per nodes");
+}
+
+void output() {
+    std::ostringstream stream;
+    Output out(stream);
+    auto quiet = out.observers(SearchMode::PVS, false);
+    check(quiet.level && !quiet.initial && !quiet.question && !quiet.defense, "Traccia inattesa");
+    auto trace = out.observers(SearchMode::Soglia, true);
+    check(trace.level && trace.initial && trace.question && trace.defense, "Osservatori assenti");
+    Report report;
+    report.depth = 1;
+    report.nodes = 2;
+    report.best = Move{12, 28};
+    report.interval = {-29998, 21};
+    trace.level(report);
+    report.interval = {29999, 29999};
+    quiet.level(report);
+    check(stream.str() ==
+          "info string interval depth 1 lower -29998 upper 21\n"
+          "info depth 1 score cp 21 upperbound nodes 2 time 0 pv e2e4\n"
+          "info depth 1 score mate 1 nodes 2 time 0 pv e2e4\n", "Formato degli esiti");
+}
+
+void session() {
+    std::istringstream input(
+        "position startpos\ngo infinite\nsetoption name SearchMode value PVS\nisready\nstop\n"
+        "position startpos moves e2e9\ngo nodes 0\nucinewgame\ngo nodes 0\nquit\n");
+    std::ostringstream sink;
+    serve(input, sink);
+    const auto text = sink.str();
+    check(text.find("readyok\n") < text.find("bestmove "), "isready non disponibile durante la ricerca");
+    const auto first = text.find(" mode AlphaBeta ");
+    const auto second = text.find("bestmove 0000\n");
+    check(first < second && second < text.find(" mode PVS ") && text.find(" mode PVS ") != std::string::npos,
+          "Cambio di opzione o ripartenza");
+    std::istringstream lines(text);
+    int replies = 0;
+    for (std::string line; std::getline(lines, line);)
+        if (line.starts_with("bestmove ")) ++replies;
+    check(replies == 3, "Numero di risposte bestmove");
+}
+}  // namespace
+
+int main() {
+    try {
+        catalog();
+        parser();
+        output();
+        session();
+        std::cout << "OK catalogo, parsing, storia, limiti, osservatori, formati e sessione UCI\n";
+    } catch (const std::exception& error) {
+        std::cerr << error.what() << '\n';
+        return 1;
+    }
+}
