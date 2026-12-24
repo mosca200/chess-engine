@@ -68,6 +68,7 @@ function schedule({ openings, white, mode, nodes, maxPlies, timeoutMs }) {
 function referee(plan, config) {
   const board = startBoard(plan.opening)
   const moves = [...plan.opening]
+  const spent = []
   const end = () => outcome(board) ?? (moves.length === plan.maxPlies ?
     { result: '*', reason: 'incompleta al limite di semimosse' } : undefined)
   function request() {
@@ -79,9 +80,10 @@ function referee(plan, config) {
     assert(nodes > 0 && nodes <= config.nodes, 'Budget di partita')
     board.move(move)
     moves.push(move)
+    spent.push(nodes)
     return move
   }
-  return { board, moves, request, apply, end }
+  return { board, moves, request, apply, end, spent }
 }
 
 export async function games(sessions, config = gamePlan) {
@@ -147,10 +149,21 @@ export function verifyGames(raw, config = gamePlan) {
     assert.equal(game.final, ref.board.fen())
     texts.push(renderPGN(ref, plan, end))
     const { round, white, black, opening } = plan
-    return { round, white, black, opening, plies: ref.moves.length, searches: game.replies.length, ...end, final: game.final }
+    const spent = { visits: ref.spent.reduce((sum, n) => sum + n, 0), min: Math.min(...ref.spent),
+      max: Math.max(...ref.spent), atLimit: ref.spent.filter(n => n === config.nodes).length }
+    return { round, white, black, opening, plies: ref.moves.length, searches: game.replies.length, spent, ...end,
+      final: game.final }
   })
   const incomplete = games.filter(g => g.result === '*').length
-  const summary = { games, searches: games.reduce((s, g) => s + g.searches, 0),
+  // La coincidenza delle due linee è un esito del collaudo a nodi fissi.
+  // Un futuro confronto fra motori differenti potrà produrre linee diverse.
+  const pairs = config.openings.map((opening, i) => {
+    const [a, b] = raw.slice(i * 2, i * 2 + 2).map(g => g.replies.map(r => r.move))
+    let prefix = 0
+    while (prefix < a.length && a[prefix] === b[prefix]) prefix++
+    return { opening, common: prefix, identical: prefix === a.length && prefix === b.length }
+  })
+  const summary = { games, pairs, searches: games.reduce((s, g) => s + g.searches, 0),
     completed: games.length - incomplete, incomplete, errors: 0, timeouts: 0, pgnVerified: texts.length }
   return { summary, pgn: texts.join('\n\n') + '\n' }
 }

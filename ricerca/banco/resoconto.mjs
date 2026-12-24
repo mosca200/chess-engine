@@ -126,9 +126,12 @@ export async function examiner({ plan, sample, schedule, manifest, digest }) {
     if (result.games) {
       parts.push('## Partite di collaudo', '',
         'Tutti i [PGN](partite.pgn) riletti. Nessun errore o timeout. Le partite verificano il banco.', '',
-        '| Turno | Bianco | Nero | Semimosse | Esito | Termine |',
-        '|---|---|---|---:|---|---|',
-        ...result.games.games.map(g => '| ' + [g.round, g.white, g.black, g.plies, g.result, g.reason].join(' | ') + ' |'), '')
+        '| Turno | Bianco | Nero | Semimosse | Visite | Al limite / ricerche | Esito | Termine |',
+        '|---|---|---|---:|---:|---:|---|---|',
+        ...result.games.games.map(g => '| ' + [g.round, g.white, g.black, g.plies, g.spent.visits,
+          g.spent.atLimit + ' / ' + g.searches, g.result, g.reason].join(' | ') + ' |'), '',
+        ...result.games.pairs.map(p => '- ' + p.opening.join(' ') + ' · ' + p.common +
+          ' semimosse comuni dopo l’apertura. Linee ' + (p.identical ? 'identiche.' : 'diverse.')), '')
     }
     if (profiles) {
       const { summary, markdown } = profiles.finish()

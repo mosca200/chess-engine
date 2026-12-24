@@ -105,6 +105,9 @@ async function gamesTests() {
   const raw = await games(sessions, plan)
   const { summary, pgn } = verifyGames(raw, plan)
   assert.equal(summary.searches, 12)
+  assert.deepEqual(summary.games.map(g => g.spent.visits), [4, 4, 8, 8])
+  assert(summary.games.every(g => g.spent.atLimit === 0 && g.spent.min === 2 && g.spent.max === 2))
+  assert.deepEqual(summary.pairs.map(p => [p.common, p.identical]), [[2, true], [4, true]])
   assert.equal(summary.pgnVerified, 4)
   assert.equal(summary.completed, 4)
   assert.deepEqual(summary.games.map(g => [g.result, g.reason]), [
