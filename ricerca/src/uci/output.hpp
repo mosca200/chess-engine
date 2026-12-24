@@ -13,6 +13,7 @@ struct Observers {
     Search::Observer question;
     Search::RootObserver initial;
     Search::DefenseObserver defense;
+    Search::ProfileObserver profile;
 };
 
 // Il comando isready puo' scrivere mentre il worker pubblica un livello.
@@ -32,7 +33,7 @@ public:
     void hello();
     void iteration(const Report& report, SearchMode mode);
     void result(const Report& report, const Board& board, SearchMode mode, std::size_t ttBytes);
-    Observers observers(SearchMode mode, bool trace);
+    Observers observers(SearchMode mode, bool trace, ProfileMode profile = ProfileMode::Off);
 
 private:
     std::ostream& sink_;

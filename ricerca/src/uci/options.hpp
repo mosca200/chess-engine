@@ -14,6 +14,7 @@ struct Options {
     SearchMode mode = SearchMode::AlphaBeta;
     bool trace = false;
     bool reuseDefense = false;
+    ProfileMode profile = ProfileMode::Off;
     bool operator==(const Options&) const = default;
 };
 

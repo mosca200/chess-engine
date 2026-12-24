@@ -8,12 +8,14 @@ Search::Search(std::size_t bytes) : table_(bytes) {}
 
 Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
                    Listener listener, Observer observer, RootObserver rootObserver,
-                   DefenseObserver defenseObserver, Inspection inspection) {
+                   DefenseObserver defenseObserver, Inspection inspection, ProfileObserver profiler) {
     table_.beginSearch();
     Report report;
     detail::Budget budget{limits, stop, report};
     detail::Previous previous;
-    const auto legal = pos.legal();
+    std::optional<detail::Meter> meter;
+    if (limits.profile != ProfileMode::Off && profiler) meter.emplace(limits.profile);
+    const auto legal = meter ? meter->generate(pos, 1) : pos.legal();
     report.best = detail::fallback(pos, legal);
     report.terminal = pos.result(legal);
     if (report.terminal != Result::Ongoing) {
@@ -26,7 +28,8 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
 
     for (int d = 1; d <= std::min(limits.depth, MaxDepth); ++d) {
         const auto policy = detail::policy(limits.mode, d);
-        detail::Local local(table_, budget, policy.pvs, policy.defenses, defenseObserver);
+        detail::Local local(table_, budget, policy.pvs, policy.defenses, defenseObserver,
+                            meter ? &*meter : nullptr);
         detail::Candidate decision;
         if (policy.threshold) {
             detail::Decision state(local, policy, d, previous, observer, rootObserver, inspection);
@@ -47,6 +50,11 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
         if (!report.interval.exact()) ++report.openDecisions;
         budget.timestamp();
         if (listener) listener(report);
+        if (meter) {
+            profiler(meter->level);
+            meter->level = {};
+            meter->level.depth = d + 1;
+        }
         if (d == limits.depth || d == MaxDepth || budget.expired()) break;
     }
     budget.timestamp();

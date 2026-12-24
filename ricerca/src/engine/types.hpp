@@ -56,6 +56,7 @@ struct DefenseTrace {
     int attemptScore = 0;
 };
 
+enum class ProfileMode { Off, Summary, Detail };
 enum class Halt { None, Nodes, Deadline, Stop, Safety };
 
 struct Limits {
@@ -65,6 +66,7 @@ struct Limits {
     Clock::time_point start = Clock::now();
     Clock::time_point deadline = Clock::time_point::max();
     bool reuseDefense = false;
+    ProfileMode profile = ProfileMode::Off;
     Clock::time_point (*clock)(std::uint64_t nodes) = nullptr;  // Per le prove di scadenza.
 };
 

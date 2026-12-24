@@ -8,8 +8,9 @@
 namespace chess::uci {
 namespace {
 
-struct Method {
-    SearchMode mode;
+template<class T>
+struct Choice {
+    T mode;
     std::string_view name;
 };
 struct Flag {
@@ -19,11 +20,17 @@ struct Flag {
 
 constexpr std::string_view methodKey = "SearchMode";
 constexpr std::array methods{
-    Method{SearchMode::AlphaBeta, "AlphaBeta"},
-    Method{SearchMode::PVS, "PVS"},
-    Method{SearchMode::Soglia, "Soglia"},
-    Method{SearchMode::SogliaU3, "SogliaU3"},
-    Method{SearchMode::SogliaConferma, "SogliaConferma"}
+    Choice{SearchMode::AlphaBeta, "AlphaBeta"},
+    Choice{SearchMode::PVS, "PVS"},
+    Choice{SearchMode::Soglia, "Soglia"},
+    Choice{SearchMode::SogliaU3, "SogliaU3"},
+    Choice{SearchMode::SogliaConferma, "SogliaConferma"}
+};
+constexpr std::string_view profileKey = "ProfileSearch";
+constexpr std::array profiles{
+    Choice{ProfileMode::Off, "Off"},
+    Choice{ProfileMode::Summary, "Summary"},
+    Choice{ProfileMode::Detail, "Detail"}
 };
 constexpr std::array flags{
     Flag{"TraceQuestions", &Options::trace},
@@ -38,37 +45,47 @@ bool same(std::string_view left, std::string_view right) {
     return true;
 }
 
-SearchMode parseMode(std::string_view value) {
-    for (const auto& m : methods)
+auto parseChoice(std::string_view key, const auto& choices, std::string_view value) {
+    for (const auto& m : choices)
         if (same(m.name, value)) return m.mode;
-    std::string message = std::string(methodKey) + " richiede ";
-    for (std::size_t i = 0; i < methods.size(); ++i) {
-        if (i) message += i + 1 == methods.size() ? " o " : ", ";
-        message += methods[i].name;
+    std::string message = std::string(key) + " richiede ";
+    for (std::size_t i = 0; i < choices.size(); ++i) {
+        if (i) message += i + 1 == choices.size() ? " o " : ", ";
+        message += choices[i].name;
     }
     throw std::invalid_argument(message);
+}
+
+std::string_view choiceName(const auto& choices, auto mode) {
+    for (const auto& m : choices)
+        if (m.mode == mode) return m.name;
+    return {};
+}
+
+std::string comboLine(std::string_view key, const auto& choices, auto initial) {
+    auto combo = "option name " + std::string(key) + " type combo default ";
+    combo += choiceName(choices, initial);
+    for (const auto& m : choices) {
+        combo += " var ";
+        combo += m.name;
+    }
+    return combo;
 }
 
 }  // namespace
 
 std::string_view modeName(SearchMode mode) {
-    for (const auto& m : methods)
-        if (m.mode == mode) return m.name;
-    return {};
+    return choiceName(methods, mode);
 }
 
 std::vector<std::string> optionLines() {
     constexpr Options defaults{};
     std::vector<std::string> lines;
-    auto& combo = lines.emplace_back("option name " + std::string(methodKey) + " type combo default ");
-    combo += modeName(defaults.mode);
-    for (const auto& m : methods) {
-        combo += " var ";
-        combo += m.name;
-    }
+    lines.push_back(comboLine(methodKey, methods, defaults.mode));
     for (const auto& f : flags)
         lines.push_back("option name " + std::string(f.name) + " type check default " +
                         (defaults.*f.field ? "true" : "false"));
+    lines.push_back(comboLine(profileKey, profiles, defaults.profile));
     return lines;
 }
 
@@ -78,7 +95,11 @@ void setOption(std::istream& in, Options& options) {
         throw std::invalid_argument("setoption non valido");
     if (same(nameTag, "name") && same(valueTag, "value")) {
         if (same(name, methodKey)) {
-            options.mode = parseMode(value);
+            options.mode = parseChoice(methodKey, methods, value);
+            return;
+        }
+        if (same(name, profileKey)) {
+            options.profile = parseChoice(profileKey, profiles, value);
             return;
         }
         for (const auto& f : flags) {

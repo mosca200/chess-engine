@@ -8,11 +8,51 @@ bool traceLevel(int depth) {
     return depth == 3 || depth == 4;
 }
 
+void writeWork(std::ostream& json, const Work& w) {
+    json << "{\"generations\":" << w.generations << ",\"legalMoves\":" << w.legalMoves
+         << ",\"orders\":" << w.orders << ",\"orderedMoves\":" << w.orderedMoves
+         << ",\"evaluations\":" << w.evaluations << ",\"generationNs\":" << w.generationNs
+         << ",\"orderNs\":" << w.orderNs << ",\"evaluationNs\":" << w.evaluationNs << '}';
+}
+
+std::string profileLine(const Profile& p) {
+    std::ostringstream json;
+    json << "{\"depth\":" << p.depth << ",\"ordinary\":" << p.ordinary << ",\"entries\":" << p.entries
+         << ",\"recursive\":" << p.recursive << ",\"ordinaryTT\":" << p.ordinaryTT << ",\"qTT\":" << p.qTT
+         << ",\"standPat\":" << p.standPat << ",\"checks\":" << p.checks << ",\"evasions\":" << p.evasions
+         << ",\"captures\":" << p.captures << ",\"promotions\":" << p.promotions << ",\"ordinaryWork\":";
+    writeWork(json, p.ordinaryWork);
+    json << ",\"qWork\":";
+    writeWork(json, p.qWork);
+    json << ",\"histogram\":[";
+    bool first = true;
+    for (const auto& [cost, count] : p.histogram) {
+        if (!first) json << ',';
+        first = false;
+        json << '[' << cost << ',' << count << ']';
+    }
+    json << ']';
+    if (p.example) {
+        const auto& e = *p.example;
+        json << ",\"example\":{\"path\":[";
+        for (std::size_t i = 0; i < e.path.size(); ++i) {
+            if (i) json << ',';
+            json << '"' << e.path[i].uci() << '"';
+        }
+        json << "],\"cost\":" << e.cost << ",\"expanded\":" << e.cost - 1
+             << ",\"maxPly\":" << e.maxPly << '}';
+    }
+    json << '}';
+    return json.str();
+}
+
 }  // namespace
 
-Observers Output::observers(SearchMode mode, bool trace) {
+Observers Output::observers(SearchMode mode, bool trace, ProfileMode profile) {
     Observers out;
     out.level = [this, mode](const Report& r) { iteration(r, mode); };
+    if (profile != ProfileMode::Off)
+        out.profile = [this](const Profile& p) { send("info string profile ", profileLine(p)); };
     if (!trace) return out;
     out.initial = [this](int depth, Move move, Interval bounds, int u3) {
         if (traceLevel(depth))

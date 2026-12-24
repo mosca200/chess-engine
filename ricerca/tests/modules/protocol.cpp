@@ -36,12 +36,15 @@ void catalog() {
         std::istringstream input(line);
         setOption(input, options);
     };
-    check(options.mode == SearchMode::AlphaBeta && !options.trace && !options.reuseDefense, "Default");
+    check(options.mode == SearchMode::AlphaBeta && !options.trace && !options.reuseDefense &&
+          options.profile == ProfileMode::Off, "Default");
     const auto lines = optionLines();
     check(lines.at(0) == "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia"
                          " var SogliaU3 var SogliaConferma" &&
           lines.at(1) == "option name TraceQuestions type check default false" &&
-          lines.at(2) == "option name ReuseDefense type check default false", "Catalogo UCI");
+          lines.at(2) == "option name ReuseDefense type check default false" &&
+          lines.at(3) == "option name ProfileSearch type combo default Off var Off var Summary var Detail" &&
+          lines.size() == 4, "Catalogo UCI");
     for (const auto mode : {SearchMode::AlphaBeta, SearchMode::PVS, SearchMode::Soglia,
                             SearchMode::SogliaU3, SearchMode::SogliaConferma}) {
         change("NAME searchmode VALUE " + std::string(modeName(mode)));
@@ -49,12 +52,19 @@ void catalog() {
     }
     change("name TraceQuestions value True");
     change("name ReuseDefense value TRUE");
+    change("NAME profilesearch VALUE summary");
     const auto request = go("nodes 1", true, options);
+    change("name ProfileSearch value Detail");
+    check(options.profile == ProfileMode::Detail && request.limits.profile == ProfileMode::Summary,
+          "Profilo non conservato nel go");
+    change("name ProfileSearch value Off");
+    check(go("depth 1", true, options).limits.profile == ProfileMode::Off, "Profilo persistente");
     change("name SearchMode value pVs");
     change("name ReuseDefense value false");
     check(request.limits.mode == SearchMode::SogliaConferma && request.trace && request.limits.reuseDefense,
           "Il go non possiede una copia delle opzioni");
     const Options saved = options;
+    rejects([&] { change("name ProfileSearch value true"); }, "ProfileSearch richiede Off, Summary o Detail");
     rejects([&] { change("name ReuseDefense value 1"); }, "ReuseDefense richiede true o false");
     rejects([&] { change("name foo value true"); }, "opzione sconosciuta");
     rejects([&] { change("name SearchMode value PVS altro"); }, "setoption non valido");
@@ -96,9 +106,9 @@ void output() {
     std::ostringstream stream;
     Output out(stream);
     auto quiet = out.observers(SearchMode::PVS, false);
-    check(quiet.level && !quiet.initial && !quiet.question && !quiet.defense, "Traccia inattesa");
+    check(quiet.level && !quiet.initial && !quiet.question && !quiet.defense && !quiet.profile, "Traccia inattesa");
     auto trace = out.observers(SearchMode::Soglia, true);
-    check(trace.level && trace.initial && trace.question && trace.defense, "Osservatori assenti");
+    check(trace.level && trace.initial && trace.question && trace.defense && !trace.profile, "Osservatori assenti");
     Report report;
     report.depth = 1;
     report.nodes = 2;
@@ -111,6 +121,36 @@ void output() {
           "info string interval depth 1 lower -29998 upper 21\n"
           "info depth 1 score cp 21 upperbound nodes 2 time 0 pv e2e4\n"
           "info depth 1 score mate 1 nodes 2 time 0 pv e2e4\n", "Formato degli esiti");
+}
+
+void profiles() {
+    std::ostringstream stream;
+    Output out(stream);
+    const auto summary = out.observers(SearchMode::PVS, false, ProfileMode::Summary);
+    const auto detail = out.observers(SearchMode::SogliaConferma, true, ProfileMode::Detail);
+    check(summary.profile && !summary.question && !summary.defense && detail.profile && detail.question,
+          "Profilo e tracce non indipendenti");
+    Profile p;
+    p.depth = 2;
+    p.ordinary = 4;
+    p.entries = 3;
+    p.recursive = 2;
+    p.ordinaryWork = {1, 2, 3, 4, 5, 6, 7, 8};
+    p.qWork = {9, 10, 11, 12, 13, 14, 15, 16};
+    p.histogram = {{3, 1}, {1, 2}};
+    summary.profile(p);
+    p.example = Example{{Move{12, 28}, Move{52, 36}}, 3, 4};
+    detail.profile(p);
+    const std::string prefix =
+        R"(info string profile {"depth":2,"ordinary":4,"entries":3,"recursive":2,"ordinaryTT":0,"qTT":0,)"
+        R"("standPat":0,"checks":0,"evasions":0,"captures":0,"promotions":0,)"
+        R"("ordinaryWork":{"generations":1,"legalMoves":2,"orders":3,"orderedMoves":4,"evaluations":5,)"
+        R"("generationNs":6,"orderNs":7,"evaluationNs":8},)"
+        R"("qWork":{"generations":9,"legalMoves":10,"orders":11,"orderedMoves":12,"evaluations":13,)"
+        R"("generationNs":14,"orderNs":15,"evaluationNs":16},"histogram":[[1,2],[3,1]])";
+    check(stream.str() == prefix + "}\n" + prefix +
+          R"(,"example":{"path":["e2e4","e7e5"],"cost":3,"expanded":2,"maxPly":4}})" + "\n",
+          "Formato JSON del profilo");
 }
 
 void rejectedGo() {
@@ -153,9 +193,10 @@ int main() {
         catalog();
         parser();
         output();
+        profiles();
         rejectedGo();
         session();
-        std::cout << "OK catalogo, parsing, storia, limiti, osservatori, formati e sessione UCI\n";
+        std::cout << "OK catalogo, parsing, storia, limiti, osservatori, profilo JSON, formati e sessione UCI\n";
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;

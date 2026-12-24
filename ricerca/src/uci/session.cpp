@@ -72,10 +72,10 @@ private:
     }
 
     void think(Request req) {
-        auto observe = out_.observers(req.limits.mode, req.trace);
+        auto observe = out_.observers(req.limits.mode, req.trace, req.limits.profile);
         const auto result = search_.run(*board_, req.limits, stop_, std::move(observe.level),
                                         std::move(observe.question), std::move(observe.initial),
-                                        std::move(observe.defense));
+                                        std::move(observe.defense), Inspection{}, std::move(observe.profile));
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
         out_.result(result, *board_, req.limits.mode, search_.bytes());

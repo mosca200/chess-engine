@@ -2,6 +2,7 @@
 
 #include "engine/evaluation.hpp"
 #include "engine/verification.hpp"
+#include "engine/profile.hpp"
 
 namespace chess {
 
@@ -12,9 +13,11 @@ public:
     using Observer = std::function<void(const Question&)>;
     using RootObserver = std::function<void(int, Move, Interval, int)>;
     using DefenseObserver = std::function<void(const DefenseTrace&)>;
+    using ProfileObserver = std::function<void(const Profile&)>;
     Report run(Board pos, Limits limits, const std::atomic_bool& stop,
                Listener listener = {}, Observer observer = {}, RootObserver rootObserver = {},
-               DefenseObserver defenseObserver = {}, Inspection inspection = {});
+               DefenseObserver defenseObserver = {}, Inspection inspection = {},
+               ProfileObserver profiler = {});
     std::size_t bytes() const { return table_.bytes(); }
 
 private:

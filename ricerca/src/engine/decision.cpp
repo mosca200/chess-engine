@@ -6,7 +6,8 @@
 namespace chess::detail {
 
 std::vector<Candidate> Decision::prepare(Board& pos, std::vector<Move> legal) {
-    order(pos, legal, local.info.best);
+    if (local.meter) local.meter->sort(pos, legal, local.info.best, depth);
+    else order(pos, legal, local.info.best);
     std::vector<Candidate> moves;
     moves.reserve(legal.size());
     for (Move m : legal) {
@@ -83,9 +84,12 @@ Candidate Decision::finish(const Board& pos, Candidate best, const std::vector<C
 
 Candidate Decision::run(Board& pos, std::vector<Move> legal) {
     if (!local.budget.enter(0)) return {};
+    if (local.meter) local.meter->enter(depth, 0);
     const auto root = local.info.nodes;
     auto moves = prepare(pos, std::move(legal));
-    const int estimate = depth == 1 && moves.size() > 1 ? local.staticValue(pos) : local.info.interval.lower;
+    int estimate = local.info.interval.lower;
+    if (depth == 1 && moves.size() > 1)
+        estimate = local.meter ? local.staticValue<true>(pos, depth) : local.staticValue<false>(pos, depth);
     Confirmation confirm{policy.confirm};
     Refutation last;
     for (;;) {

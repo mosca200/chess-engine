@@ -33,6 +33,7 @@ Request readGo(std::istream& in, bool white, const Options& options) {
     Request req;
     req.limits.mode = options.mode;
     req.limits.reuseDefense = options.reuseDefense;
+    req.limits.profile = options.profile;
     req.trace = options.trace;
     long long remain = -1, increment = 0, movetime = -1, moves = 30;
     std::string key, arg;
