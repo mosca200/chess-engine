@@ -1,7 +1,9 @@
 #pragma once
 
+#include "position/history.hpp"
+#include "position/piece.hpp"
+
 #include <array>
-#include <cstddef>
 #include <cstdint>
 #include <string>
 #include <vector>
@@ -27,15 +29,17 @@ public:
     bool white() const { return state_.white; }
     char piece(int sq) const { return state_.cells[sq]; }
     bool inCheck() const;
-    bool isCapture(Move move) const;
+    bool isCapture(Move move) const {
+        return piece(move.to) != '.' || enPassant(move.from, move.to);
+    }
 
     std::vector<Move> legal();
     bool play(const std::string& uci);  // Convalida prima di modificare la posizione.
     void make(Move move);              // Richiede una mossa restituita da legal().
     void undo();
 
-    std::uint64_t key() const { return state_.key; }
-    std::uint64_t historyKey() const;
+    std::uint64_t key() const { return state_.history.key; }
+    std::uint64_t historyKey() const { return state_.history.searchKey(halfmove()); }
     int halfmove() const { return state_.halfmove; }
     int repetitions() const;
     bool claimable() const { return halfmove() >= 100 || repetitions() >= 3; }
@@ -53,10 +57,7 @@ private:
         int ep = -1;
         int halfmove = 0;
         std::uint64_t fullmove = 1;
-        std::uint64_t placement = 0;
-        std::uint64_t key = 0;
-        std::uint64_t history = 0;
-        std::size_t reversibleStart = 0;
+        position::History history;
     };
 
     State state_;
@@ -65,7 +66,10 @@ private:
     void updateKeys(bool resetHistory);
     bool attacked(int sq, bool byWhite) const;
     bool safe(int from, int to);
-    bool hasLegalEp();
+    bool enPassant(int from, int to) const {
+        return to == state_.ep && position::kind(piece(from)) == 'p';
+    }
+    bool hasLegalEp(int target);
     bool deadMaterial(int excluded = -1) const;
 };
 
