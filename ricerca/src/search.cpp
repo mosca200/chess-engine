@@ -35,14 +35,16 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
             const int score = local.full(pos, d, decision.move);
             decision.bounds = {score, score};
         }
-        if (report.halt != Halt::None) break;
+        // La scadenza e lo stop possono arrivare dentro l'ultima foglia.
+        // Il consumo esatto delle visite invece permette la pubblicazione.
+        if (budget.cancelled()) break;
         report.depth = d;
         report.interval = decision.bounds;
         report.best = decision.move;
         if (!report.interval.exact()) ++report.openDecisions;
         budget.timestamp();
         if (listener) listener(report);
-        if (budget.expired()) break;
+        if (d == limits.depth || d == MaxDepth || budget.expired()) break;
     }
     budget.timestamp();
     return report;
