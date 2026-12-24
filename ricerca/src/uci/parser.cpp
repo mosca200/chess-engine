@@ -52,8 +52,14 @@ Request readGo(std::istream& in, bool white, const Options& options) {
         else if (key == "nodes") req.limits.nodes = number;
         else if (key == "movetime") movetime = n;
         else if (key == "movestogo") moves = std::max(n, 1LL);
-        else if (key == (white ? "wtime" : "btime")) remain = n;
-        else if (key == (white ? "winc" : "binc")) increment = n;
+        else if (key == "wtime" || key == "btime") {
+            if (key == (white ? "wtime" : "btime")) remain = n;
+        } else if (key == "winc" || key == "binc") {
+            if (key == (white ? "winc" : "binc")) increment = n;
+        } else {
+            // Ignorare un limite non implementato puo' avviare una ricerca illimitata.
+            throw std::invalid_argument("parametro go non supportato " + key);
+        }
     }
     if (!req.infinite) {
         if (remain >= 0) {

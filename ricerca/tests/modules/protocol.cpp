@@ -84,6 +84,10 @@ void parser() {
     const auto forever = go("movetime 10 infinite");
     check(forever.infinite && forever.limits.deadline == Clock::time_point::max(), "go infinite");
     rejects([] { go("nodes"); }, "parametro mancante per nodes");
+    rejects([] { go("mate"); }, "parametro mancante per mate");
+    rejects([] { go("mate xyz"); }, "parametro non valido per mate");
+    rejects([] { go("mate 1"); }, "parametro go non supportato mate");
+    rejects([] { go("depth 2 altro 3"); }, "parametro go non supportato altro");
     for (const auto value : {"-1", "12x", "18446744073709551616"})
         rejects([&] { go(std::string("nodes ") + value); }, "parametro non valido per nodes");
 }
@@ -107,6 +111,21 @@ void output() {
           "info string interval depth 1 lower -29998 upper 21\n"
           "info depth 1 score cp 21 upperbound nodes 2 time 0 pv e2e4\n"
           "info depth 1 score mate 1 nodes 2 time 0 pv e2e4\n", "Formato degli esiti");
+}
+
+void rejectedGo() {
+    // Una sola evasione legale permette di verificare che la posizione
+    // rimanga disponibile anche dopo il rifiuto, senza inviarla di nuovo.
+    std::istringstream input(
+        "position fen 7k/7R/6K1/8/8/8/8/8 b - - 0 1\ngo mate 1\nisready\ngo nodes 0\nquit\n");
+    std::ostringstream sink;
+    serve(input, sink);
+    const auto text = sink.str();
+    check(text.starts_with("info string errore parametro go non supportato mate\nbestmove 0000\n"
+                           "readyok\ninfo string total nodes 0 "), "Rifiuto di go mate 1");
+    check(text.ends_with("bestmove h8g8\n") &&
+          text.find("bestmove ", text.find("bestmove ") + 1) == text.rfind("bestmove "),
+          "Risposta doppia o mancato recupero dopo il rifiuto");
 }
 
 void session() {
@@ -134,6 +153,7 @@ int main() {
         catalog();
         parser();
         output();
+        rejectedGo();
         session();
         std::cout << "OK catalogo, parsing, storia, limiti, osservatori, formati e sessione UCI\n";
     } catch (const std::exception& error) {
