@@ -1,0 +1,57 @@
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+1.13.2
+-- The CXX compiler identification is Clang 23.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: <repo>/ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/clang++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: <repo>/ricerca/build
+[0/2] Re-checking globbed directories...
+[1/2] Cleaning all built files...
+Cleaning... 11 files.
+[0/2] Re-checking globbed directories...
+[1/36] Building CXX object CMakeFiles/scacchi.dir/src/board.cpp.obj
+[2/36] Building CXX object CMakeFiles/scacchi.dir/src/engine/decision.cpp.obj
+[3/36] Building CXX object CMakeFiles/scacchi.dir/src/engine/evaluation.cpp.obj
+[4/36] Building CXX object CMakeFiles/scacchi.dir/src/engine/local.cpp.obj
+[5/36] Building CXX object CMakeFiles/scacchi.dir/src/position/legal.cpp.obj
+[6/36] Building CXX object CMakeFiles/scacchi.dir/src/position/notation.cpp.obj
+[7/36] Building CXX object CMakeFiles/scacchi.dir/src/position/result.cpp.obj
+[8/36] Building CXX object CMakeFiles/scacchi.dir/src/search.cpp.obj
+[9/36] Linking CXX static library libscacchi.a
+[10/36] Building CXX object CMakeFiles/protocollo.dir/src/uci/observers.cpp.obj
+[11/36] Building CXX object CMakeFiles/protocollo.dir/src/uci/options.cpp.obj
+[12/36] Building CXX object CMakeFiles/protocollo.dir/src/uci/output.cpp.obj
+[13/36] Building CXX object CMakeFiles/protocollo.dir/src/uci/parser.cpp.obj
+[14/36] Building CXX object CMakeFiles/protocollo.dir/src/uci/session.cpp.obj
+[15/36] Linking CXX static library libprotocollo.a
+[16/36] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[17/36] Building CXX object CMakeFiles/regole.dir/tests/regole.cpp.obj
+[18/36] Building CXX object CMakeFiles/minimax.dir/tests/minimax.cpp.obj
+[19/36] Building CXX object CMakeFiles/controllo.dir/tests/controllo.cpp.obj
+[20/36] Building CXX object CMakeFiles/modulo_budget.dir/tests/modules/budget.cpp.obj
+[21/36] Building CXX object CMakeFiles/modulo_decision.dir/tests/modules/decision.cpp.obj
+[22/36] Building CXX object CMakeFiles/modulo_memory.dir/tests/modules/memory.cpp.obj
+[23/36] Building CXX object CMakeFiles/modulo_position.dir/tests/modules/position.cpp.obj
+[24/36] Building CXX object CMakeFiles/modulo_profile.dir/tests/modules/profile.cpp.obj
+[25/36] Building CXX object CMakeFiles/modulo_protocol.dir/tests/modules/protocol.cpp.obj
+[26/36] Linking CXX executable motore.exe
+[27/36] Linking CXX executable regole.exe
+[28/36] Linking CXX executable minimax.exe
+[29/36] Linking CXX executable controllo.exe
+[30/36] Linking CXX executable modulo_budget.exe
+[31/36] Linking CXX executable modulo_decision.exe
+[32/36] Linking CXX executable modulo_memory.exe
+[33/36] Linking CXX executable modulo_position.exe
+[34/36] Linking CXX executable modulo_profile.exe
+[35/36] Linking CXX executable modulo_protocol.exe
+Dipendenze motore.exe KERNEL32.dll api-ms-win-crt-stdio-l1-1-0.dll api-ms-win-crt-locale-l1-1-0.dll api-ms-win-crt-runtime-l1-1-0.dll api-ms-win-crt-heap-l1-1-0.dll api-ms-win-crt-private-l1-1-0.dll api-ms-win-crt-string-l1-1-0.dll api-ms-win-crt-math-l1-1-0.dll api-ms-win-crt-environment-l1-1-0.dll api-ms-win-crt-time-l1-1-0.dll api-ms-win-crt-multibyte-l1-1-0.dll api-ms-win-crt-convert-l1-1-0.dll api-ms-win-crt-filesystem-l1-1-0.dll
+SHA-256 motore.exe d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d
+Registro <repo>\ricerca\build\provenienza.json
+Uscita 0

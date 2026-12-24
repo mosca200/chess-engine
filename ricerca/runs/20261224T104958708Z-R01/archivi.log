@@ -1,0 +1,26 @@
+node ricerca/archivio/ripristina.mjs --prova
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+1.13.2
+Git d5894d75ffe76d24f8d91b0f28375b1e92ff30f3 · 14 sorgenti verificati · C++20 Release -O3 -DNDEBUG
+SHA-256 compilazione decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e
+SHA-256 suite storica decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e
+Uscita 0
+
+node ricerca/archivio/test.mjs
+OK · rilevato errore LF/CRLF in ricerca/runs/20261223T233846980Z-T03-04-d4/risultati.md
+OK · rilevato errore dati troncati in ricerca/runs/20261223T230937570Z-T03-03-d4/misure.jsonl.gz
+OK · rilevato errore suite alterata in ricerca/runs/20261223T223835200Z-T03-02/verifica.json
+OK · rilevato file mancante ricerca/runs/20261223T214130553Z-T02-01C/risultati.md
+Uscita 0
+
+node ricerca/archivio/verifica.mjs
+Git d5894d75ffe76d24f8d91b0f28375b1e92ff30f3 · 43 strumenti originali
+Copia di lavoro · 369 file storici verificati, 52065959 byte identici ai blob Git
+20261223T214130553Z-T02-01C · 4 prodotti ricalcolati e verificati byte per byte
+20261223T222011512Z-T03-01-d4 · 3 prodotti ricalcolati e verificati byte per byte
+20261223T224025893Z-T03-02-d4 · 6 prodotti ricalcolati e verificati byte per byte
+20261223T230937570Z-T03-03-d4 · 6 prodotti ricalcolati e verificati byte per byte
+20261223T233846980Z-T03-04-d4 · 6 prodotti ricalcolati e verificati byte per byte
+Uscita 0
