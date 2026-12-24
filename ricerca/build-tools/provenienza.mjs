@@ -44,6 +44,12 @@ export function moduleTests(sources) {
 export function outputs(sources) {
   const programs = ['motore', 'regole', 'minimax', 'controllo', ...moduleTests(sources)]
   const artifacts = hashes(root, programs.map(name => 'build/' + name + '.exe'))
+  for (const file of Object.keys(artifacts)) {
+    const pe = readFileSync(join(root, file))
+    const offset = pe.readUInt32LE(0x3c)
+    assert.equal(pe.readUInt32LE(offset), 0x4550, 'Intestazione PE ' + file)
+    assert.equal(pe.readUInt32LE(offset + 8), 0, 'Timestamp PE non riproducibile ' + file)
+  }
   const generated = hashes(root, ['build/CMakeCache.txt', 'build/build.ninja',
     'build/CMakeFiles/rules.ninja', 'build/compile_commands.json'])
   return { artifacts, generated }
@@ -72,6 +78,7 @@ export function verifyBuild(toolRoot = join(root, '.tools')) {
   try {
     const record = JSON.parse(readFileSync(buildFile))
     assert.equal(record.schema, 1)
+    assert.equal(record.sourceDateEpoch, 0)
     const snapshot = inputs(toolRoot)
     same(record.inputs, snapshot.inputs, 'Input')
     same(record.toolchain, snapshot.toolchain, 'Strumento')

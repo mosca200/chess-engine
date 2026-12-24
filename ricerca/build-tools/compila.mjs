@@ -7,7 +7,9 @@ import { bin, buildFile, configuration, inputs, outputs, root, tools } from './p
 const toolRoot = resolve(process.argv[2] ?? join(root, '.tools'))
 const build = join(root, 'build')
 const tool = file => join(toolRoot, file)
-const env = { ...process.env, PATH: [tool(bin), toolRoot, process.env.PATH].join(';') }
+// Il timestamp PE del linker non deve dipendere dall'ora della compilazione.
+const sourceDateEpoch = 0
+const env = { ...process.env, SOURCE_DATE_EPOCH: String(sourceDateEpoch), PATH: [tool(bin), toolRoot, process.env.PATH].join(';') }
 
 function execute(program, args, capture = false) {
   const result = spawnSync(tool(program), args, {
@@ -44,7 +46,7 @@ assert.match(image, /file format coff-x86-64/)
 const dll = [...image.matchAll(/DLL Name:\s*(\S+)/g)].map(m => m[1])
 assert(dll.length > 0)
 const record = {
-  schema: 1, start, node: process.version, versions, ...before,
+  schema: 1, start, sourceDateEpoch, node: process.version, versions, ...before,
   configuration: configuration(before.inputs), ...outputs(before.inputs), dll
 }
 assert.deepEqual(inputs(toolRoot), before, 'Input modificati durante la compilazione')
