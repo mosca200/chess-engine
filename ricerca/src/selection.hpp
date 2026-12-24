@@ -1,6 +1,6 @@
 #pragma once
 
-#include "search.hpp"
+#include "engine/types.hpp"
 
 #include <algorithm>
 
@@ -10,6 +10,7 @@ struct Candidate {
     Move move;
     Interval bounds;
     int previousUpper = Infinity;
+    bool operator==(const Candidate&) const = default;
 };
 
 struct Selection {

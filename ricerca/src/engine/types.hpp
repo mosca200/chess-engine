@@ -56,6 +56,8 @@ struct DefenseTrace {
     int attemptScore = 0;
 };
 
+enum class Halt { None, Nodes, Deadline, Stop, Safety };
+
 struct Limits {
     int depth = MaxDepth;
     std::uint64_t nodes = std::numeric_limits<std::uint64_t>::max();
@@ -63,6 +65,7 @@ struct Limits {
     Clock::time_point start = Clock::now();
     Clock::time_point deadline = Clock::time_point::max();
     bool reuseDefense = false;
+    Clock::time_point (*clock)(std::uint64_t nodes) = nullptr;  // Per le prove di scadenza.
 };
 
 struct Report {
@@ -78,6 +81,7 @@ struct Report {
     PvsStep interrupted = PvsStep::None;  // Fase PVS entrata e non conclusa.
     long long ms = 0;
     bool plyLimit = false;
+    Halt halt = Halt::None;
 };
 
 enum class Bound : std::uint8_t { Exact, Lower, Upper };

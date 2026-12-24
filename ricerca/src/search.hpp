@@ -1,7 +1,7 @@
 #pragma once
 
 #include "engine/evaluation.hpp"
-#include "engine/table.hpp"
+#include "engine/verification.hpp"
 
 namespace chess {
 
@@ -14,12 +14,11 @@ public:
     using DefenseObserver = std::function<void(const DefenseTrace&)>;
     Report run(Board pos, Limits limits, const std::atomic_bool& stop,
                Listener listener = {}, Observer observer = {}, RootObserver rootObserver = {},
-               DefenseObserver defenseObserver = {});
+               DefenseObserver defenseObserver = {}, Inspection inspection = {});
     std::size_t bytes() const { return table_.bytes(); }
 
 private:
     detail::Table table_;
-    struct Traversal;
 };
 
 }  // namespace chess

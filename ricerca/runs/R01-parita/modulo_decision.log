@@ -1,0 +1,5 @@
+Soglia d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=4096 c2d2 finestra=[23,24] prima=[-29998,29999] superiore=-1 costo=18 dopo=[-29998,-1] pubblicata=d4 c2d3
+SogliaConferma d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=4096 c2d3 finestra=[23,24] prima=[23,29999] inferiore=31 costo=36 dopo=[31,29999] pubblicata=d4 c2d3
+Soglia d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=155 c2d2 finestra=[23,24] prima=[-29998,29999] interrotta=nodi costo=1 dopo=[-29998,29999] pubblicata=d3 c2d3
+SogliaConferma d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=155 c2d3 finestra=[23,24] prima=[23,29999] interrotta=nodi costo=1 dopo=[23,29999] pubblicata=d3 c2d3
+OK stesso prefisso, storia, candidati, budget, TT e risolutore locale
