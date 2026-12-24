@@ -1,0 +1,61 @@
+node ricerca/banco/prova.mjs congela 20261224T104958708Z-R01/parita ricerca/banco/piani/r01.json parita R01-parita ricerca/.tools/riferimenti/d5894d7/motore.exe
+20261224T104958708Z-R01/parita 05641ee7e134aeb2d0e377ef65d10382b15224418ceb5b43630d24c920a5d39b 39076139a783e2c1ff479b426798515059aa5b0a []
+{
+  old: {
+    path: 'ricerca/.tools/riferimenti/d5894d7/motore.exe',
+    sha256: 'decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e'
+  },
+  new: {
+    path: 'ricerca/build/motore.exe',
+    sha256: '56e5426158c590ac78f6a1d931a63641457ace6c2dba2e3f2648cb30a9c64324'
+  }
+} {
+  sha256: '1f2dfe754461f95130c0ea8848375b7db1410d4f283c2ec4c011f065d5e85f98',
+  programHash: 'faab9f38bae790f3acfb1230fbcb24d3d6c99b960a2861bec5749098db197a75',
+  counts: { identity: 2240, trace: 28, edges: 290, mate: 2 }
+}
+Uscita 0
+
+node ricerca/banco/prova.mjs esegui 20261224T104958708Z-R01/parita
+2026-12-24T16:35:18.856Z identity 2240
+2026-12-24T16:35:41.409Z identity 320 / 2240
+2026-12-24T16:36:01.912Z identity 640 / 2240
+2026-12-24T16:36:28.039Z identity 960 / 2240
+2026-12-24T16:36:49.505Z identity 1280 / 2240
+2026-12-24T16:37:11.227Z identity 1600 / 2240
+2026-12-24T16:37:32.100Z identity 1920 / 2240
+2026-12-24T16:37:53.939Z identity 2240 / 2240
+2026-12-24T16:37:54.081Z trace 28
+2026-12-24T16:38:00.563Z edges 290
+2026-12-24T16:38:03.929Z mate 2
+20261224T104958708Z-R01/parita raccolta completata 2026-12-24T16:38:04.876Z {
+  identity: {
+    rows: 2240,
+    bytes: 194487,
+    sha256: '8d5b0bf212372141dead96687828fe0ea739bd3e72b2969a31791954718d2b21'
+  },
+  trace: {
+    rows: 28,
+    bytes: 808626,
+    sha256: 'e239542278ed737fa7887ce11b3100a104eab42c585d423a19c1c061c5c3b84a'
+  },
+  edges: {
+    rows: 290,
+    bytes: 13755,
+    sha256: 'c780a1fe9ec1ef6d6ba21dedb38f4ecd31ce684b021813581ebabe4ece5cacaa'
+  },
+  mate: {
+    rows: 2,
+    bytes: 574,
+    sha256: '281e2f833eebdaf2ff861a84fe19446850e3a7902f29332c1f4b06da36417fa9'
+  }
+}
+Uscita 0
+
+node ricerca/banco/prova.mjs rapporto 20261224T104958708Z-R01/parita
+20261224T104958708Z-R01/parita ricostruzione verificata { identity: 2240, trace: 28, edges: 290, mate: 2 }
+Uscita 0
+
+node ricerca/banco/prova.mjs verifica 20261224T104958708Z-R01/parita
+20261224T104958708Z-R01/parita ricostruzione verificata { identity: 2240, trace: 28, edges: 290, mate: 2 }
+Uscita 0
