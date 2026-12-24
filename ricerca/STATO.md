@@ -1,3 +1,93 @@
+# R01 · Refactor completato per il riesame del direttore
+
+**24 dicembre 2026.** Il motore conserva l'albero misurato e le decisioni. Entrambi i controlli di costo sono superati. Il tempo totale scende del **7,17% in PVS** e del **7,28% in SogliaConferma**. AlphaBeta resta la modalità predefinita. PVS è il riferimento, SogliaConferma senza riuso il controllo. Soglia e SogliaU3 rimangono disponibili. Il direttore ha archiviato il riuso sistematico delle difese dopo T03-04. `ReuseDefense` resta spento.
+
+[Rapporto architetturale](runs/20261224T104958708Z-R01/RAPPORTO.md) · [Guida tecnica](README.md) · [Riferimento](runs/20261224T104958708Z-R01/riferimento/identita.log) · [Parità prima delle correzioni](runs/20261224T104958708Z-R01/parita/derivati/risultati.md) · [Manifesto finale](runs/20261224T104958708Z-R01/finale/manifesto.json) · [Risultati](runs/20261224T104958708Z-R01/finale/derivati/risultati.md) · [PGN](runs/20261224T104958708Z-R01/finale/derivati/partite.pgn)
+
+## Mappa prima e dopo
+
+| Prima | Ora |
+|---|---|
+| `src/board.cpp` riuniva posizione e regole | [Stato reversibile](src/board.cpp) e [notazione, legalità, storia e risultato](src/position) |
+| `src/search.cpp` gestiva valutazione, ordine, memoria, politiche e ricorsione | [Approfondimento iterativo](src/search.cpp), [selettore](src/selection.hpp) e [moduli del nucleo](src/engine). Una sola ricerca locale per AlphaBeta, PVS, quiescenza e verifiche |
+| `src/uci.cpp` gestiva l'intero protocollo | [Catalogo, parser, sessione e osservatori](src/uci). Nuova diagnostica `ProfileSearch` predefinita su `Off` |
+| Build e verifica separate, controlli non ricorsivi | [Provenienza](build-tools) generata in compilazione, registri e prodotti ricontrollati prima e dopo la suite |
+| Acquisizioni storiche in `misure`, `ordine`, `replica`, `difese` | [Banco unico](banco/prova.mjs) per nuove prove con ID espliciti, campione e piano autonomi. [Verificatore degli archivi](archivio/verifica.mjs) per le cinque campagne storiche |
+
+Il [contratto](src/engine/verification.hpp) distingue lo stato prima della verifica dalla risposta. Nella [prova architetturale](runs/R01-finale/modulo_decision.log) le due politiche condividono 29 domande, storia, TT da 120 MiB, nove candidate e 154 visite spese. Alla prima rivale d4, nella finestra [23,24], Soglia sceglie `c2d2` e ottiene un limite superiore di −1 in 18 visite. SogliaConferma sceglie `c2d3` e ottiene un limite inferiore di +31 in 36. Entrambe completano d4 con `c2d3`. Fermate a 155 visite conservano i limiti e d3 `c2d3 [23,29999]`.
+
+## Matrice di verifica
+
+| Prova | Atteso | Osservato |
+|---|---|---|
+| [Riferimento](runs/20261224T104958708Z-R01/riferimento/verifica.json) e [ripristino](runs/20261224T104958708Z-R01/archivi.log) | Binario separato prima delle modifiche, stesso SHA-256 di d5894d7 | 25 hash concordi, 5 gruppi superati, ricompilazione identica |
+| [Build](runs/R01-finale/build.json) e [prove negative](runs/20261224T104958708Z-R01/provenienza.log) | Rifiuto prima dei test se cambiano gli input o i prodotti | 5 alterazioni rilevate, sorgente e test annidati eseguiti, ricompilazione del sorgente retrodatato da 713 a 714 |
+| [Suite finale](runs/R01-finale/verifica.json) | Tutti gli oracoli precedenti invariati e nuove prove di confine | 11 gruppi in 8,881 s. 17 perft, 3.072 ripristini, 33.932 mosse su 1.024 FEN, [644 confronti minimax](runs/R01-finale/minimax-sintesi.log) con e senza TT, 92/92 risposte UCI, 13 stop e PGN |
+| [Banco](runs/20261224T104958708Z-R01/banco.log) | Divergenze e copie corrotte rilevate | 17 coppie dell'autoprova, 28 alterazioni di risposte respinte. Respinti anche duplicati, troncamenti, prove mancanti, configurazioni mescolate e prodotti alterati |
+| [Equivalenza e continuità](runs/20261224T104958708Z-R01/continuita.log) | Nessuna divergenza deterministica prima e dopo le correzioni | Per campagna 2.240 coppie, 8.960 livelli, 28 coppie con traccia e 290 confronti di confine. Sono inclusi 56 a d5 e 56 ripetizioni senza reinviare la posizione |
+| [Orologi e partite](runs/20261224T104958708Z-R01/finale/derivati/risultati.md#orologi-reali) | Risposte legali e singole, recupero, 4 PGN riletti | 48 ricerche, 0/24 sforamenti a tempo nella campagna, 8 ripartenze. Quattro matti a 125, 125, 99 e 99 semimosse. 432 ricerche da 4.096 visite, linee identiche a colori invertiti, zero errori e timeout |
+| [Archivi](runs/20261224T104958708Z-R01/archivi.log) e [clone pulito](runs/20261224T104958708Z-R01/clone.log) | Ricostruzione byte per byte | 369 file storici verificati e 25 prodotti ricalcolati. Entrambe le prove R01 rilette senza eseguibili. Ricompilati 10 eseguibili con gli stessi hash |
+
+## Misure e limiti
+
+[5.120 tempi](runs/20261224T104958708Z-R01/finale/derivati/tempi.csv), quattro repliche per cella, 320 FEN, a d4 senza riuso. PC AMD Ryzen 3 7320U, Windows x64, C++20 Release, Node.js 24.14.0. Due processi persistenti preriscaldati, una ricerca per volta. Seme 41001 e 3.840 precedenze bilanciate. Gli intervalli al 95% usano 10.000 ricampionamenti per FEN, repliche unite, seme 123456789. Il margine richiede l'estremo superiore entro +3%.
+
+| Metodo | Totale storico → nuovo (ms) | Mediana (ms) | p95 (ms) | Rapporto delle somme, variazione e IC 95% |
+|---|---:|---:|---:|---:|
+| PVS | 40.176,767 → 37.296,062 | 26,029 → 23,666 | 76,592 → 72,932 | −7,1701% [−8,0541%, −6,2704%] |
+| SogliaConferma | 41.763,153 → 38.723,558 | 26,045 → 23,792 | 77,673 → 73,835 | −7,2782% [−8,0351%, −6,5673%] |
+
+Picco residente del processo da 124,641 a 124,625 MiB. Raccolta finale in 351,512 s, inclusi 160,229 s per la fase di costo. Il [profilo separato](runs/20261224T104958708Z-R01/finale/derivati/profilo.md) riconcilia 640 ricerche e 2.560 livelli. Quiescenza all'89,35% delle visite in PVS e all'88,90% in SogliaConferma. L'1% delle sequenze più costose assorbe il 21,92% e il 21,45% delle visite in quiescenza. Tra le tre componenti cronometrate domina la generazione legale completa. I tempi strumentati non misurano il consumo CPU.
+
+- [Scadenza](runs/R01-finale/modulo_budget.log) e [parser](src/uci/parser.cpp) corretti solo dopo la parità. L'ultima visita disponibile può completare il livello. Stop e scadenza nell'ultima foglia conservano la decisione precedente o la riserva. La [regressione intermedia](runs/R01-correzioni/prima-divergenza.log) sullo stop dopo una risposta già accettata è stata corretta e [riverificata](runs/R01-confini/verifica.json). `go mate 1` richiedeva uno stop esterno. Ora il motore lo rifiuta in 0,248 ms nella prova finale, con un solo `bestmove 0000` e recupero a d2.
+- [Limite storico sulle posizioni morte](runs/R01-finale/modulo_position.log). Un muro di pedoni con 1.152 configurazioni senza scacco rimane classificato in corso. I controlli sul materiale e sulle catture forzate a una semimossa sono sufficienti solo nei casi riconosciuti.
+- [Suite supplementare del clone](runs/20261224T104958708Z-R01/clone.log). Due ritardi esterni con AlphaBeta, 1,005 ms a fronte di 1 e 81,935 ms a fronte di 60. Tempi interni di 0 e 57 ms. Già a d1 del secondo caso il lettore osserva circa 28,4 ms a fronte di 2 interni. Origine del ritardo esterno non isolata, nessun blocco o risposta illegale. I tempi brevi non sono garantiti.
+- I confronti riguardano il campione di sviluppo. Nessuna inferenza Elo, nuova potatura, modifica dei pesi o campagna di addestramento.
+
+## Comandi eseguiti
+
+Dalla radice del repository, dipendenze come nella [guida](README.md#compilare-e-verificare). Gli ID delle suite già pubblicate sono occupati. L'esecuzione di verifica senza `-Id` ne crea uno nuovo. I comandi delle acquisizioni originali sono nei log di [parità](runs/20261224T104958708Z-R01/parita/esecuzione.log) e [raccolta finale](runs/20261224T104958708Z-R01/finale/esecuzione.log).
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+node .\ricerca\build-tools\test.mjs
+node .\ricerca\archivio\ripristina.mjs
+node .\ricerca\archivio\scadenza.mjs
+node .\ricerca\archivio\test.mjs
+node .\ricerca\archivio\verifica.mjs
+node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/parita
+node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/finale
+node .\ricerca\banco\test\continuita.mjs 20261224T104958708Z-R01/parita 20261224T104958708Z-R01/finale
+```
+
+Per ripristinare il riferimento, `ripristina.mjs` usa i sorgenti del commit `d5894d75ffe76d24f8d91b0f28375b1e92ff30f3` in isolamento e conserva il binario in `ricerca/.tools/ripristino/d5894d7/motore.exe`. SHA-256 storico `decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e`. SHA-256 R01 `d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d`. Il [manifesto](runs/20261224T104958708Z-R01/finale/manifesto.json) fissa la revisione `0413d4829fe4bbd74a196e7f65025a067eb82c73` senza modifiche locali.
+
+## Riesame del direttore
+
+Nessuna verifica obbligatoria di R01 resta aperta. La [raccomandazione motivata](runs/20261224T104958708Z-R01/RAPPORTO.md#un-solo-esperimento-proposto-al-direttore) è misurare, prima di addestrare, quanto cambierebbe la mossa alla scadenza scegliendo fra rivale e conferma dallo stesso prefisso, con storia, TT e budget equivalenti. La proposta è separata dai risultati. Attendo la decisione del direttore.
+
+```text
+R01 · Motore e strumenti riorganizzati, pronto al riesame.
+Modifica · Politica, decisione, risolutore, TT, budget e UCI separati.
+File · ricerca/src, banco, build-tools, archivio, tests e runs/20261224T104958708Z-R01.
+Riproduzione · node ricerca/banco/prova.mjs verifica 20261224T104958708Z-R01/finale
+Atteso · Identità dei contatori e limite superiore del costo entro +3%.
+Osservato · 0 divergenze su 2.240 coppie, 28 tracce e 290 confini per campagna.
+Confronto · PVS −7,17% [−8,05%, −6,27%], SogliaConferma −7,28% [−8,04%, −6,57%].
+Difetti · Scadenza e go mate 1 corretti. Stop dopo l'ultima risposta preservato.
+Limiti · Posizioni morte parziali, due ritardi esterni sul clone, forza ignota.
+Costo · 5.120 tempi in 160,229 s, 640 profili, 4 PGN, 25 prodotti storici identici.
+Decisione · AlphaBeta predefinito, riuso spento, arresto per il direttore.
+Proposta · Quantificare il vantaggio della scelta perfetta a budget uguale.
+```
+
+---
+
+## Storico delle consegne
+
+T03-04 è stato approvato dal direttore come risultato negativo. I testi seguenti conservano lo stato dei precedenti riesami alla data di ciascuna consegna.
+
 # T03-04 · Riuso delle difese consegnato per il riesame
 
 **24 dicembre 2026 · Il riuso aumenta il costo in entrambi i metodi.** Sulle 320 FEN di sviluppo, a d4 SogliaConferma richiede **522.013 visite in più (+14,3641%, IC 95% da +10,5984% a +18,3456%)**. Anche il tempo esterno cresce dell’**8,8205%**. In PVS le visite aumentano del **17,4656%** e il tempo del **10,8258%**. Con il [criterio fissato dal direttore](https://github.com/mosca200/chess-engine/blob/6feb410bacf215fa029b7b8d3e9b8a411de12f29/ORCHESTRATORE.md) **non raccomando una replica per nessuno dei due metodi**. `ReuseDefense` resta spenta. SogliaConferma senza riuso è il controllo per la ricerca a soglia, PVS il riferimento e AlphaBeta la modalità predefinita.

@@ -1,0 +1,97 @@
+R01 · Verifica supplementare in un clone locale pulito, con spazi nel percorso
+Commit 63ead955859093071a53c6be6aa0db3fd8e7afbb. Toolchain locale condivisa tramite -Strumenti.
+Primo controllo senza build, senza binari e senza directory .tools del clone.
+
+$ErrorActionPreference = 'Stop'
+if (Test-Path -LiteralPath 'ricerca/.tools/copia pulita R01') {throw 'Destinazione non libera'}
+git clone --no-hardlinks --quiet --single-branch --branch main . "ricerca/.tools/copia pulita R01"
+if ($LASTEXITCODE) {throw 'Clone non riuscito'}
+Set-Location -LiteralPath 'ricerca/.tools/copia pulita R01'
+git rev-parse HEAD
+if (git status --porcelain) {throw 'Clone non pulito'}
+npm.cmd --prefix .\laboratorio\tattica ci --ignore-scripts --no-audit --no-fund
+if ($LASTEXITCODE) {throw 'Ripristino delle dipendenze fallito'}
+node --version
+node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/parita
+if ($LASTEXITCODE) {throw 'Errore nella verifica del confronto prima delle correzioni'}
+node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/finale
+if ($LASTEXITCODE) {throw 'Errore nella verifica finale'}
+63ead955859093071a53c6be6aa0db3fd8e7afbb
+
+added 1 package in 6s
+v24.14.0
+20261224T104958708Z-R01/parita ricostruzione verificata { identity: 2240, trace: 28, edges: 290, mate: 2 }
+20261224T104958708Z-R01/finale ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  clocks: 1,
+  games: 1,
+  profile: 640,
+  warmup: 8,
+  time: 5120
+}
+PVS -7.1700761607570955 [ -8.054107668429603, -6.270407166732947 ] superato
+SogliaConferma -7.278173452460227 [ -8.035123987205862, -6.567274759471311 ] superato
+Uscita 0
+
+Compilazione, suite e confronto di tutti i prodotti. Comando e righe essenziali.
+$ErrorActionPreference = 'Stop'
+$tools = (Resolve-Path -LiteralPath 'ricerca/.tools').Path
+Set-Location -LiteralPath 'ricerca/.tools/copia pulita R01'
+if ((git rev-parse HEAD) -ne '63ead955859093071a53c6be6aa0db3fd8e7afbb' -or (git status --porcelain)) {throw 'Contenuto del clone non atteso'}
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1 -Strumenti $tools
+if ($LASTEXITCODE) {throw 'Build del clone non riuscita'}
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1 -Id prova-clone -Strumenti $tools
+if ($LASTEXITCODE) {throw 'Suite del clone non riuscita'}
+node -e "const fs=require('node:fs');const a=require('node:assert/strict');const f=id=>JSON.parse(fs.readFileSync('ricerca/runs/'+id+'/build.json'));const before=f('R01-finale'),after=f('prova-clone'); for(const key of ['artifacts','inputs','toolchain','configuration','versions','sourceDateEpoch']){a.deepEqual(before[key],after[key]);console.log(key,Object.keys(before[key]).length,'identici')}console.log('SHA-256 clone',after.artifacts['build/motore.exe'])"
+if ($LASTEXITCODE) {throw 'Confronto dei prodotti'}
+git diff --exit-code
+
+SHA-256 motore.exe d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d
+OK FEN, arrocchi, en passant, 16 promozioni, matto, stallo, posizioni morte, ripetizioni 3/5, mosse 50/75, precedenza matto, chiavi
+UCI: 90 ricerche, 0 illegali, 0 blocchi, 0 doppie risposte
+Comandi go=92, bestmove=92
+Stop: 13 prove, massimo 0.955 ms
+OK sicurezza, stop finale, ripartenza, nodi esatti e ultima foglia d1/d2
+OK stesso prefisso, storia, candidati, budget, TT e risolutore locale
+OK valutazione, ordine stabile e riserva, TT 40 byte, suggerimenti, storia, profondita, limiti, distanze di matto, collisione, generazione
+OK posizione, ordine legale, chiavi, indipendenza della storia e undo
+OK profilo, 5 metodi, 4 posizioni, 2 livelli diagnostici, 120 iterazioni, istogrammi e percorsi rigiocati
+OK catalogo, parsing, storia, limiti, osservatori, profilo JSON, formati e sessione UCI
+{"ttBytes":125829120,"peakBytes":131940352,"minimumWallMs":[0.412,1.005],"over1ms":1,"stopWallMs":[0.072,0.955],"timed":[{"go":"go movetime 50","wallMs":47.501,"timeMs":47,"nodes":32416},{"go":"go wtime 1200 btime 6000 winc 30 binc 0","wallMs":57.686,"timeMs":57,"nodes":35540},{"go":"go wtime 6000 btime 1200 winc 0 binc 30","wallMs":81.935,"timeMs":57,"nodes":31479}]}
+OK 8890 ms prova-clone
+artifacts 10 identici
+inputs 55 identici
+toolchain 13 identici
+configuration 4 identici
+versions 5 identici
+sourceDateEpoch 0 identici
+SHA-256 clone d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d
+Uscita 0
+
+Due sforamenti di latenza dalla scrittura di go alla ricezione di bestmove nel test UCI del clone.
+Le misure sono estratte da uci.json e uci.log. I tempi sulle righe del log comprendono
+le chiamate di tracciamento. I valori wallMs usano gli istanti di scrittura e ricezione.
+
+AlphaBeta, movetime 1 ms, wallMs 1.005, timeMs 0, nodes 0.
+297.466 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+301.254 ms	> go movetime 1
+302.272 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131018752 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+302.288 ms	< bestmove b4c3
+302.512 ms	> isready
+302.68 ms	< readyok
+
+AlphaBeta, budget nominale 60 ms, utile 57 ms, wallMs 81.935, timeMs 57.
+413.985 ms	> position startpos moves e2e4
+416.275 ms	> go wtime 6000 btime 1200 winc 0 binc 30
+444.664 ms	< info depth 1 score cp 6 nodes 21 time 2 pv b8c6
+445.083 ms	< info depth 2 score cp -18 nodes 107 time 3 pv b8c6
+445.99 ms	< info depth 3 score cp 6 nodes 663 time 4 pv b8c6
+452.504 ms	< info depth 4 score cp -12 nodes 4232 time 11 pv g8f6
+490.989 ms	< info depth 5 score cp 0 nodes 26638 time 49 pv b8c6
+498.206 ms	< info string total nodes 31479 qnodes 27146 time 57 tthits 1576 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 25232 decisions 5 open 0 questions 0 interrupted 0
+498.222 ms	< bestmove b8c6
+498.487 ms	> isready
+498.659 ms	< readyok
