@@ -1,0 +1,43 @@
+R01 · Riferimento congelato prima delle modifiche
+git fetch origin
+git show origin/main:ORCHESTRATORE.md
+HEAD = origin/main = faa22eb3b97a89ac903e0595096f327a016baee8
+git diff --exit-code d5894d75ffe76d24f8d91b0f28375b1e92ff30f3 -- ricerca laboratorio
+Uscita 0, nessuna differenza.
+Verificati singolarmente i 25 SHA-256 di ricerca/runs/20261223T233528650Z-T03-04/verifica.json.
+Copiato il motore Release prima della riscrittura in ricerca/.tools/riferimenti/d5894d7/motore.exe.
+La copia separata è locale e non viene versionata.
+Algorithm : SHA256
+Hash      : DECF26760A5F1FBE4844E1DA386C5E5BD69756D8B697A9F6EB4AA7F8D241817E
+Path      : <repo>\ricerca\.tools\riferimenti\d5894d7\motore.exe
+
+Algorithm : SHA256
+Hash      : D2390514E0C31036587365402DF9FA3C2CC5E40F196F76B731B6705875A328ED
+Path      : <repo>\ricerca\runs\20261223T233528650Z-T03-04\verifica.json
+
+
+
+25
+
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:UNINITIALIZED=<repo>\ricerca\.tools\llvm-mingw-20261215-ucrt-x86_64\bin\clang++.exe
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+CMAKE_MAKE_PROGRAM:FILEPATH=<repo>/ricerca/.tools/ninja.exe
+CMAKE_GENERATOR:INTERNAL=Ninja
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: <repo>/ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin
+Configuration file: <repo>/ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.13.2
+2026-12-24T10:49:58.7080741Z
+
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1
+ID prodotto dal vecchio verificatore 20261224T105005366Z-T03-04, uscita 0.
+Cinque gruppi superati, 7757 ms. Riepilogo in verifica.json.
+SHA-256 verifica.json 702b79d36d74063a7d3d4ada30ea2c0d6f0f5c6a52bfdebcb151365e64b556b3
+Conservati qui i log essenziali della nuova esecuzione. Suite completa locale accanto al riferimento.

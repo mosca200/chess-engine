@@ -1,0 +1,42 @@
+{
+  "raw": {
+    "request": {
+      "position": "position startpos",
+      "go": "go mate 1",
+      "stopAfterMs": 250,
+      "timeoutMs": 2250
+    },
+    "response": {
+      "lines": [
+        "info depth 1 score cp 24 nodes 21 time 1 pv b1c3",
+        "info depth 2 score cp 0 nodes 81 time 1 pv b1c3",
+        "info depth 3 score cp 24 nodes 607 time 2 pv b1c3",
+        "info depth 4 score cp 0 nodes 2075 time 5 pv b1c3",
+        "info depth 5 score cp 18 nodes 12254 time 18 pv b1c3",
+        "info depth 6 score cp 0 nodes 54291 time 87 pv b1c3",
+        "info string total nodes 156655 qnodes 128392 time 254 tthits 11631 ttbytes 125829120 peakbytes 130416640 mode AlphaBeta probes 0 researches 0 evaluations 118924 decisions 6 open 0 questions 0 interrupted 0",
+        "bestmove b1c3"
+      ],
+      "ns": 254682700,
+      "stopNs": 254351300
+    },
+    "recovery": {
+      "lines": [
+        "info depth 1 score cp 24 nodes 21 time 0 pv b1c3",
+        "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+        "info string total nodes 81 qnodes 59 time 0 tthits 0 ttbytes 125829120 peakbytes 130424832 mode AlphaBeta probes 0 researches 0 evaluations 59 decisions 2 open 0 questions 0 interrupted 0",
+        "bestmove b1c3"
+      ],
+      "ns": 629400
+    }
+  },
+  "summary": {
+    "go": "go mate 1",
+    "timeoutMs": 250,
+    "forcedStop": true,
+    "elapsedMs": 254.6827,
+    "depth": 6,
+    "rejected": false,
+    "recoveryMove": "b1c3"
+  }
+}
