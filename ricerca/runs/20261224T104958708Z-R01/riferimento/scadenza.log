@@ -1,0 +1,11 @@
+node ricerca/archivio/scadenza.mjs
+AlphaBeta esatto=32 d1 a1e1 scadenza=1ms alla visita 32 d1 a1e1 interrotte=0
+PVS esatto=40 d1 a1e1 scadenza=1ms alla visita 40 d1 a1e1 interrotte=0
+Soglia esatto=46 d1 a1e1 scadenza=1ms alla visita 46 d0 a1d1 interrotte=1
+Uscita 0
+
+node ricerca/banco/test/trasporto.mjs
+OK · sessione UCI, barriere, riavvio, timeout, chiusura, duplicati e guasti del processo
+OK · partita, storia, matto, reclamo, limite, colori invertiti, PGN e copie alterate
+OK · go mate 1, arresto esterno, diagnostica, recupero, latenza e sforamenti simulati
+Uscita 0
