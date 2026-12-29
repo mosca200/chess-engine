@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "id": "20261229T140529307Z-R01-REV1/confronto",
+  "stage": "verifica",
+  "git": {
+    "commit": "b9582db9359201d34bf8e9f68f0969095eeaa80e",
+    "changes": []
+  },
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192
+  },
+  "executables": {
+    "old": {
+      "path": "ricerca/.tools/rev1/r01.exe",
+      "sha256": "d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d"
+    },
+    "new": {
+      "path": "ricerca/build/motore.exe",
+      "sha256": "583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3"
+    }
+  },
+  "suite": {
+    "id": "R01-REV1-suite",
+    "buildHash": "6611519f45a472e65ec58a2af3c57792e7f59dbdf7170d9ec37165fe73f76f33",
+    "reportHash": "fab449230298a5e78793d94615daed9f1da5db4abcef01d66aa848af4e1918d9"
+  },
+  "files": {
+    "plan": "ricerca/banco/piani/r01-rev1.json",
+    "sample": "ricerca/banco/campioni/r01-rev1.jsonl",
+    "sha256": {
+      "laboratorio/tattica/node_modules/chess.js/dist/cjs/chess.js": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+      "laboratorio/tattica/node_modules/chess.js/package.json": "36a258fdfb5e76d0816bf2b63dab3c917a0a8652f943da0e6be7e9b543765dfd",
+      "laboratorio/tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+      "ricerca/banco/campioni/r01-rev1.jsonl": "a1cfa4e3bbc4d068764111afbad69fff547759f990f0d82c5f64b4d89b63c834",
+      "ricerca/banco/confronto.mjs": "9df3cd5d2d2f616622392c77301efe54317a9cd981055e0684d21b00e74ef6ca",
+      "ricerca/banco/grezzi.mjs": "c1f2faaf2986cc39d13b026b647bcd2e33051df2aad927d6d6ace0c84139ce95",
+      "ricerca/banco/manifesto.mjs": "bf987d65d2622f56db67a533fc6f97d823d2c03f653701cfb79fe0a221ec19fc",
+      "ricerca/banco/orologi.mjs": "33ef1ec87a764ebc469c0ae248c409e935a864e123a253073cf9c163fdd2a69e",
+      "ricerca/banco/partite.mjs": "405b2a318cc13f1f707c94f7b1f0975801a6d38aaf2b153a881de2b0d932b4e3",
+      "ricerca/banco/piani/r01-rev1.json": "a9d3972666c2c2df481673f94a66de3efebc900ac3d73c0c69de8e95104a740a",
+      "ricerca/banco/piano.mjs": "93aa8fb91d3462a9f5dbc53a33db4f734b06400ca1e131241d99691b439b84b1",
+      "ricerca/banco/profilo.mjs": "316693879cfcd8aeeaafb0e4edf90085720c6510cdb580032074699dc15711f2",
+      "ricerca/banco/prova.mjs": "b59006400a44abfc544515784017ab2711bc597cfaee5febd80cb9bc50cab4b5",
+      "ricerca/banco/raccolta.mjs": "d697d91496d74808ba9ce2e2066677717b0907e242fc88f4b9f07ec485da3316",
+      "ricerca/banco/resoconto.mjs": "28e835bcec2a0c3b786feed78987991e470c263210dfabf96bd07222859c26ab",
+      "ricerca/banco/risposta.mjs": "c461479986fa8fb9c04247cac1e6a3958498b6b15d04bc3c888f717a63f9527d",
+      "ricerca/banco/sessione.mjs": "12ef9b1341f1fbe5c3838da13af8750fc474317ba052c34fd8204e820ee084c5",
+      "ricerca/banco/statistiche.mjs": "a50c27194842133c6314e335c63da34435a1a63632770d2f17e0424d69e4403a"
+    }
+  },
+  "plan": {
+    "version": 2,
+    "title": "R01-REV1 · Confronto con R01",
+    "reference": {
+      "commit": "469a1678607b6835d2d6080edd58ba1af3806561",
+      "sha256": "d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d"
+    },
+    "sample": "../campioni/r01-rev1.jsonl",
+    "count": 1,
+    "threads": 1,
+    "ttBytes": 125829120,
+    "timeoutMs": 3000,
+    "phases": {
+      "verifica": [
+        "identity",
+        "edges",
+        "mate"
+      ]
+    },
+    "configurations": {
+      "PVS": {
+        "mode": "PVS",
+        "reuse": false
+      }
+    },
+    "identity": {
+      "go": "go depth 2",
+      "ignore": [
+        "time",
+        "peakbytes",
+        "ns"
+      ]
+    },
+    "edges": {
+      "positions": [
+        {
+          "id": "inizio",
+          "position": "position startpos"
+        },
+        {
+          "id": "matto",
+          "position": "position fen 7k/6Q1/6K1/8/8/8/8/8 b - - 0 1"
+        },
+        {
+          "id": "stallo",
+          "position": "position fen 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1"
+        },
+        {
+          "id": "settantacinque",
+          "position": "position fen 7k/8/5KQ1/8/8/8/8/8 w - - 150 76"
+        }
+      ],
+      "commands": [
+        "go nodes 0",
+        "go nodes 1",
+        "go nodes 4096",
+        "go depth 2"
+      ],
+      "targeted": []
+    },
+    "mate": {
+      "command": "go mate 1",
+      "timeoutMs": 250,
+      "expect": {
+        "old": "refused",
+        "new": "refused"
+      }
+    }
+  },
+  "sample": [
+    {
+      "id": "iniziale-fen",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+    }
+  ],
+  "calendar": {
+    "sha256": "adb42f6648551813040ed81cad3295e33ccc5c20915a9f846ea1f11b55bac19b",
+    "programHash": "fcb3c1ea3daf30bd1e370c850534d1b3f511c06c936cbc632c0b44f1ea7b6d45",
+    "counts": {
+      "identity": 1,
+      "edges": 16,
+      "mate": 2
+    }
+  },
+  "commands": {
+    "congela": "node ricerca/banco/prova.mjs congela 20261229T140529307Z-R01-REV1/confronto ricerca/banco/piani/r01-rev1.json verifica R01-REV1-suite ricerca/.tools/rev1/r01.exe ricerca/build/motore.exe",
+    "esegui": "node ricerca/banco/prova.mjs esegui 20261229T140529307Z-R01-REV1/confronto",
+    "rapporto": "node ricerca/banco/prova.mjs rapporto 20261229T140529307Z-R01-REV1/confronto",
+    "verifica": "node ricerca/banco/prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto"
+  },
+  "frozen": "2026-12-29T14:10:27.005Z"
+}

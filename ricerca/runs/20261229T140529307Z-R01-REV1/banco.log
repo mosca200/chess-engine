@@ -1,0 +1,66 @@
+> node ricerca/banco/test/grezzi.mjs
+OK · dati a flusso, membri gzip, ripetizioni, sigilli, copie alterate o troncate e interruzioni
+uscita 0
+
+> node ricerca/banco/test/statistiche.mjs
+OK · tempi appaiati, repliche unite, bootstrap comune, margine, memoria e controlli negativi
+uscita 0
+
+> node ricerca/banco/test/trasporto.mjs
+OK · sessione UCI, barriere, riavvio, timeout, chiusura, duplicati e guasti del processo
+OK · partita, storia, matto, reclamo, limite, colori invertiti, PGN e copie alterate
+OK · go mate 1, arresto esterno, diagnostica, recupero, latenza e sforamenti simulati
+uscita 0
+
+> node ricerca/banco/test/profilo.mjs
+Profilo sintetico verificato per livello, metodo, distribuzione, esempi e controlli negativi.
+uscita 0
+
+> node ricerca/archivio/ripristina.mjs
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+1.13.2
+Git d5894d75ffe76d24f8d91b0f28375b1e92ff30f3 · 14 sorgenti verificati · C++20 Release -O3 -DNDEBUG
+SHA-256 compilazione decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e
+SHA-256 suite storica decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e
+Riferimento verificato .\ricerca\.tools\ripristino\d5894d7\motore.exe
+uscita 0
+
+> node ricerca/banco/test/manifesto.mjs ricerca/banco/piani/r01.json finale R01-REV1-suite ricerca/.tools/ripristino/d5894d7/motore.exe
+OK · binari distinti, provenienza, immutabilità, calendario, suite e riapertura senza eseguibili
+uscita 0
+
+> node ricerca/banco/test/prova.mjs R01-REV1-suite ricerca/.tools/ripristino/d5894d7/motore.exe
+2026-12-29T14:09:17.072Z identity 1
+2026-12-29T14:09:17.183Z edges 3
+OK · sessioni, acquisizione unica, rigioco e rifiuto del rapporto alterato
+uscita 0
+
+> Copy-Item -LiteralPath ricerca/.tools/ripristino/d5894d7/motore.exe -Destination ricerca/.tools/rev1/d5894d7.exe -ErrorAction Stop
+node ricerca/banco/test/confronto.mjs ricerca/banco/piani/r01.json ricerca/.tools/ripristino/d5894d7/motore.exe ricerca/.tools/rev1/d5894d7.exe
+Autoprova su due copie distinte del medesimo riferimento decf26760a5f1fbe4844e1da386c5e5bd69756d8b697a9f6eb4aa7f8d241817e
+Piano e87345c088b41a548af49d8b0c746c760a0d5e91b640a712761d258b4af6dba0 programma e FEN f41ccb67d892826420e5314e0ae35755a21662e064d1898c488af7d4fcd20d64
+FEN e liste legali verificate 320
+identity 2240 7fa761c5793aab5c0b45fe8349cd04fea3e31d2b5b3125e514f06204f1e324e7
+trace 28 1eee1b91c976472ccd271bdf0f4cfa46e974e705e7a026db4ef6f4f99fb7c0fe
+edges 290 c71af959229143770fe3eefdcc957734cc7da28e56d3f7a439f721efcbdb50a8
+mate 2 08f838c4e0e7ca25feecd2dff29b52c0e4a83cf21819e0c7dde2fafc5f4825e7
+clocks 1 5245bbefa56b8eecad15993a17bcbac2841acac1543ab72cecf3557dac443f53
+games 1 cb6feefbb366a4078cd44514cfb47eddc56eb5c44be022c1806bef37daa4e9ed
+profile 640 b77b6a1cd2874e255ef37a7e553cbeae4762dfdb630d7d07f901329e35386031
+warmup 8 0af01cc0b7de8fb23e77f758a8f607f0878479e6c30db3dad65eca2179fc7a92
+time 5120 d5b648957c8111e441c5dc2ef910659c7c4f9e60a198e5cf956f1ed01c6386e6
+infilata PVS go nodes 3 probe a1d1 0 3
+infilata PVS go nodes 12 research a1d1 0 12
+promozione PVS go nodes 62 research c7c8r 1 62
+infilata Soglia go nodes 10 question a1d1 0 10
+promozione Soglia go nodes 12 question c7c8r 1 12
+pedoni SogliaConferma go nodes 155 question c2d3 3 155
+pedoni SogliaConferma+ go nodes 388 question c2d3 3 388
+inizio AlphaBeta go nodes 20 d0 b1c3 0 20
+inizio AlphaBeta go nodes 21 d1 b1c3 1 21
+inizio PVS go nodes 21 d1 b1c3 1 21
+Copia alterata rilevata {"request":{"id":"pedoni","code":"AlphaBeta","position":"position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1","go":"go depth 4","options":["setoption name SearchMode value AlphaBeta","setoption name ReuseDefense value false","setoption name TraceQuestions value true"]},"line":2,"old":"info depth 2 score cp 15 nodes 32 time 0 pv c2d3","new":"info depth 2 score cp 15 nodes 33 time 0 pv c2d3"}
+Autoprova OK, coppie 17 manomissioni rifiutate 28
+uscita 0

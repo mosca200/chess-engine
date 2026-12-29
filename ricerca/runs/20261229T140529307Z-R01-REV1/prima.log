@@ -1,0 +1,80 @@
+> & .\ricerca\.tools\llvm-mingw-20261215-ucrt-x86_64\bin\clang++.exe -O3 -std=c++20 -DNDEBUG -static -Iricerca/src ricerca/tests/modules/protocol.cpp ricerca/build/libprotocollo.a ricerca/build/libscacchi.a -lpsapi -o ricerca/.tools/rev1/modulo-prima.exe
+if ($LASTEXITCODE) {throw 'Build del modulo'}
+& .\ricerca\.tools\rev1\modulo-prima.exe
+exit $LASTEXITCODE
+Manca il rifiuto del comando
+uscita 1
+
+> node ricerca/banco/test/orologi-uci.mjs ricerca/.tools/rev1/r01.exe
+position startpos go btime 1200 stop esterno true 265.062 ms bestmove b1c3 readyok, recupero PVS Summary d2 b1c3
+position startpos go winc 30 stop esterno true 253.980 ms bestmove b1c3 readyok, recupero PVS Summary d2 b1c3
+position startpos go movestogo 30 stop esterno true 251.520 ms bestmove b1c3 readyok, recupero PVS Summary d2 b1c3
+position startpos go wtime 1200 bestmove b1c3 visite 28112
+position startpos go wtime 0 bestmove b1c3 visite 0
+position startpos moves e2e4 go wtime 1200 stop esterno true 257.200 ms bestmove b8c6 readyok, recupero PVS Summary d2 b8c6
+position startpos moves e2e4 go binc 30 stop esterno true 252.973 ms bestmove b8c6 readyok, recupero PVS Summary d2 b8c6
+position startpos moves e2e4 go btime 1200 bestmove b8c6 visite 26180
+position startpos moves e2e4 go btime 0 bestmove b8c6 visite 0
+go btime 1200 nodes 1 stop esterno false bestmove b1c3
+go winc 30 depth 2 stop esterno false bestmove b1c3
+go movestogo 30 movetime 25 stop esterno false bestmove b1c3
+go stop esterno true bestmove b1c3
+go infinite stop esterno true bestmove b1c3
+go btime 1200 infinite stop esterno true bestmove b1c3
+Rifiuto assente o non conforme per go btime 1200, go winc 30, go movestogo 30, go wtime 1200, go binc 30
+uscita 1
+
+node ricerca/banco/test/terminali.mjs ricerca/.tools/rev1/r01.exe
+SHA-256 d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d
+matto go nodes 0 checkmate 0000 visite 0 livelli 0
+matto go nodes 1 checkmate 0000 visite 1 livelli 0
+matto go nodes 4096 checkmate 0000 visite 1 livelli 0
+ERRORE matto go nodes 4096  Budget di visite inatteso
+matto go depth 2 checkmate 0000 visite 1 livelli 0
+stallo go nodes 0 stalemate 0000 visite 0 livelli 0
+stallo go nodes 1 stalemate 0000 visite 1 livelli 0
+stallo go nodes 4096 stalemate 0000 visite 1 livelli 0
+ERRORE stallo go nodes 4096  Budget di visite inatteso
+stallo go depth 2 stalemate 0000 visite 1 livelli 0
+settantacinque go nodes 0 75 moves g6e4 visite 0 livelli 0
+settantacinque go nodes 1 75 moves g6e4 visite 1 livelli 0
+settantacinque go nodes 4096 75 moves g6e4 visite 1 livelli 0
+ERRORE settantacinque go nodes 4096  Budget di visite inatteso
+settantacinque go depth 2 75 moves g6e4 visite 1 livelli 0
+ERRORE inizio go depth 2 falsoStallo accettato
+ERRORE cinquanta go depth 2 falsoTermine accettato
+ERRORE triplice go depth 2 falsoTermine accettato
+ERRORE libera go depth 2 falsoTermine accettato
+ERRORE settantacinque go depth 2 causaErrata accettato
+ERRORE settantacinque go depth 2 causaRipetuta accettato
+ERRORE settantacinque go depth 2 visitaErrata accettato
+ERRORE settantacinque go depth 2 livelloFittizio accettato
+Risposte valide accettate 18 coppie alterate respinte 4 scostamenti 11
+Uscita 1
+
+> node --test --test-reporter=spec ricerca/banco/test/annunci.mjs
+V1, secondo record di finale/grezzi/mate.jsonl.gz come old · Comportamento storico inatteso
+✖ Annunci in acquisizione e rilettura con R01 su entrambi i lati (72.3083ms)
+✖ Profilo obbligatorio per il candidato quando previsto dal calendario (5.7092ms)
+✔ go mate 1 in v1 conserva timeout/timeout in parita e timeout/refused in finale (80.0057ms)
+✖ go mate 1 in v2 esige timeout/timeout, inclusi stop, diagnostica e ripartenza (28.6307ms)
+✖ go mate 1 in v2 esige timeout/refused, inclusi stop, diagnostica e ripartenza (28.0601ms)
+✖ go mate 1 in v2 esige refused/refused, inclusi stop, diagnostica e ripartenza (19.3312ms)
+✔ Il piano v2 rifiuta attese mancanti, ambigue o sconosciute (0.7246ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 2
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 360.9666
+  AssertionError [ERR_ASSERTION]: Identificazione e opzioni storiche
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+    assert(['refused', 'timeout'].includes(expect))
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+    assert(['refused', 'timeout'].includes(expect))
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+    assert(['refused', 'timeout'].includes(expect))
+Codice di uscita 1

@@ -1,3 +1,22 @@
+# R01-REV1 · Quattro correzioni pronte per il riesame
+
+**29 dicembre 2026.** [Intervento b9582db](https://github.com/mosca200/chess-engine/commit/b9582db9359201d34bf8e9f68f0969095eeaa80e) sul [mandato 03446f6](https://github.com/mosca200/chess-engine/blob/03446f640cefe77992c1149dc31e642f1f2dbfe5/ORCHESTRATORE.md). Il riferimento è `469a167`, ricompilato e conservato prima di cambiare il parser. Nel motore cambia soltanto [readGo](src/uci/parser.cpp). Algoritmi, pesi, TT, opzioni e valori predefiniti restano quelli di R01.
+
+[Rapporto e comandi](runs/20261229T140529307Z-R01-REV1/RAPPORTO.md) · [Prima](runs/20261229T140529307Z-R01-REV1/prima.log) · [Dopo](runs/20261229T140529307Z-R01-REV1/dopo.log) · [Suite](runs/R01-REV1-suite/verifica.json) · [Piano](banco/piani/r01-rev1.json) · [Confronto](runs/20261229T140529307Z-R01-REV1/confronto/derivati/risultati.md) · [Rilettura senza eseguibili](runs/20261229T140529307Z-R01-REV1/senza-eseguibili.log)
+
+| Controllo | Prima | Dopo |
+|---|---|---|
+| Orologi | I cinque comandi incompleti richiedevano uno stop esterno a 250 ms. | Cinque rifiuti con diagnostica e un solo `bestmove 0000`. Cinque `readyok` e ripartenze legali a d2 sulla stessa posizione in PVS con profilo Summary. Dieci controlli validi. |
+| Terminali | Tre falsi errori a 4.096 visite. Uno stallo inventato aggirava la verifica a d2. | Il banco calcola la causa dalla posizione e dalla storia. Sui due eseguibili, per ciascuno, 21 risposte valide accettate e 12 alterazioni respinte. |
+| Annunci | Due cataloghi moderni uguali erano respinti. | Acquisizione e rilettura accettano R01 come riferimento e l’aggiunta storica di ProfileSearch. Le alterazioni del catalogo vengono respinte. |
+| `go mate 1` | `old` doveva sempre attendere lo stop. | Il piano v2 fissa l’attesa per ogni eseguibile. Provate le tre coppie richieste. Il piano v1 conserva le attese storiche. |
+
+La Release supera 11 gruppi, 92 comandi UCI su 92 e 13 arresti nella suite standard. Il confronto congelato conta una coppia ordinaria, 16 confronti di confine e due rifiuti di `go mate 1` con recupero a d2. Nessuna divergenza deterministica. Riletti byte per byte i prodotti di `parita` e `finale` e confermata la continuità. I tempi delle campagne storiche provengono dai loro dati originali.
+
+Nessun controllo obbligatorio aperto. Nessun nuovo esperimento o addestramento. L’incarico si ferma qui per il riesame. Il testo seguente documenta la consegna precedente.
+
+---
+
 # R01 · Refactor completato per il riesame del direttore
 
 **24 dicembre 2026.** Il motore conserva l'albero misurato e le decisioni. Entrambi i controlli di costo sono superati. Il tempo totale scende del **7,17% in PVS** e del **7,28% in SogliaConferma**. AlphaBeta resta la modalità predefinita. PVS è il riferimento, SogliaConferma senza riuso il controllo. Soglia e SogliaU3 rimangono disponibili. Il direttore ha archiviato il riuso sistematico delle difese dopo T03-04. `ReuseDefense` resta spento.

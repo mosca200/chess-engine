@@ -39,7 +39,7 @@ Per cambiare la scelta della domanda intervenire nel selettore e nella configura
 
 ## Banco di ricerca
 
-[banco/prova.mjs](banco/prova.mjs) è l'ingresso comune per confronto fra eseguibili, tempi, profilo, orologi e partite. Il [piano R01](banco/piani/r01.json) referenzia un [campione autonomo](banco/campioni/sviluppo.jsonl). Ogni riga del campione ha `id`, `fen` e, se serve, `group`. Per una nuova prova preparare un altro piano mantenendo la versione dello schema. Scegliere profondità, metodi, posizioni, regole di confronto, semi e fasi prima del congelamento. I casi speciali possono includere un comando `position ... moves ...` con storia.
+[banco/prova.mjs](banco/prova.mjs) è l'ingresso comune per confronto fra eseguibili, tempi, profilo, orologi e partite. Il [piano R01](banco/piani/r01.json) referenzia un [campione autonomo](banco/campioni/sviluppo.jsonl). Ogni riga del campione ha `id`, `fen` e, se serve, `group`. Per una nuova prova preparare un altro piano con le attese esplicite della versione 2. Scegliere profondità, metodi, posizioni, regole di confronto, semi e fasi prima del congelamento. I casi speciali possono includere un comando `position ... moves ...` con storia.
 
 Per verificare le due raccolte pubblicate eseguire dalla radice i comandi seguenti. Servono Node e le dipendenze del lockfile. La lettura non richiede build, eseguibili UCI o campagne precedenti.
 
@@ -73,6 +73,32 @@ node .\ricerca\banco\prova.mjs verifica $id
 - [Controllo](banco/confronto.mjs) delle righe, dei livelli, dei contatori e della legalità. [Orologi](banco/orologi.mjs) e [arbitro](banco/partite.mjs) usano lo stesso trasporto. Le partite mantengono la storia completa e il PGN viene riletto.
 - [Ricostruzione](banco/resoconto.mjs) a flusso con [analisi appaiata](banco/statistiche.mjs) e [profilo](banco/profilo.mjs). `rapporto` crea `derivati` se manca. Su prodotti già presenti, sia `rapporto` sia `verifica` esigono identità byte per byte dopo il ricalcolo in memoria. `verifica` richiede tutti i prodotti e i sigilli. Gli ID sono sempre espliciti.
 
+### R01-REV1 · Orologi, terminali e due eseguibili recenti
+
+Il [piano minimo](banco/piani/r01-rev1.json) usa `version: 2`. Se una fase contiene `mate`, il campo `mate.expect` deve avere esattamente due chiavi, `old` e `new`. Ciascuna ammette `timeout` per un motore che richiede lo stop esterno o `refused` per il rifiuto immediato con diagnostica e un solo `bestmove 0000`. In entrambi i casi si verifica la ripartenza a d2. In v1 il riferimento storico richiede lo stop e il candidato segue `mate.expect[fase]`. I piani pubblicati conservano lo schema originale.
+
+[Acquisizione e rilettura](banco/resoconto.mjs) verificano entrambi i cataloghi di Ricerca 0.1. Sono ammessi due annunci identici, storici o moderni, e il passaggio dal catalogo storico a quello con `ProfileSearch`. La fase di profilo richiede il catalogo moderno del candidato. Altre differenze, opzioni duplicate, rimozioni dal candidato e cambi dei valori predefiniti sono errori.
+
+Nei confronti deterministici il [banco](banco/confronto.mjs) ricava il termine dalla [posizione e dalla storia](banco/piano.mjs), con chiave normalizzata anche per la presa en passant. Per le radici terminali richiede la causa corretta, zero livelli, una visita (zero con `go nodes 0`) e una riserva legale quando disponibile. Le patte reclamabili non esentano dai controlli ordinari. Una radice ordinaria deve completare la profondità o consumare le visite richieste. Inserire le posizioni terminali in `edges` e riservare la fase di profilo a radici con livelli effettivamente completati.
+
+Dopo il ripristino delle dipendenze si può [rileggere la prova pubblicata](runs/20261229T140529307Z-R01-REV1/confronto/derivati/risultati.md) senza motori. Per ripeterla da zero, inclusi riferimento separato, build Release e controlli prima e dopo, seguire il [registro dei comandi](runs/20261229T140529307Z-R01-REV1/RAPPORTO.md).
+
+```powershell
+node .\ricerca\banco\prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto
+if ($LASTEXITCODE) { throw 'Confronto R01-REV1 non riproducibile' }
+node --test --test-reporter=spec .\ricerca\banco\test\annunci.mjs
+if ($LASTEXITCODE) { throw 'Annunci o attese errati' }
+```
+
+Dopo la build corrente, eseguire le due regressioni sul processo reale.
+
+```powershell
+node .\ricerca\banco\test\orologi-uci.mjs .\ricerca\build\motore.exe
+if ($LASTEXITCODE) { throw 'Orologi o ripartenze errati' }
+node .\ricerca\banco\test\terminali.mjs .\ricerca\build\motore.exe
+if ($LASTEXITCODE) { throw 'Controllo dei terminali fallito' }
+```
+
 ## Posizione e arbitro
 
 - [Il generatore](src/position/legal.cpp) produce mosse pseudo-legali e verifica la sicurezza del re sulla scacchiera modificata. `make` e `undo` salvano e ripristinano l'intero stato. `play` convalida la mossa e rifiuta continuazioni da posizioni concluse. Perft percorre le mosse legalmente eseguibili sulla scacchiera senza fermarsi ai reclami o alle patte automatiche.
@@ -84,6 +110,7 @@ node .\ricerca\banco\prova.mjs verifica $id
 - Dopo il controllo di matto e stallo, il motore riconosce la patta anche quando **tutte** le mosse legali lasciano subito uno dei materiali morti elencati. Il criterio usa la lista completa prima di selezionare le mosse di quiescenza. Basta escludere dal conteggio il pezzo catturato, poiché un alfiere resta su case dello stesso colore. Una mossa tranquilla conserva il materiale, una presa en passant lascia un pedone e una promozione offre anche la donna. La prova si ferma a una semimossa. Può non riconoscere blocchi, stalli forzati o sequenze più lunghe. Perft continua a usare `legal`, `make` e `undo` anche quando `play` rifiuta la continuazione della partita.
 - Un comando UCI `position` errato invalida la posizione precedente. Il motore diagnostica l'errore e rifiuta ogni `go` senza avviare la ricerca, emettendo una diagnostica e un solo `bestmove 0000`. `isready` rimane disponibile. Un nuovo `position` valido ripristina il gioco e `ucinewgame` reimposta la posizione iniziale.
 - Un `go` rifiutato per parametro mancante o numerico non valido, per esempio `go nodes xyz`, riceve una diagnostica e un solo `bestmove 0000`. La posizione e la modalità selezionata restano disponibili.
+- Se `go` contiene campi di orologio, occorre il tempo del giocatore al tratto (`wtime` o `btime`) oppure almeno uno fra `depth`, `nodes`, `movetime` e `infinite`. Zero è un tempo residuo valido. Col Bianco, `go btime 1200` produce `info string errore orologio mancante per il lato al tratto` e `bestmove 0000` senza avviare il calcolo. Sono validi `go btime 1200 nodes 1` e `go wtime 0`. Il rifiuto lascia intatte posizione e opzioni. Restano validi anche `go` senza parametri e `go infinite` con `stop`.
 - Limite noto sulla FEN `7k/8/8/p1p1p1p1/P1P1P1P1/8/8/K7 w - - 0 1`. Il [test](tests/modules/position.cpp) visita 1.152 configurazioni raggiungibili di re e turno senza scacco. Il motore mantiene `Ongoing` perché la verifica locale del materiale non riconosce quel muro.
 
 ## Modalità di ricerca UCI

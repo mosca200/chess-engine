@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "digest": "2463693e3580e792de31394af5f6b1342ae24db4e8a16cc55de2cc32e042beed",
+  "stage": "verifica",
+  "rows": {
+    "identity": 1,
+    "edges": 16,
+    "mate": 2
+  },
+  "differences": 0,
+  "identity": {
+    "PVS": {
+      "pairs": 1,
+      "nodes": 81,
+      "qnodes": 59,
+      "tthits": 0,
+      "evaluations": 59,
+      "probes": 57,
+      "researches": 0,
+      "decisions": 2,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    }
+  },
+  "edges": {
+    "commands": {
+      "go nodes 0": {
+        "pairs": 4,
+        "nodes": 0,
+        "qnodes": 0,
+        "tthits": 0,
+        "evaluations": 0,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 1": {
+        "pairs": 4,
+        "nodes": 4,
+        "qnodes": 0,
+        "tthits": 0,
+        "evaluations": 0,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 4096": {
+        "pairs": 4,
+        "nodes": 4099,
+        "qnodes": 2937,
+        "tthits": 296,
+        "evaluations": 2813,
+        "probes": 281,
+        "researches": 0,
+        "decisions": 4,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go depth 2": {
+        "pairs": 4,
+        "nodes": 84,
+        "qnodes": 59,
+        "tthits": 0,
+        "evaluations": 59,
+        "probes": 57,
+        "researches": 0,
+        "decisions": 2,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      }
+    },
+    "consecutive": 0,
+    "targeted": []
+  },
+  "mate": {
+    "old": {
+      "go": "go mate 1",
+      "timeoutMs": 250,
+      "forcedStop": false,
+      "elapsedMs": 0.1462,
+      "depth": 0,
+      "rejected": true,
+      "recoveryMove": "b1c3"
+    },
+    "new": {
+      "go": "go mate 1",
+      "timeoutMs": 250,
+      "forcedStop": false,
+      "elapsedMs": 0.1817,
+      "depth": 0,
+      "rejected": true,
+      "recoveryMove": "b1c3"
+    }
+  }
+}

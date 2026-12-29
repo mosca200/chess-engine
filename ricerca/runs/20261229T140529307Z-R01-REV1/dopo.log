@@ -1,0 +1,75 @@
+> .\ricerca\build\modulo_protocol.exe
+OK catalogo, parsing, orologi, storia, limiti, osservatori, profilo JSON, formati e sessione UCI
+uscita 0
+
+> node ricerca/banco/test/orologi-uci.mjs ricerca/build/motore.exe
+position startpos go btime 1200 stop esterno false 0.219 ms bestmove 0000 readyok, recupero PVS Summary d2 b1c3
+position startpos go winc 30 stop esterno false 0.085 ms bestmove 0000 readyok, recupero PVS Summary d2 b1c3
+position startpos go movestogo 30 stop esterno false 0.085 ms bestmove 0000 readyok, recupero PVS Summary d2 b1c3
+position startpos go wtime 1200 bestmove b1c3 visite 21274
+position startpos go wtime 0 bestmove b1c3 visite 0
+position startpos moves e2e4 go wtime 1200 stop esterno false 0.093 ms bestmove 0000 readyok, recupero PVS Summary d2 b8c6
+position startpos moves e2e4 go binc 30 stop esterno false 0.082 ms bestmove 0000 readyok, recupero PVS Summary d2 b8c6
+position startpos moves e2e4 go btime 1200 bestmove g8f6 visite 23056
+position startpos moves e2e4 go btime 0 bestmove b8c6 visite 0
+go btime 1200 nodes 1 stop esterno false bestmove b1c3
+go winc 30 depth 2 stop esterno false bestmove b1c3
+go movestogo 30 movetime 25 stop esterno false bestmove b1c3
+go stop esterno true bestmove b1c3
+go infinite stop esterno true bestmove b1c3
+go btime 1200 infinite stop esterno true bestmove b1c3
+OK · cinque rifiuti singoli senza ricerca, cinque recuperi e dieci controlli validi
+uscita 0
+
+node ricerca/banco/test/terminali.mjs ricerca/.tools/rev1/r01.exe
+SHA-256 d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d
+matto go nodes 0 checkmate 0000 visite 0 livelli 0
+matto go nodes 1 checkmate 0000 visite 1 livelli 0
+matto go nodes 4096 checkmate 0000 visite 1 livelli 0
+matto go depth 2 checkmate 0000 visite 1 livelli 0
+stallo go nodes 0 stalemate 0000 visite 0 livelli 0
+stallo go nodes 1 stalemate 0000 visite 1 livelli 0
+stallo go nodes 4096 stalemate 0000 visite 1 livelli 0
+stallo go depth 2 stalemate 0000 visite 1 livelli 0
+settantacinque go nodes 0 75 moves g6e4 visite 0 livelli 0
+settantacinque go nodes 1 75 moves g6e4 visite 1 livelli 0
+settantacinque go nodes 4096 75 moves g6e4 visite 1 livelli 0
+settantacinque go depth 2 75 moves g6e4 visite 1 livelli 0
+Risposte valide accettate 21 coppie alterate respinte 12 scostamenti 0
+Uscita 0
+
+> node ricerca/banco/test/terminali.mjs ricerca/build/motore.exe
+SHA-256 583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3
+matto go nodes 0 checkmate 0000 visite 0 livelli 0
+matto go nodes 1 checkmate 0000 visite 1 livelli 0
+matto go nodes 4096 checkmate 0000 visite 1 livelli 0
+matto go depth 2 checkmate 0000 visite 1 livelli 0
+stallo go nodes 0 stalemate 0000 visite 0 livelli 0
+stallo go nodes 1 stalemate 0000 visite 1 livelli 0
+stallo go nodes 4096 stalemate 0000 visite 1 livelli 0
+stallo go depth 2 stalemate 0000 visite 1 livelli 0
+settantacinque go nodes 0 75 moves g6e4 visite 0 livelli 0
+settantacinque go nodes 1 75 moves g6e4 visite 1 livelli 0
+settantacinque go nodes 4096 75 moves g6e4 visite 1 livelli 0
+settantacinque go depth 2 75 moves g6e4 visite 1 livelli 0
+Risposte valide accettate 21 coppie alterate respinte 12 scostamenti 0
+uscita 0
+
+> node --test --test-reporter=spec ricerca/banco/test/annunci.mjs
+V1, secondo record di finale/grezzi/mate.jsonl.gz come old · Comportamento storico inatteso
+✔ Annunci in acquisizione e rilettura con R01 su entrambi i lati (67.2641ms)
+✔ Profilo obbligatorio per il candidato quando previsto dal calendario (0.5803ms)
+✔ go mate 1 in v1 conserva timeout/timeout in parita e timeout/refused in finale (49.5354ms)
+✔ go mate 1 in v2 esige timeout/timeout, inclusi stop, diagnostica e ripartenza (24.8729ms)
+✔ go mate 1 in v2 esige timeout/refused, inclusi stop, diagnostica e ripartenza (21.9797ms)
+✔ go mate 1 in v2 esige refused/refused, inclusi stop, diagnostica e ripartenza (18.5195ms)
+✔ Il piano v2 rifiuta attese mancanti, ambigue o sconosciute (0.6847ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 286.8608
+Codice di uscita 0

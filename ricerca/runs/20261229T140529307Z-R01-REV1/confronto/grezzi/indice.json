@@ -1,0 +1,83 @@
+{
+  "start": "2026-12-29T14:10:29.022Z",
+  "greetings": {
+    "identity": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    },
+    "edges": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    }
+  },
+  "phases": {
+    "identity": {
+      "start": "2026-12-29T14:10:29.102Z",
+      "end": "2026-12-29T14:10:29.108Z",
+      "rows": 1
+    },
+    "edges": {
+      "start": "2026-12-29T14:10:29.188Z",
+      "end": "2026-12-29T14:10:29.214Z",
+      "rows": 16
+    },
+    "mate": {
+      "start": "2026-12-29T14:10:29.223Z",
+      "end": "2026-12-29T14:10:29.316Z",
+      "rows": 2
+    }
+  },
+  "end": "2026-12-29T14:10:29.471Z",
+  "version": 1,
+  "digest": "2463693e3580e792de31394af5f6b1342ae24db4e8a16cc55de2cc32e042beed",
+  "ok": true,
+  "files": {
+    "identity": {
+      "rows": 1,
+      "bytes": 363,
+      "sha256": "9bf8c3cc6fdc24e2242e700149561a4d9a45fa8542072ec2a75d73bda15aa3a1"
+    },
+    "edges": {
+      "rows": 16,
+      "bytes": 871,
+      "sha256": "f3a3b46def848ba44cf021edb35d9bc7af7a3628d30772934274637d87624505"
+    },
+    "mate": {
+      "rows": 2,
+      "bytes": 457,
+      "sha256": "5db3c56e83463afdf576c083ee028ada25427eeace1451d43d425c4875d9ce13"
+    }
+  }
+}
