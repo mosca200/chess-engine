@@ -1,0 +1,27 @@
+{
+  "head": "a491ea2d5fa94cf7c6659df53974a2c62508baf8",
+  "searches": 800,
+  "forced": 48,
+  "equalTraces": 400,
+  "completedLevels": 2073,
+  "completedRootCalls": 3385,
+  "interruptedAtRoot": 400,
+  "timesNs": {
+    "n": 400,
+    "stable": 18737111200,
+    "observed": 19783663200,
+    "percent": 5.585450119973667
+  },
+  "stableFirst": {
+    "n": 200,
+    "stable": 9430563200,
+    "observed": 9995849300,
+    "percent": 5.9941923723070945
+  },
+  "observedFirst": {
+    "n": 200,
+    "stable": 9306548000,
+    "observed": 9787813900,
+    "percent": 5.171261137856908
+  }
+}

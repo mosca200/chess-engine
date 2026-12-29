@@ -1,0 +1,56 @@
+> node ricerca/limiti/base.mjs congela
+Sorgenti 31bb84428e705cbc75035959a6d722e48648bb26 radici 400 SHA-256 0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42
+uscita 0
+
+> node ricerca/limiti/base.mjs verifica
+Sorgenti 31bb84428e705cbc75035959a6d722e48648bb26 radici 400 SHA-256 0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42
+uscita 0
+
+> node ricerca/limiti/banco.mjs acquisisci
+2026-12-29T22:54:12.911Z misure 100 / 800
+2026-12-29T22:54:17.987Z misure 200 / 800
+2026-12-29T22:54:22.890Z misure 300 / 800
+2026-12-29T22:54:28.027Z misure 400 / 800
+2026-12-29T22:54:32.694Z misure 500 / 800
+2026-12-29T22:54:37.284Z misure 600 / 800
+2026-12-29T22:54:41.957Z misure 700 / 800
+2026-12-29T22:54:46.655Z misure 800 / 800
+Parità su 400 radici, cambi 24
+2026-12-29T22:55:01.838Z giudice 10 / 48
+2026-12-29T22:55:09.412Z giudice 20 / 48
+2026-12-29T22:55:17.590Z giudice 30 / 48
+2026-12-29T22:55:25.370Z giudice 40 / 48
+uscita 0
+
+> node ricerca/limiti/riesame.mjs salva
+Parità su 400 radici, cambi 24
+{
+  head: 'a491ea2d5fa94cf7c6659df53974a2c62508baf8',
+  searches: 800,
+  forced: 48,
+  equalTraces: 400,
+  completedLevels: 2073,
+  completedRootCalls: 3385,
+  interruptedAtRoot: 400,
+  timesNs: {
+    n: 400,
+    stable: 18737111200,
+    observed: 19783663200,
+    percent: 5.585450119973667
+  },
+  stableFirst: {
+    n: 200,
+    stable: 9430563200,
+    observed: 9995849300,
+    percent: 5.9941923723070945
+  },
+  observedFirst: {
+    n: 200,
+    stable: 9306548000,
+    observed: 9787813900,
+    percent: 5.171261137856908
+  }
+}
+Favorevoli 2 sfavorevoli 1 neutri 21 incerti 0 saldo 1 per 100 0.25 peggiore per 100 0.25
+Concordanza tattica { n: 200, a: 176, b: 177, both: 176, neither: 23, lost: 0, gained: 1 } segnale non promettente
+uscita 0

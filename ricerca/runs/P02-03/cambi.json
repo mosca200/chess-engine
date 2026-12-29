@@ -1,0 +1,1883 @@
+[
+  {
+    "id": "O-Philidor_Defense-1",
+    "a": "f3d2",
+    "b": "e4f5",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "f3d2",
+        "order": 1,
+        "lower": 3,
+        "upper": 3,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 32632,
+            "nodes": 12254,
+            "value": 3,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "e4f5",
+        "order": 2,
+        "lower": 4,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 3,
+            "beta": 4,
+            "before": 44886,
+            "nodes": 14768,
+            "value": 4,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "e4f5",
+      "order": 2,
+      "step": "research",
+      "alpha": 3,
+      "beta": 32000,
+      "before": 59654,
+      "nodes": 5882
+    },
+    "completed": 2,
+    "first": "stabile",
+    "nsA": 52389400,
+    "nsObserved": 55625100,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 6,
+      "values": [
+        1,
+        5
+      ]
+    },
+    "sign": 0,
+    "cp": 4
+  },
+  {
+    "id": "O-Grunfeld_Defense-1",
+    "a": "a1c1",
+    "b": "h1g1",
+    "depth": 3,
+    "next": 4,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 4,
+      "a": {
+        "move": "a1c1",
+        "order": 1,
+        "lower": 33,
+        "upper": 33,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 19576,
+            "nodes": 6912,
+            "value": 33,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "h1g1",
+        "order": 12,
+        "lower": 38,
+        "upper": 38,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 34,
+            "beta": 35,
+            "before": 44895,
+            "nodes": 5711,
+            "value": 35,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 34,
+            "beta": 32000,
+            "before": 50606,
+            "nodes": 4918,
+            "value": 38,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "e3c1",
+      "order": 32,
+      "step": "probe",
+      "alpha": 38,
+      "beta": 39,
+      "before": 64947,
+      "nodes": 589
+    },
+    "completed": 33,
+    "first": "stabile",
+    "nsA": 51869400,
+    "nsObserved": 55033600,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 6,
+      "values": [
+        29,
+        38
+      ]
+    },
+    "sign": 0,
+    "cp": 9
+  },
+  {
+    "id": "O-French_Defense-2",
+    "a": "d7b6",
+    "b": "b7b6",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "d7b6",
+        "order": 1,
+        "lower": -4,
+        "upper": -4,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 18388,
+            "nodes": 2319,
+            "value": -4,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "b7b6",
+        "order": 12,
+        "lower": 0,
+        "upper": 0,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -4,
+            "beta": -3,
+            "before": 49239,
+            "nodes": 7116,
+            "value": -3,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -4,
+            "beta": 32000,
+            "before": 56355,
+            "nodes": 1764,
+            "value": 0,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "e8c8",
+      "order": 23,
+      "step": "probe",
+      "alpha": 0,
+      "beta": 1,
+      "before": 63880,
+      "nodes": 1656
+    },
+    "completed": 23,
+    "first": "osservato",
+    "nsA": 46163800,
+    "nsObserved": 49315600,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        -14,
+        -11
+      ]
+    },
+    "sign": 0,
+    "cp": 3
+  },
+  {
+    "id": "O-Bird_Opening-2",
+    "a": "e7e6",
+    "b": "b6c5",
+    "depth": 5,
+    "next": 6,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 6,
+      "a": {
+        "move": "e7e6",
+        "order": 1,
+        "lower": 450,
+        "upper": 450,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 24615,
+            "nodes": 21420,
+            "value": 450,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "b6c5",
+        "order": 2,
+        "lower": 451,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 450,
+            "beta": 451,
+            "before": 46035,
+            "nodes": 18880,
+            "value": 451,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "b6c5",
+      "order": 2,
+      "step": "research",
+      "alpha": 450,
+      "beta": 32000,
+      "before": 64915,
+      "nodes": 621
+    },
+    "completed": 2,
+    "first": "stabile",
+    "nsA": 42307800,
+    "nsObserved": 45865500,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        463,
+        438
+      ]
+    },
+    "sign": 0,
+    "cp": -25
+  },
+  {
+    "id": "O-Four_Knights_Game-3",
+    "a": "c4b5",
+    "b": "c3d5",
+    "depth": 3,
+    "next": 4,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 4,
+      "a": {
+        "move": "c4b5",
+        "order": 1,
+        "lower": -18,
+        "upper": -18,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 29427,
+            "nodes": 6370,
+            "value": -18,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "c3d5",
+        "order": 10,
+        "lower": -13,
+        "upper": -13,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -18,
+            "beta": -17,
+            "before": 48274,
+            "nodes": 6913,
+            "value": -17,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -18,
+            "beta": 32000,
+            "before": 55187,
+            "nodes": 3704,
+            "value": -13,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "a1a2",
+      "order": 14,
+      "step": "probe",
+      "alpha": -13,
+      "beta": -12,
+      "before": 60963,
+      "nodes": 4573
+    },
+    "completed": 14,
+    "first": "stabile",
+    "nsA": 55949700,
+    "nsObserved": 59437900,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 6,
+      "values": [
+        -18,
+        -12
+      ]
+    },
+    "sign": 0,
+    "cp": 6
+  },
+  {
+    "id": "O-Kings_Gambit_Accepted-4",
+    "a": "h7h5",
+    "b": "f7f6",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "h7h5",
+        "order": 1,
+        "lower": 72,
+        "upper": 72,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 5109,
+            "nodes": 18481,
+            "value": 72,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "f7f6",
+        "order": 10,
+        "lower": 82,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 80,
+            "beta": 81,
+            "before": 60365,
+            "nodes": 4584,
+            "value": 82,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "f7f6",
+      "order": 10,
+      "step": "research",
+      "alpha": 80,
+      "beta": 32000,
+      "before": 64949,
+      "nodes": 587
+    },
+    "completed": 11,
+    "first": "osservato",
+    "nsA": 50465700,
+    "nsObserved": 53100700,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        72,
+        5
+      ]
+    },
+    "sign": -1,
+    "cp": -67
+  },
+  {
+    "id": "O-Alekhine_Defense-4",
+    "a": "f8e7",
+    "b": "f8b4",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "f8e7",
+        "order": 1,
+        "lower": -5,
+        "upper": -5,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 11838,
+            "nodes": 20304,
+            "value": -5,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "f8b4",
+        "order": 10,
+        "lower": -4,
+        "upper": -4,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -5,
+            "beta": -4,
+            "before": 38947,
+            "nodes": 17585,
+            "value": -4,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -5,
+            "beta": 32000,
+            "before": 56532,
+            "nodes": 1767,
+            "value": -4,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "b7c8",
+      "order": 25,
+      "step": "probe",
+      "alpha": -4,
+      "beta": -3,
+      "before": 65381,
+      "nodes": 155
+    },
+    "completed": 25,
+    "first": "osservato",
+    "nsA": 46296400,
+    "nsObserved": 49135000,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -5,
+        -6
+      ]
+    },
+    "sign": 0,
+    "cp": -1
+  },
+  {
+    "id": "O-Queens_Gambit_Accepted-4",
+    "a": "a8e8",
+    "b": "h7h5",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "a8e8",
+        "order": 1,
+        "lower": 115,
+        "upper": 115,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 19400,
+            "nodes": 8588,
+            "value": 115,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "h7h5",
+        "order": 8,
+        "lower": 119,
+        "upper": 119,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 115,
+            "beta": 116,
+            "before": 35303,
+            "nodes": 10518,
+            "value": 116,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 115,
+            "beta": 32000,
+            "before": 45821,
+            "nodes": 8248,
+            "value": 119,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "c5c4",
+      "order": 20,
+      "step": "probe",
+      "alpha": 119,
+      "beta": 120,
+      "before": 64739,
+      "nodes": 797
+    },
+    "completed": 20,
+    "first": "stabile",
+    "nsA": 47090800,
+    "nsObserved": 50790900,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        118,
+        123
+      ]
+    },
+    "sign": 0,
+    "cp": 5
+  },
+  {
+    "id": "O-English_Opening-4",
+    "a": "e6e5",
+    "b": "b7b6",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "e6e5",
+        "order": 1,
+        "lower": -63,
+        "upper": -63,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 13305,
+            "nodes": 11709,
+            "value": -63,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "b7b6",
+        "order": 15,
+        "lower": -57,
+        "upper": -57,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -63,
+            "beta": -62,
+            "before": 34701,
+            "nodes": 12724,
+            "value": -62,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -63,
+            "beta": 32000,
+            "before": 47425,
+            "nodes": 9550,
+            "value": -57,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "c3d2",
+      "order": 24,
+      "step": "probe",
+      "alpha": -57,
+      "beta": -56,
+      "before": 65041,
+      "nodes": 495
+    },
+    "completed": 24,
+    "first": "osservato",
+    "nsA": 48399000,
+    "nsObserved": 50987800,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        -69,
+        -72
+      ]
+    },
+    "sign": 0,
+    "cp": -3
+  },
+  {
+    "id": "O-Italian_Game-5",
+    "a": "c3c4",
+    "b": "h2h3",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "c3c4",
+        "order": 1,
+        "lower": -451,
+        "upper": -451,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 13241,
+            "nodes": 16164,
+            "value": -451,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "h2h3",
+        "order": 13,
+        "lower": -442,
+        "upper": -442,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -451,
+            "beta": -450,
+            "before": 49492,
+            "nodes": 5556,
+            "value": -449,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -451,
+            "beta": 32000,
+            "before": 55048,
+            "nodes": 8797,
+            "value": -442,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "c1a3",
+      "order": 16,
+      "step": "probe",
+      "alpha": -442,
+      "beta": -441,
+      "before": 64869,
+      "nodes": 667
+    },
+    "completed": 16,
+    "first": "osservato",
+    "nsA": 46125500,
+    "nsObserved": 48652600,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -451,
+        -442
+      ]
+    },
+    "sign": 0,
+    "cp": 9
+  },
+  {
+    "id": "O-Alekhine_Defense-6",
+    "a": "h8h6",
+    "b": "e8f7",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "h8h6",
+        "order": 1,
+        "lower": -587,
+        "upper": -587,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 14048,
+            "nodes": 7079,
+            "value": -587,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "e8f7",
+        "order": 32,
+        "lower": -475,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -476,
+            "beta": -475,
+            "before": 43634,
+            "nodes": 9879,
+            "value": -475,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "e8f7",
+      "order": 32,
+      "step": "research",
+      "alpha": -476,
+      "beta": 32000,
+      "before": 53513,
+      "nodes": 12023
+    },
+    "completed": 33,
+    "first": "osservato",
+    "nsA": 54020200,
+    "nsObserved": 56633100,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -581,
+        -466
+      ]
+    },
+    "sign": 1,
+    "cp": 115
+  },
+  {
+    "id": "O-Queens_Gambit_Accepted-6",
+    "a": "a8c8",
+    "b": "h6f5",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "a8c8",
+        "order": 1,
+        "lower": -194,
+        "upper": -194,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 34336,
+            "nodes": 19686,
+            "value": -194,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "h6f5",
+        "order": 5,
+        "lower": -191,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -194,
+            "beta": -193,
+            "before": 55570,
+            "nodes": 6570,
+            "value": -191,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "h6f5",
+      "order": 5,
+      "step": "research",
+      "alpha": -194,
+      "beta": 32000,
+      "before": 62140,
+      "nodes": 3396
+    },
+    "completed": 5,
+    "first": "stabile",
+    "nsA": 51501300,
+    "nsObserved": 54143400,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -183,
+        -193
+      ]
+    },
+    "sign": 0,
+    "cp": -10
+  },
+  {
+    "id": "O-Alekhine_Defense-7",
+    "a": "a1c1",
+    "b": "f1e2",
+    "depth": 3,
+    "next": 4,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 4,
+      "a": {
+        "move": "a1c1",
+        "order": 1,
+        "lower": 339,
+        "upper": 339,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 18664,
+            "nodes": 12260,
+            "value": 339,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "f1e2",
+        "order": 14,
+        "lower": 344,
+        "upper": 344,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 339,
+            "beta": 340,
+            "before": 40721,
+            "nodes": 15780,
+            "value": 340,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 339,
+            "beta": 32000,
+            "before": 56501,
+            "nodes": 5178,
+            "value": 344,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "a1b1",
+      "order": 17,
+      "step": "probe",
+      "alpha": 344,
+      "beta": 345,
+      "before": 65463,
+      "nodes": 73
+    },
+    "completed": 17,
+    "first": "osservato",
+    "nsA": 54679600,
+    "nsObserved": 57725000,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        352,
+        345
+      ]
+    },
+    "sign": 0,
+    "cp": -7
+  },
+  {
+    "id": "O-Queens_Gambit_Declined-7",
+    "a": "f3d2",
+    "b": "d4g7",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "f3d2",
+        "order": 1,
+        "lower": 130,
+        "upper": 130,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 24443,
+            "nodes": 8238,
+            "value": 130,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "d4g7",
+        "order": 6,
+        "lower": 146,
+        "upper": 146,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 130,
+            "beta": 131,
+            "before": 35809,
+            "nodes": 3597,
+            "value": 131,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 130,
+            "beta": 32000,
+            "before": 39406,
+            "nodes": 3683,
+            "value": 146,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "f3h4",
+      "order": 26,
+      "step": "probe",
+      "alpha": 146,
+      "beta": 147,
+      "before": 64373,
+      "nodes": 1163
+    },
+    "completed": 26,
+    "first": "osservato",
+    "nsA": 51758400,
+    "nsObserved": 54178700,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        135,
+        117
+      ]
+    },
+    "sign": 0,
+    "cp": -18
+  },
+  {
+    "id": "O-Ruy_Lopez-8",
+    "a": "e7f6",
+    "b": "h8h6",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "e7f6",
+        "order": 1,
+        "lower": -107,
+        "upper": -107,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 13502,
+            "nodes": 12600,
+            "value": -107,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "h8h6",
+        "order": 7,
+        "lower": -106,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -107,
+            "beta": -106,
+            "before": 30100,
+            "nodes": 18511,
+            "value": -106,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "h8h6",
+      "order": 7,
+      "step": "research",
+      "alpha": -107,
+      "beta": 32000,
+      "before": 48611,
+      "nodes": 16925
+    },
+    "completed": 7,
+    "first": "stabile",
+    "nsA": 48181200,
+    "nsObserved": 51230000,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -107,
+        -79
+      ]
+    },
+    "sign": 0,
+    "cp": 28
+  },
+  {
+    "id": "O-Scotch_Game-8",
+    "a": "f4h4",
+    "b": "f4f5",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "f4h4",
+        "order": 1,
+        "lower": -25,
+        "upper": -25,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 21315,
+            "nodes": 6229,
+            "value": -25,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "f4f5",
+        "order": 24,
+        "lower": -21,
+        "upper": -21,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -25,
+            "beta": -24,
+            "before": 45345,
+            "nodes": 5905,
+            "value": -24,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -25,
+            "beta": 32000,
+            "before": 51250,
+            "nodes": 2114,
+            "value": -21,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "f4h6",
+      "order": 42,
+      "step": "probe",
+      "alpha": -21,
+      "beta": -20,
+      "before": 64009,
+      "nodes": 1527
+    },
+    "completed": 42,
+    "first": "osservato",
+    "nsA": 46791000,
+    "nsObserved": 49726400,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        -14,
+        -27
+      ]
+    },
+    "sign": 0,
+    "cp": -13
+  },
+  {
+    "id": "O-Bird_Opening-8",
+    "a": "c6f3",
+    "b": "c6d5",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "c6f3",
+        "order": 1,
+        "lower": 27,
+        "upper": 27,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 15534,
+            "nodes": 4410,
+            "value": 27,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "c6d5",
+        "order": 9,
+        "lower": 31,
+        "upper": 31,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 27,
+            "beta": 28,
+            "before": 27510,
+            "nodes": 8789,
+            "value": 28,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 27,
+            "beta": 32000,
+            "before": 36299,
+            "nodes": 2831,
+            "value": 31,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "e8e7",
+      "order": 22,
+      "step": "probe",
+      "alpha": 31,
+      "beta": 32,
+      "before": 64159,
+      "nodes": 1377
+    },
+    "completed": 22,
+    "first": "osservato",
+    "nsA": 45725100,
+    "nsObserved": 48783200,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        37,
+        31
+      ]
+    },
+    "sign": 0,
+    "cp": -6
+  },
+  {
+    "id": "O-Ruy_Lopez-9",
+    "a": "f6e6",
+    "b": "g4f3",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "f6e6",
+        "order": 1,
+        "lower": 92,
+        "upper": 92,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 44508,
+            "nodes": 3166,
+            "value": 92,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "g4f3",
+        "order": 2,
+        "lower": 93,
+        "upper": 93,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 92,
+            "beta": 93,
+            "before": 47674,
+            "nodes": 192,
+            "value": 93,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 92,
+            "beta": 32000,
+            "before": 47866,
+            "nodes": 642,
+            "value": 93,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "f8d8",
+      "order": 18,
+      "step": "probe",
+      "alpha": 93,
+      "beta": 94,
+      "before": 65497,
+      "nodes": 39
+    },
+    "completed": 18,
+    "first": "osservato",
+    "nsA": 44104400,
+    "nsObserved": 46461000,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        85,
+        85
+      ]
+    },
+    "sign": 0,
+    "cp": 0
+  },
+  {
+    "id": "O-Scotch_Game-9",
+    "a": "c5d4",
+    "b": "e5f3",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "c5d4",
+        "order": 1,
+        "lower": 217,
+        "upper": 217,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 24464,
+            "nodes": 6614,
+            "value": 217,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "e5f3",
+        "order": 3,
+        "lower": 241,
+        "upper": 241,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": 217,
+            "beta": 218,
+            "before": 33185,
+            "nodes": 2546,
+            "value": 218,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": 217,
+            "beta": 32000,
+            "before": 35731,
+            "nodes": 18374,
+            "value": 241,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "c8f5",
+      "order": 10,
+      "step": "probe",
+      "alpha": 241,
+      "beta": 242,
+      "before": 64063,
+      "nodes": 1473
+    },
+    "completed": 10,
+    "first": "stabile",
+    "nsA": 49074700,
+    "nsObserved": 52268900,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        196,
+        241
+      ]
+    },
+    "sign": 0,
+    "cp": 45
+  },
+  {
+    "id": "O-Four_Knights_Game-9",
+    "a": "f6d7",
+    "b": "c6e7",
+    "depth": 3,
+    "next": 4,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 4,
+      "a": {
+        "move": "f6d7",
+        "order": 1,
+        "lower": -20,
+        "upper": -20,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 15839,
+            "nodes": 4265,
+            "value": -20,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "c6e7",
+        "order": 20,
+        "lower": -16,
+        "upper": -16,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -20,
+            "beta": -19,
+            "before": 43156,
+            "nodes": 1545,
+            "value": -18,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -20,
+            "beta": 32000,
+            "before": 44701,
+            "nodes": 3847,
+            "value": -16,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "c6b8",
+      "order": 32,
+      "step": "probe",
+      "alpha": -16,
+      "beta": -15,
+      "before": 61189,
+      "nodes": 4347
+    },
+    "completed": 32,
+    "first": "osservato",
+    "nsA": 49434200,
+    "nsObserved": 52465300,
+    "group": "ordinaria",
+    "solution": null,
+    "duel": {
+      "status": "stima",
+      "depth": 6,
+      "values": [
+        -25,
+        -22
+      ]
+    },
+    "sign": 0,
+    "cp": 3
+  },
+  {
+    "id": "0UwJ6",
+    "a": "g8g6",
+    "b": "g5g2",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "g8g6",
+        "order": 1,
+        "lower": -570,
+        "upper": -570,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 30024,
+            "nodes": 15695,
+            "value": -570,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "g5g2",
+        "order": 4,
+        "lower": -102,
+        "upper": -102,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -536,
+            "beta": -535,
+            "before": 58074,
+            "nodes": 149,
+            "value": -223,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -536,
+            "beta": 32000,
+            "before": 58223,
+            "nodes": 1013,
+            "value": -102,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "a8c8",
+      "order": 10,
+      "step": "probe",
+      "alpha": -102,
+      "beta": -101,
+      "before": 65182,
+      "nodes": 354
+    },
+    "completed": 11,
+    "first": "stabile",
+    "nsA": 49493400,
+    "nsObserved": 51925800,
+    "group": "tattica",
+    "solution": "g5g2",
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -544,
+        134
+      ]
+    },
+    "sign": 1,
+    "cp": 678
+  },
+  {
+    "id": "0iiJa",
+    "a": "g7g6",
+    "b": "h6h5",
+    "depth": 7,
+    "next": 8,
+    "reason": "cambio",
+    "cause": "probe",
+    "proof": {
+      "depth": 8,
+      "a": {
+        "move": "g7g6",
+        "order": 1,
+        "lower": -4,
+        "upper": -4,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 21539,
+            "nodes": 23655,
+            "value": -4,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "h6h5",
+        "order": 3,
+        "lower": -3,
+        "upper": 29999,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -4,
+            "beta": -3,
+            "before": 48546,
+            "nodes": 13988,
+            "value": -3,
+            "bound": "lower"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "h6h5",
+      "order": 3,
+      "step": "research",
+      "alpha": -4,
+      "beta": 32000,
+      "before": 62534,
+      "nodes": 3002
+    },
+    "completed": 3,
+    "first": "osservato",
+    "nsA": 42107900,
+    "nsObserved": 44111800,
+    "group": "tattica",
+    "solution": "d5e4",
+    "duel": {
+      "status": "stima",
+      "depth": 11,
+      "values": [
+        -124,
+        -151
+      ]
+    },
+    "sign": 0,
+    "cp": -27
+  },
+  {
+    "id": "0WLJx",
+    "a": "a2a4",
+    "b": "e5d7",
+    "depth": 4,
+    "next": 5,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 5,
+      "a": {
+        "move": "a2a4",
+        "order": 1,
+        "lower": -214,
+        "upper": -214,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 21966,
+            "nodes": 11889,
+            "value": -214,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "e5d7",
+        "order": 3,
+        "lower": -197,
+        "upper": -197,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -214,
+            "beta": -213,
+            "before": 36531,
+            "nodes": 4327,
+            "value": -210,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -214,
+            "beta": 32000,
+            "before": 40858,
+            "nodes": 2870,
+            "value": -197,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "d3e4",
+      "order": 21,
+      "step": "probe",
+      "alpha": -197,
+      "beta": -196,
+      "before": 65176,
+      "nodes": 360
+    },
+    "completed": 21,
+    "first": "stabile",
+    "nsA": 46404500,
+    "nsObserved": 48719500,
+    "group": "tattica",
+    "solution": "f3g5",
+    "duel": {
+      "status": "stima",
+      "depth": 7,
+      "values": [
+        -214,
+        -201
+      ]
+    },
+    "sign": 0,
+    "cp": 13
+  },
+  {
+    "id": "0dmeh",
+    "a": "c2d1",
+    "b": "f2d2",
+    "depth": 5,
+    "next": 6,
+    "reason": "cambio",
+    "cause": "full",
+    "proof": {
+      "depth": 6,
+      "a": {
+        "move": "c2d1",
+        "order": 1,
+        "lower": -69,
+        "upper": -69,
+        "proofs": [
+          {
+            "step": "full",
+            "alpha": -32000,
+            "beta": 32000,
+            "before": 9274,
+            "nodes": 21878,
+            "value": -69,
+            "bound": "exact"
+          }
+        ]
+      },
+      "b": {
+        "move": "f2d2",
+        "order": 6,
+        "lower": -66,
+        "upper": -66,
+        "proofs": [
+          {
+            "step": "probe",
+            "alpha": -69,
+            "beta": -68,
+            "before": 32162,
+            "nodes": 14068,
+            "value": -68,
+            "bound": "lower"
+          },
+          {
+            "step": "research",
+            "alpha": -69,
+            "beta": 32000,
+            "before": 46230,
+            "nodes": 7907,
+            "value": -66,
+            "bound": "exact"
+          }
+        ]
+      }
+    },
+    "halt": "nodes",
+    "pending": {
+      "move": "c2c1",
+      "order": 11,
+      "step": "probe",
+      "alpha": -66,
+      "beta": -65,
+      "before": 59718,
+      "nodes": 5818
+    },
+    "completed": 11,
+    "first": "osservato",
+    "nsA": 40436800,
+    "nsObserved": 42498000,
+    "group": "tattica",
+    "solution": "g5g6",
+    "duel": {
+      "status": "stima",
+      "depth": 8,
+      "values": [
+        -80,
+        -81
+      ]
+    },
+    "sign": 0,
+    "cp": -1
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "start": "2026-12-29T22:54:07.475Z",
+  "head": "a491ea2d5fa94cf7c6659df53974a2c62508baf8",
+  "bin": {
+    "stabile": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "osservato": "8f40c3df158db6d1945a0bbfed2f8668876abae9755a33ad9b6ec58e2608802d"
+  },
+  "greetings": {
+    "stabile": [
+      "id name Ricerca 0.1",
+      "id author Progetto Ricerca",
+      "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+      "option name TraceQuestions type check default false",
+      "option name ReuseDefense type check default false",
+      "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+      "uciok"
+    ],
+    "osservato": [
+      "id name Ricerca 0.1",
+      "id author Progetto Ricerca",
+      "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+      "option name TraceQuestions type check default false",
+      "option name ReuseDefense type check default false",
+      "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+      "uciok"
+    ]
+  },
+  "end": "2026-12-29T22:54:46.740Z",
+  "count": 800,
+  "hash": "0da863650f000467ad3d2faac28cc1cc516cf5958494aac9121441e60b3a9278"
+}
