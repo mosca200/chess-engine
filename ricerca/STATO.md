@@ -1,3 +1,18 @@
+# P01-02 · Controllo dell'ordine legale pronto per il riesame
+
+**29 dicembre 2026.** [Mandato a656f9b](https://github.com/mosca200/chess-engine/blob/a656f9b2cb8900a1ea1ee7ef29612f5fa8c14dd3/ORCHESTRATORE.md) · [Test 95fdc01](https://github.com/mosca200/chess-engine/commit/95fdc01d9a95787a892204df69cfc7d2d936f05c) · [Rapporto e comandi](runs/20261229T155812764Z-P01-02/RAPPORTO.md) · [Guida](README.md#p01-02--ordine-delle-mosse-legali)
+
+L'orchestratore ha approvato P01-01. Il riferimento congelato è `d1fe94f`. Due estrazioni indipendenti in copie separate hanno prodotto [attesi](tests/sequenza/attesi.jsonl.gz) identici byte per byte. Il motore mantiene lo SHA-256 `fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8`. Modificati solo test e documentazione, con nuove raccolte sul ramo `esperimenti/p01-02`.
+
+| Controllo | Esito per esecuzione |
+|---|---|
+| [Suite](runs/P01-02-suite/verifica.json) e [replica pulita](runs/P01-02-replica/verifica.json) | 12/12 gruppi, uscita zero, 17 perft, 3.072 ripristini casuali e 92/92 risposte UCI |
+| Ordine, catture e stato | 1.024 FEN del campione (33.932 mosse), 576 storie e 22 casi mirati. Zero differenze su 51.636 coppie make/undo e 1.678.240 risposte nelle liste figlie |
+| [Prove negative](runs/P01-02-suite/generatore.log) | Il vecchio controllo per insiemi accetta lo scambio iniziale. Il nuovo respinge scambio, omissione, duplicato, cattura errata e ripristino errato |
+| Integrità | Respinti attesi mancanti o alterati. Il produttore rifiuta il candidato come riferimento |
+
+Nessuna divergenza reale da isolare. Resta il limite noto sulle posizioni morte oltre il criterio a una semimossa. Nessuna campagna cronometrata. Consegna per il riesame dell'orchestratore.
+
 # P01-01 · Ordinamento stabile pronto per il riesame
 
 **29 dicembre 2026.** [Mandato fba091c](https://github.com/mosca200/chess-engine/blob/fba091cd7bc10392ab3f37f9affc0b5ea7e9f96d/ORCHESTRATORE.md) · [Modifica 612a0a6](https://github.com/mosca200/chess-engine/commit/612a0a61ba6970b9c66740eda806118f06e0b1d6) · [Rapporto e comandi](runs/20261229T153056529Z-P01-01/RAPPORTO.md) · [Guida](README.md#p01-01--verificare-il-costo-dellordinamento)

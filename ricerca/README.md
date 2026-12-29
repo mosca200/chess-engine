@@ -22,6 +22,19 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P01-02 · Ordine delle mosse legali
+
+Nel gruppo `generatore`, dopo le 1.024 FEN controllate con chess.js 1.4.0, la [verifica differenziale](tests/sequenza/verifica.mjs) esamina le liste originali di `Board::legal()`, comprese catture e promozioni. Confronta gli stati prima e dopo generazioni ripetute e dopo ogni `make` e `undo`. Le liste per gli insiemi sono ordinate su copie. Il [rapporto](runs/20261229T155812764Z-P01-02/RAPPORTO.md) descrive i 576 prefissi con storia, i 22 casi mirati, le prove negative e la procedura di rigenerazione da una copia separata di `d1fe94f`.
+
+Dopo la compilazione, per eseguire il solo confronto dalla radice con Node 24.19.0 e le dipendenze del lockfile, usare il comando seguente.
+
+```powershell
+node .\ricerca\tests\sequenza\verifica.mjs .\ricerca\build\regole.exe
+if ($LASTEXITCODE) { throw 'Sequenze legali diverse' }
+```
+
+Gli [attesi congelati](tests/sequenza/attesi.jsonl.gz) sono input della build. L'assenza del file o una variazione della sua impronta blocca la verifica. La suite non li rigenera. Per riprodurre uno scarto, passare a `regole.exe --sequenza` una riga con FEN iniziale, tabulazione e prefisso UCI separato da spazi (anche vuoto). L'asterisco dopo una mossa indica una cattura. Il [log di esempio](runs/P01-02-suite/generatore.log) mostra la sequenza e il primo valore diverso. Le righe `Respinto` dei cinque difetti intenzionali sono previste nel test riuscito.
+
 ## Mappa del motore
 
 | Responsabilità | File e confine |
