@@ -1,0 +1,111 @@
+> node ricerca/scudo/gioca.mjs acquisisci
+Sorgenti e506d6cdf8c1cea4100940147f62bb7d5e567753 ricerche 3200 radici 64 ECO esclusi 288 storico 194404 incroci [ { root: 752, other: 753, ply: 20 } ]
+Misure 8188bb17cdb652f6176dfd486ec242f3f18e2ca1 3204 2026-12-29T22:02:31.488Z 2026-12-29T22:05:03.780Z costo % 2.4224660190038882 entro soglia true
+go nodes 65536 {
+  ns: 37278042000,
+  nodes: 52428800,
+  minNodes: 65536,
+  maxNodes: 65536,
+  depth: 5.1825,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 61.4047,
+  meanMs: 46.5975525,
+  agreements: 352
+} {
+  ns: 38181089900,
+  nodes: 52428800,
+  minNodes: 65536,
+  maxNodes: 65536,
+  depth: 5.1975,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 64.8864,
+  meanMs: 47.726362375,
+  agreements: 352
+} perse 0 recuperate 0
+go movetime 50 {
+  ns: 37641272300,
+  nodes: 52254552,
+  minNodes: 49408,
+  maxNodes: 101260,
+  depth: 5.18625,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 47.1309,
+  meanMs: 47.051590375,
+  agreements: 352
+} {
+  ns: 37639615300,
+  nodes: 50950666,
+  minNodes: 49049,
+  maxNodes: 98503,
+  depth: 5.165,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 47.1248,
+  meanMs: 47.049519125,
+  agreements: 354
+} perse 0 recuperate 2
+Carico prima della serie {
+  from: '2026-12-29T22:05:47.072Z',
+  to: '2026-12-29T22:05:52.098Z',
+  total: 2.5396,
+  max: 0.0155,
+  chess: 0,
+  engines: 0,
+  gui: 0,
+  unknown: 0,
+  ours: [],
+  flags: []
+}
+Carico prima della serie {
+  from: '2026-12-29T22:05:52.098Z',
+  to: '2026-12-29T22:05:57.125Z',
+  total: 4.3157,
+  max: 0.0187,
+  chess: 0,
+  engines: 0,
+  gui: 0,
+  unknown: 0,
+  ours: [],
+  flags: []
+}
+2026-12-29T22:05:58.147Z PID arbitri [ 8156, 16792, 15448, 19612 ]
+2026-12-29T22:06:03.200Z Istanza 1 [
+  [ 'candidato', 2896, 'Normal' ],
+  [ 'fastchess', 8156, 'Normal' ],
+  [ 'riferimento', 24916, 'Normal' ]
+]
+2026-12-29T22:06:03.200Z Istanza 2 [
+  [ 'riferimento', 11960, 'Normal' ],
+  [ 'candidato', 12644, 'Normal' ],
+  [ 'fastchess', 16792, 'Normal' ]
+]
+2026-12-29T22:06:03.200Z Istanza 3 [
+  [ 'candidato', 8324, 'Normal' ],
+  [ 'fastchess', 15448, 'Normal' ],
+  [ 'riferimento', 21648, 'Normal' ]
+]
+2026-12-29T22:06:03.200Z Istanza 4 [
+  [ 'fastchess', 19612, 'Normal' ],
+  [ 'candidato', 21300, 'Normal' ],
+  [ 'riferimento', 23452, 'Normal' ]
+]
+2026-12-29T22:06:28.154Z Partite per istanza [ 6, 5, 6, 6 ]
+2026-12-29T22:06:58.163Z Partite per istanza [ 11, 11, 11, 11 ]
+2026-12-29T22:07:28.165Z Partite per istanza [ 18, 17, 17, 16 ]
+2026-12-29T22:07:58.167Z Partite per istanza [ 24, 23, 23, 23 ]
+2026-12-29T22:08:28.173Z Partite per istanza [ 31, 29, 29, 28 ]
+2026-12-29T22:08:33.437Z Istanza 1 { code: 0, signal: null } durata ms 156104.3346
+2026-12-29T22:08:45.706Z Istanza 2 { code: 0, signal: null } durata ms 168165.274
+2026-12-29T22:08:39.879Z Istanza 3 { code: 0, signal: null } durata ms 162136.3818
+2026-12-29T22:08:47.126Z Istanza 4 { code: 0, signal: null } durata ms 169180.54140000002
+uscita 0
+
+> node ricerca/scudo/pilota.mjs salva
+Sorgenti e506d6cdf8c1cea4100940147f62bb7d5e567753 ricerche 3200 radici 64 ECO esclusi 288 storico 194404 incroci [ { root: 752, other: 753, ply: 20 } ]
+Serie be75a8cd61cbae4abe995a048925372b90d3c716 partite 128 coppie 64 mosse fuori libro 14179
+V P S 70 17 41 punti 78.5 percentuale 61.328125 intervallo [ 54.296875, 67.96875 ]
+Durata ms 169792.855 in comune 155492.021 PGN a quattro 153000 partite/min 45.23158527489275 avvisi di carico 0
+uscita 0

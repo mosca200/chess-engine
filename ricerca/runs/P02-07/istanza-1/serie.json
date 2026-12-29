@@ -1,0 +1,115 @@
+{
+  "head": "be75a8cd61cbae4abe995a048925372b90d3c716",
+  "instance": 1,
+  "bin": {
+    "riferimento": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "candidato": "6a089d4ef7c6d4b01d3f18f05d0a634ed7529196161da2786788ee55a7cb8993"
+  },
+  "arbiter": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "args": [
+    "-engine",
+    "cmd=candidato.exe",
+    "name=Candidato",
+    "-engine",
+    "cmd=riferimento.exe",
+    "name=Riferimento",
+    "-each",
+    "tc=2+0.02",
+    "option.SearchMode=PVS",
+    "option.ProfileSearch=Off",
+    "option.TraceQuestions=false",
+    "option.ReuseDefense=false",
+    "-rounds",
+    "16",
+    "-games",
+    "2",
+    "-concurrency",
+    "1",
+    "-openings",
+    "file=aperture.pgn",
+    "format=pgn",
+    "order=sequential",
+    "-srand",
+    "52071",
+    "-pgnout",
+    "file=partite.pgn",
+    "append=false",
+    "timeleft=true",
+    "-log",
+    "file=arbitro.log",
+    "level=trace",
+    "append=false",
+    "engine=true",
+    "-events",
+    "file=eventi.jsonl",
+    "-site",
+    "Locale",
+    "-event",
+    "P02-07-1",
+    "-report",
+    "penta=true",
+    "-ratinginterval",
+    "2",
+    "-autosaveinterval",
+    "0"
+  ],
+  "book": "20c7d654b14da95a503734f95127aeef5dba2573fb369c3bb034d5e7a176237f",
+  "processes": [
+    {
+      "priority": "Normal",
+      "instance": 1,
+      "pid": 2896,
+      "role": "candidato",
+      "hash": "6a089d4ef7c6d4b01d3f18f05d0a634ed7529196161da2786788ee55a7cb8993"
+    },
+    {
+      "priority": "Normal",
+      "instance": 1,
+      "pid": 8156,
+      "role": "fastchess",
+      "hash": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b"
+    },
+    {
+      "priority": "Normal",
+      "instance": 1,
+      "pid": 24916,
+      "role": "riferimento",
+      "hash": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e"
+    }
+  ],
+  "monitorErrors": [],
+  "files": {
+    "arbitro.log.gz": {
+      "original": "ff894156a25c03096d3d9a9e06397505334bbe65d9ba53d178394c109f116f12",
+      "stored": "e6650e80bc724cd4a17f5db677fc652b0b6a2649ce637e22619d059848563012"
+    },
+    "eventi.jsonl.gz": {
+      "original": "076d0f07b581c47b6bc7f623308e9930d21f56df822fc1875f502222ace62fb9",
+      "stored": "4d30ff85546723b1a7d0cdb1bb2c4b6df7f6ba5b2048241c523fd2eb8d306c7b"
+    },
+    "stdout.log.gz": {
+      "original": "472f31ceead914501333f338a334515c9420f6cbdd0896035e80640fad8e4ee3",
+      "stored": "cdb98f7b26f6dd6406a85bc6450d7062568a6343b5838571f85e2be3b72c36f8"
+    },
+    "stderr.log.gz": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored": "9e72928e7a01615b4cf090daa617b4ca9d68531748f887f323f695eb4ca3ef63"
+    },
+    "partite.pgn": {
+      "original": "82d6ebc3334b729e8ece376f8566c79eca65dc922fe0dfbf8cf174b8252b33b4",
+      "stored": "82d6ebc3334b729e8ece376f8566c79eca65dc922fe0dfbf8cf174b8252b33b4"
+    }
+  },
+  "start": "2026-12-29T22:05:57.333Z",
+  "startMs": 0.1083,
+  "pid": 8156,
+  "observed": "2026-12-29T22:06:03.200Z",
+  "endMs": 156104.4429,
+  "end": "2026-12-29T22:08:33.437Z",
+  "durationMs": 156104.3346,
+  "status": {
+    "code": 0,
+    "signal": null
+  },
+  "load": "feb9cdbcc277ac51f38b01d0f58ba369a22b798c3302eda2bad764f1e206e2cd"
+}
