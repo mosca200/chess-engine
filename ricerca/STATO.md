@@ -1,3 +1,18 @@
+# P01-03 · Controlli di legalità pronti per il riesame
+
+**29 dicembre 2026.** [Mandato 74bd665](https://github.com/mosca200/chess-engine/blob/74bd6656c98dc3c230c486da889a22594e6b468d/ORCHESTRATORE.md) · [Modifica 631f6c3](https://github.com/mosca200/chess-engine/commit/631f6c3a94a5801ad7ec41943afb86cbcd32ae59) · [Rapporto e prova di correttezza](runs/20261229T162304625Z-P01-03/RAPPORTO.md) · [Guida](README.md#p01-03--controlli-di-legalità)
+
+L'orchestratore ha approvato P01-02. Riferimento ricompilato `4af6f52`, hash conforme. Sul ramo `esperimenti/p01-03` l'unico intervento di produzione riguarda `Board::legal()`. Fuori scacco individua le possibili inchiodature una volta per generazione. Mantiene i controlli completi per le mosse che possono esporre il re.
+
+| Metodo | Δ tempo totale | IC 95% appaiato | FEN più rapide / uguali / più lente |
+|---|---:|---|---:|
+| PVS | −35,5653% | da −35,9898% a −35,1358% | 320 / 0 / 0 |
+| SogliaConferma | −35,5123% | da −35,9068% a −35,1230% | 320 / 0 / 0 |
+
+**Ammissibile al riesame per l'integrazione.** Entrambi i metodi soddisfano Δ ≤ −3% e limite superiore < 0% prima dell'arrotondamento. Una sola acquisizione, 5.120 misure, nessuna replica scartata. Zero divergenze su 2.240 coppie, 8.960 livelli per binario, 28 tracce e 290 confronti di confine. Due rifiuti di `go mate 1` con ripartenza a d2.
+
+[Test mirati](tests/legalita.mjs) superati prima e dopo sulle 14 FEN. [Suite](runs/P01-03-suite/verifica.json) 12/12, 17 perft, 3.072 ripristini e 92/92 risposte UCI. Log P01-02 identico sui 1.622 casi e 51.636 coppie make/undo. [Ricostruzione senza eseguibili](runs/20261229T162304625Z-P01-03/offline.log) riuscita. Il risultato riguarda i tempi sul campione di sviluppo a profondità 4. Integrazione in attesa dell'orchestratore.
+
 # P01-02 · Controllo dell'ordine legale pronto per il riesame
 
 **29 dicembre 2026.** [Mandato a656f9b](https://github.com/mosca200/chess-engine/blob/a656f9b2cb8900a1ea1ee7ef29612f5fa8c14dd3/ORCHESTRATORE.md) · [Test 95fdc01](https://github.com/mosca200/chess-engine/commit/95fdc01d9a95787a892204df69cfc7d2d936f05c) · [Rapporto e comandi](runs/20261229T155812764Z-P01-02/RAPPORTO.md) · [Guida](README.md#p01-02--ordine-delle-mosse-legali)

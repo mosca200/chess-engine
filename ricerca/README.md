@@ -22,6 +22,19 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P01-03 · Controlli di legalità
+
+In [Board::legal()](src/position/legal.cpp) si calcola lo scacco una volta. Fuori scacco il generatore marca i pezzi che sono l'unico ostacolo fra il re e una torre, un alfiere o una donna avversari lungo una direzione di attacco. Per una mossa ordinaria di un pezzo diverso dal re la destinazione rimane occupata. Solo la partenza può aprire la linea. Restano i controlli completi per pezzi marcati, evasioni, re, arrocco ed en passant. Il [rapporto](runs/20261229T162304625Z-P01-03/RAPPORTO.md) contiene la dimostrazione e le misure sui due metodi.
+
+Il [test mirato](tests/legalita.mjs) richiede due build Release separate. Dalla radice del ramo, con dipendenze installate e un clone affiancato `old` compilato al commit `4af6f52`, eseguire il comando seguente. Il test controlla l'impronta di `regole.exe` del riferimento e usa chess.js 1.4.0 per gli insiemi e le catture.
+
+```powershell
+node .\ricerca\tests\legalita.mjs ..\old\ricerca\build\regole.exe
+if ($LASTEXITCODE) { throw 'Prove di legalità P01-03 fallite' }
+```
+
+Le 7 FEN e le 7 posizioni riflesse a colori invertiti sono confrontate separatamente con l'ordine originale del riferimento. La [suite standard](runs/P01-03-suite/verifica.json) mantiene le verifiche di P01-02. Per rileggere i tempi del [piano P01-03](banco/piani/p01-03.json) senza compilare usare il primo comando di verifica del [banco](#banco-di-ricerca).
+
 ### P01-02 · Ordine delle mosse legali
 
 Nel gruppo `generatore`, dopo le 1.024 FEN controllate con chess.js 1.4.0, la [verifica differenziale](tests/sequenza/verifica.mjs) esamina le liste originali di `Board::legal()`, comprese catture e promozioni. Confronta gli stati prima e dopo generazioni ripetute e dopo ogni `make` e `undo`. Le liste per gli insiemi sono ordinate su copie. Il [rapporto](runs/20261229T155812764Z-P01-02/RAPPORTO.md) descrive i 576 prefissi con storia, i 22 casi mirati, le prove negative e la procedura di rigenerazione da una copia separata di `d1fe94f`.
@@ -57,6 +70,8 @@ Per cambiare la scelta della domanda intervenire nel selettore e nella configura
 Per verificare le raccolte pubblicate eseguire dalla radice i comandi seguenti. Servono Node e le dipendenze del lockfile. La lettura non richiede build o eseguibili UCI.
 
 ```powershell
+node .\ricerca\banco\prova.mjs verifica 20261229T162304625Z-P01-03/confronto
+if ($LASTEXITCODE) { throw 'Confronto P01-03' }
 node .\ricerca\banco\prova.mjs verifica 20261229T153056529Z-P01-01/confronto
 if ($LASTEXITCODE) { throw 'Confronto P01-01' }
 node .\ricerca\banco\prova.mjs verifica 20261229T142904084Z-R01-REV2/confronto

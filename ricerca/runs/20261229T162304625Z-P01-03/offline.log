@@ -1,0 +1,45 @@
+> $ErrorActionPreference='Stop'
+if(Test-Path -LiteralPath '..\offline'){throw 'Copia già esistente'}
+git clone --no-hardlinks --single-branch --branch esperimenti/p01-03 . ..\offline
+if($LASTEXITCODE){throw 'Clone'}
+Copy-Item -Recurse -LiteralPath 'laboratorio/tattica/node_modules' -Destination '..\offline\laboratorio\tattica\node_modules'
+Cloning into '..\offline'...
+done.
+uscita 0
+
+> $ErrorActionPreference='Stop'
+if ((git rev-parse HEAD) -ne '5363ba9909e970abff6bcf74226a0fdfe284896e') {throw 'Commit diverso'}
+if ((Test-Path 'ricerca/build') -or (Test-Path 'ricerca/.tools')) {throw 'Strumenti locali'}
+$files=@(Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -File -Force)
+if ($files.Count -ne 0) {throw 'Eseguibili presenti'}
+Write-Output "File .exe trovati $($files.Count)"
+git status -sb
+git rev-parse HEAD
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+File .exe trovati 0
+## esperimenti/p01-03...origin/esperimenti/p01-03
+5363ba9909e970abff6bcf74226a0fdfe284896e
+v24.19.0
+1.4.0
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T162304625Z-P01-03/confronto
+20261229T162304625Z-P01-03/confronto ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  warmup: 8,
+  time: 5120
+}
+PVS -35.56525765267306 [ -35.98977487522917, -35.13579124408403 ] superato
+SogliaConferma -35.51228028009081 [ -35.9068194133276, -35.12295647901167 ] superato
+uscita 0
+
+> if (git status --porcelain) {throw 'Variazioni dopo la rilettura'};git status -sb;Get-Content -Encoding UTF8 'ricerca/runs/20261229T162304625Z-P01-03/confronto/derivati/SHA256SUMS'
+## esperimenti/p01-03...origin/esperimenti/p01-03
+e49e28d53f8809c5ab8d9ce54da1a433817a60ddd99459457a0c8a2d6df92ef3  risultati.json
+da5cc6306b0a365cde836f5428cb4eda15378fd0f876b01795f7b4c33ff48886  risultati.md
+97be0445c959861d462bde0e61db3306b8f0edd8b6f7396513692852a0aa4bfc  tempi.csv
+uscita 0
