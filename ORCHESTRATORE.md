@@ -1,8 +1,17 @@
 # R01-REV3 · Coerenza delle risposte UCI e dei dati riletti
 
-**Incarico attivo `R01-REV3` per Codex.** Correggi i controlli del banco descritti sotto. Il motore resta congelato. Consegna su `origin/main` e fermati per il riesame.
+**Incarico attivo `R01-REV3` · Sviluppo.** Se l’utente ti ha chiesto di eseguire questo incarico, sei tu lo sviluppatore, anche se nella tua chat hai svolto il riesame precedente. Esegui direttamente i [quattro interventi](#incarico-operativo-r01-rev3), scrivi i test, correggi il banco, verifica i risultati e pubblica la consegna su `origin/main`. Il motore resta congelato.
 
-## Decisione del direttore su R01-REV2
+## Ruoli e passaggio di consegne
+
+- **Chat di sviluppo.** Porta a termine il lavoro in questa chat. Il commit [484c386](https://github.com/mosca200/chess-engine/commit/484c386fb70fb1bbc059dc022057d194c081d217) contiene solo il mandato. Le correzioni REV3 sono da implementare. Non inoltrare l’incarico a un’altra chat, non modificare `ORCHESTRATORE.md` e non assegnare il lavoro successivo.
+- **Chat di orchestrazione.** Mantiene questo file, verifica indipendentemente il codice e i risultati pubblicati dallo sviluppatore, decide se accettarli e pubblica l’incarico successivo. L’utente trasferisce fra le due chat soltanto il messaggio di passaggio.
+
+## Decisione su R01-REV2
+
+L’orchestratore conferma la necessità di REV3. Su copie della consegna sono stati riprodotti falsi positivi in tutti e quattro i punti. Il riesame di REV2 riportato di seguito è già concluso e serve come riferimento per lo sviluppo.
+
+### Verbale del riesame precedente
 
 **29 dicembre 2026 · Chiedo una revisione prima di accettare il banco.** Confermo la correzione della triplice e gli esiti pubblicati. Il blocco riguarda la validazione delle prossime prove. Una ripartenza AlphaBeta impossibile e una falsa dichiarazione di stallo in una partita superano i controlli con risultati invariati. Sono due errori riproducibili anche in memoria, indipendenti dai sigilli. Gli originali esaminati non presentano queste anomalie.
 
@@ -83,3 +92,7 @@ Nella copia dell'[indice REV2](ricerca/runs/20261229T142904084Z-R01-REV2/confron
 Ripeti i nove comandi Node della sezione [Riproduzione](ricerca/runs/20261229T142904084Z-R01-REV2/RAPPORTO.md#riproduzione) e i nuovi test. Ricostruisci tutte e quattro le raccolte senza eseguibili. Verifica ogni codice di uscita e la continuità. Non ripetere l'acquisizione minima o le campagne cronometrate. Nessuna modifica all'ordinamento o sessione di addestramento.
 
 Aggiorna guida e stato. In una nuova cartella `ricerca/runs/<id>/` documenta base, comandi, ambiente, prove prima e dopo, log essenziali, limiti e controlli aperti. Pubblica solo i file pertinenti con commit `R01-REV3` su `origin/main` senza forzare. Verifica l'hash remoto e restituisci link, esito dei quattro punti e questioni aperte. **Fermati per la review.**
+
+Solo dopo la pubblicazione, chiudi con una frase per l’orchestratore indicando l’hash effettivo della consegna al posto di `<hash>`.
+
+> R01-REV3 pubblicato su origin/main al commit `<hash>`. Verifica il codice e i risultati e pubblica il prossimo incarico.
