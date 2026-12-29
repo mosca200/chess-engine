@@ -39,10 +39,23 @@ int passedBonus(std::uint64_t own, std::uint64_t enemy) {
     }
     return total;
 }
+
+template<bool White>
+int shield(int king, std::uint64_t own) {
+    // Solo i re sulle prime due traverse. Ai bordi la finestra resta larga tre colonne.
+    const int rank = White ? king / 8 : 7 - king / 8;
+    if (rank > 1) return 0;
+    const int left = std::clamp(king % 8, 1, 6) - 1;
+    const unsigned files = 7u << left;
+    const unsigned second = rank == 0 ? files & (own >> (White ? 8 : 48)) : 0;
+    const unsigned third = files & ~second & (own >> (White ? 16 : 40));
+    return 12 * std::popcount(second) + 6 * std::popcount(third);
+}
 }  // namespace
 
 int evaluate(const Board& pos) {
     std::uint64_t pawns[2]{};
+    int kings[2]{};
     int score = 0, nonPawn = 0, kingCenter = 0;
     for (int sq = 0; sq < 64; ++sq) {
         const char p = pos.piece(sq);
@@ -59,12 +72,20 @@ int evaluate(const Board& pos) {
             case 'n': points += center(sq) * 4; break;
             case 'b': points += center(sq) * 2; break;
             case 'r': points += rank == 6 ? 14 : 0; break;
-            case 'k': kingCenter += sign * center(sq); break;
+            case 'k':
+                kings[p == 'K'] = sq;
+                kingCenter += sign * center(sq);
+                break;
         }
         score += sign * points;
     }
     score += passedBonus<true>(pawns[1], pawns[0]) - passedBonus<false>(pawns[0], pawns[1]);
     score += kingCenter * (nonPawn <= 1800 ? 4 : -2);
+    const int phase = std::clamp(nonPawn - 1800, 0, 3200);
+    if (phase) {
+        const int net = shield<true>(kings[1], pawns[1]) - shield<false>(kings[0], pawns[0]);
+        score += net * phase / 3200;
+    }
     return std::clamp(pos.white() ? score : -score, -28000, 28000);
 }
 

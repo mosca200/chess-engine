@@ -1,0 +1,12 @@
+chess.js 1.4.0 seed=23122026 posizioni=1024 bianche=512 nere=512 mirate=13 pilota=320 casuali=691 mosse=33932 differenze=0
+Sequenze d1fe94f, SHA-256 37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0
+Insiemi identici dopo lo scambio b1c3/g1f3, --legal accetta entrambe le liste
+Respinto | Caso inizio | position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 | prima lista | primo scarto mossa 1 (ordine) | atteso b1c3 | osservato g1f3
+Respinto | Caso inizio | position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 | prima lista | primo scarto mossa 2 (omessa) | atteso b1a3 | osservato g1h3
+Respinto | Caso inizio | position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 | prima lista | primo scarto mossa 2 (duplicata) | atteso b1a3 | osservato b1c3
+Originale integro accettato | inizio
+Respinto | Caso ep-legale | position fen k7/8/8/3pP3/4K3/8/8/8 w - d6 0 2 | prima lista | primo scarto mossa 8 (cattura) | atteso e5d6* | osservato e5d6
+Originale integro accettato | ep-legale
+Respinto | Caso triplice | position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8 | undo b1c3 prima di legal | primo scarto history | atteso 13848490390966368566 | osservato 0
+Originale integro accettato | triplice
+OK sequenze seed=51002 FEN=1024 mosse=33932 storie=576 (288+288) mirate=22 casi=1622 make/undo=51636 risposte=1678240 differenze=0
