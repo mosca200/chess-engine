@@ -1,0 +1,61 @@
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ((git rev-parse HEAD) -ne '912a30f6e4485774df28a666276b8c29d1799d4b') {throw 'Commit diverso'}
+git status -sb
+if (git status --porcelain) {throw 'Clone modificato'}
+if ((Test-Path -LiteralPath 'ricerca/build') -or (Test-Path -LiteralPath 'ricerca/.tools')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -Force -File) {throw 'Eseguibile presente'}
+Write-Output 'Nessun eseguibile o build'
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+912a30f6e4485774df28a666276b8c29d1799d4b
+## esperimenti/p02-06...origin/esperimenti/p02-06
+Nessun eseguibile o build
+v24.19.0
+1.4.0
+uscita 0
+
+> node --test ricerca/passati/test.mjs
+✔ Due giri bilanciati per strato e invertiti per ciascuna radice (5.3754ms)
+✔ Costo sulle somme, soglia inclusiva sui ns, nessun arrotondamento (3.7294ms)
+✔ Riserve e sforamenti nel denominatore, soluzioni solo per le tattiche (0.3737ms)
+✔ Punteggio per colore e tutti i cinque risultati di coppia (7.5657ms)
+✔ Ricampionamento di famiglie intere con entrambe le partite (4.0741ms)
+✔ PGN troncato o con risultato discordante, finali dalle regole (7.5258ms)
+✔ avvio dei due binari e PVS in ogni ricerca (2.1084ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 145.237
+uscita 0
+
+> node ricerca/passati/rapporto.mjs verifica
+verifica senza eseguibili, hash verificati 42
+{
+  suite: true,
+  cost: 0.11642902949748901,
+  within: true,
+  validPairs: 64,
+  faults: 0,
+  eligible: true
+}
+PGN 128 V/P/S 60 21 47 punti % 55.078125 IC [ 47.65625, 61.71875 ] coppie [ 5, 8, 34, 3, 14 ]
+Finali {
+  matto: 107,
+  'triplice ripetizione': 16,
+  'materiale insufficiente': 5
+} mosse PVS 13890 avvisi 0
+uscita 0
+
+> git status -sb
+if (git status --porcelain) {throw 'File modificati'}
+git diff --exit-code HEAD
+if ($LASTEXITCODE) {throw 'Differenze'}
+Write-Output 'Ricalcolo senza modifiche'
+## esperimenti/p02-06...origin/esperimenti/p02-06
+Ricalcolo senza modifiche
+uscita 0
