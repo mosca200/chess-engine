@@ -1,0 +1,173 @@
+{
+  "start": "2026-12-29T16:27:42.245Z",
+  "greetings": {
+    "identity": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    },
+    "trace": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    },
+    "edges": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    },
+    "mate": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    },
+    "time": {
+      "old": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ],
+      "new": [
+        "id name Ricerca 0.1",
+        "id author Progetto Ricerca",
+        "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+        "option name TraceQuestions type check default false",
+        "option name ReuseDefense type check default false",
+        "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+        "uciok"
+      ]
+    }
+  },
+  "phases": {
+    "identity": {
+      "start": "2026-12-29T16:27:42.363Z",
+      "end": "2026-12-29T16:28:50.333Z",
+      "rows": 2240
+    },
+    "trace": {
+      "start": "2026-12-29T16:28:50.414Z",
+      "end": "2026-12-29T16:28:53.597Z",
+      "rows": 28
+    },
+    "edges": {
+      "start": "2026-12-29T16:28:53.671Z",
+      "end": "2026-12-29T16:28:55.261Z",
+      "rows": 290
+    },
+    "mate": {
+      "start": "2026-12-29T16:28:55.335Z",
+      "end": "2026-12-29T16:28:55.346Z",
+      "rows": 2
+    },
+    "warmup": {
+      "start": "2026-12-29T16:28:55.419Z",
+      "end": "2026-12-29T16:28:55.632Z",
+      "rows": 8
+    },
+    "time": {
+      "start": "2026-12-29T16:28:55.632Z",
+      "end": "2026-12-29T16:30:07.745Z",
+      "rows": 5120
+    }
+  },
+  "end": "2026-12-29T16:30:07.928Z",
+  "version": 1,
+  "digest": "ceef8068508b891c9acaab0ba1ab4d81a27cc74b8dd9d03d06eb62bca24dc354",
+  "ok": true,
+  "files": {
+    "identity": {
+      "rows": 2240,
+      "bytes": 193033,
+      "sha256": "a98287ba771355223cb55b13d0cc4fb29b9a6d0b1cfa7c502ce4fbe63a07f8da"
+    },
+    "trace": {
+      "rows": 28,
+      "bytes": 808701,
+      "sha256": "49cbff72a8de4cd7c33f2978f5bc83cd84e36972e960ad57454a6e608373efbb"
+    },
+    "edges": {
+      "rows": 290,
+      "bytes": 12856,
+      "sha256": "a0282f5c138db955f515ae3f0d9c572b5590a7da44687da1ed81b4a3357789b3"
+    },
+    "mate": {
+      "rows": 2,
+      "bytes": 471,
+      "sha256": "828ce9620e0b4877648116283582d2de4fa6e8f01b4df8bad90afdb9a1d05d30"
+    },
+    "warmup": {
+      "rows": 8,
+      "bytes": 876,
+      "sha256": "155624a9227962d4e65cef974822c7c99feb2b849548b668d565cecc97a640eb"
+    },
+    "time": {
+      "rows": 5120,
+      "bytes": 329481,
+      "sha256": "fef6502365b46f7a1b22b03d3557a4d79f732065d9b991634a913e9aed486cda"
+    }
+  }
+}

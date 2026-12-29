@@ -1,0 +1,114 @@
+> node ricerca/banco/prova.mjs congela 20261229T162304625Z-P01-03/confronto ricerca/banco/piani/p01-03.json confronto P01-03-suite ricerca/.tools/p01-03/old.exe ricerca/build/motore.exe
+20261229T162304625Z-P01-03/confronto ceef8068508b891c9acaab0ba1ab4d81a27cc74b8dd9d03d06eb62bca24dc354 53e50d83ecfeb7c1490663252d4bb744f4004223 []
+{
+  old: {
+    path: 'ricerca/.tools/p01-03/old.exe',
+    sha256: 'fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8'
+  },
+  new: {
+    path: 'ricerca/build/motore.exe',
+    sha256: '2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c'
+  }
+} {
+  sha256: '5a78a19c4b1eef0bad3abf5f87fa686258582a565aa0c879c5a346ff20e3b1bf',
+  programHash: 'bcf563bad5d1323364c5d586b20a46206bd78bf5a725de920b605c772e1a9bd4',
+  counts: {
+    identity: 2240,
+    trace: 28,
+    edges: 290,
+    mate: 2,
+    warmup: 8,
+    time: 5120
+  }
+}
+uscita 0
+
+> node ricerca/banco/prova.mjs esegui 20261229T162304625Z-P01-03/confronto
+2026-12-29T16:27:42.363Z identity 2240
+2026-12-29T16:27:51.915Z identity 320 / 2240
+2026-12-29T16:28:00.823Z identity 640 / 2240
+2026-12-29T16:28:12.597Z identity 960 / 2240
+2026-12-29T16:28:21.871Z identity 1280 / 2240
+2026-12-29T16:28:31.286Z identity 1600 / 2240
+2026-12-29T16:28:40.510Z identity 1920 / 2240
+2026-12-29T16:28:50.333Z identity 2240 / 2240
+2026-12-29T16:28:50.414Z trace 28
+2026-12-29T16:28:53.671Z edges 290
+2026-12-29T16:28:55.335Z mate 2
+2026-12-29T16:28:55.419Z warmup 8
+2026-12-29T16:28:55.632Z time 5120
+2026-12-29T16:29:00.213Z time 320 / 5120
+2026-12-29T16:29:04.576Z time 640 / 5120
+2026-12-29T16:29:09.047Z time 960 / 5120
+2026-12-29T16:29:13.667Z time 1280 / 5120
+2026-12-29T16:29:18.341Z time 1600 / 5120
+2026-12-29T16:29:23.440Z time 1920 / 5120
+2026-12-29T16:29:27.559Z time 2240 / 5120
+2026-12-29T16:29:31.667Z time 2560 / 5120
+2026-12-29T16:29:35.619Z time 2880 / 5120
+2026-12-29T16:29:40.536Z time 3200 / 5120
+2026-12-29T16:29:45.088Z time 3520 / 5120
+2026-12-29T16:29:49.700Z time 3840 / 5120
+2026-12-29T16:29:53.810Z time 4160 / 5120
+2026-12-29T16:29:57.984Z time 4480 / 5120
+2026-12-29T16:30:03.027Z time 4800 / 5120
+2026-12-29T16:30:07.745Z time 5120 / 5120
+20261229T162304625Z-P01-03/confronto raccolta completata 2026-12-29T16:30:07.928Z {
+  identity: {
+    rows: 2240,
+    bytes: 193033,
+    sha256: 'a98287ba771355223cb55b13d0cc4fb29b9a6d0b1cfa7c502ce4fbe63a07f8da'
+  },
+  trace: {
+    rows: 28,
+    bytes: 808701,
+    sha256: '49cbff72a8de4cd7c33f2978f5bc83cd84e36972e960ad57454a6e608373efbb'
+  },
+  edges: {
+    rows: 290,
+    bytes: 12856,
+    sha256: 'a0282f5c138db955f515ae3f0d9c572b5590a7da44687da1ed81b4a3357789b3'
+  },
+  mate: {
+    rows: 2,
+    bytes: 471,
+    sha256: '828ce9620e0b4877648116283582d2de4fa6e8f01b4df8bad90afdb9a1d05d30'
+  },
+  warmup: {
+    rows: 8,
+    bytes: 876,
+    sha256: '155624a9227962d4e65cef974822c7c99feb2b849548b668d565cecc97a640eb'
+  },
+  time: {
+    rows: 5120,
+    bytes: 329481,
+    sha256: 'fef6502365b46f7a1b22b03d3557a4d79f732065d9b991634a913e9aed486cda'
+  }
+}
+uscita 0
+
+> node ricerca/banco/prova.mjs rapporto 20261229T162304625Z-P01-03/confronto
+20261229T162304625Z-P01-03/confronto ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  warmup: 8,
+  time: 5120
+}
+PVS -35.56525765267306 [ -35.98977487522917, -35.13579124408403 ] superato
+SogliaConferma -35.51228028009081 [ -35.9068194133276, -35.12295647901167 ] superato
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T162304625Z-P01-03/confronto
+20261229T162304625Z-P01-03/confronto ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  warmup: 8,
+  time: 5120
+}
+PVS -35.56525765267306 [ -35.98977487522917, -35.13579124408403 ] superato
+SogliaConferma -35.51228028009081 [ -35.9068194133276, -35.12295647901167 ] superato
+uscita 0

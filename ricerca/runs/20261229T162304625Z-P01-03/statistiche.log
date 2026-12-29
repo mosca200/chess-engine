@@ -1,0 +1,76 @@
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read} from 'node:fs'
+const root='ricerca/runs/20261229T162304625Z-P01-03/confronto/derivati/'
+const {costs}=JSON.parse(read(root+'risultati.json'))
+const [header,...data]=read(root+'tempi.csv','utf8').trimEnd().split('\n')
+const sum=a=>a.reduce((s,n)=>s+n,0)
+const delta=(a,b)=>100*(b-a)/a
+const columns=header.split(',')
+const ids=new Map()
+for(const line of data) {
+  const values=line.split(',')
+  const row=Object.fromEntries(columns.map((c,i)=>[c,i<2?values[i]:Number(values[i])]))
+  const {id,metodo,vecchio_ns,nuovo_ns,delta_ns}=row
+  for(const name of ['vecchio_ns','nuovo_ns'])
+    assert.equal(sum([1,2,3,4].map(r=>row[name+'_'+r])),row[name])
+  assert.equal(nuovo_ns-vecchio_ns,delta_ns)
+  if(!ids.has(id))ids.set(id,{})
+  assert(!ids.get(id)[metodo])
+  ids.get(id)[metodo]=row
+}
+assert.equal(ids.size,320)
+assert.equal(data.length,640)
+assert.deepEqual(costs.methods.map(m=>m.code),['PVS','SogliaConferma'])
+const ordered=[...ids.keys()].sort().map(id=>ids.get(id))
+let state=123456789
+function pick() {
+  let n=state=(state+0x6d2b79f5)|0
+  n=Math.imul(n^(n>>>15), n|1)
+  n^=n+Math.imul(n^(n>>>7), n|61)
+  return Math.floor(((n^(n>>>14))>>>0)*320/4294967296)
+}
+const draws=Array.from({length:10000},()=>Uint16Array.from({length:320},pick))
+for(const m of costs.methods){
+  const rows=ordered.map(item=>item[m.code])
+  const a=rows.map(r=>r.vecchio_ns), b=rows.map(r=>r.nuovo_ns)
+  assert.equal(sum(a),m.old.totalNs)
+  assert.equal(sum(b),m.new.totalNs)
+  assert.equal(sum(rows.map(r=>r.nodi)),m.nodesPerPass)
+  assert.equal(sum(rows.map(r=>r.qnodes)),m.qnodesPerPass)
+  assert.equal(rows.filter(r=>r.delta_ns<0).length,m.perFen.faster)
+  assert.equal(rows.filter(r=>r.delta_ns>0).length,m.perFen.slower)
+  assert.equal(rows.filter(r=>r.delta_ns===0).length,m.perFen.equal)
+  for(const r of [1,2,3,4])assert.equal(sum(rows.map(x=>x['nuovo_ns_'+r]-x['vecchio_ns_'+r]))/1e6,m.roundDeltaMs[r-1])
+  let slower=0,equal=0
+  for(const row of rows)for(const r of [1,2,3,4]){
+    const x=row['vecchio_ns_'+r],y=row['nuovo_ns_'+r]
+    if(y>x)slower++
+    if(y===x)equal++
+  }
+  assert.deepEqual([slower,equal,1280-equal-slower],[m.delta.slower,m.delta.equal,m.delta.faster])
+  console.log(m.code,'repliche piu lente, uguali',slower,equal)
+  for(const [field,stats] of [['vecchio_ns_',m.old],['nuovo_ns_',m.new]]){
+    const sample=rows.flatMap(row=>[1,2,3,4].map(r=>row[field+r])).sort((x,y)=>x-y)
+    assert.equal(sample.length,1280)
+    assert.equal((sample[639]+sample[640])/2e6,stats.medianMs)
+    assert.equal(sample[1215]/1e6,stats.p95Ms)
+  }
+  const effects=draws.map(d=>{
+    let x=0,y=0
+    for(const i of d){x+=a[i];y+=b[i]}
+    return delta(x,y)
+  }).sort((x,y)=>x-y)
+  const estimate=delta(sum(a),sum(b)),ci=[effects[249],effects[9749]]
+  assert.equal(estimate,m.percent)
+  assert.deepEqual(ci,m.ci95)
+  console.log(m.code,estimate,ci,'delta <= -3',estimate<=-3,'upper < 0',ci[1]<0)
+}
+console.log('Soglie su entrambi i metodi',costs.methods.every(m=>m.percent<=-3 && m.ci95[1]<0))
+'@ | node --input-type=module
+PVS repliche piu lente, uguali 0 0
+PVS -35.56525765267306 [ -35.98977487522917, -35.13579124408403 ] delta <= -3 true upper < 0 true
+SogliaConferma repliche piu lente, uguali 0 0
+SogliaConferma -35.51228028009081 [ -35.9068194133276, -35.12295647901167 ] delta <= -3 true upper < 0 true
+Soglie su entrambi i metodi true
+uscita 0
