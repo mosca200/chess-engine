@@ -1,0 +1,828 @@
+{
+  "valid": false,
+  "incidents": [
+    {
+      "invalid": true,
+      "instance": 6,
+      "version": "scudo",
+      "id": 242,
+      "localId": 2,
+      "opening": 3,
+      "engine": "Andrea",
+      "side": "Black",
+      "overrunMs": 865,
+      "ply": 190,
+      "move": "c7d8",
+      "result": "1-0",
+      "recorded": true,
+      "warning": "[WARN  ] [23:27:49.351624] <  2> fastchess --- Engine Andrea loses on time by 865ms",
+      "stop": "[Engine] [23:27:49.351647] <  2>  Andrea <--- stop"
+    },
+    {
+      "invalid": true,
+      "instance": 7,
+      "version": "scudo",
+      "id": 290,
+      "localId": 2,
+      "opening": 4,
+      "engine": "Stockfish",
+      "side": "White",
+      "overrunMs": 1212,
+      "ply": 127,
+      "move": "b4e1",
+      "result": "0-1",
+      "recorded": false,
+      "warning": "[WARN  ] [23:27:49.351759] <  2> fastchess --- Engine Stockfish loses on time by 1212ms",
+      "stop": "[Engine] [23:27:49.351779] <  2>  Stockfish <--- stop"
+    }
+  ],
+  "audits": [
+    {
+      "instance": 1,
+      "version": "stabile",
+      "group": 0,
+      "invalid": false,
+      "searches": 5245,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2618,
+          "ready": 7926,
+          "answers": 7926,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2627,
+          "ready": 7953,
+          "answers": 7953,
+          "ponderReplies": 2594,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [
+        {
+          "id": 26,
+          "planned": "C58",
+          "tag": "C59"
+        }
+      ],
+      "start": "2026-12-29T22:27:34.535Z",
+      "end": "2026-12-29T22:31:54.165Z",
+      "wallMs": 259628.98839999997,
+      "stop": "completed",
+      "moves": 5245,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1302,
+      "minMs": 101,
+      "summaries": 12,
+      "reasons": {
+        "matto": 43,
+        "triplice ripetizione": 4,
+        "50 mosse": 1
+      },
+      "plies": 5923,
+      "bookPlies": 678,
+      "nodes": {
+        "searches": 2618,
+        "completed": 2618,
+        "withoutDepth": 0,
+        "totalNodes": 102449519,
+        "lastNodes": 52372722,
+        "afterNodes": 50076797,
+        "share": 0.48879484734330475,
+        "percent": 48.879484734330475
+      }
+    },
+    {
+      "instance": 2,
+      "version": "scudo",
+      "group": 0,
+      "invalid": false,
+      "searches": 4207,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2104,
+          "ready": 6384,
+          "answers": 6384,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2103,
+          "ready": 6381,
+          "answers": 6381,
+          "ponderReplies": 2080,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [],
+      "start": "2026-12-29T22:27:34.743Z",
+      "end": "2026-12-29T22:31:28.328Z",
+      "wallMs": 233585.0654,
+      "stop": "completed",
+      "moves": 4207,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 987,
+      "minMs": 121,
+      "summaries": 12,
+      "reasons": {
+        "triplice ripetizione": 1,
+        "matto": 45,
+        "materiale insufficiente": 2
+      },
+      "plies": 4885,
+      "bookPlies": 678,
+      "nodes": {
+        "searches": 2104,
+        "completed": 2104,
+        "withoutDepth": 0,
+        "totalNodes": 89671216,
+        "lastNodes": 45630021,
+        "afterNodes": 44041195,
+        "share": 0.4911408249443166,
+        "percent": 49.11408249443166
+      }
+    },
+    {
+      "instance": 3,
+      "version": "scudo",
+      "group": 1,
+      "invalid": false,
+      "searches": 4763,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2380,
+          "ready": 7212,
+          "answers": 7212,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2383,
+          "ready": 7221,
+          "answers": 7221,
+          "ponderReplies": 2356,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [
+        {
+          "id": 23,
+          "planned": "E81",
+          "tag": "A65"
+        },
+        {
+          "id": 24,
+          "planned": "E81",
+          "tag": "A65"
+        },
+        {
+          "id": 41,
+          "planned": "D24",
+          "tag": "D37"
+        },
+        {
+          "id": 42,
+          "planned": "D24",
+          "tag": "D39"
+        }
+      ],
+      "start": "2026-12-29T22:27:34.953Z",
+      "end": "2026-12-29T22:31:43.582Z",
+      "wallMs": 248628.3931,
+      "stop": "completed",
+      "moves": 4763,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1157,
+      "minMs": 115,
+      "summaries": 12,
+      "reasons": {
+        "matto": 45,
+        "triplice ripetizione": 3
+      },
+      "plies": 5337,
+      "bookPlies": 574,
+      "nodes": {
+        "searches": 2380,
+        "completed": 2380,
+        "withoutDepth": 0,
+        "totalNodes": 96422237,
+        "lastNodes": 49755539,
+        "afterNodes": 46666698,
+        "share": 0.4839827352273522,
+        "percent": 48.39827352273522
+      }
+    },
+    {
+      "instance": 4,
+      "version": "stabile",
+      "group": 1,
+      "invalid": false,
+      "searches": 4723,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2355,
+          "ready": 7137,
+          "answers": 7137,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2368,
+          "ready": 7176,
+          "answers": 7176,
+          "ponderReplies": 2333,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [
+        {
+          "id": 13,
+          "planned": "E41",
+          "tag": "E42"
+        },
+        {
+          "id": 23,
+          "planned": "E81",
+          "tag": "A65"
+        },
+        {
+          "id": 24,
+          "planned": "E81",
+          "tag": "A65"
+        },
+        {
+          "id": 41,
+          "planned": "D24",
+          "tag": "D39"
+        },
+        {
+          "id": 42,
+          "planned": "D24",
+          "tag": "D44"
+        }
+      ],
+      "start": "2026-12-29T22:27:35.166Z",
+      "end": "2026-12-29T22:31:35.727Z",
+      "wallMs": 240560.6641,
+      "stop": "completed",
+      "moves": 4723,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1130,
+      "minMs": 106,
+      "summaries": 12,
+      "reasons": {
+        "matto": 45,
+        "materiale insufficiente": 2,
+        "50 mosse": 1
+      },
+      "plies": 5297,
+      "bookPlies": 574,
+      "nodes": {
+        "searches": 2355,
+        "completed": 2355,
+        "withoutDepth": 0,
+        "totalNodes": 94874596,
+        "lastNodes": 50403839,
+        "afterNodes": 44470757,
+        "share": 0.4687319775253641,
+        "percent": 46.87319775253641
+      }
+    },
+    {
+      "instance": 5,
+      "version": "stabile",
+      "group": 2,
+      "invalid": false,
+      "searches": 5032,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2516,
+          "ready": 7620,
+          "answers": 7620,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2516,
+          "ready": 7620,
+          "answers": 7620,
+          "ponderReplies": 2492,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [
+        {
+          "id": 19,
+          "planned": "D74",
+          "tag": "D76"
+        },
+        {
+          "id": 25,
+          "planned": "D48",
+          "tag": "D45"
+        },
+        {
+          "id": 26,
+          "planned": "D48",
+          "tag": "D45"
+        },
+        {
+          "id": 32,
+          "planned": "A72",
+          "tag": "A73"
+        }
+      ],
+      "start": "2026-12-29T22:27:35.382Z",
+      "end": "2026-12-29T22:31:51.055Z",
+      "wallMs": 255672.4439,
+      "stop": "completed",
+      "moves": 5032,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1213,
+      "minMs": 111,
+      "summaries": 12,
+      "reasons": {
+        "matto": 46,
+        "materiale insufficiente": 1,
+        "50 mosse": 1
+      },
+      "plies": 5674,
+      "bookPlies": 642,
+      "nodes": {
+        "searches": 2516,
+        "completed": 2516,
+        "withoutDepth": 0,
+        "totalNodes": 100046814,
+        "lastNodes": 51812268,
+        "afterNodes": 48234546,
+        "share": 0.48211976045534044,
+        "percent": 48.211976045534044
+      }
+    },
+    {
+      "instance": 6,
+      "version": "scudo",
+      "group": 2,
+      "invalid": true,
+      "searches": 5579,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2786,
+          "ready": 8430,
+          "answers": 8430,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2793,
+          "ready": 8451,
+          "answers": 8451,
+          "ponderReplies": 2763,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [
+        {
+          "id": 19,
+          "planned": "D74",
+          "tag": "D76"
+        },
+        {
+          "id": 25,
+          "planned": "D48",
+          "tag": "D45"
+        },
+        {
+          "id": 26,
+          "planned": "D48",
+          "tag": "D45"
+        },
+        {
+          "id": 31,
+          "planned": "A72",
+          "tag": "A76"
+        }
+      ],
+      "start": "2026-12-29T22:27:35.614Z",
+      "end": "2026-12-29T22:32:03.408Z",
+      "wallMs": 267794.1169,
+      "stop": "completed",
+      "moves": 5579,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1386,
+      "minMs": 0,
+      "summaries": 12,
+      "reasons": {
+        "matto": 42,
+        "tempo": 1,
+        "50 mosse": 1,
+        "materiale insufficiente": 2,
+        "triplice ripetizione": 2
+      },
+      "plies": 6221,
+      "bookPlies": 642,
+      "nodes": {
+        "searches": 2786,
+        "completed": 2786,
+        "withoutDepth": 0,
+        "totalNodes": 108869467,
+        "lastNodes": 57082563,
+        "afterNodes": 51786904,
+        "share": 0.4756788604467036,
+        "percent": 47.56788604467036
+      }
+    },
+    {
+      "instance": 7,
+      "version": "scudo",
+      "group": 3,
+      "invalid": true,
+      "searches": 4840,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2417,
+          "ready": 7323,
+          "answers": 7323,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2423,
+          "ready": 7341,
+          "answers": 7341,
+          "ponderReplies": 2394,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [
+        {
+          "id": 12,
+          "planned": "D64",
+          "tag": "D65"
+        },
+        {
+          "id": 30,
+          "planned": "C08",
+          "tag": "C09"
+        }
+      ],
+      "start": "2026-12-29T22:27:35.858Z",
+      "end": "2026-12-29T22:31:55.531Z",
+      "wallMs": 259673.1275,
+      "stop": "completed",
+      "moves": 4839,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1146,
+      "minMs": 108,
+      "summaries": 12,
+      "reasons": {
+        "matto": 46,
+        "tempo": 1,
+        "50 mosse": 1
+      },
+      "plies": 5429,
+      "bookPlies": 590,
+      "nodes": {
+        "searches": 2417,
+        "completed": 2417,
+        "withoutDepth": 0,
+        "totalNodes": 96886676,
+        "lastNodes": 49466888,
+        "afterNodes": 47419788,
+        "share": 0.4894355958707883,
+        "percent": 48.94355958707883
+      }
+    },
+    {
+      "instance": 8,
+      "version": "stabile",
+      "group": 3,
+      "invalid": false,
+      "searches": 4574,
+      "uci": {
+        "Andrea": {
+          "options": [
+            "SearchMode=PVS",
+            "ProfileSearch=Off",
+            "TraceQuestions=false",
+            "ReuseDefense=false"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2282,
+          "ready": 6918,
+          "answers": 6918,
+          "ponderReplies": 0,
+          "id": "Ricerca 0.1",
+          "author": "Progetto Ricerca",
+          "uci": true
+        },
+        "Stockfish": {
+          "options": [
+            "Threads=1",
+            "Hash=120",
+            "UCI_LimitStrength=true",
+            "UCI_Elo=1800"
+          ],
+          "closing": [
+            "stop",
+            "quit"
+          ],
+          "games": 48,
+          "moves": 2292,
+          "ready": 6948,
+          "answers": 6948,
+          "ponderReplies": 2258,
+          "id": "Stockfish 19",
+          "author": "the Stockfish developers (see AUTHORS file)",
+          "ponderOff": true,
+          "emptySyzygy": true,
+          "network": "nn-1a298aa575a0.nnue",
+          "uci": true,
+          "single": true,
+          "activeNetwork": "nn-1a298aa575a0.nnue"
+        }
+      },
+      "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+      "differentTags": [],
+      "start": "2026-12-29T22:27:36.096Z",
+      "end": "2026-12-29T22:31:34.769Z",
+      "wallMs": 238672.771,
+      "stop": "completed",
+      "moves": 4574,
+      "starts": [
+        "Andrea",
+        "Stockfish"
+      ],
+      "pvWarnings": 1052,
+      "minMs": 104,
+      "summaries": 12,
+      "reasons": {
+        "matto": 45,
+        "50 mosse": 1,
+        "triplice ripetizione": 2
+      },
+      "plies": 5164,
+      "bookPlies": 590,
+      "nodes": {
+        "searches": 2282,
+        "completed": 2282,
+        "withoutDepth": 0,
+        "totalNodes": 91580332,
+        "lastNodes": 48359145,
+        "afterNodes": 43221187,
+        "share": 0.4719483545877514,
+        "percent": 47.194835458775145
+      }
+    }
+  ]
+}

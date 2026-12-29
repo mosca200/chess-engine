@@ -1,0 +1,128 @@
+{
+  "valid": false,
+  "rejected": [
+    6,
+    7
+  ],
+  "warnings": [
+    {
+      "instance": 6,
+      "line": 7557,
+      "time": "23:27:49.351624",
+      "message": "[WARN  ] [23:27:49.351624] <  2> fastchess --- Engine Andrea loses on time by 865ms"
+    },
+    {
+      "instance": 7,
+      "line": 6614,
+      "time": "23:27:49.351759",
+      "message": "[WARN  ] [23:27:49.351759] <  2> fastchess --- Engine Stockfish loses on time by 1212ms"
+    }
+  ],
+  "distanceUs": 135,
+  "minimumGapUs": 1000000,
+  "interruptions": [
+    {
+      "instance": 1,
+      "gapUs": 1252507,
+      "previous": {
+        "line": 7014,
+        "time": "23:27:48.098824",
+        "excerpt": "[Engine] [23:27:48.098824] <  2>  Stockfish <--- position startpos moves d2d4 g8f6 c2c4 e7e6 g"
+      },
+      "next": {
+        "line": 7015,
+        "time": "23:27:49.351331",
+        "excerpt": "[TRACE ] [23:27:49.351331] <  2> fastchess --- Pinging engine Stockfish"
+      }
+    },
+    {
+      "instance": 3,
+      "gapUs": 1453220,
+      "previous": {
+        "line": 5687,
+        "time": "23:27:47.898132",
+        "excerpt": "[Engine] [23:27:47.898132] <  2>  Andrea <--- position startpos moves d2d4 g8f6 c2c4 e7e6 g1f3"
+      },
+      "next": {
+        "line": 5688,
+        "time": "23:27:49.351352",
+        "excerpt": "[TRACE ] [23:27:49.351352] <  2> fastchess --- Pinging engine Andrea"
+      }
+    },
+    {
+      "instance": 5,
+      "gapUs": 1474787,
+      "previous": {
+        "line": 7134,
+        "time": "23:27:47.876656",
+        "excerpt": "[Engine] [23:27:47.876656] <  2>  Andrea <--- position startpos moves e2e4 e7e5 g1f3 b8c6 f1b5"
+      },
+      "next": {
+        "line": 7135,
+        "time": "23:27:49.351443",
+        "excerpt": "[TRACE ] [23:27:49.351443] <  2> fastchess --- Pinging engine Andrea"
+      }
+    },
+    {
+      "instance": 6,
+      "gapUs": 1183192,
+      "previous": {
+        "line": 7549,
+        "time": "23:27:48.168102",
+        "excerpt": "[Engine] [23:27:48.168102] <  2>  Andrea ---> bestmove c7d8"
+      },
+      "next": {
+        "line": 7550,
+        "time": "23:27:49.351294",
+        "excerpt": "[TRACE ] [23:27:49.351294] <  2> fastchess --- Engine Andrea is done thinking"
+      }
+    },
+    {
+      "instance": 7,
+      "gapUs": 1426892,
+      "previous": {
+        "line": 6599,
+        "time": "23:27:47.924497",
+        "excerpt": "[Engine] [23:27:47.924497] <  2>  Stockfish ---> info depth 8 seldepth 4 multipv 1 score mate "
+      },
+      "next": {
+        "line": 6600,
+        "time": "23:27:49.351389",
+        "excerpt": "[TRACE ] [23:27:49.351389] <  2> fastchess --- Engine Stockfish is done thinking"
+      }
+    },
+    {
+      "instance": 7,
+      "gapUs": 10014600,
+      "previous": {
+        "line": 6615,
+        "time": "23:27:49.351779",
+        "excerpt": "[Engine] [23:27:49.351779] <  2>  Stockfish <--- stop"
+      },
+      "next": {
+        "line": 6616,
+        "time": "23:27:59.366379",
+        "excerpt": "[TRACE ] [23:27:59.366379] <  2> fastchess --- Game 2 between Stockfish and Andrea finished"
+      }
+    }
+  ],
+  "concurrentGaps": [
+    1,
+    3,
+    5,
+    6,
+    7
+  ],
+  "sample": {
+    "from": "2026-12-29T22:27:46.494Z",
+    "to": "2026-12-29T22:27:51.510Z",
+    "total": 48.2535,
+    "max": 0.081,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "flags": [],
+    "expectedProcesses": 24
+  }
+}
