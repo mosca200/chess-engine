@@ -22,6 +22,23 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P02-02 · Qualità delle mosse a tempo uguale
+
+Il [rapporto](runs/20261229T164709580Z-P02-02/RAPPORTO.md) confronta SogliaConferma e PVS in 200 mediogiochi e 200 tattiche. La [tabella](runs/20261229T164709580Z-P02-02/risultati.md) separa il saldo a 50 ms, i controlli a 200 ms e a visite fisse, le perdite comuni e l’accordo con Lichess. Gli [esempi](runs/20261229T164709580Z-P02-02/esempi.md) riportano il comando UCI con la storia disponibile e i valori dei figli dalla prospettiva del giocatore alla radice.
+
+Per verificare la consegna in un clone con Node.js 24.19.0 e chess.js 1.4.0 già installato come sopra, dalla radice eseguire i tre comandi seguenti. Funzionano senza rete, compilatore o eseguibile. Conservare i file del repository con le terminazioni originali.
+
+```powershell
+node --test ricerca/qualita/test.mjs
+if ($LASTEXITCODE) { throw 'Test P02-02 falliti' }
+node ricerca/qualita/estrai.mjs
+if ($LASTEXITCODE) { throw 'Campione P02-02 discordante' }
+node ricerca/qualita/rapporto.mjs verifica
+if ($LASTEXITCODE) { throw 'Risultati P02-02 discordanti' }
+```
+
+[estrai.mjs](qualita/estrai.mjs) senza argomenti ripercorre le aperture usando il registro di preparazione, applica le esclusioni sullo storico e sul prefisso locale e controlla campione, scarti, calendario e hash. [rapporto.mjs](qualita/rapporto.mjs) ricostruisce richieste, risposte, giudizi e ricampionamenti. Verifica byte per byte CSV, JSON, tabelle, esempi e [SHA256SUMS](runs/20261229T164709580Z-P02-02/SHA256SUMS). I log e il testo di commento sono tracciati da Git. I comandi di acquisizione nel rapporto documentano l’unica esecuzione e rifiutano di sovrascriverne i dati.
+
 ### P01-03 · Controlli di legalità
 
 In [Board::legal()](src/position/legal.cpp) si calcola lo scacco una volta. Fuori scacco il generatore marca i pezzi che sono l'unico ostacolo fra il re e una torre, un alfiere o una donna avversari lungo una direzione di attacco. Per una mossa ordinaria di un pezzo diverso dal re la destinazione rimane occupata. Solo la partenza può aprire la linea. Restano i controlli completi per pezzi marcati, evasioni, re, arrocco ed en passant. Il [rapporto](runs/20261229T162304625Z-P01-03/RAPPORTO.md) contiene la dimostrazione e le misure sui due metodi.

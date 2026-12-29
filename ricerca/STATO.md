@@ -1,3 +1,15 @@
+# P02-02 · Qualità delle mosse a tempo uguale
+
+**29 dicembre 2026. Esito inconcludente, pronto per il riesame.** [Mandato ebaf645](https://github.com/mosca200/chess-engine/blob/ebaf64579a4727519ee62591a64069d633710c47/ORCHESTRATORE.md) · [Piano](runs/20261229T164709580Z-P02-02/piano.json) · [Rapporto](runs/20261229T164709580Z-P02-02/RAPPORTO.md) · [Tabelle](runs/20261229T164709580Z-P02-02/risultati.md) · [Esempi](runs/20261229T164709580Z-P02-02/esempi.md) · [Guida](README.md#p02-02--qualità-delle-mosse-a-tempo-uguale)
+
+P01-03 integrato dall’orchestratore. Sul ramo `esperimenti/p02-02` ho aggiunto gli [strumenti della prova](qualita) e il registro della singola acquisizione. Stesso Release `bd21237` per ogni ruolo, SHA-256 conforme. Piano in Git prima dell’estrazione, 400 radici e calendario congelati prima di misurare. Nessuna modifica al motore, al banco storico, agli archivi precedenti o al mandato.
+
+A **50 ms** SogliaConferma ottiene 5 scelte favorevoli e 2 sfavorevoli su 800, con 778 mosse uguali, 15 divergenze neutre e zero incerte. Saldo **+0,375 per 100**, IC 95% da −0,453 a +1,151. Il guadagno resta sotto la soglia e l’intervallo comprende zero. Mediogiochi +1,250 e tattiche −0,500 su 400 coppie ciascuno. A 200 ms +0,500 su 800, estremi +0,250 e +0,750. A 65.536 nodi −0,250 su 400.
+
+Il giudice condiviso stima 22 errori comuni su 11 radici a 50 ms, tutti con scelta identica. Nessun matto favorevole mancato da entrambi. Nessuna riserva o sforamento. Su 26 radici SogliaConferma si ferma a profondità 128 con lo stesso matto immediato di PVS. Tutte le coppie sono conservate.
+
+[12 test mirati e ricalcolo offline](runs/20261229T164709580Z-P02-02/offline.log) superati in clone separato senza motore al [commit 37c233d](https://github.com/mosca200/chess-engine/commit/37c233d1178e1ae8854652c7588cad369ef8e0c8). Campione, calendario e risultati riprodotti dai grezzi. L’integrazione in `main` resta all’orchestratore.
+
 # P01-03 · Controlli di legalità pronti per il riesame
 
 **29 dicembre 2026.** [Mandato 74bd665](https://github.com/mosca200/chess-engine/blob/74bd6656c98dc3c230c486da889a22594e6b468d/ORCHESTRATORE.md) · [Modifica 631f6c3](https://github.com/mosca200/chess-engine/commit/631f6c3a94a5801ad7ec41943afb86cbcd32ae59) · [Rapporto e prova di correttezza](runs/20261229T162304625Z-P01-03/RAPPORTO.md) · [Guida](README.md#p01-03--controlli-di-legalità)
