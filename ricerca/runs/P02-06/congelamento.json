@@ -1,0 +1,35 @@
+{
+  "time": "2026-12-29T17:30:09.446Z",
+  "head": "16121a2855bcef5df1ad4a587dcd6f9849e903e6",
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "diff": [
+    "src/engine/evaluation.cpp",
+    "tests/controllo.cpp",
+    "tests/minimax.cpp",
+    "tests/modules/evaluation.cpp"
+  ],
+  "bin": {
+    "riferimento": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c",
+    "candidato": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e"
+  },
+  "fastchess": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "archive": "e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033",
+  "files": {
+    "aperture.pgn": "3203be1e38f2d40e252b612a13f026cb6c5b86d1f986fc0ebc09ea2e7b14ca6d",
+    "calendario.json": "c2b1bfc5984834364374dc32e6c597d599bf59eb6a745a70445f94f22023dec9",
+    "piano.json": "61b4d01179a686f0654c7b264571d042ad71153bc183bd5730885c0540e71c74",
+    "riferimento.json": "e4394ac97187610083e3e59f1d54ef800f4a629b908143bda72b9b781cc6466d",
+    "suite/build.json": "24dc0f3fb294fe54443b9815210e0338e8fdcc7eebc305a1a36a876e0cf413fa",
+    "suite/verifica.json": "1e1ab184fac507dac9217e8375693a3ecb8ae4e3622edb2051a74e38bec78713"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "head": "aaa012077eacf1030fc87ff8320ef669ccb5983a",
+  "start": "2026-12-29T17:38:14.318Z",
+  "bin": {
+    "riferimento": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c",
+    "candidato": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e"
+  },
+  "arbiter": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "args": [
+    "-engine",
+    "cmd=candidato.exe",
+    "name=Candidato",
+    "-engine",
+    "cmd=riferimento.exe",
+    "name=Riferimento",
+    "-each",
+    "tc=2+0.02",
+    "option.SearchMode=PVS",
+    "option.ProfileSearch=Off",
+    "option.TraceQuestions=false",
+    "option.ReuseDefense=false",
+    "-rounds",
+    "64",
+    "-games",
+    "2",
+    "-concurrency",
+    "1",
+    "-openings",
+    "file=aperture.pgn",
+    "format=pgn",
+    "order=sequential",
+    "-srand",
+    "52602",
+    "-pgnout",
+    "file=partite.pgn",
+    "append=false",
+    "timeleft=true",
+    "-log",
+    "file=arbitro.log",
+    "level=trace",
+    "append=false",
+    "engine=true",
+    "-events",
+    "file=eventi.jsonl",
+    "-site",
+    "Locale",
+    "-event",
+    "P02-06",
+    "-ratinginterval",
+    "0",
+    "-autosaveinterval",
+    "0"
+  ],
+  "book": "3203be1e38f2d40e252b612a13f026cb6c5b86d1f986fc0ebc09ea2e7b14ca6d",
+  "processes": [
+    {
+      "role": "riferimento",
+      "pid": 2632,
+      "hash": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c"
+    },
+    {
+      "role": "candidato",
+      "pid": 15240,
+      "hash": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e"
+    }
+  ],
+  "files": {
+    "arbitro.log.gz": {
+      "original": "f3c01f4211e91133fc1099dba8340595ded0dcd49c9421803bea69761d4e0140",
+      "stored": "269e415a7c024d8122da3c9da12349902ed29fde76abf4d6ef13bc8e4e3e65f8"
+    },
+    "eventi.jsonl.gz": {
+      "original": "a9dd5b9cc525183ac23c750d01ad61415552db72c2e7a9d8d07b056d8a52db56",
+      "stored": "1741f1f4b2ec99707ae388487a3bc817c649181ec5a2c91208174b2b4b143aec"
+    },
+    "stdout.log.gz": {
+      "original": "33d6323ae4ae073a401795d357b6dcd97bd0f1c513ca9b5426869d99d4d97058",
+      "stored": "7949f6813e75dd6b97ef455f4de022619686e5f54c4f7726509d13e74dc362df"
+    },
+    "stderr.log.gz": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored": "9e72928e7a01615b4cf090daa617b4ca9d68531748f887f323f695eb4ca3ef63"
+    },
+    "partite.pgn": {
+      "original": "b290e993faedff55d18241b995778b0ec268f1c840fbc972f2f2622a1037029e",
+      "stored": "b290e993faedff55d18241b995778b0ec268f1c840fbc972f2f2622a1037029e"
+    }
+  },
+  "pid": 12960,
+  "observed": "2026-12-29T17:38:18.837Z",
+  "durationMs": 642385.7108,
+  "end": "2026-12-29T17:48:56.709Z",
+  "status": {
+    "code": 0,
+    "signal": null
+  }
+}

@@ -329,7 +329,7 @@ void confirmationSelector() {
                  " cambio favorita, rinuncia definitiva\n";
 }
 
-void confirmationCut(Search& search, const Board& pos) {
+void confirmationCut(Search& search, const Board& pos, bool success) {
     const auto where = pos.fen() + (search.bytes() ? " TT " : " senza-TT ");
     const std::atomic_bool stop{false};
     std::vector<Question> trace;
@@ -348,6 +348,8 @@ void confirmationCut(Search& search, const Board& pos) {
     const auto index = static_cast<std::uint64_t>(it - trace.begin());
     check(it->depth == 4 && it->threshold == it->before.lower + 1 && it->nodes > 1 &&
           index + 1 < levels[3].questions, where + "conferma non interrompibile");
+    check((it->value >= it->threshold) == success, where + "esito della conferma");
+    if (!success) check(levels[2].best != levels[3].best, where + "mancato cambio della favorita");
     std::uint64_t before = 4;
     for (auto q = trace.begin(); q != it; ++q) before += q->nodes;
     auto cut = [&](std::uint64_t used) {
@@ -618,8 +620,9 @@ int main() {
             thresholdCuts(*engine, skewer, 1);
             thresholdCuts(*engine, promotion, 2);
             reorderedCut(*engine, promotion, chess::Board("8/k1P5/2K5/8/8/8/8/8 w - - 99 51"));
-            confirmationCut(*engine, chess::Board("7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1"));
-            confirmationCut(*engine, chess::Board("8/8/5k2/8/8/2P5/3K4/8 w - - 0 1"));
+            confirmationCut(*engine, chess::Board("7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1"), true);
+            confirmationCut(*engine, chess::Board("8/8/5k2/8/8/2P5/3K4/8 w - - 0 1"), true);
+            confirmationCut(*engine, chess::Board("8/8/5k2/8/8/2P5/2K5/8 w - - 0 1"), false);
             thresholdEdges(*engine);
             currentClaim(*engine);
         }

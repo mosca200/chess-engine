@@ -1,0 +1,111 @@
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1 -Id P02-06-suite -Strumenti '<strumenti>'
+[Il registro completo di minimax e la prima anomalia sono in suite-iniziale/minimax.log]
+ERRORE minimax: caso=conferma-no metodo=SogliaConferma tt=0 conferma fallita senza cambio della favorita
+
+Test fallito minimax
+ERRORE 8887 ms P02-06-suite
+uscita 1
+
+> .\ricerca\build\minimax.exe | Select-String -Pattern '^(Prova|Domanda) caso=conferma-no metodo=SogliaConferma tt=0 d=4'
+
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=c3c4 t=123 risposta=123 prima=[-29998,29999]
+dopo=[123,29999] fase=0 U3=32000 nodi=76 minimax=123
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=c3c4 t=124 risposta=123 prima=[123,29999] dopo=[123,123]
+fase=2 U3=32000 nodi=27 minimax=123 conferma=fallita deltaL=0 rivali=7 prima=d2d3
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2d3 t=124 risposta=130 prima=[-29998,29999]
+dopo=[130,29999] fase=1 U3=32000 nodi=78 minimax=130 primaRivale=1 stabile=d2d3
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2e3 t=131 risposta=130 prima=[-29998,29999]
+dopo=[-29998,130] fase=1 U3=32000 nodi=26 minimax=130 primaRivale=0 stabile=d2e3
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2e2 t=131 risposta=115 prima=[-29998,29999]
+dopo=[-29998,115] fase=1 U3=32000 nodi=20 minimax=115 primaRivale=0 stabile=d2e2
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2c2 t=131 risposta=114 prima=[-29998,29999]
+dopo=[-29998,114] fase=1 U3=32000 nodi=18 minimax=114 primaRivale=0 stabile=d2c2
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2d1 t=131 risposta=107 prima=[-29998,29999]
+dopo=[-29998,107] fase=1 U3=32000 nodi=14 minimax=107 primaRivale=0 stabile=d2d1
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2e1 t=131 risposta=107 prima=[-29998,29999]
+dopo=[-29998,107] fase=1 U3=32000 nodi=14 minimax=107 primaRivale=0 stabile=d2e1
+Domanda caso=conferma-no metodo=SogliaConferma tt=0 d=4 mossa=d2c1 t=131 risposta=106 prima=[-29998,29999]
+dopo=[-29998,106] fase=1 U3=32000 nodi=14 minimax=106 primaRivale=0 stabile=d2c1
+Prova caso=conferma-no metodo=SogliaConferma tt=0 d=4 stima=123 abbassata=0 mossa=d2d3 giocabile=[130,29999]
+minimaxMossa=130 dichiarabile=0 reclamo=0 finale=[130,29999] legali=8 FEN=8/8/5k2/8/8/2P5/3K4/8 w - - 0 1
+uscita 0
+
+> .\ricerca\build\controllo.exe
+if ($LASTEXITCODE) {throw 'controllo'}
+Get-ChildItem -LiteralPath ricerca/build -Filter 'modulo_*.exe' | ForEach-Object { & $_.FullName; if ($LASTEXITCODE) {throw $_.Name} }
+Tabella byte=125829120
+Interruzioni=13 differenze=0, replica d4 identica
+startpos d=1 best=b1c3 cp=24 nodes=21 qnodes=20 tthits=0 ms=0
+startpos d=2 best=b1c3 cp=0 nodes=81 qnodes=59 tthits=0 ms=0
+startpos d=3 best=b1c3 cp=24 nodes=607 qnodes=525 tthits=0 ms=0
+startpos d=4 best=b1c3 cp=0 nodes=2075 qnodes=1469 tthits=124 ms=2
+Senza TT d=4 best=b1c3 cp=0 nodes=2265 ms=1
+Ricerca: matto preferito a reclamo, patte automatiche verificate
+Selettore conferma: parita', rivale unica, intervallo chiuso, esclusione di B, cambio favorita, rinuncia definitiva
+Ordine difese: TT coincidente, prioritaria o illegale, mosse stabili, promozioni distinte
+Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=0
+Difesa tranquilla PVS tt=0 padre=302 origine=b2b3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-139 visite=2 stop=310 d3=c2d3 d5 senza interventi
+Difesa tranquilla SogliaConferma tt=0 padre=486 origine=b2b3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-139 visite=2 stop=494 d3=c2d3 d5 senza interventi
+Stessa candidata tt=0 mossa=d5d4 risposta non anticipata=d2d3
+Stop PVS tt=0 d=1 fase=sondaggio budget=3 nodes=3 probes=1 researches=0 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=0 d=1 fase=seconda-ricerca budget=12 nodes=12 probes=1 researches=1 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=0 d=2 fase=sondaggio budget=18 nodes=18 probes=12 researches=1 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop PVS tt=0 d=2 fase=seconda-ricerca budget=62 nodes=62 probes=15 researches=2 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop Soglia 4q3/8/8/4k3/8/8/8/R6K w - - 0 1 d=1 senza-TT mossa=a1e1 t=-447 nodi-prima/durante/dopo=2/10/11 completate=1/1/2 interrotte=0/1/0 mantenuta=a1d1 d=0 [-29998,29999] a-fine-livello=a1e1
+Stop Soglia 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 d=2 senza-TT mossa=c7c8r t=524 nodi-prima/durante/dopo=11/12/13 completate=9/9/10 interrotte=0/1/0 mantenuta=c7c8r d=1 [524,29999] a-fine-livello=c6d7
+Stop SogliaU3 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 senza-TT d4 c7c8q U3=0 -> c6d5 U3=924 visita=1/24 budget=191 mantenuta d3 c7c8r [29997,29999] d5 senza priorita'
+Stop SogliaConferma 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1 senza-TT d4 c2d3 t=24 risposta=31 costo=41 budget=155 mantenuta d3 c2d3 [23,29999] conferme d1-d5=0/0/0/1/0
+Stop SogliaConferma 8/8/5k2/8/8/2P5/3K4/8 w - - 0 1 senza-TT d4 c3c4 t=129 risposta=136 costo=93 budget=193 mantenuta d3 c3c4 [128,29999] conferme d1-d5=0/0/0/1/0
+Soglia tt=0 terminali=4 evasioni-uniche=2 domande=0
+Reclamo corrente tt=0 metodi=3 scelta=a2a3 senza=-696 con=0
+Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=1
+Difesa tranquilla PVS tt=1 padre=278 origine=b2b3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-139 visite=2 stop=286 d3=c2d3 d5 senza interventi
+Conflitto TT PVS origine=a1a8 sorella=e1d1 TT=h8e8 difesa=h8a8 posto=19->2 visite=11 beta=-95 valore=-469 taglio=h8d8
+Difesa tranquilla SogliaConferma tt=1 padre=450 origine=b2b3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-139 visite=2 stop=458 d3=c2d3 d5 senza interventi
+Stessa candidata tt=1 mossa=d5e4 risposta non anticipata=c2c3
+Conflitto TT SogliaConferma origine=a1a8 sorella=e1d1 TT=h8e8 difesa=h8a8 posto=19->2 visite=11 beta=-108 valore=-469 taglio=h8d8
+Stop PVS tt=1 d=1 fase=sondaggio budget=3 nodes=3 probes=1 researches=0 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=1 d=1 fase=seconda-ricerca budget=12 nodes=12 probes=1 researches=1 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=1 d=2 fase=sondaggio budget=18 nodes=18 probes=12 researches=1 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop PVS tt=1 d=2 fase=seconda-ricerca budget=62 nodes=62 probes=15 researches=2 completata=1 mantenuta=c7c8r a-fine-livello=c6d7
+Stop Soglia 4q3/8/8/4k3/8/8/8/R6K w - - 0 1 d=1 TT mossa=a1e1 t=-447 nodi-prima/durante/dopo=2/10/11 completate=1/1/2 interrotte=0/1/0 mantenuta=a1d1 d=0 [-29998,29999] a-fine-livello=a1e1
+Stop Soglia 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 d=2 TT mossa=c7c8r t=524 nodi-prima/durante/dopo=11/12/13 completate=9/9/10 interrotte=0/1/0 mantenuta=c7c8r d=1 [524,29999] a-fine-livello=c6d7
+Stop SogliaU3 8/k1P5/2K5/8/8/8/8/8 w - - 0 1 TT d4 c7c8q U3=0 -> c6d7 U3=900 visita=1/46 budget=162 mantenuta d3 c7c8r [29997,29999] d5 senza priorita'
+Stop SogliaConferma 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1 TT d4 c2d3 t=24 risposta=31 costo=36 budget=155 mantenuta d3 c2d3 [23,29999] conferme d1-d5=0/0/0/1/0
+Stop SogliaConferma 8/8/5k2/8/8/2P5/3K4/8 w - - 0 1 TT d4 c3c4 t=129 risposta=136 costo=42 budget=193 mantenuta d3 c3c4 [128,29999] conferme d1-d5=0/0/0/1/0
+Soglia tt=1 terminali=4 evasioni-uniche=2 domande=0
+Reclamo corrente tt=1 metodi=3 scelta=a2a3 senza=-696 con=0
+modo=0 esatto=32 d1 a1e1 scadenza=1ms alla visita 32 d0 a1d1 interrotte=0 stop=32 inizio-ultima-domanda=0
+modo=1 esatto=40 d1 a1e1 scadenza=1ms alla visita 40 d0 a1d1 interrotte=0 stop=40 inizio-ultima-domanda=0
+modo=2 esatto=46 d1 a1e1 scadenza=1ms alla visita 46 d0 a1d1 interrotte=1 stop=46 inizio-ultima-domanda=45
+modo=3 esatto=46 d1 a1e1 scadenza=1ms alla visita 46 d0 a1d1 interrotte=1 stop=46 inizio-ultima-domanda=45
+modo=4 esatto=46 d1 a1e1 scadenza=1ms alla visita 46 d0 a1d1 interrotte=1 stop=46 inizio-ultima-domanda=45
+OK sicurezza, stop finale, ripartenza, nodi esatti e ultima foglia d1/d2
+Soglia d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=4096 c2d2 finestra=[23,24] prima=[-29998,29999] superiore=-1 costo=18 dopo=[-29998,-1] pubblicata=d4 c2d3
+SogliaConferma d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=4096 c2d3 finestra=[23,24] prima=[23,29999] inferiore=31 costo=36 dopo=[31,29999] pubblicata=d4 c2d3
+Soglia d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=155 c2d2 finestra=[23,24] prima=[-29998,29999] interrotta=nodi costo=1 dopo=[-29998,29999] pubblicata=d3 c2d3
+SogliaConferma d4 prefisso=29 storia=5174694820120631723 TT=125829120 candidate=9 spese=154 limite=155 c2d3 finestra=[23,24] prima=[23,29999] interrotta=nodi costo=1 dopo=[23,29999] pubblicata=d3 c2d3
+OK stesso prefisso, storia, candidati, budget, TT e risolutore locale
+OK pedoni passati, confronti mirati=93 differenziali con ripristini=20945
+OK valutazione, ordine stabile e riserva, TT 40 byte, suggerimenti, storia, profondita, limiti, distanze di matto, collisione, generazione
+Seme 51001, posizioni generate distinte 1536, bianco 762, nero 774
+OK ordine stabile, liste 9293, mosse 380363, posizioni invariate, scambio a pari merito rilevato
+Limite storico 7k/8/8/p1p1p1p1/P1P1P1P1/8/8/K7 w - - 0 1 esito=Ongoing configurazioni=1152 scacchi=0
+OK posizione, ordine legale, chiavi, indipendenza della storia e undo
+OK profilo, 5 metodi, 4 posizioni, 2 livelli diagnostici, 120 iterazioni, istogrammi e percorsi rigiocati
+OK catalogo, parsing, orologi, storia, limiti, osservatori, profilo JSON, formati e sessione UCI
+uscita 0
+
+> Set-Location -LiteralPath ricerca
+New-Item -ItemType Directory -Path .tools/uci-prova | Out-Null
+node tests/uci.mjs build/motore.exe .tools/uci-prova
+SearchMode AlphaBeta -> PVS -> AlphaBeta, matto in uno, sondaggi=22, seconde ricerche=1
+Soglia startpos d1 b1c3 [24,29999], interruzioni a 2 e 23 nodi
+SogliaConferma UCI, arresto durante la conferma a 155 nodi e ripetizione integra
+ReuseDefense UCI PVS · g7f6, stop a 286 nodi, d3 e ripristino verificati
+ReuseDefense UCI SogliaConferma · g7f6, stop a 458 nodi, d3 e ripristino verificati
+UCI: 90 ricerche, 0 illegali, 0 blocchi, 0 doppie risposte
+Comandi go=92, bestmove=92
+Stop: 13 prove, massimo 0.268 ms
+Partita: 1-0, 5 semimosse, PGN verificato
+uscita 0
