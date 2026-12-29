@@ -31,6 +31,7 @@ public:
     }
 
     void hello();
+    void evidence(const RootEvidence& trace, const Report& report);
     void iteration(const Report& report, SearchMode mode);
     void result(const Report& report, const Board& board, SearchMode mode, std::size_t ttBytes);
     Observers observers(SearchMode mode, bool trace, ProfileMode profile = ProfileMode::Off);

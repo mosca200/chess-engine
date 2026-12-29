@@ -1,0 +1,19 @@
+> node --test ricerca/limiti/analisi.test.mjs ricerca/limiti/prove.test.mjs
+✔ La profondità comune include la mossa forzata e deve superare d+1 (1.5548ms)
+✔ Matti, terminali e reclami seguono la prospettiva del tratto (0.2436ms)
+✔ Campione intero al denominatore e soglia inclusiva, saldo peggiore strettamente positivo (4.2203ms)
+✔ Copertura, concordanze tattiche, fonti dei cambi e identità delle righe (3121.3002ms)
+✔ Limite della sola prova stretta conservato anche con zero visite alla nuova ricerca (12.9391ms)
+✔ Nuova ricerca esatta seguita da una prova incompleta, nessun valore da questa (3.5711ms)
+✔ Nessun cambio per uguaglianza, assenza di U(A) o sola riserva (8.2601ms)
+✔ Ultima visita esatta e reclamo dichiarando la mossa (14.2343ms)
+✔ Errori rilevati su parità UCI, finestre, ordine, visite, matti e scelte (27.3556ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3220.1925
+uscita 0

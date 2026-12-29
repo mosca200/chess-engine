@@ -109,6 +109,11 @@ int Local::searchMove(Board& child, int depth, int ply, int alpha, int beta, Mov
             if (aborted() && info.interrupted == PvsStep::None) info.interrupted = step;
         }
         if (!aborted() && score < 0 && child.claimable()) score = 0;
+        // Registra anche la prova stretta prima di tentare la nuova ricerca.
+        // Il valore del figlio include il reclamo sulla mossa dichiarata.
+        if (!ply && evidence)
+            evidence->record({move, step, {alpha, -lower}, before, info.nodes - before,
+                              aborted() ? std::nullopt : std::optional<int>{score}});
         return score;
     };
     if (!usePvs || !depth || first || beta - alpha <= 1) return solve(PvsStep::None);

@@ -16,6 +16,7 @@ public:
     Budget& budget;
     Report& info;
     Meter* const meter;
+    RootEvidence* evidence = nullptr;
 
     Local(Table& tt, Budget& clock, bool pvs, bool defenses,
           const Search::DefenseObserver& observer, Meter* timings)

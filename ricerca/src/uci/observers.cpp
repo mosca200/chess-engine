@@ -48,6 +48,32 @@ std::string profileLine(const Profile& p) {
 
 }  // namespace
 
+// Una sola riga dopo la ricerca, esclusivamente nel banco --p02-03.
+// Il protocollo ordinario e il bestmove continuano a usare il Report.
+void Output::evidence(const RootEvidence& trace, const Report& report) {
+    const char* halt = report.halt == Halt::Nodes ? "nodes"
+                     : report.halt == Halt::Stop ? "stop"
+                     : report.halt == Halt::Deadline ? "deadline"
+                     : report.halt == Halt::Safety ? "safety" : "none";
+    std::ostringstream json;
+    json << "{\"depth\":" << trace.depth << ",\"halt\":\"" << halt
+         << "\",\"choice\":\"" << trace.alternative(report).uci() << "\",\"calls\":[";
+    bool first = true;
+    for (const auto& c : trace.calls) {
+        const char* step = c.step == PvsStep::Probe ? "probe"
+                         : c.step == PvsStep::Research ? "research" : "full";
+        if (!first) json << ',';
+        first = false;
+        json << "[\"" << c.move.uci() << "\",\"" << step << "\"," << c.window.alpha
+             << ',' << c.window.beta << ',' << c.before << ',' << c.nodes << ',';
+        if (c.value) json << *c.value;
+        else json << "null";
+        json << ']';
+    }
+    json << "]}";
+    send("info string p0203 ", json.str());
+}
+
 Observers Output::observers(SearchMode mode, bool trace, ProfileMode profile) {
     Observers out;
     out.level = [this, mode](const Report& r) { iteration(r, mode); };

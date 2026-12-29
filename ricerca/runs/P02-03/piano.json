@@ -1,0 +1,53 @@
+{
+  "id": "P02-03",
+  "mandate": "7691ea362281238e6a5d494820f3135a00f40487",
+  "reference": "5fc9244b7bf9d40b176607ae7f0535885868d572",
+  "bin": {
+    "stabile": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "osservato": "8f40c3df158db6d1945a0bbfed2f8668876abae9755a33ad9b6ec58e2608802d"
+  },
+  "roles": [
+    "stabile",
+    "osservato"
+  ],
+  "args": {
+    "stabile": [],
+    "osservato": [
+      "--p02-03"
+    ]
+  },
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "sample": "20261229T164709580Z-P02-02",
+  "sampleSha256": "0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42",
+  "threads": 1,
+  "ttBytes": 125829120,
+  "options": [
+    "ucinewgame",
+    "setoption name SearchMode value PVS",
+    "setoption name ProfileSearch value Off",
+    "setoption name TraceQuestions value false",
+    "setoption name ReuseDefense value false"
+  ],
+  "go": "go nodes 65536",
+  "timeoutMs": 60000,
+  "rule": "Un solo algoritmo. A è la mossa dell’ultima profondità completa d. All’ingresso nel nuovo livello si scartano gli intervalli precedenti. Dal lato della radice e dopo il reclamo dichiarabile con la mossa si intersecano le prove concluse con la finestra effettiva, inclusa quella stretta. Una chiamata interrotta non fornisce un valore. Solo su interruzione per nodi di d+1, con d ≥ 1, scegliere la prima in ordine di visita fra le rivali col massimo L strettamente superiore a U(A). Altrimenti A o la riserva. Nessuna visita aggiuntiva. Il reclamo già presente in radice riguarda il punteggio pubblicato. Il normale bestmove rimane A.",
+  "calendar": "Nell’ordine del campione, un solo go per ciascuna radice e versione. Stabile prima per indici pari da zero, osservato prima per gli altri. Nessun riscaldamento o limite di tempo scacchistico. Un solo processo in ricerca per volta. Confronto delle righe UCI complete nello stesso ordine salvo tempi, picco di memoria e l’unica riga separata dell’osservatore. Tempi esterni go–bestmove, inclusi trasporto e diagnostica, solo descrittivi. Il timeout del banco protegge il trasporto da un blocco e invalida l’acquisizione se scatta.",
+  "controls": "Suite Release e confronto dei limiti con minimax esaustivo. Ricostruzione delle finestre, ordine di visita, ingressi e arresti dalle tracce. L’osservatore resta spento per impostazione iniziale. Si interpreta il campione solo con tutte le parità e le prove verificate. Per un cambio, sola prova stretta se la rivale B non ha terminato la nuova ricerca, altrimenti figlio completo.",
+  "judge": {
+    "role": "stabile",
+    "mode": "AlphaBeta",
+    "go": "go nodes 1048576",
+    "method": "Per ciascun cambio, in ordine di calendario, A e poi B in due ricerche distinte e senza riutilizzo della TT. Storia conservata dopo la mossa forzata. Valori dal lato della radice secondo qualita/giudizio.mjs, terminali e reclami inclusi. Per le stime profondità comune inclusa la mossa forzata strettamente maggiore di d+1, altrimenti incerto. Soglia inclusiva 50 cp, matti dello stesso segno equivalenti."
+  },
+  "analysis": "100 × (favorevoli − sfavorevoli) / 400. Mosse uguali, differenze sotto soglia e incerte contano zero. Scenario peggiore con ogni incerto a −1. Segnale promettente per ulteriori verifiche soltanto con parità e correttezza, almeno una scelta netta ogni 100 e saldo peggiore strettamente positivo. Pubblicare anche se negativo. Nessuna taratura o estensione. Concordanza con la prima risposta del problema come in P02-02, distinta dal giudizio."
+}

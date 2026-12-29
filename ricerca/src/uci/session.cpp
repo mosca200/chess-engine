@@ -14,7 +14,7 @@ using namespace std::chrono_literals;
 
 class Session {
 public:
-    explicit Session(std::ostream& responses) : out_(responses) {}
+    Session(std::ostream& responses, bool evidence) : out_(responses), evidence_(evidence) {}
     ~Session() { finish(); }
 
     void loop(std::istream& commands) {
@@ -47,6 +47,7 @@ public:
 
 private:
     Output out_;
+    const bool evidence_;
     std::optional<Board> board_{std::in_place};
     Search search_;
     Options options_;
@@ -73,19 +74,23 @@ private:
 
     void think(Request req) {
         auto observe = out_.observers(req.limits.mode, req.trace, req.limits.profile);
+        std::optional<RootEvidence> evidence;
+        if (evidence_ && req.limits.mode == SearchMode::PVS) evidence.emplace();
         const auto result = search_.run(*board_, req.limits, stop_, std::move(observe.level),
                                         std::move(observe.question), std::move(observe.initial),
-                                        std::move(observe.defense), Inspection{}, std::move(observe.profile));
+                                        std::move(observe.defense), Inspection{}, std::move(observe.profile),
+                                        evidence ? &*evidence : nullptr);
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
+        if (evidence) out_.evidence(*evidence, result);
         out_.result(result, *board_, req.limits.mode, search_.bytes());
     }
 };
 
 }  // namespace
 
-void serve(std::istream& commands, std::ostream& responses) {
-    Session(responses).loop(commands);
+void serve(std::istream& commands, std::ostream& responses, bool evidence) {
+    Session(responses, evidence).loop(commands);
 }
 
 }  // namespace chess::uci

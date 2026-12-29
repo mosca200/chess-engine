@@ -8,7 +8,9 @@ Search::Search(std::size_t bytes) : table_(bytes) {}
 
 Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
                    Listener listener, Observer observer, RootObserver rootObserver,
-                   DefenseObserver defenseObserver, Inspection inspection, ProfileObserver profiler) {
+                   DefenseObserver defenseObserver, Inspection inspection, ProfileObserver profiler,
+                   RootEvidence* evidence) {
+    if (evidence) evidence->begin(0);
     table_.beginSearch();
     Report report;
     detail::Budget budget{limits, stop, report};
@@ -30,6 +32,10 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
         const auto policy = detail::policy(limits.mode, d);
         detail::Local local(table_, budget, policy.pvs, policy.defenses, defenseObserver,
                             meter ? &*meter : nullptr);
+        if (evidence && limits.mode == SearchMode::PVS) {
+            evidence->begin(d);
+            local.evidence = evidence;
+        }
         detail::Candidate decision;
         if (policy.threshold) {
             detail::Decision state(local, policy, d, previous, observer, rootObserver, inspection);
