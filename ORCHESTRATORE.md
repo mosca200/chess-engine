@@ -1,56 +1,29 @@
-# P04-05 · Andrea Engine contro Stockfish 19 a forza limitata
+# P02-08 · Riconoscere il matto immediato in quiescenza
 
-**Sei lo sviluppatore.** Gioca un unico confronto esterno di **96 coppie, 192 partite**. Misura il punteggio di Andrea a 2 s + 20 ms per mossa contro Stockfish 19 impostato a `UCI_Elo=1800`. L’obiettivo è scegliere il livello degli avversari e individuare errori ricorrenti. Pubblica i risultati e fermati per il riesame.
+**Sei lo sviluppatore.** Realizza un solo candidato sperimentale che riconosca anche i matti in una mossa senza cattura né promozione in quiescenza. Verifica le scelte a tempo breve e misura il costo. Nessun torneo in questo incarico. Pubblica il risultato sul ramo sperimentale e fermati per il riesame.
 
-## Base approvata
+## Perché intervenire
 
-Ho integrato il bonus per i pedoni passati. La [conferma](ricerca/runs/P04-03/RAPPORTO.md) ha dato 318,5/576, la [replica](ricerca/runs/P04-04/RAPPORTO.md) 328/576. Entrambi i limiti inferiori al 95% superano il 50%. Nelle ultime 101 partite della replica c’è stato altro carico scacchistico sulla macchina. È un limite della misura. Nessuna caduta di bandierina e tutte le coppie mantenute. Prima della sovrapposizione il candidato aveva ottenuto 266,5 punti nelle prime 237 coppie complete.
+Ho approvato [P04-05](ricerca/runs/P04-05/RAPPORTO.md). Contro Stockfish 19 con forza limitata a `UCI_Elo=1800`, Andrea ha ottenuto 55/192 punti a 2 s + 20 ms per mossa. Nelle partite 4, 122 e 129 l’ultima profondità pubblicata era 3. Dopo la scelta di Andrea, uno scacco e una risposta, la donna avversaria ha dato matto alla quarta semimossa con una mossa senza cattura. In tutti e tre i casi esistevano difese contro il matto entro due mosse avversarie. L’esito a gioco perfetto resta ignoto.
 
-Aggiornati da GitHub. Crea `esperimenti/p04-05` da `origin/main` al commit di questo mandato. Usa una copia di lavoro pulita, separata dai file privati. Mantieni intatti mandato, sorgenti e pesi dei motori, test e archivi precedenti. Lascia fuori da Git la cartella locale `partite/`, binari, reti e percorsi personali. Riusa gli strumenti esistenti e limita gli adattamenti agli aspetti del confronto esterno.
+Fuori scacco, [Local::quiescence](ricerca/src/engine/local.cpp) scarta le mosse senza cattura né promozione dopo aver gestito la valutazione statica e i reclami. Verifica se questo limite spiega le scelte osservate. Distingui sempre la profondità completata dal lavoro dell’iterazione interrotta. I tre casi sono regressioni note e non misurano il guadagno di forza.
 
-## Motori e arbitro congelati
+## Base e perimetro
 
-| Programma | Versione | SHA-256 dell’eseguibile |
-|---|---|---|
-| Andrea Engine | [725989f](https://github.com/mosca200/chess-engine/commit/725989fa4c186de8233af06cb2c313814526d983), stesso codice di produzione di [0519303](https://github.com/mosca200/chess-engine/commit/05193037fc7959a55062a0cac67cfb720d0e3401) | `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e` |
-| [Stockfish 19](https://github.com/official-stockfish/Stockfish/releases/tag/sf_19) | Windows x86-64 universal, rete incorporata `nn-1a298aa575a0.nnue` | `45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0` |
-| fastchess | [v1.8.3-alpha](https://github.com/Disservin/fastchess/releases/tag/v1.8.3-alpha) | `a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b` |
+Aggiornati da GitHub e crea `esperimenti/p02-08` da `origin/main` al commit di questo mandato, in una copia pulita. Preserva il lavoro locale, la cartella privata `partite/`, i profili Cute Chess, gli archivi e il mandato. Riferimento congelato [5fc9244](https://github.com/mosca200/chess-engine/commit/5fc9244b7bf9d40b176607ae7f0535885868d572), stesso codice di [725989f](https://github.com/mosca200/chess-engine/commit/725989fa4c186de8233af06cb2c313814526d983). SHA-256 Release `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e`. Usa una copia verificata del binario stabile o ricompila il riferimento separatamente.
 
-Lavora con copie verificate in una cartella temporanea. Su questo PC trovi i motori sotto `%LOCALAPPDATA%\AndreaChess\Motori`, in `Stabile\motore.exe` e `Stockfish19\stockfish-windows-x86-64-universal.exe`. Usa gli eseguibili direttamente a priorità normale. Lascia intatti i profili Cute Chess. Non usare valutazioni o mosse di Stockfish per guidare Andrea.
+- Nei nodi di quiescenza fuori scacco ancora aperti dopo i tagli validi, considera anche una mossa tranquilla che dia **matto immediato**. Riconosci il matto sulla posizione risultante, con tutte le difese legali. Usa il medesimo punteggio e la stessa distanza che otterresti visitando il figlio terminale. Uno scacco con una difesa non basta. Mantieni invariata la gestione in scacco, dove si cercano già tutte le evasioni.
+- Puoi usare un filtro economico per individuare gli scacchi possibili. Verificane la completezza anche per scoperte e arrocco. Evita una generazione completa delle risposte per ogni mossa tranquilla. Escludi estensioni generali di scacco, eccezioni per le tre posizioni, ritocchi al valutatore, all’ordinamento, alle cadenze o alla scelta fra iterazioni.
+- Preserva make/undo, ripetizioni, precedenza del matto, regole di patta, TT, limiti alfa-beta, spareggi e validità dei risultati dopo uno stop. Tutto il lavoro deve rientrare nel budget e nel profilo. Nessun risultato parziale può sostituire l’ultima iterazione completa.
 
-- **Andrea per primo.** PVS, un thread, TT da 120 MiB, `ProfileSearch=Off`, `TraceQuestions=false`, `ReuseDefense=false`.
-- **Solo su Stockfish.** `Threads=1`, `Hash=120`, `UCI_LimitStrength=true`, `UCI_Elo=1800`. Verifica nome, rete e opzioni UCI effettivamente inviate. La [documentazione ufficiale](https://official-stockfish.github.io/docs/stockfish-wiki/UCI-Protocol-and-Stockfish-Commands.html) indica una cadenza di calibrazione diversa. Il numero 1800 identifica l’impostazione dell’avversario. Escludi stime di Elo assoluto e conclusioni sulla forza massima di Stockfish.
-- **Entrambi.** Stessa macchina, `tc=2+0.02`, ponder spento, niente tablebase, libri interni o aggiudicazioni anticipate. Una sola partita alla volta. Prima di partire verifica che non siano in corso altri incontri o carichi pesanti. I processi inattivi della GUI possono restare aperti. Se compare un carico concorrente, documenta periodo e conseguenze senza eliminare risultati.
+## Verifiche che decidono il riesame
 
-## Calendario nuovo da fissare prima di giocare
+1. **Correttezza.** Aggiorna l’oracolo di [minimax](ricerca/tests/minimax.cpp) con un controllo esaustivo indipendente dal filtro di produzione. Verifica il confronto fra modalità di ricerca, con e senza TT, e la suite Release. Copri matto tranquillo, scacco difendibile, stallo, cattura o promozione, reclami e ripristino dello stato. Giustifica ogni cambiamento degli attesi con l’oracolo. Non indebolire i controlli precedenti.
+2. **Tre regressioni.** Ricostruisci dai [PGN](ricerca/runs/P04-05/partite.pgn) la storia completa fino a prima di `15...Kf6`, `28...Qe8` e `23.b7`. Confronta riferimento e candidato in PVS a profondità 3, poi ai budget esatti di **64.233, 61.220 e 70.471 nodi** rispettivamente. Ripeti con i comandi di orologio originali di [posizioni.log](ricerca/runs/P04-05/posizioni.log) per tre giri alternati. Riporta mossa, valutazione, profondità completata, visite e tempo. Per ciascuna scelta verifica in modo indipendente, come in [diagnosi.mjs](ricerca/esterno/diagnosi.mjs), se ammette matto entro due mosse avversarie. Registra eventuali differenze fra la riproduzione e la partita originale.
+3. **Costo e qualità a pari tempo.** Riusa le 400 posizioni di sviluppo di [P02-02](ricerca/runs/20261229T164709580Z-P02-02/campione.json) e la procedura appaiata di [P02-06](ricerca/runs/P02-06/RAPPORTO.md). Due giri in ordine inverso fra i motori a 65.536 nodi e a 50 ms. Un processo alla volta in ricerca, stessa macchina e build Release, PVS, un thread, TT da 120 MiB e diagnostica spenta. Prima delle misure comparative registra in un commit piano, campione, calendario, comandi e impronte. Misura il costo a visite fisse come `100 × (tempo totale candidato / tempo totale riferimento − 1)` da go a bestmove. A 50 ms confronta profondità, sforamenti, riserve e accordi sulle 200 tattiche, indicando soluzioni perse e recuperate. Questi dati di sviluppo non valgono come prova indipendente di forza.
 
-Per questo confronto esplorativo campiona aperture comuni. Le famiglie generali possono ricorrere rispetto allo sviluppo. Richiedi **varianti ECO e radici nuove**. Non usare questo campione per la prova finale di superiorità.
-
-Prendi 6 linee in ciascuna delle 16 famiglie seguenti, con le chiavi di [famiglie.mjs](ricerca/selezione/famiglie.mjs).
-
-```text
-benonidefense  carokanndefense  catalanopening  dutchdefense
-englishopening  frenchdefense  grunfelddefense  italiangame
-kingsgambit  kingsindiandefense  nimzoindiandefense  queensgambit
-queensindiandefense  ruylopez  siciliandefense  slavdefense
-```
-
-1. Usa le righe complete da 8 a 22 semimosse del [catalogo archiviato](ricerca/runs/P04-02/fonte). Scarta la riga se il suo codice ECO è già comparso in un prefisso di catalogo riconoscibile nelle sequenze disponibili di P02-02, del pilota, della selezione, della conferma o della replica. Considera calendari interi e partite. Elenca i codici esclusi e documenta i limiti di classificazione.
-2. Estendi i filtri di [P04-04](ricerca/conferma/replica/storico.mjs) alle sue aperture e posizioni di partita. Escludi radici illegali, terminali, storiche, duplicate, trasposte o equivalenti per simmetria. Evita radici coincidenti con posizioni intermedie delle altre linee. Nessuna selezione basata sui risultati o sulle valutazioni.
-3. Usa Mulberry32 con seme `54005` per mescolare ciascun bacino ed estrai a rotazione fra i codici ECO disponibili. Forma sei blocchi con una linea per famiglia in ordine mescolato. Registra in Git prima del via piano, codice di campionamento e analisi, fonti, esclusioni, PGN ordinato, impronte, comandi e ambiente.
-
-## Serie e decisione
-
-In fastchess imposta `-rounds 96 -games 2 -concurrency 1 -event P04-05`, aperture sequenziali e colori invertiti in ogni coppia. Nessuno SPRT, arresto per punteggio, estensione, sostituzione o seconda serie. Conserva PGN, eventi, log UCI e orologi. Verifica dai grezzi le identità, le opzioni specifiche per motore, i colori, la legalità, le terminazioni e i tempi. Le due implementazioni emettono informazioni UCI diverse. In caso di crash, illegalità, perdita per tempo, coppia incompleta o altra anomalia grave, conserva l’evidenza e segnala la prova come tecnicamente non valida.
-
-A serie completa e valida calcola il punteggio di Andrea `100 × (vittorie + 0,5 × patte) / 192`. Intervallo al 95% come in P04-04 con Mulberry32, seme `54055`, 10.000 campioni, 16 estrazioni con reinserimento dall’elenco in ordine ASCII per campione. Ogni estrazione vale tutte le sei coppie della famiglia con le ripetizioni. Usa i ranghi 250 e 9.750 contando da uno, prima di arrotondare.
-
-- Intervallo non degenere interamente sopra il 50% → vantaggio di Andrea a questa impostazione.
-- Intervallo non degenere interamente sotto il 50% → vantaggio di Stockfish a questa impostazione.
-- Negli altri casi → inconcludente. Nessuna dichiarazione di equivalenza.
+Per l’ammissione tecnica richiedo correttezza, nessuna regressione grave, tutte e tre le difese trovate a profondità 3 e un aumento del tempo totale a visite fisse non superiore al **10%**. Mostra separatamente se il beneficio sopravvive ai nodi e agli orologi originali. Se un criterio fallisce, documenta il limite, conserva il risultato e fermati. Nessuna promozione automatica, nessuna seconda variante per inseguire la soglia.
 
 ## Consegna
 
-In `ricerca/runs/P04-05/` pubblica piano, calendario, comandi, ambiente, impronte, dati grezzi con log compressi, ricalcolo offline e controlli mirati. Riporta vittorie, patte, sconfitte, punti complessivi, per colore e per famiglia, intervallo, verdetto, durata e anomalie. Per orientare il lavoro tecnico descrivi al massimo tre posizioni istruttive delle partite, con FEN, mossa, continuazione effettiva e limite dell’interpretazione. Distingui gli errori dimostrabili dalle ipotesi.
-
-Aggiorna guida e stato. Pubblica solo su **`origin/esperimenti/p04-05`** senza forzare, qualunque sia l’esito. Verifica il commit remoto e restituisci il link al rapporto con il verdetto.
+In `ricerca/runs/P02-08/` salva piano, ambiente, comandi, commit, impronte, grezzi compressi, controlli, ricalcolo offline e un rapporto breve con confronto, limiti e verdetto. Aggiorna guida e stato. Pubblica solo su **`origin/esperimenti/p02-08`** senza forzare, qualunque sia l’esito. Verifica il commit remoto e restituisci il link al rapporto.
