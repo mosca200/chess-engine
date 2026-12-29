@@ -1,0 +1,171 @@
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\negativi') {throw 'Destinazione esistente'}
+New-Item -ItemType Directory -Path '..\negativi\ricerca\tests\sequenza','..\negativi\ricerca\build-tools','..\negativi\laboratorio\tattica' | Out-Null
+Copy-Item -LiteralPath ricerca\build-tools\provenienza.mjs -Destination '..\negativi\ricerca\build-tools'
+Get-ChildItem -LiteralPath ricerca\tests\sequenza -File -Filter '*.mjs' | Copy-Item -Destination '..\negativi\ricerca\tests\sequenza'
+Copy-Item -Recurse -LiteralPath 'laboratorio\tattica\node_modules' -Destination '..\negativi\laboratorio\tattica\node_modules'
+if (Test-Path '..\negativi\ricerca\tests\sequenza\attesi.jsonl.gz') {throw 'Copiati gli attesi'}
+Get-ChildItem -LiteralPath '..\negativi\ricerca\tests\sequenza' | Select-Object Name
+
+Name
+----
+casi.mjs
+confronto.mjs
+lettura.mjs
+rigenera.mjs
+verifica.mjs
+uscita 0
+
+> node ricerca/tests/sequenza/verifica.mjs ../new/ricerca/build/regole.exe
+node:fs:622
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '.\ricerca\tests\sequenza\attesi.jsonl.gz'
+    at Object.openSync (node:fs:622:18)
+    at readFileSync (node:fs:488:35)
+    at frozen (file:///./ricerca/tests/sequenza/verifica.mjs:11:18)
+    at verifySequence (file:///./ricerca/tests/sequenza/verifica.mjs:66:20)
+    at file:///./ricerca/tests/sequenza/verifica.mjs:94:23
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '<temp>\\negativi\\ricerca\\tests\\sequenza\\attesi.jsonl.gz'
+}
+
+Node.js v24.19.0
+uscita 1
+
+> @'
+import {readFileSync as read, writeFileSync as write} from 'node:fs'
+import {gunzipSync as unpack,gzipSync as pack} from 'node:zlib'
+import {sha256} from './ricerca/tests/sequenza/lettura.mjs'
+const f='ricerca/tests/sequenza/attesi.jsonl.gz'
+const data=unpack(read('../new/'+f)).toString()
+const corrupted=pack(data.replace('"b1c3"','"g1f3"'),{level:9})
+console.log('gzip alterato',sha256(corrupted))
+write(f,corrupted,{flag:'wx'})
+'@ | node --input-type=module
+gzip alterato bcb712004e6040e190bcf138c5e43b30d11ebb07718a46dc69b0f4b7543e0247
+uscita 0
+
+> node ricerca/tests/sequenza/verifica.mjs ../new/ricerca/build/regole.exe
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Impronta degli attesi errata
++ actual - expected
+
++ 'bcb712004e6040e190bcf138c5e43b30d11ebb07718a46dc69b0f4b7543e0247'
+- '37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0'
+
+    at frozen (file:///./ricerca/tests/sequenza/verifica.mjs:13:10)
+    at verifySequence (file:///./ricerca/tests/sequenza/verifica.mjs:66:20)
+    at file:///./ricerca/tests/sequenza/verifica.mjs:94:23
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'bcb712004e6040e190bcf138c5e43b30d11ebb07718a46dc69b0f4b7543e0247',
+  expected: '37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0
+uscita 1
+
+> node ricerca/tests/sequenza/rigenera.mjs .
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Richiesto un clone separato
+    at file:///./ricerca/tests/sequenza/rigenera.mjs:18:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '<temp>\\new\\ricerca',
+  expected: '<temp>\\new\\ricerca',
+  operator: 'notStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0
+uscita 1
+
+> node ricerca/tests/sequenza/rigenera.mjs ..\clean
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Commit di riferimento inatteso
++ actual - expected
+
++ '95fdc01d9a95787a892204df69cfc7d2d936f05c'
+- 'd1fe94f0be34f6fd6b0b7ff5612db625d643c5e0'
+
+    at file:///./ricerca/tests/sequenza/rigenera.mjs:20:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+    at async node:internal/modules/esm/loader:643:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '95fdc01d9a95787a892204df69cfc7d2d936f05c',
+  expected: 'd1fe94f0be34f6fd6b0b7ff5612db625d643c5e0',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0
+uscita 1
+
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read} from 'node:fs'
+import {gunzipSync} from 'node:zlib'
+import {readCases} from './ricerca/tests/sequenza/lettura.mjs'
+import {compare} from './ricerca/tests/sequenza/confronto.mjs'
+const ref=JSON.parse(gunzipSync(read('ricerca/tests/sequenza/attesi.jsonl.gz')).toString().split('\n').find(line=>line.includes('"id":"pre-triplice"')))
+const {test}=ref
+const [{actual}]=[...readCases('ricerca/build/regole.exe',[test])]
+const path={first:x=>x.first,again:x=>x.again,made:x=>x.branches[0].made,undo:x=>x.branches[0].undo}
+compare(test,ref,actual)
+console.log(test.id,test.fen,test.prefix,'ramo',actual.first.moves[0])
+for(const [stage,get] of Object.entries(path)){
+ let rejected=0
+ for(const time of ['before','state']){
+  for(const field of ['fen','key','history','repetitions','check','result','claim']){
+   const copy=structuredClone(actual)
+   const obj=get(copy)[time]
+   const old=obj[field]
+   obj[field]=typeof old==='boolean'?!old:typeof old==='number'?old+1:String(old)+'0'
+   assert.throws(()=>compare(test,ref,copy),e=>e.message.includes('primo scarto '+field+' | atteso '+old+' | osservato '+obj[field]))
+   rejected++
+  }
+ }
+ const copy=structuredClone(actual)
+ const list=get(copy).moves
+ const [a,b]=list
+ list[0]=b
+ list[1]=a
+ assert.throws(()=>compare(test,ref,copy),e=>e.message.includes('mossa 1 (ordine) | atteso '+a+' | osservato '+b))
+ console.log(stage,'alterazioni di stato respinte',rejected,'scambio respinto',a,b)
+}
+compare(test,ref,actual)
+console.log('Originale verificato prima e dopo')
+'@ | node --input-type=module
+pre-triplice rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 ramo f6g8
+first alterazioni di stato respinte 14 scambio respinto f6g8 f6h5
+again alterazioni di stato respinte 14 scambio respinto f6g8 f6h5
+made alterazioni di stato respinte 14 scambio respinto b1c3 b1a3
+undo alterazioni di stato respinte 14 scambio respinto f6g8 f6h5
+Originale verificato prima e dopo
+uscita 0

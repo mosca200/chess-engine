@@ -1,0 +1,129 @@
+> @'
+import {readFileSync as read} from 'node:fs'
+import {gunzipSync as unpack} from 'node:zlib'
+const rows=unpack(read('ricerca/tests/sequenza/attesi.jsonl.gz')).toString('utf8').trimEnd().split('\n').map(l=>JSON.parse(l))
+const by={}
+for(const {test,parent,children} of rows){
+const k=test.id.split('/').length>1?test.id.split('/')[0]:'mirata'
+const g=(by[k]??={positions:0,w:0,b:0,moves:0,cap:0,replies:0})
+g.positions++;g[parent.state.fen.split(' ')[1]]++
+g.moves+=parent.moves.length;g.cap+=parent.moves.filter(m=>m.endsWith('*')).length;g.replies+=children.reduce((s,c)=>s+c.moves.length,0)
+if(k==='mirata')console.log(test.id,parent.state.result,parent.state.repetitions,parent.state.claim,parent.state.check,parent.moves.slice(0,15).join(' '))
+}
+console.log(by)
+'@ | node --input-type=module
+inizio Ongoing 1 false false b1c3 b1a3 g1h3 g1f3 a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3
+inchiodatura Ongoing 1 false false e1f1 e1d1 e1d2 e1f2 e2e3 e2e4 e2e5 e2e6 e2e7 e2e8*
+evasione Ongoing 1 false true h8g8
+doppio Ongoing 1 false true e1f1 e1d1 e1f2
+transito Ongoing 1 false false a1b1 a1c1 a1d1 a1a2 a1a3 a1a4 a1a5 a1a6 a1a7 a1a8 e1d1 e1e2 e1d2 e1c1 h1g1
+ep-legale Ongoing 1 false true e4f4 e4d4 e4e3 e4d5* e4f5 e4d3 e4f3 e5d6*
+ep-legale-senza Ongoing 1 false true e4f4 e4d4 e4e3 e4d5* e4f5 e4d3 e4f3
+ep-inchiodato Ongoing 1 false false e1f1 e1d1 e1e2 e1d2 e1f2 e5e6
+ep-inchiodato-senza Ongoing 1 false false e1f1 e1d1 e1e2 e1d2 e1f2 e5e6
+ep-spinta Ongoing 1 false false a7a6 a7a5 b7b6 b7b5 c7c6 c7c5 d7d6 d7d5 e7e6 e7e5 f7f6 f7f5 g7g6 g7g5 h7h6
+ep-spinta-senza Ongoing 1 false false a7a6 a7a5 b7b6 b7b5 c7c6 c7c5 d7d6 d7d5 e7e6 e7e5 f7f6 f7f5 g7g6 g7g5 h7h6
+promozioni Ongoing 1 false false h1g1 h1h2 h1g2 a7a8q a7a8r a7a8b a7a8n a7b8q* a7b8r* a7b8b* a7b8n*
+stallo Stalemate 1 false false
+forzata Dead 1 false true a1a2*
+muro Ongoing 1 false false a1b1 a1a2 a1b2
+pre-triplice Ongoing 2 false false f6g8 f6h5 f6g4 f6e4 f6d5 a7a6 a7a5 b7b6 b7b5 c7c6 c7c5 d7d6 d7d5 e7e6 e7e5
+triplice Ongoing 3 true false b1c3 b1a3 g1h3 g1f3 a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3
+senza-storia Ongoing 1 false false b1c3 b1a3 g1h3 g1f3 a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3
+quintupla Fivefold 5 false false b1c3 b1a3 g1h3 g1f3 a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3
+prima-50 Ongoing 1 false false a1b1 a1c1 a1d1 e1f1 e1d1 e1e2 e1d2 e1f2 a2a3 a2a4
+prima-75 Ongoing 1 true false a1b1 a1c1 a1d1 a1a2 a1a3 a1a4 a1a5 a1a6 a1a7 a1a8 e1f1 e1d1 e1e2 e1d2 e1f2
+matto-75 Mate 1 false true
+{
+  mirata: { positions: 22, w: 16, b: 6, moves: 246, cap: 9, replies: 4126 },
+  fen: {
+    positions: 1024,
+    w: 512,
+    b: 512,
+    moves: 33932,
+    cap: 3727,
+    replies: 1136663
+  },
+  storia: {
+    positions: 576,
+    w: 288,
+    b: 288,
+    moves: 17458,
+    cap: 1978,
+    replies: 537451
+  }
+}
+uscita 0
+
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read} from 'node:fs'
+import {gunzipSync} from 'node:zlib'
+import {hash} from './ricerca/build-tools/provenienza.mjs'
+const json=f=>JSON.parse(read(f))
+const base='ricerca/runs/'
+const evidence=base+'20261229T155812764Z-P01-02/'
+const frozen=json(base+'P01-01-suite/build.json')
+const ref=json(evidence+'riferimento.json')
+const check=(a,b,list)=>{for(const k of list)assert.deepEqual(a[k],b[k],k)}
+const fields=['toolchain','versions','sourceDateEpoch','configuration','dll']
+check(ref,frozen,fields)
+check(ref,json(evidence+'riferimento-replica.json'),[...fields,'artifacts','inputs'])
+const unchanged=Object.keys(frozen.artifacts).filter(k=>k!=='build/regole.exe')
+check(ref.artifacts,frozen.artifacts,unchanged)
+const sources=Object.keys(frozen.inputs).filter(k=>k.startsWith('src/'))
+check(ref.inputs,frozen.inputs,sources)
+console.log('Sorgenti invariati',sources.length,'programmi invariati',unchanged.length)
+const fixture='ricerca/tests/sequenza/attesi.jsonl.gz'
+const attesi=gunzipSync(read(fixture)).toString().trimEnd().split('\n').map(l=>JSON.parse(l))
+const positions=attesi.filter(x=>x.test.id.startsWith('storia/'))
+const pop=attesi.filter(x=>x.test.id.startsWith('fen/'))
+const keys=new Set(pop.map(x=>x.parent.state.key))
+assert.equal(new Set(positions.map(x=>x.parent.state.key)).size,576)
+console.log('Storie',positions.length,'semimosse',positions.reduce((n,x)=>n+x.test.prefix.split(' ').length,0))
+for(const row of positions.filter(x=>keys.has(x.parent.state.key))){
+ const other=pop.find(x=>x.parent.state.key===row.parent.state.key)
+ console.log('Stessa chiave',row.test.id,row.parent.state.fen,'|',other.test.id,other.parent.state.fen)
+}
+const main=json(base+'P01-02-suite/build.json')
+for(const id of ['P01-02-suite','P01-02-replica']){
+ const run=base+id+'/'
+ const b=json(run+'build.json'), v=json(run+'verifica.json')
+ assert.equal(v.id,id)
+ assert(v.ok && v.tests.length===12 && v.tests.every(t=>t.code===0 && !t.signal))
+ assert.equal(v.buildHash,hash(run+'build.json'))
+ check(b,ref,[...fields,'artifacts'])
+ check(b,main,['inputs'])
+ check(b.inputs,frozen.inputs,sources)
+ for(const [f,digest] of Object.entries(b.inputs))assert.equal(hash('ricerca/'+f),digest)
+ assert.equal(b.artifacts['build/motore.exe'],'fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8')
+ assert.equal(hash(run+'generatore.jsonl'),hash(base+'P01-01-suite/generatore.jsonl'))
+ assert.equal(hash(run+'generatore.log'),hash(base+'P01-02-suite/generatore.log'))
+ const reg=read(run+'regole.log','utf8')
+ const perft=[...reg.matchAll(/^Perft .*atteso=(\d+) osservato=(\d+)/gm)]
+ assert.equal(perft.length,17)
+ for(const [,a,b] of perft)assert.equal(a,b)
+ assert.match(reg,/Undo casuali seed=20261223 sequenze=32 verifiche=3072 differenze=0/)
+ const gen=read(run+'generatore.log','utf8')
+ assert.match(gen,/mosse=33932 differenze=0/)
+ assert.match(gen,/casi=1622 make\/undo=51636 risposte=1678240 differenze=0/)
+ assert.equal(gen.match(/^Respinto \|/gm).length,5)
+ assert.match(read(run+'protocollo.log','utf8'),/Comandi go=92, bestmove=92/)
+ console.log(id,'gruppi',v.tests.length,'perft',perft.length,'ripristini 3072, UCI 92/92')
+ console.log('build',v.buildHash,'verifica',hash(run+'verifica.json'))
+ console.log('motore',b.artifacts['build/motore.exe'],'regole',b.artifacts['build/regole.exe'])
+}
+console.log('SHA-256 del log di generazione',hash(base+'P01-02-suite/generatore.log'))
+'@ | node --input-type=module
+Sorgenti invariati 36 programmi invariati 10
+Storie 576 semimosse 13772
+Stessa chiave storia/4/2 rnbqkbnr/ppp1pppp/8/3p4/8/5P2/PPPPP1PP/RNBQKBNR w KQkq d6 0 2 | fen/904 rnbqkbnr/ppp1pppp/8/3p4/8/5P2/PPPPP1PP/RNBQKBNR w KQkq - 0 2
+Stessa chiave storia/5/1 rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq f3 0 1 | fen/989 rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+P01-02-suite gruppi 12 perft 17 ripristini 3072, UCI 92/92
+build 2ca2a11e6d54cbf333c16472db6e26cca7415defda7996f96fe575dfc8e85f7c verifica d1e34d30aa4d51702a484924e444de682f610c8dbe8f001f0b351a915a22e6b3
+motore fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8 regole 9982100f49adc115c16fa4ac17c0bbb40af06ab0dd07076ab555a7276ed9b0c7
+P01-02-replica gruppi 12 perft 17 ripristini 3072, UCI 92/92
+build a362f21c139e58810ca2abd5d02fe521d67dc2b72cda46b2ddf0bda8343ca997 verifica 08053c81c13a529327fab970a238886e76727d36d8a1f23aa09e492a7ba6ed0a
+motore fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8 regole 9982100f49adc115c16fa4ac17c0bbb40af06ab0dd07076ab555a7276ed9b0c7
+SHA-256 del log di generazione 0fa40b34cfbef72162a014cf43057484a0c4bf653c48c322195b6dc83088ff96
+uscita 0

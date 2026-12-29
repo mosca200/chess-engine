@@ -1,0 +1,202 @@
+{
+  "id": "P01-02-replica",
+  "node": "v24.19.0",
+  "os": "win32",
+  "version": "10.0.26300",
+  "arch": "x64",
+  "cpu": "AMD Ryzen 7 5800X 8-Core Processor             ",
+  "ram": 34265096192,
+  "threadsRicerca": 1,
+  "sha256": {
+    "CMakeLists.txt": "b466534c477153c4471f52a0170b66488e29fcaa6b4154787ee5f7e05cbd8186",
+    "build-tools/compila.mjs": "8a61c969be07cce2f88de6faa68c8eafca9f7cd98a6098aeb085c9cd5e02bd1e",
+    "build-tools/provenienza.mjs": "d8ae995ab17ce06e02e3d0a51c5f2a0810a488a3f8981772e14f100eddc17a59",
+    "build-tools/test.mjs": "4cebf43550cd4e00850b60fa0739c1dbac36f1b4264249ee644c1a1fdfa4b37c",
+    "compila.ps1": "ce49a4eb40829fd47f1f3179bbdda10e25113a700080d7b43dbbd5c9ad76b1aa",
+    "src/board.cpp": "3935bd2d124b77ee38dce3cc4c74dfd08c77ede5c3722f52c3f63b38794f9734",
+    "src/board.hpp": "057b70e20e9e4baa80100ec417bfaa6ea3f205144d3e409def8509ca37d29fd3",
+    "src/defense.hpp": "0b2dfb98951c13bd250c987ed5a687aaae5efbe6ef6a70a88f09e830a7b7abda",
+    "src/engine/budget.hpp": "a712da4c3261fd7d7e2ab1a3b83440b91d2d5308f4df79848257af27b9d56d2a",
+    "src/engine/decision.cpp": "f9e4477377e10ec2e9981acc20e75b63f9538816838bf1a5b08fc77aaa6d8f29",
+    "src/engine/decision.hpp": "c9b2230f0b1e2ede3d8c78788af57694ce4430b8767ec09cbb02029490fd573f",
+    "src/engine/evaluation.cpp": "5714049b6a8f2efdeda950e522dbed705cc82c52f8afc4d024cdf1584a08eec8",
+    "src/engine/evaluation.hpp": "809a2182801495b373312dccf564547c638ed9ffd4315c390ab6e426f45ba39c",
+    "src/engine/local.cpp": "6cac8955149dbb01d8ab09e1dd2d5acc7071a78e385431da74623c4ea9b0d0f6",
+    "src/engine/local.hpp": "d29567319abafd18e551184c275804409d9955711e2aa5b5731fb1d5814a65e8",
+    "src/engine/meter.hpp": "1abc868ee7abe497dce0cc025cf6859db454e4506cf34eaa757ef0add3d8b472",
+    "src/engine/order.hpp": "6d36b2c7543c0b3a78182064f70af1e5901d2ee5b6884764a7de00f37f8d9595",
+    "src/engine/policy.hpp": "9ce79479f7a9c8ab515c8f31eb0b90b2eab68613cfee6edb025dc2502bef9377",
+    "src/engine/profile.hpp": "01b9e69f0b6ac91c89f933a4f51a5841e41274d8b7366e1af1d27b0e39b26af5",
+    "src/engine/table.hpp": "1fc55b00b3366106c72ce90bedf3db9c55be4eeb99fa4cf880d35a568a77504c",
+    "src/engine/types.hpp": "37d7d81ed6ba714b0ac3be2208331162b3135551929b4b740ca0b63a4776b124",
+    "src/engine/verification.hpp": "3b0728fbffe18cc162763df4df8441296fbbf15a09b6f740043a1439c0535c4d",
+    "src/position/castling.hpp": "e1a395b743db42e3d911ed2d7f28fc2101b13464d2fdf5b2cf2fe7bd347c188f",
+    "src/position/history.hpp": "7bbc0e6188955629d55d97b37ab806208cb5b19b7c2fec65d7cc873dadf6f3de",
+    "src/position/legal.cpp": "0065a81e2de464812adf79a70f8cb7d5834574cb0a131d43748da3a5f5b62bd0",
+    "src/position/notation.cpp": "f4eef5c8cacb805e9f8f3ddca613dbee2a1824b2395c90d380d84519525ba39f",
+    "src/position/piece.hpp": "7d713f07ad32984e52163740069a18022d604073e641bf0a238b46dccf8a1789",
+    "src/position/result.cpp": "8f9a3f40eb0da39ac3e735ab73376006c5584d7237d864e584798d32b25e1e87",
+    "src/search.cpp": "30ac1905525e0f0626aab84093b244f244b507613c5b65e208227dbccaff2de0",
+    "src/search.hpp": "a8fd60bcd7e2371f2373e1d2735804d499015994b2080e02cc85e4ee80279a26",
+    "src/selection.hpp": "bcca38b9962fb4d3d58aa0bb48c3ff1d8fab1ee296b259026d521e0c8ed265e6",
+    "src/uci.cpp": "e13c9a93554ca46a8da980bb931579cf22a81a19bd6b07079c2f34637896fc63",
+    "src/uci/observers.cpp": "1258cbfd8e53279e7331a30e823654097cbe202a05e0d8a29a4c4ae443caf204",
+    "src/uci/options.cpp": "ec29cc456dee1e977e49891492850b3fead66945ce033f85a938dfdba71be1d0",
+    "src/uci/options.hpp": "6c71e43f26e7eabf5778fb0b13ee52943c798f366960cb42e73c0fbfba6291f3",
+    "src/uci/output.cpp": "f0bf0e58f84fa2d963503c443de2afaafaf8f2c34b9c8ced12ed8e2c3ee6bf67",
+    "src/uci/output.hpp": "ef18b0b633fa20400ba0b5d78f90f2a08aa890d4a7245a6b50886746d3d24acf",
+    "src/uci/parser.cpp": "e174952046f280ce64f9648a54a8d254b82ddbe4cf1abc35920721248c85a658",
+    "src/uci/parser.hpp": "8f579997ac40cc4e5baa78be5fc36c366f9388bae6b5ec89ee0b20d7aa55fc46",
+    "src/uci/session.cpp": "64674e80e806863ff36eaa64386928292914acf872cb018cb91b484295d13dfc",
+    "src/uci/session.hpp": "16fff2e058eda9ea70fb70506e44f7449f27a0369e2c40026fe1a4553f8cdb4c",
+    "tests/controllo.cpp": "b27ffbbd6e720a7b9c916fa84254eeba904f91a812c7638e063b3efbfe728980",
+    "tests/generatore.mjs": "d377c67fb0c23678e771de239572149934bbd50b021e9696db3c8e71af8f1646",
+    "tests/minimax.cpp": "ea6389bec6033009338d6d0ea00b68477ac5c31b62f2f75424944e298eab8b10",
+    "tests/modules/budget.cpp": "4f225f4a09d407dc93f0b42439e793c95cb23dd4a64c2325a32854808473ee13",
+    "tests/modules/decision.cpp": "8bd14489fe5da50ec0a018245bae819aafe91a7beb23257bf1af86820a6bd116",
+    "tests/modules/memory.cpp": "b98ef926c4b3a9f4f92de89a09e07e6647ae09d7f65cc23dade3ce7f078b48ba",
+    "tests/modules/order.cpp": "5a10823cf9030353a63931989ae398d8ece85ee77748444527510e858efb8655",
+    "tests/modules/position.cpp": "3386a82f676cf4f9008d13218939afa4346cc006d3a513897382a226ee7d1945",
+    "tests/modules/profile.cpp": "d0eafb245d1b12472252853ed019d94e5ee9ff096c566dfb7e0c4e4731a2b18e",
+    "tests/modules/protocol.cpp": "f73a9ca3a8fb9f968eb091e935b2f9cbee736f648152705f8e988b9912f610f1",
+    "tests/regole.cpp": "690066032c6530c7b796dad3a857b7d1e7047488d3a9d3c6537feaad2f43b640",
+    "tests/sequenza/attesi.jsonl.gz": "37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0",
+    "tests/sequenza/casi.mjs": "cd4c822dad0fcbd4a7191bc67cc0256b7d872013bd26e34bf950233af5f40b28",
+    "tests/sequenza/confronto.mjs": "f860b8e930180bb19dc85c5228005763e072864a6d02c32d438973cd5fb83e17",
+    "tests/sequenza/lettura.mjs": "a9372bf5e4b0541b3bbb5841726c93b2a59dc1a362404811ee585be0907a6613",
+    "tests/sequenza/osserva.hpp": "bdcb7ffd51e519b387dadc718a3ff410b074dd26901b47d2159541a5a3c4ee84",
+    "tests/sequenza/rigenera.mjs": "8f3556cfcba7681f028e7ea8963f72bf50592216ab4d4411d8cb30f0a845a749",
+    "tests/sequenza/verifica.mjs": "ce42c3a68e4d84d73e3e57f4c4aea09cecd97e62b1b4158378f8241969da9118",
+    "tests/uci.mjs": "93e196ed40508e503ad7dd9185fcbf8f3987bd1f4082856e0684b0246ca7e073",
+    "tests/verifica.mjs": "3e836fd3c240b35ba861b5b0c37fd694f8b7b35e1f52857f39967196a72558a9",
+    "toolchain.ps1": "47ebd41fdc66aabec2e33e360a9adb626b4c4b0b5c93f02e9a233a8a06209552",
+    "verifica.ps1": "2d019bbf09a0d9fca07dca011f556029f9e96a3676eead19fcd46649565f709b",
+    "build/controllo.exe": "73e17267e072914cddada52cad8777e39431f393f75c3a4af38aa0c2e212668a",
+    "build/minimax.exe": "f84a0c9d7d540fc2ba4cac41df0c6cc6d86b56d6467f42932b8b612aed213b07",
+    "build/modulo_budget.exe": "3f81a78578a68705c6a6ca6a60fdf4dd9c89abe8835cec8288c2d9ad0f8886b4",
+    "build/modulo_decision.exe": "4acb1f70de26d3eb4f2317eebe058318c1bb1b25b4f639e3d28b52640e5c8996",
+    "build/modulo_memory.exe": "c16876636cc380286d026f279a4535ffe1c9db758059a888dc6b614ce1b141b2",
+    "build/modulo_order.exe": "8cdc1d78a57f99d70cf53bf64b4bd328a70ea84ee6414734c384b5d0c1a73b4f",
+    "build/modulo_position.exe": "25e2ffe61bba6fe54c15cffae5d4f03776e52f5f046f4bf5e15684cf4d5c9939",
+    "build/modulo_profile.exe": "7d1018abce127355c220e3b576240f740d6d25b1f50400d06f1c98b57a75ac1a",
+    "build/modulo_protocol.exe": "664123b7643e608437f2410bb70a1a26ae5ab43b8da5d9d661f82756b8ac84e6",
+    "build/motore.exe": "fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8",
+    "build/regole.exe": "9982100f49adc115c16fa4ac17c0bbb40af06ab0dd07076ab555a7276ed9b0c7",
+    "../laboratorio/risultati/sfida-breve-4096.jsonl.gz": "95e6a9046e3067ff6ad2b29035faae281a73aec32b7cfb02cfe8bee6eaf187fc",
+    "../laboratorio/risultati/sfida-lunga-4096.jsonl.gz": "6574198586de53f45525c344ef357b56e15b53066c55a8208a46ad27c84748f6",
+    "../laboratorio/tattica/node_modules/chess.js/dist/cjs/chess.js": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "../laboratorio/tattica/node_modules/chess.js/package.json": "36a258fdfb5e76d0816bf2b63dab3c917a0a8652f943da0e6be7e9b543765dfd",
+    "../laboratorio/tattica/package-lock.json": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273",
+    "runs/P01-01-suite/generatore.jsonl": "a6b36553b82e530722190c50759530296d5ba57b292f1e1db97553b076262be6"
+  },
+  "tests": [
+    {
+      "name": "regole",
+      "ms": 92,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "generatore",
+      "ms": 8043,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "minimax",
+      "ms": 986,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "controllo",
+      "ms": 120,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "protocollo",
+      "ms": 592,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_budget",
+      "ms": 61,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_decision",
+      "ms": 181,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_memory",
+      "ms": 39,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_order",
+      "ms": 105,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_position",
+      "ms": 39,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_profile",
+      "ms": 603,
+      "code": 0,
+      "signal": null
+    },
+    {
+      "name": "modulo_protocol",
+      "ms": 94,
+      "code": 0,
+      "signal": null
+    }
+  ],
+  "ok": true,
+  "buildHash": "a362f21c139e58810ca2abd5d02fe521d67dc2b72cda46b2ddf0bda8343ca997",
+  "measurements": {
+    "ttBytes": 125829120,
+    "peakBytes": 131043328,
+    "minimumWallMs": [
+      0.089,
+      0.212
+    ],
+    "over1ms": 0,
+    "stopWallMs": [
+      0.041,
+      0.216
+    ],
+    "timed": [
+      {
+        "go": "go movetime 50",
+        "wallMs": 47.125,
+        "timeMs": 47,
+        "nodes": 54205
+      },
+      {
+        "go": "go wtime 1200 btime 6000 winc 30 binc 0",
+        "wallMs": 57.098,
+        "timeMs": 57,
+        "nodes": 66905
+      },
+      {
+        "go": "go wtime 6000 btime 1200 winc 0 binc 30",
+        "wallMs": 57.103,
+        "timeMs": 57,
+        "nodes": 60970
+      }
+    ]
+  },
+  "ms": 11112
+}

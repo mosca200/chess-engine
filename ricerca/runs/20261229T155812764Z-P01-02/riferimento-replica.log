@@ -1,0 +1,111 @@
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\clean') {throw 'Destinazione esistente'}
+git clone --no-hardlinks --single-branch --branch esperimenti/p01-02 . ..\clean
+if($LASTEXITCODE -or (git -C ..\clean rev-parse HEAD) -ne '95fdc01d9a95787a892204df69cfc7d2d936f05c'){throw 'Clone'}
+Copy-Item -Recurse -LiteralPath 'laboratorio/tattica/node_modules' -Destination '..\clean\laboratorio\tattica\node_modules'
+if ((Test-Path -LiteralPath '..\clean\ricerca\build') -or (git -C ..\clean status --porcelain)) {throw 'Copia non pulita'}
+git -C ..\clean status -sb; git -C ..\clean rev-parse HEAD
+Cloning into '..\clean'...
+done.
+## esperimenti/p01-02...origin/esperimenti/p01-02
+95fdc01d9a95787a892204df69cfc7d2d936f05c
+uscita 0
+
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\replica') {throw 'Destinazione esistente'}
+git clone --no-hardlinks --no-checkout . ..\replica
+if ($LASTEXITCODE) {throw 'Clone di riferimento'}
+git -C ..\replica switch --detach d1fe94f0be34f6fd6b0b7ff5612db625d643c5e0
+if ($LASTEXITCODE -or (git -C ..\replica rev-parse HEAD) -ne 'd1fe94f0be34f6fd6b0b7ff5612db625d643c5e0') {throw 'Riferimento inatteso'}
+New-Item -ItemType Directory -Path ..\replica\ricerca\tests\sequenza | Out-Null
+Copy-Item -LiteralPath ricerca\tests\regole.cpp -Destination ..\replica\ricerca\tests\regole.cpp
+Copy-Item -LiteralPath ricerca\tests\sequenza\osserva.hpp -Destination ..\replica\ricerca\tests\sequenza\osserva.hpp
+git -C ..\replica status -sb; git -C ..\replica rev-parse HEAD;git -C ..\replica diff --exit-code HEAD -- ricerca/src
+Cloning into '..\replica'...
+done.
+HEAD is now at d1fe94f P01-01: documenta risultati, limiti e verifica senza eseguibili
+## HEAD (no branch)
+ M ricerca/tests/regole.cpp
+?? ricerca/tests/sequenza/
+d1fe94f0be34f6fd6b0b7ff5612db625d643c5e0
+uscita 0
+
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1 -Strumenti '<strumenti>'
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+1.13.2
+-- The CXX compiler identification is Clang 23.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: <strumenti>/llvm-mingw-20261215-ucrt-x86_64/bin/clang++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./ricerca/build
+[0/2] Re-checking globbed directories...
+[1/2] Cleaning all built files...
+Cleaning... 0 files.
+[0/2] Re-checking globbed directories...
+[1/38] Building CXX object CMakeFiles/scacchi.dir/src/board.cpp.obj
+[2/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/decision.cpp.obj
+[3/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/evaluation.cpp.obj
+[4/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/local.cpp.obj
+[5/38] Building CXX object CMakeFiles/scacchi.dir/src/position/legal.cpp.obj
+[6/38] Building CXX object CMakeFiles/scacchi.dir/src/position/notation.cpp.obj
+[7/38] Building CXX object CMakeFiles/scacchi.dir/src/position/result.cpp.obj
+[8/38] Building CXX object CMakeFiles/scacchi.dir/src/search.cpp.obj
+[9/38] Linking CXX static library libscacchi.a
+[10/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/observers.cpp.obj
+[11/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/options.cpp.obj
+[12/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/output.cpp.obj
+[13/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/parser.cpp.obj
+[14/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/session.cpp.obj
+[15/38] Linking CXX static library libprotocollo.a
+[16/38] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[17/38] Building CXX object CMakeFiles/regole.dir/tests/regole.cpp.obj
+[18/38] Building CXX object CMakeFiles/minimax.dir/tests/minimax.cpp.obj
+[19/38] Building CXX object CMakeFiles/controllo.dir/tests/controllo.cpp.obj
+[20/38] Building CXX object CMakeFiles/modulo_budget.dir/tests/modules/budget.cpp.obj
+[21/38] Building CXX object CMakeFiles/modulo_decision.dir/tests/modules/decision.cpp.obj
+[22/38] Building CXX object CMakeFiles/modulo_memory.dir/tests/modules/memory.cpp.obj
+[23/38] Building CXX object CMakeFiles/modulo_order.dir/tests/modules/order.cpp.obj
+[24/38] Building CXX object CMakeFiles/modulo_position.dir/tests/modules/position.cpp.obj
+[25/38] Building CXX object CMakeFiles/modulo_profile.dir/tests/modules/profile.cpp.obj
+[26/38] Building CXX object CMakeFiles/modulo_protocol.dir/tests/modules/protocol.cpp.obj
+[27/38] Linking CXX executable motore.exe
+[28/38] Linking CXX executable regole.exe
+[29/38] Linking CXX executable minimax.exe
+[30/38] Linking CXX executable controllo.exe
+[31/38] Linking CXX executable modulo_budget.exe
+[32/38] Linking CXX executable modulo_decision.exe
+[33/38] Linking CXX executable modulo_memory.exe
+[34/38] Linking CXX executable modulo_order.exe
+[35/38] Linking CXX executable modulo_position.exe
+[36/38] Linking CXX executable modulo_profile.exe
+[37/38] Linking CXX executable modulo_protocol.exe
+Dipendenze motore.exe KERNEL32.dll api-ms-win-crt-stdio-l1-1-0.dll api-ms-win-crt-locale-l1-1-0.dll api-ms-win-crt-runtime-l1-1-0.dll api-ms-win-crt-heap-l1-1-0.dll api-ms-win-crt-private-l1-1-0.dll api-ms-win-crt-string-l1-1-0.dll api-ms-win-crt-math-l1-1-0.dll api-ms-win-crt-environment-l1-1-0.dll api-ms-win-crt-time-l1-1-0.dll api-ms-win-crt-multibyte-l1-1-0.dll api-ms-win-crt-convert-l1-1-0.dll api-ms-win-crt-filesystem-l1-1-0.dll
+SHA-256 motore.exe fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8
+Registro .\ricerca\build\provenienza.json
+uscita 0
+
+> node ricerca/tests/sequenza/rigenera.mjs ..\replica '<strumenti>'
+Riferimento d1fe94f0be34f6fd6b0b7ff5612db625d643c5e0 motore fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8
+Adattatore 9982100f49adc115c16fa4ac17c0bbb40af06ab0dd07076ab555a7276ed9b0c7 registro 6d854bc89d1edc53a67472e122b72a0fc7bdcd7d3fc49280f71068e575389c8d
+Seme 51002 casi 1622 mosse 51636
+JSONL 24277989 d4f052e506f28701ce6111e4c147b9330362dc0c40a62ebf51d88d6b2f8dc9ee
+gzip 2062649 37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0
+uscita 0
+
+> $ErrorActionPreference='Stop'
+$refFile='..\replica\ricerca\build\attesi.jsonl.gz'
+$published='ricerca/tests/sequenza/attesi.jsonl.gz'
+if ((Get-FileHash $refFile).Hash -ne '37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0' -or (Get-FileHash $published).Hash -ne '37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0') {throw 'Impronte diverse'}
+node -e "const fs=require('node:fs');require('node:assert/strict')(fs.readFileSync(process.argv[1]).equals(fs.readFileSync(process.argv[2])));console.log('Attesi identici byte per byte')" $refFile $published
+if($LASTEXITCODE -or (git status --porcelain)) {throw 'Copia non integra'}
+git status -sb; git rev-parse HEAD
+Attesi identici byte per byte
+## esperimenti/p01-02...origin/esperimenti/p01-02
+95fdc01d9a95787a892204df69cfc7d2d936f05c
+uscita 0

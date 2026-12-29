@@ -1,0 +1,1789 @@
+51.731 ms	> uci
+119.928 ms	< id name Ricerca 0.1
+119.943 ms	< id author Progetto Ricerca
+119.947 ms	< option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma
+119.949 ms	< option name TraceQuestions type check default false
+119.962 ms	< option name ReuseDefense type check default false
+119.981 ms	< option name ProfileSearch type combo default Off var Off var Summary var Detail
+119.992 ms	< uciok
+120.868 ms	> ucinewgame
+120.886 ms	> isready
+121.015 ms	< readyok
+121.129 ms	> position startpos
+121.133 ms	> position startpos moves e2e4 e7e9
+121.136 ms	> go movetime 1
+121.34 ms	< info string errore mossa illegale e7e9
+121.354 ms	< info string errore go rifiutato: inviare un comando position valido
+121.362 ms	< bestmove 0000
+121.424 ms	> isready
+121.503 ms	< readyok
+124.227 ms	> position startpos moves d2d4
+126.332 ms	> go depth 1
+127.726 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+127.732 ms	< info string total nodes 21 qnodes 20 time 1 tthits 0 ttbytes 125829120 peakbytes 130985984 mode AlphaBeta probes 0 researches 0 evaluations 20 decisions 1 open 0 questions 0 interrupted 0
+127.736 ms	< bestmove b8c6
+129.041 ms	> isready
+129.154 ms	< readyok
+129.433 ms	> position startpos
+130.588 ms	> go depth 3
+130.855 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+130.927 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+131.391 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+131.394 ms	< info string total nodes 607 qnodes 525 time 0 tthits 0 ttbytes 125829120 peakbytes 130998272 mode AlphaBeta probes 0 researches 0 evaluations 525 decisions 3 open 0 questions 0 interrupted 0
+131.399 ms	< bestmove b1c3
+131.643 ms	> isready
+131.752 ms	< readyok
+131.784 ms	> ucinewgame
+131.785 ms	> isready
+131.861 ms	< readyok
+132.5 ms	> position startpos moves e2e4 c7c5
+136.084 ms	> go nodes 4096
+136.384 ms	< info depth 1 score cp 24 nodes 31 time 0 pv b1c3
+136.533 ms	< info depth 2 score cp 0 nodes 147 time 0 pv b1c3
+137.64 ms	< info depth 3 score cp 24 nodes 1206 time 1 pv b1c3
+140.838 ms	< info string total nodes 4096 qnodes 3311 time 4 tthits 153 ttbytes 125829120 peakbytes 131010560 mode AlphaBeta probes 0 researches 0 evaluations 3026 decisions 3 open 0 questions 0 interrupted 0
+140.844 ms	< bestmove b1c3
+140.962 ms	> isready
+141.018 ms	< readyok
+141.039 ms	> ucinewgame
+141.041 ms	> isready
+141.083 ms	< readyok
+141.535 ms	> position startpos moves e2e4 c7c5
+143.033 ms	> go nodes 4096
+143.299 ms	< info depth 1 score cp 24 nodes 31 time 0 pv b1c3
+143.416 ms	< info depth 2 score cp 0 nodes 147 time 0 pv b1c3
+144.32 ms	< info depth 3 score cp 24 nodes 1206 time 1 pv b1c3
+147.359 ms	< info string total nodes 4096 qnodes 3311 time 4 tthits 153 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 3026 decisions 3 open 0 questions 0 interrupted 0
+147.365 ms	< bestmove b1c3
+147.467 ms	> isready
+147.528 ms	< readyok
+147.63 ms	> ucinewgame
+147.632 ms	> isready
+147.684 ms	< readyok
+147.995 ms	> position startpos moves e2e4 c7c5
+149.55 ms	> go nodes 4096
+149.787 ms	< info depth 1 score cp 24 nodes 31 time 0 pv b1c3
+149.913 ms	< info depth 2 score cp 0 nodes 147 time 0 pv b1c3
+150.751 ms	< info depth 3 score cp 24 nodes 1206 time 1 pv b1c3
+153.964 ms	< info string total nodes 4096 qnodes 3311 time 4 tthits 153 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 3026 decisions 3 open 0 questions 0 interrupted 0
+153.969 ms	< bestmove b1c3
+154.06 ms	> isready
+154.121 ms	< readyok
+154.237 ms	> position startpos
+154.817 ms	> go nodes 1
+155.004 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+155.009 ms	< bestmove b1c3
+155.085 ms	> isready
+155.138 ms	< readyok
+155.217 ms	> position startpos
+155.919 ms	> go nodes 0
+156.011 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+156.015 ms	< bestmove b1c3
+156.125 ms	> isready
+156.176 ms	< readyok
+156.268 ms	> position startpos
+156.853 ms	> go infinite
+156.855 ms	> stop
+156.856 ms	> stop
+157.073 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+157.083 ms	< bestmove b1c3
+157.167 ms	> isready
+157.239 ms	< readyok
+157.464 ms	> position startpos moves d2d4
+158.066 ms	> go infinite
+158.279 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+158.326 ms	> isready
+158.377 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+158.38 ms	< readyok
+158.41 ms	> stop
+158.412 ms	> stop
+158.462 ms	< info string total nodes 188 qnodes 148 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 148 decisions 2 open 0 questions 0 interrupted 0
+158.466 ms	< bestmove b8c6
+158.551 ms	> isready
+158.601 ms	< readyok
+158.714 ms	> position startpos
+159.273 ms	> go infinite
+159.275 ms	> stop
+159.275 ms	> stop
+159.458 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+159.463 ms	< bestmove b1c3
+159.55 ms	> isready
+159.603 ms	< readyok
+159.79 ms	> position startpos moves d2d4
+160.342 ms	> go infinite
+160.528 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+160.575 ms	> isready
+160.625 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+160.629 ms	< readyok
+160.645 ms	> stop
+160.646 ms	> stop
+160.687 ms	< info string total nodes 180 qnodes 142 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 142 decisions 2 open 0 questions 0 interrupted 0
+160.69 ms	< bestmove b8c6
+160.767 ms	> isready
+160.821 ms	< readyok
+160.884 ms	> position startpos
+161.43 ms	> go infinite
+161.432 ms	> stop
+161.433 ms	> stop
+161.601 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+161.606 ms	< bestmove b1c3
+161.661 ms	> isready
+161.712 ms	< readyok
+161.888 ms	> position startpos moves d2d4
+162.435 ms	> go infinite
+162.615 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+162.636 ms	> isready
+162.682 ms	< readyok
+162.685 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+162.699 ms	> stop
+162.7 ms	> stop
+162.741 ms	< info string total nodes 149 qnodes 118 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 118 decisions 2 open 0 questions 0 interrupted 0
+162.744 ms	< bestmove b8c6
+162.803 ms	> isready
+162.849 ms	< readyok
+162.909 ms	> position startpos
+163.509 ms	> go infinite
+163.512 ms	> stop
+163.513 ms	> stop
+163.707 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+163.712 ms	< bestmove b1c3
+163.762 ms	> isready
+163.833 ms	< readyok
+164.019 ms	> position startpos moves d2d4
+164.578 ms	> go infinite
+164.798 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+164.819 ms	> isready
+164.863 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+164.866 ms	< readyok
+164.881 ms	> stop
+164.882 ms	> stop
+164.921 ms	< info string total nodes 174 qnodes 138 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 138 decisions 2 open 0 questions 0 interrupted 0
+164.924 ms	< bestmove b8c6
+164.97 ms	> isready
+165.014 ms	< readyok
+165.072 ms	> position startpos
+165.671 ms	> go infinite
+165.675 ms	> stop
+165.676 ms	> stop
+165.873 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+165.878 ms	< bestmove b1c3
+165.928 ms	> isready
+165.999 ms	< readyok
+166.273 ms	> position startpos moves d2d4
+166.849 ms	> go infinite
+167.057 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+167.079 ms	> isready
+167.142 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+167.146 ms	< readyok
+167.161 ms	> stop
+167.163 ms	> stop
+167.204 ms	< info string total nodes 180 qnodes 142 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 142 decisions 2 open 0 questions 0 interrupted 0
+167.207 ms	< bestmove b8c6
+167.256 ms	> isready
+167.308 ms	< readyok
+167.364 ms	> position startpos
+167.957 ms	> go infinite
+167.96 ms	> stop
+167.962 ms	> stop
+168.162 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+168.168 ms	< bestmove b1c3
+168.224 ms	> isready
+168.295 ms	< readyok
+168.462 ms	> position startpos moves d2d4
+169.03 ms	> go infinite
+169.383 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+169.389 ms	< info depth 2 score cp -18 nodes 97 time 0 pv b8c6
+169.415 ms	> isready
+169.499 ms	< readyok
+169.519 ms	> stop
+169.521 ms	> stop
+169.582 ms	< info string total nodes 347 qnodes 285 time 0 tthits 1 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 281 decisions 2 open 0 questions 0 interrupted 0
+169.586 ms	< bestmove b8c6
+169.634 ms	> isready
+169.696 ms	< readyok
+169.762 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1
+175.819 ms	> go movetime 1
+175.942 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+175.946 ms	< bestmove e2a6
+176.025 ms	> isready
+176.099 ms	< readyok
+176.525 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+181.307 ms	> go movetime 1
+181.451 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+181.456 ms	< bestmove b4c3
+181.523 ms	> isready
+181.575 ms	< readyok
+181.756 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1
+186.077 ms	> go movetime 1
+186.192 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+186.197 ms	< bestmove e2a6
+186.259 ms	> isready
+186.406 ms	< readyok
+186.881 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+190.352 ms	> go movetime 1
+190.451 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+190.456 ms	< bestmove b4c3
+190.507 ms	> isready
+190.557 ms	< readyok
+190.617 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1
+194.805 ms	> go movetime 1
+194.888 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+194.892 ms	< bestmove e2a6
+194.94 ms	> isready
+194.988 ms	< readyok
+195.406 ms	> position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1 moves e1g1
+198.47 ms	> go movetime 1
+198.66 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131026944 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+198.668 ms	< bestmove b4c3
+198.721 ms	> isready
+198.772 ms	< readyok
+198.83 ms	> position startpos
+199.39 ms	> go movetime 50
+199.622 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+199.681 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+200.116 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+201.402 ms	< info depth 4 score cp 0 nodes 2075 time 1 pv b1c3
+209.511 ms	< info depth 5 score cp 18 nodes 12254 time 10 pv b1c3
+246.095 ms	< info depth 6 score cp 0 nodes 54291 time 46 pv b1c3
+246.49 ms	< info string total nodes 54677 qnodes 41230 time 47 tthits 5403 ttbytes 125829120 peakbytes 131035136 mode AlphaBeta probes 0 researches 0 evaluations 37520 decisions 6 open 0 questions 0 interrupted 0
+246.495 ms	< bestmove b1c3
+246.567 ms	> isready
+246.631 ms	< readyok
+246.695 ms	> position startpos
+247.288 ms	> go wtime 1200 btime 6000 winc 30 binc 0
+247.493 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+247.545 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+247.953 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+249.134 ms	< info depth 4 score cp 0 nodes 2075 time 1 pv b1c3
+256.832 ms	< info depth 5 score cp 18 nodes 12254 time 9 pv b1c3
+292.532 ms	< info depth 6 score cp 0 nodes 54291 time 45 pv b1c3
+304.367 ms	< info string total nodes 67770 qnodes 52856 time 57 tthits 5798 ttbytes 125829120 peakbytes 131039232 mode AlphaBeta probes 0 researches 0 evaluations 48768 decisions 6 open 0 questions 0 interrupted 0
+304.372 ms	< bestmove b1c3
+304.444 ms	> isready
+304.498 ms	< readyok
+304.686 ms	> position startpos moves e2e4
+305.447 ms	> go wtime 6000 btime 1200 winc 0 binc 30
+305.841 ms	< info depth 1 score cp 6 nodes 21 time 0 pv b8c6
+306.001 ms	< info depth 2 score cp -18 nodes 107 time 0 pv b8c6
+306.579 ms	< info depth 3 score cp 6 nodes 663 time 1 pv b8c6
+309.896 ms	< info depth 4 score cp -12 nodes 4232 time 4 pv g8f6
+332.203 ms	< info depth 5 score cp 0 nodes 26638 time 26 pv b8c6
+362.564 ms	< info string total nodes 59680 qnodes 51774 time 57 tthits 2460 ttbytes 125829120 peakbytes 131039232 mode AlphaBeta probes 0 researches 0 evaluations 48761 decisions 5 open 0 questions 0 interrupted 0
+362.57 ms	< bestmove b8c6
+362.658 ms	> isready
+362.724 ms	< readyok
+363.468 ms	> position startpos moves f2f3 e7e5 g2g4 d8h4
+363.521 ms	> go depth 1
+363.782 ms	< info string terminal checkmate
+363.786 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+363.788 ms	< bestmove 0000
+363.872 ms	> isready
+363.924 ms	< readyok
+363.987 ms	> position fen 7k/6Q1/6K1/8/8/8/8/8 b - - 0 1
+364.108 ms	> go depth 2
+364.3 ms	< info string terminal checkmate
+364.305 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+364.308 ms	< bestmove 0000
+364.417 ms	> isready
+364.482 ms	< readyok
+364.548 ms	> position fen 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1
+364.583 ms	> go movetime 1
+364.674 ms	< info string terminal stalemate
+364.678 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+364.68 ms	< bestmove 0000
+364.729 ms	> isready
+364.792 ms	< readyok
+365.004 ms	> setoption name SearchMode value PVS
+365.007 ms	> isready
+365.09 ms	< readyok
+365.133 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 0 1
+368.245 ms	> go nodes 0
+368.346 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+368.35 ms	< bestmove g6e4
+368.4 ms	> isready
+368.467 ms	< readyok
+368.522 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 0 1
+371.054 ms	> go depth 1
+371.277 ms	< info depth 1 score mate 1 nodes 28 time 0 pv g6g7
+371.282 ms	< info string total nodes 28 qnodes 27 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 22 researches 1 evaluations 13 decisions 1 open 0 questions 0 interrupted 0
+371.284 ms	< bestmove g6g7
+371.337 ms	> isready
+371.403 ms	< readyok
+371.447 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 0 1
+373.371 ms	> go nodes 27
+373.562 ms	< info string total nodes 27 qnodes 26 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 21 researches 1 evaluations 12 decisions 0 open 0 questions 0 interrupted 0
+373.567 ms	< bestmove g6e4
+373.658 ms	> isready
+373.711 ms	< readyok
+373.775 ms	> position fen 4q3/8/8/4k3/8/8/8/R6K w - - 0 1
+374.849 ms	> go nodes 3
+375.018 ms	< info string pvs interrupted probe
+375.023 ms	< info string total nodes 3 qnodes 2 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 1 researches 0 evaluations 1 decisions 0 open 0 questions 0 interrupted 0
+375.026 ms	< bestmove a1d1
+375.08 ms	> isready
+375.128 ms	< readyok
+375.174 ms	> position fen 4q3/8/8/4k3/8/8/8/R6K w - - 0 1
+376.208 ms	> go nodes 12
+376.397 ms	< info string pvs interrupted research
+376.402 ms	< info string total nodes 12 qnodes 11 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 1 researches 1 evaluations 9 decisions 0 open 0 questions 0 interrupted 0
+376.436 ms	< bestmove a1d1
+376.483 ms	> isready
+376.531 ms	< readyok
+376.583 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+377.352 ms	> go nodes 18
+377.538 ms	< info depth 1 score cp 524 nodes 11 time 0 pv c7c8r
+377.574 ms	< info string pvs interrupted probe
+377.576 ms	< info string total nodes 18 qnodes 11 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 12 researches 1 evaluations 8 decisions 1 open 0 questions 0 interrupted 0
+377.578 ms	< bestmove c7c8r
+377.644 ms	> isready
+377.715 ms	< readyok
+377.78 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+378.397 ms	> go nodes 62
+378.577 ms	< info depth 1 score cp 524 nodes 11 time 0 pv c7c8r
+378.614 ms	< info string pvs interrupted research
+378.617 ms	< info string total nodes 62 qnodes 51 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 15 researches 2 evaluations 30 decisions 1 open 0 questions 0 interrupted 0
+378.619 ms	< bestmove c7c8r
+378.67 ms	> isready
+378.718 ms	< readyok
+378.786 ms	> position startpos
+380.491 ms	> go depth 3
+380.711 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+380.759 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+381.343 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+381.352 ms	< info string total nodes 607 qnodes 525 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 116 researches 0 evaluations 525 decisions 3 open 0 questions 0 interrupted 0
+381.354 ms	< bestmove b1c3
+381.51 ms	> isready
+381.58 ms	< readyok
+381.726 ms	> position startpos
+383.015 ms	> go nodes 606
+383.24 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+383.275 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+383.737 ms	< info string pvs interrupted probe
+383.741 ms	< info string total nodes 606 qnodes 524 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 116 researches 0 evaluations 524 decisions 2 open 0 questions 0 interrupted 0
+383.745 ms	< bestmove b1c3
+383.887 ms	> isready
+383.944 ms	< readyok
+384.012 ms	> setoption name SearchMode value Invalido
+384.014 ms	> isready
+384.084 ms	< info string errore SearchMode richiede AlphaBeta, PVS, Soglia, SogliaU3 o SogliaConferma
+384.088 ms	< readyok
+384.168 ms	> position startpos
+385.057 ms	> go depth 3
+385.239 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+385.291 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+385.708 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+385.712 ms	< info string total nodes 607 qnodes 525 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 116 researches 0 evaluations 525 decisions 3 open 0 questions 0 interrupted 0
+385.744 ms	< bestmove b1c3
+385.793 ms	> isready
+385.842 ms	< readyok
+385.937 ms	> position startpos
+386.855 ms	> go infinite
+387.048 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+387.071 ms	> setoption name SearchMode value AlphaBeta
+387.088 ms	> isready
+387.132 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+387.162 ms	< readyok
+387.176 ms	> stop
+387.178 ms	> stop
+387.217 ms	< info string pvs interrupted probe
+387.219 ms	< info string total nodes 222 qnodes 170 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode PVS probes 101 researches 0 evaluations 170 decisions 2 open 0 questions 0 interrupted 0
+387.221 ms	< bestmove b1c3
+387.273 ms	> isready
+387.317 ms	< readyok
+387.382 ms	> position startpos
+388.271 ms	> go depth 3
+388.482 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+388.53 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+388.92 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+388.924 ms	< info string total nodes 607 qnodes 525 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode AlphaBeta probes 0 researches 0 evaluations 525 decisions 3 open 0 questions 0 interrupted 0
+388.926 ms	< bestmove b1c3
+388.98 ms	> isready
+389.143 ms	< readyok
+389.621 ms	> setoption name SearchMode value Soglia
+389.624 ms	> isready
+389.721 ms	< readyok
+389.787 ms	> position startpos
+390.705 ms	> go depth 3
+390.909 ms	< info string interval depth 1 lower 24 upper 29999
+390.914 ms	< info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3
+390.98 ms	< info string interval depth 2 lower 0 upper 0
+390.985 ms	< info depth 2 score cp 0 nodes 83 time 0 pv b1c3
+391.387 ms	< info string interval depth 3 lower 24 upper 29999
+391.391 ms	< info depth 3 score cp 24 lowerbound nodes 588 time 0 pv b1c3
+391.418 ms	< info string total nodes 588 qnodes 505 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode Soglia probes 0 researches 0 evaluations 506 decisions 3 open 2 questions 61 interrupted 0
+391.421 ms	< bestmove b1c3
+391.652 ms	> isready
+391.715 ms	< readyok
+391.779 ms	> setoption name SearchMode value Invalido
+391.78 ms	> isready
+391.851 ms	< info string errore SearchMode richiede AlphaBeta, PVS, Soglia, SogliaU3 o SogliaConferma
+391.854 ms	< readyok
+391.927 ms	> position startpos
+391.929 ms	> go nodes xyz
+391.93 ms	> isready
+391.982 ms	< info string errore parametro non valido per nodes
+391.985 ms	< bestmove 0000
+391.986 ms	< readyok
+392.07 ms	> position startpos
+392.972 ms	> go depth 3
+393.161 ms	< info string interval depth 1 lower 24 upper 29999
+393.166 ms	< info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3
+393.218 ms	< info string interval depth 2 lower 0 upper 0
+393.221 ms	< info depth 2 score cp 0 nodes 83 time 0 pv b1c3
+393.587 ms	< info string interval depth 3 lower 24 upper 29999
+393.59 ms	< info depth 3 score cp 24 lowerbound nodes 588 time 0 pv b1c3
+393.74 ms	< info string total nodes 588 qnodes 505 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode Soglia probes 0 researches 0 evaluations 506 decisions 3 open 2 questions 61 interrupted 0
+393.749 ms	< bestmove b1c3
+393.813 ms	> isready
+393.864 ms	< readyok
+393.938 ms	> position fen 8/r6k/8/8/8/8/8/R6K w - - 0 1
+394.828 ms	> go nodes 0
+394.9 ms	< info string total nodes 0 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode Soglia probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+394.904 ms	< bestmove a1a7
+394.95 ms	> isready
+395.017 ms	< readyok
+395.057 ms	> position fen 8/r6k/8/8/8/8/8/R6K w - - 0 1
+395.891 ms	> go nodes 2
+396.064 ms	< info string total nodes 2 qnodes 1 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode Soglia probes 0 researches 0 evaluations 1 decisions 0 open 0 questions 0 interrupted 1
+396.069 ms	< bestmove a1a7
+396.119 ms	> isready
+396.168 ms	< readyok
+396.229 ms	> position startpos
+397.123 ms	> go depth 1
+397.306 ms	< info string interval depth 1 lower 24 upper 29999
+397.311 ms	< info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3
+397.342 ms	< info string total nodes 21 qnodes 20 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode Soglia probes 0 researches 0 evaluations 21 decisions 1 open 1 questions 20 interrupted 0
+397.345 ms	< bestmove b1c3
+397.394 ms	> isready
+397.442 ms	< readyok
+397.509 ms	> position startpos
+398.408 ms	> go nodes 23
+398.59 ms	< info string interval depth 1 lower 24 upper 29999
+398.607 ms	< info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3
+398.659 ms	< info string total nodes 23 qnodes 20 time 0 tthits 0 ttbytes 125829120 peakbytes 131039232 mode Soglia probes 0 researches 0 evaluations 21 decisions 1 open 1 questions 20 interrupted 1
+398.662 ms	< bestmove b1c3
+398.713 ms	> isready
+398.762 ms	< readyok
+398.853 ms	> position startpos
+399.743 ms	> go movetime 25
+399.94 ms	< info string interval depth 1 lower 24 upper 29999
+399.944 ms	< info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3
+399.994 ms	< info string interval depth 2 lower 0 upper 0
+399.996 ms	< info depth 2 score cp 0 nodes 83 time 0 pv b1c3
+400.375 ms	< info string interval depth 3 lower 24 upper 29999
+400.378 ms	< info depth 3 score cp 24 lowerbound nodes 588 time 0 pv b1c3
+401.626 ms	< info string interval depth 4 lower 0 upper 0
+401.628 ms	< info depth 4 score cp 0 nodes 2051 time 1 pv b1c3
+409.252 ms	< info string interval depth 5 lower 18 upper 29999
+409.256 ms	< info depth 5 score cp 18 lowerbound nodes 11614 time 9 pv b1c3
+422.823 ms	< info string total nodes 26297 qnodes 20133 time 23 tthits 1976 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 18595 decisions 5 open 3 questions 109 interrupted 1
+422.828 ms	< bestmove b1c3
+422.912 ms	> isready
+422.968 ms	< readyok
+423.072 ms	> position fen 7k/7R/6K1/8/8/8/8/8 b - - 0 51
+423.132 ms	> go depth 1
+423.43 ms	< info string interval depth 1 lower -29998 upper 29999
+423.436 ms	< info depth 1 nodes 1 time 0 pv h8g8
+423.469 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 0 decisions 1 open 1 questions 0 interrupted 0
+423.472 ms	< bestmove h8g8
+423.522 ms	> isready
+423.572 ms	< readyok
+423.623 ms	> position fen 7k/7R/6K1/8/8/8/8/8 b - - 99 51
+423.685 ms	> go depth 1
+423.857 ms	< info string interval depth 1 lower 0 upper 29999
+423.862 ms	< info depth 1 score cp 0 lowerbound nodes 1 time 0 pv h8g8
+423.863 ms	< info string draw claim available with h8g8
+423.894 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 0 decisions 1 open 1 questions 0 interrupted 0
+423.897 ms	< bestmove h8g8
+423.949 ms	> isready
+423.997 ms	< readyok
+424.045 ms	> position fen 7k/7R/6K1/8/8/8/8/8 b - - 100 51
+424.099 ms	> go depth 1
+424.257 ms	< info string interval depth 1 lower 0 upper 29999
+424.261 ms	< info depth 1 score cp 0 lowerbound nodes 1 time 0 pv h8g8
+424.262 ms	< info string draw claim available now
+424.293 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 0 decisions 1 open 1 questions 0 interrupted 0
+424.295 ms	< bestmove h8g8
+424.343 ms	> isready
+424.391 ms	< readyok
+424.434 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 149 76
+426.311 ms	> go depth 1
+426.491 ms	< info string interval depth 1 lower 29999 upper 29999
+426.496 ms	< info depth 1 score mate 1 nodes 19 time 0 pv g6g7
+426.497 ms	< info string draw claim available now
+426.527 ms	< info string total nodes 19 qnodes 18 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 1 decisions 1 open 0 questions 18 interrupted 0
+426.529 ms	< bestmove g6g7
+426.578 ms	> isready
+426.626 ms	< readyok
+426.669 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1
+429.61 ms	> go depth 5
+429.833 ms	< info string interval depth 1 lower 948 upper 29999
+429.838 ms	< info depth 1 score cp 948 lowerbound nodes 35 time 0 pv e6e5
+429.872 ms	< info string interval depth 2 lower 932 upper 932
+429.874 ms	< info depth 2 score cp 932 nodes 94 time 0 pv e6e5
+430.436 ms	< info string interval depth 3 lower 940 upper 29999
+430.438 ms	< info depth 3 score cp 940 lowerbound nodes 1012 time 0 pv b1b2
+431.623 ms	< info string interval depth 4 lower 940 upper 29999
+431.626 ms	< info depth 4 score cp 940 lowerbound nodes 2448 time 1 pv b1b7
+445.501 ms	< info string interval depth 5 lower 29995 upper 29999
+445.505 ms	< info depth 5 score mate 3 lowerbound nodes 26329 time 15 pv b1b7
+445.507 ms	< info string total nodes 26329 qnodes 23970 time 15 tthits 56 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 18960 decisions 5 open 4 questions 150 interrupted 0
+445.509 ms	< bestmove b1b7
+445.584 ms	> isready
+445.698 ms	< readyok
+446.219 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 149 76 moves g6g7
+446.251 ms	> go depth 2
+446.43 ms	< info string terminal checkmate
+446.433 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+446.435 ms	< bestmove 0000
+446.486 ms	> isready
+446.534 ms	< readyok
+446.599 ms	> position fen 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1
+446.628 ms	> go depth 2
+446.784 ms	< info string terminal stalemate
+446.788 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+446.79 ms	< bestmove 0000
+446.845 ms	> isready
+446.895 ms	< readyok
+446.971 ms	> position startpos
+447.848 ms	> go infinite
+448.032 ms	< info string interval depth 1 lower 24 upper 29999
+448.036 ms	< info depth 1 score cp 24 lowerbound nodes 21 time 0 pv b1c3
+448.055 ms	> setoption name SearchMode value PVS
+448.071 ms	> isready
+448.112 ms	< info string interval depth 2 lower 0 upper 0
+448.114 ms	< info depth 2 score cp 0 nodes 83 time 0 pv b1c3
+448.142 ms	< readyok
+448.154 ms	> stop
+448.156 ms	> stop
+448.193 ms	< info string total nodes 194 qnodes 143 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode Soglia probes 0 researches 0 evaluations 144 decisions 2 open 1 questions 44 interrupted 1
+448.196 ms	< bestmove b1c3
+448.247 ms	> isready
+448.291 ms	< readyok
+448.352 ms	> position startpos
+449.231 ms	> go depth 3
+449.406 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+449.458 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+449.852 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+449.855 ms	< info string total nodes 607 qnodes 525 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode PVS probes 116 researches 0 evaluations 525 decisions 3 open 0 questions 0 interrupted 0
+449.876 ms	< bestmove b1c3
+449.922 ms	> isready
+449.97 ms	< readyok
+450.007 ms	> setoption name SearchMode value AlphaBeta
+450.008 ms	> isready
+450.05 ms	< readyok
+450.107 ms	> position startpos
+450.981 ms	> go depth 3
+451.161 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+451.215 ms	< info depth 2 score cp 0 nodes 81 time 0 pv b1c3
+451.598 ms	< info depth 3 score cp 24 nodes 607 time 0 pv b1c3
+451.601 ms	< info string total nodes 607 qnodes 525 time 0 tthits 0 ttbytes 125829120 peakbytes 131043328 mode AlphaBeta probes 0 researches 0 evaluations 525 decisions 3 open 0 questions 0 interrupted 0
+451.622 ms	< bestmove b1c3
+451.669 ms	> isready
+451.715 ms	< readyok
+451.92 ms	> setoption name SearchMode value SogliaU3
+451.923 ms	> isready
+451.98 ms	< readyok
+452.021 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+452.465 ms	> go depth 4
+452.749 ms	< info string interval depth 1 lower 524 upper 29999
+452.754 ms	< info depth 1 score cp 524 lowerbound nodes 10 time 0 pv c7c8r
+452.791 ms	< info string interval depth 2 lower 900 upper 29999
+452.793 ms	< info depth 2 score cp 900 lowerbound nodes 67 time 0 pv c6d7
+452.85 ms	< info string interval depth 3 lower 29997 upper 29999
+452.852 ms	< info depth 3 score mate 2 lowerbound nodes 157 time 0 pv c7c8r
+452.945 ms	< info string interval depth 4 lower 29997 upper 29999
+452.948 ms	< info depth 4 score mate 2 lowerbound nodes 302 time 0 pv c7c8r
+452.986 ms	< info string total nodes 302 qnodes 202 time 0 tthits 12 ttbytes 125829120 peakbytes 131043328 mode SogliaU3 probes 0 researches 0 evaluations 107 decisions 4 open 4 questions 37 interrupted 0
+452.988 ms	< bestmove c7c8r
+453.051 ms	> isready
+453.099 ms	< readyok
+453.12 ms	> setoption name TraceQuestions value true
+453.121 ms	> isready
+453.161 ms	< readyok
+453.176 ms	> setoption name SearchMode value Soglia
+453.177 ms	> isready
+453.219 ms	< readyok
+453.254 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+453.695 ms	> go depth 4
+453.877 ms	< info string interval depth 1 lower 524 upper 29999
+453.88 ms	< info depth 1 score cp 524 lowerbound nodes 10 time 0 pv c7c8r
+453.912 ms	< info string interval depth 2 lower 900 upper 29999
+453.914 ms	< info depth 2 score cp 900 lowerbound nodes 67 time 0 pv c6d7
+453.936 ms	< info string candidate 3 c6d7 -29998 29999 32000
+453.938 ms	< info string candidate 3 c7c8q -29998 29999 32000
+453.939 ms	< info string candidate 3 c7c8r -29998 29999 32000
+453.94 ms	< info string candidate 3 c7c8b -29998 29999 32000
+453.941 ms	< info string candidate 3 c7c8n -29998 29999 32000
+453.942 ms	< info string candidate 3 c6d5 -29998 29999 32000
+453.943 ms	< info string candidate 3 c6d6 -29998 29999 32000
+453.944 ms	< info string candidate 3 c6c5 -29998 29999 32000
+453.945 ms	< info string candidate 3 c6b5 -29998 29999 32000
+453.946 ms	< info string question 3 c6d7 900 900 0 32000 9
+453.947 ms	< info string question 3 c7c8q 901 0 1 32000 1
+453.968 ms	< info string question 3 c7c8r 901 29997 1 32000 15
+453.97 ms	< info string question 3 c6d7 29997 900 1 32000 14
+453.971 ms	< info string question 3 c7c8b 29998 0 1 32000 1
+453.971 ms	< info string question 3 c7c8n 29998 0 1 32000 1
+453.972 ms	< info string question 3 c6d5 29998 180 1 32000 13
+453.99 ms	< info string question 3 c6d6 29998 180 1 32000 12
+453.992 ms	< info string question 3 c6c5 29998 180 1 32000 12
+453.992 ms	< info string question 3 c6b5 29998 516 1 32000 11
+454.011 ms	< info string interval depth 3 lower 29997 upper 29999
+454.012 ms	< info depth 3 score mate 2 lowerbound nodes 157 time 0 pv c7c8r
+454.013 ms	< info string candidate 4 c7c8r -29998 29999 32000
+454.014 ms	< info string candidate 4 c7c8q -29998 29999 32000
+454.015 ms	< info string candidate 4 c7c8b -29998 29999 32000
+454.016 ms	< info string candidate 4 c7c8n -29998 29999 32000
+454.017 ms	< info string candidate 4 c6d5 -29998 29999 32000
+454.018 ms	< info string candidate 4 c6d6 -29998 29999 32000
+454.019 ms	< info string candidate 4 c6c5 -29998 29999 32000
+454.019 ms	< info string candidate 4 c6d7 -29998 29999 32000
+454.02 ms	< info string candidate 4 c6b5 -29998 29999 32000
+454.038 ms	< info string question 4 c7c8r 29997 29997 0 32000 3
+454.04 ms	< info string question 4 c7c8q 29998 0 1 32000 1
+454.041 ms	< info string question 4 c7c8b 29998 0 1 32000 1
+454.042 ms	< info string question 4 c7c8n 29998 0 1 32000 1
+454.042 ms	< info string question 4 c6d5 29998 916 1 32000 26
+454.057 ms	< info string question 4 c6d6 29998 908 1 32000 24
+454.071 ms	< info string question 4 c6c5 29998 916 1 32000 24
+454.103 ms	< info string question 4 c6d7 29998 908 1 32000 46
+454.123 ms	< info string question 4 c6b5 29998 0 1 32000 18
+454.125 ms	< info string interval depth 4 lower 29997 upper 29999
+454.125 ms	< info depth 4 score mate 2 lowerbound nodes 302 time 0 pv c7c8r
+454.126 ms	< info string total nodes 302 qnodes 202 time 0 tthits 12 ttbytes 125829120 peakbytes 131047424 mode Soglia probes 0 researches 0 evaluations 107 decisions 4 open 4 questions 37 interrupted 0
+454.127 ms	< bestmove c7c8r
+454.236 ms	> isready
+454.286 ms	< readyok
+454.304 ms	> setoption name SearchMode value SogliaU3
+454.305 ms	> isready
+454.344 ms	< readyok
+454.378 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+454.844 ms	> go depth 4
+455.03 ms	< info string interval depth 1 lower 524 upper 29999
+455.034 ms	< info depth 1 score cp 524 lowerbound nodes 10 time 0 pv c7c8r
+455.067 ms	< info string interval depth 2 lower 900 upper 29999
+455.07 ms	< info depth 2 score cp 900 lowerbound nodes 67 time 0 pv c6d7
+455.071 ms	< info string candidate 3 c6d7 -29998 29999 32000
+455.072 ms	< info string candidate 3 c7c8q -29998 29999 32000
+455.073 ms	< info string candidate 3 c7c8r -29998 29999 32000
+455.074 ms	< info string candidate 3 c7c8b -29998 29999 32000
+455.074 ms	< info string candidate 3 c7c8n -29998 29999 32000
+455.075 ms	< info string candidate 3 c6d5 -29998 29999 32000
+455.108 ms	< info string candidate 3 c6d6 -29998 29999 32000
+455.109 ms	< info string candidate 3 c6c5 -29998 29999 32000
+455.11 ms	< info string candidate 3 c6b5 -29998 29999 32000
+455.111 ms	< info string question 3 c6d7 900 900 0 32000 9
+455.112 ms	< info string question 3 c7c8q 901 0 1 32000 1
+455.113 ms	< info string question 3 c7c8r 901 29997 1 32000 15
+455.114 ms	< info string question 3 c6d7 29997 900 1 32000 14
+455.115 ms	< info string question 3 c7c8b 29998 0 1 32000 1
+455.116 ms	< info string question 3 c7c8n 29998 0 1 32000 1
+455.137 ms	< info string question 3 c6d5 29998 180 1 32000 13
+455.139 ms	< info string question 3 c6d6 29998 180 1 32000 12
+455.14 ms	< info string question 3 c6c5 29998 180 1 32000 12
+455.141 ms	< info string question 3 c6b5 29998 516 1 32000 11
+455.142 ms	< info string interval depth 3 lower 29997 upper 29999
+455.16 ms	< info depth 3 score mate 2 lowerbound nodes 157 time 0 pv c7c8r
+455.162 ms	< info string candidate 4 c7c8r -29998 29999 29999
+455.163 ms	< info string candidate 4 c7c8q -29998 29999 0
+455.164 ms	< info string candidate 4 c7c8b -29998 29999 0
+455.165 ms	< info string candidate 4 c7c8n -29998 29999 0
+455.166 ms	< info string candidate 4 c6d5 -29998 29999 180
+455.166 ms	< info string candidate 4 c6d6 -29998 29999 180
+455.167 ms	< info string candidate 4 c6c5 -29998 29999 180
+455.168 ms	< info string candidate 4 c6d7 -29998 29999 900
+455.169 ms	< info string candidate 4 c6b5 -29998 29999 516
+455.17 ms	< info string question 4 c7c8r 29997 29997 0 29999 3
+455.187 ms	< info string question 4 c6d7 29998 908 1 900 46
+455.205 ms	< info string question 4 c6b5 29998 0 1 516 18
+455.246 ms	< info string question 4 c6d5 29998 916 1 180 26
+455.248 ms	< info string question 4 c6d6 29998 908 1 180 24
+455.249 ms	< info string question 4 c6c5 29998 916 1 180 24
+455.25 ms	< info string question 4 c7c8q 29998 0 1 0 1
+455.288 ms	< info string question 4 c7c8b 29998 0 1 0 1
+455.29 ms	< info string question 4 c7c8n 29998 0 1 0 1
+455.291 ms	< info string interval depth 4 lower 29997 upper 29999
+455.292 ms	< info depth 4 score mate 2 lowerbound nodes 302 time 0 pv c7c8r
+455.299 ms	< info string total nodes 302 qnodes 202 time 0 tthits 12 ttbytes 125829120 peakbytes 131047424 mode SogliaU3 probes 0 researches 0 evaluations 107 decisions 4 open 4 questions 37 interrupted 0
+455.301 ms	< bestmove c7c8r
+455.414 ms	> isready
+455.467 ms	< readyok
+455.651 ms	> setoption name TraceQuestions value false
+455.654 ms	> isready
+455.724 ms	< readyok
+455.742 ms	> setoption name SearchMode value SogliaU3
+455.743 ms	> isready
+455.797 ms	< readyok
+455.832 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+456.268 ms	> go depth 4
+456.452 ms	< info string interval depth 1 lower 524 upper 29999
+456.456 ms	< info depth 1 score cp 524 lowerbound nodes 10 time 0 pv c7c8r
+456.517 ms	< info string interval depth 2 lower 900 upper 29999
+456.519 ms	< info depth 2 score cp 900 lowerbound nodes 67 time 0 pv c6d7
+456.52 ms	< info string interval depth 3 lower 29997 upper 29999
+456.575 ms	< info depth 3 score mate 2 lowerbound nodes 157 time 0 pv c7c8r
+456.614 ms	< info string interval depth 4 lower 29997 upper 29999
+456.616 ms	< info depth 4 score mate 2 lowerbound nodes 302 time 0 pv c7c8r
+456.617 ms	< info string total nodes 302 qnodes 202 time 0 tthits 12 ttbytes 125829120 peakbytes 131047424 mode SogliaU3 probes 0 researches 0 evaluations 107 decisions 4 open 4 questions 37 interrupted 0
+456.621 ms	< bestmove c7c8r
+456.682 ms	> isready
+456.731 ms	< readyok
+456.76 ms	> setoption name SearchMode value AlphaBeta
+456.761 ms	> isready
+456.803 ms	< readyok
+456.925 ms	> setoption name SearchMode value Soglia
+456.928 ms	> isready
+456.977 ms	< readyok
+457.018 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+457.426 ms	> go depth 4
+457.633 ms	< info string interval depth 1 lower 31 upper 29999
+457.637 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+457.639 ms	< info string interval depth 2 lower 15 upper 15
+457.679 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+457.702 ms	< info string interval depth 3 lower 23 upper 29999
+457.704 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+457.912 ms	< info string interval depth 4 lower 140 upper 29999
+457.916 ms	< info depth 4 score cp 140 lowerbound nodes 532 time 0 pv c2d3
+457.918 ms	< info string total nodes 532 qnodes 365 time 0 tthits 90 ttbytes 125829120 peakbytes 131047424 mode Soglia probes 0 researches 0 evaluations 282 decisions 4 open 3 questions 43 interrupted 0
+457.919 ms	< bestmove c2d3
+458.01 ms	> isready
+458.061 ms	< readyok
+458.079 ms	> setoption name SearchMode value SogliaConferma
+458.08 ms	> isready
+458.136 ms	< readyok
+458.2 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+458.579 ms	> go depth 4
+458.764 ms	< info string interval depth 1 lower 31 upper 29999
+458.767 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+458.798 ms	< info string interval depth 2 lower 15 upper 15
+458.8 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+458.837 ms	< info string interval depth 3 lower 23 upper 29999
+458.839 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+459.084 ms	< info string interval depth 4 lower 140 upper 29999
+459.087 ms	< info depth 4 score cp 140 lowerbound nodes 494 time 0 pv c2d3
+459.088 ms	< info string total nodes 494 qnodes 335 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 263 decisions 4 open 3 questions 42 interrupted 0
+459.09 ms	< bestmove c2d3
+459.154 ms	> isready
+459.22 ms	< readyok
+459.248 ms	> setoption name TraceQuestions value true
+459.249 ms	> isready
+459.291 ms	< readyok
+459.327 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+459.702 ms	> go depth 4
+460.13 ms	< info string interval depth 1 lower 31 upper 29999
+460.137 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+460.139 ms	< info string interval depth 2 lower 15 upper 15
+460.14 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+460.22 ms	< info string candidate 3 c2d3 -29998 29999 32000
+460.222 ms	< info string candidate 3 c2d2 -29998 29999 32000
+460.223 ms	< info string candidate 3 c2c3 -29998 29999 32000
+460.224 ms	< info string candidate 3 e3e4 -29998 29999 32000
+460.225 ms	< info string candidate 3 c2b3 -29998 29999 32000
+460.226 ms	< info string candidate 3 c2d1 -29998 29999 32000
+460.227 ms	< info string candidate 3 c2b2 -29998 29999 32000
+460.228 ms	< info string candidate 3 c2c1 -29998 29999 32000
+460.229 ms	< info string candidate 3 c2b1 -29998 29999 32000
+460.23 ms	< info string question 3 c2d3 15 23 0 32000 9
+460.231 ms	< info string question 3 c2d2 24 16 1 32000 10
+460.232 ms	< info string question 3 c2c3 24 23 1 32000 10
+460.233 ms	< info string question 3 e3e4 24 -108 1 32000 9
+460.233 ms	< info string question 3 c2b3 24 8 1 32000 10
+460.234 ms	< info string question 3 c2d1 24 8 1 32000 8
+460.235 ms	< info string question 3 c2b2 24 7 1 32000 11
+460.237 ms	< info string question 3 c2c1 24 7 1 32000 8
+460.257 ms	< info string question 3 c2b1 24 -1 1 32000 8
+460.259 ms	< info string interval depth 3 lower 23 upper 29999
+460.275 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+460.276 ms	< info string candidate 4 c2d3 -29998 29999 32000
+460.277 ms	< info string candidate 4 c2d2 -29998 29999 32000
+460.278 ms	< info string candidate 4 c2c3 -29998 29999 32000
+460.279 ms	< info string candidate 4 e3e4 -29998 29999 32000
+460.28 ms	< info string candidate 4 c2b3 -29998 29999 32000
+460.281 ms	< info string candidate 4 c2d1 -29998 29999 32000
+460.281 ms	< info string candidate 4 c2b2 -29998 29999 32000
+460.282 ms	< info string candidate 4 c2c1 -29998 29999 32000
+460.283 ms	< info string candidate 4 c2b1 -29998 29999 32000
+460.284 ms	< info string defense 121 122 12 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+460.284 ms	< info string defense 120 121 13 2 22 23 23 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.285 ms	< info string defense 134 135 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+460.286 ms	< info string defense 120 134 8 2 22 23 23 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.287 ms	< info string defense 142 143 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+460.287 ms	< info string defense 120 142 8 2 22 23 23 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.288 ms	< info string defense 150 151 4 3 -23 -22 -156 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+460.289 ms	< info string defense 120 150 5 2 22 23 156 d5d4 0000 0000 d3d4 d3d4 0 0 0 0 1 0 0 0
+460.29 ms	< info string defense 119 120 35 1 -23 -22 -23 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+460.291 ms	< info string question 4 c2d3 23 23 0 32000 35
+460.291 ms	< info string defense 156 157 13 3 -24 -23 -31 d3d4 0000 0000 g7f8 0000 0 0 0 0 0 0 0 0
+460.292 ms	< info string defense 155 156 14 2 23 24 31 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.293 ms	< info string defense 170 171 9 3 -24 -23 -31 d3d4 0000 0000 g8f8 0000 0 0 0 0 0 0 0 0
+460.294 ms	< info string defense 155 170 10 2 23 24 31 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.295 ms	< info string defense 180 181 9 3 -24 -23 -31 d3d4 0000 0000 h7g7 0000 0 0 0 0 0 0 0 0
+460.296 ms	< info string defense 155 180 10 2 23 24 31 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.296 ms	< info string defense 155 190 1 2 23 24 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+460.297 ms	< info string defense 119 155 36 1 -24 -23 -31 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+460.298 ms	< info string question 4 c2d3 24 31 2 32000 36
+460.394 ms	< info string defense 192 193 2 3 -32 -31 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.397 ms	< info string defense 192 195 2 3 -32 -31 1 d2d3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.398 ms	< info string defense 192 197 2 3 -32 -31 9 d2e2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.399 ms	< info string defense 192 199 2 3 -32 -31 9 d2c3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.4 ms	< info string defense 192 201 2 3 -32 -31 17 d2c2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.401 ms	< info string defense 192 203 2 3 -32 -31 17 d2d1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.401 ms	< info string defense 192 205 2 3 -32 -31 17 d2e1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.402 ms	< info string defense 192 207 2 3 -32 -31 25 d2c1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.403 ms	< info string defense 191 192 17 2 31 32 -1 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+460.404 ms	< info string defense 119 191 18 1 -32 -31 1 c2d2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.404 ms	< info string question 4 c2d2 32 -1 1 32000 18
+460.405 ms	< info string defense 210 211 16 3 -32 -31 -39 c3d4 0000 0000 g7h7 0000 0 0 0 0 0 0 0 0
+460.406 ms	< info string defense 209 210 17 2 31 32 39 h8g7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+460.406 ms	< info string defense 227 228 10 3 -32 -31 -39 c3d4 0000 0000 g8h7 0000 0 0 0 0 0 0 0 0
+460.407 ms	< info string defense 209 227 11 2 31 32 39 h8g8 0000 0000 0000 c3d4 0 0 0 0 0 0 0 0
+460.408 ms	< info string defense 238 239 10 3 -32 -31 -39 c3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+460.409 ms	< info string defense 209 238 11 2 31 32 39 h8h7 0000 0000 0000 c3d4 0 0 0 0 0 0 0 0
+460.41 ms	< info string defense 249 250 1 3 -32 -31 -156 c3d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+460.411 ms	< info string defense 209 249 2 2 31 32 156 d5d4 0000 0000 0000 c3d4 0 0 0 0 1 0 0 0
+460.412 ms	< info string defense 119 209 42 1 -32 -31 -39 c2c3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+460.412 ms	< info string question 4 c2c3 32 39 1 32000 42
+460.413 ms	< info string defense 252 253 16 3 -39 -38 -39 d3d4 0000 0000 g7h8 0000 0 0 0 0 0 0 0 0
+460.414 ms	< info string defense 251 252 17 2 38 39 39 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.415 ms	< info string defense 269 270 10 3 -39 -38 -39 d3d4 0000 0000 g8h8 0000 0 0 0 0 0 0 0 0
+460.415 ms	< info string defense 251 269 11 2 38 39 39 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.416 ms	< info string defense 280 281 10 3 -39 -38 -39 d3d4 0000 0000 h7h8 0000 0 0 0 0 0 0 0 0
+460.417 ms	< info string defense 251 280 11 2 38 39 39 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.418 ms	< info string defense 251 291 1 2 38 39 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+460.418 ms	< info string defense 119 251 41 1 -39 -38 -39 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+460.419 ms	< info string question 4 c2d3 39 39 1 32000 41
+460.42 ms	< info string defense 293 294 17 3 -40 -39 -140 c3d4 0000 0000 g7h8 0000 0 0 0 0 0 0 0 0
+460.42 ms	< info string defense 292 293 18 2 39 40 140 h8g7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+460.421 ms	< info string defense 311 312 11 3 -40 -39 -148 c3d4 0000 0000 g8h8 0000 0 0 0 0 0 0 0 0
+460.422 ms	< info string defense 292 311 12 2 39 40 148 h8g8 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+460.423 ms	< info string defense 323 324 11 3 -40 -39 -148 c3d4 0000 0000 h7h8 0000 0 0 0 0 0 0 0 0
+460.424 ms	< info string defense 292 323 12 2 39 40 148 h8h7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+460.425 ms	< info string defense 292 335 1 2 39 40 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+460.469 ms	< info string defense 119 292 44 1 -40 -39 -140 c2c3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+460.471 ms	< info string question 4 c2c3 40 140 1 32000 44
+460.472 ms	< info string defense 337 338 17 3 -140 -139 -140 d3d4 0000 0000 g7f6 0000 0 0 0 0 0 0 0 0
+460.473 ms	< info string defense 336 337 18 2 139 140 140 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.473 ms	< info string defense 355 356 11 3 -140 -139 -148 d3d4 0000 0000 g8f7 0000 0 0 0 0 0 0 0 0
+460.474 ms	< info string defense 336 355 12 2 139 140 148 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.475 ms	< info string defense 367 368 11 3 -140 -139 -148 d3d4 0000 0000 h7g6 0000 0 0 0 0 0 0 0 0
+460.475 ms	< info string defense 336 367 12 2 139 140 148 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+460.476 ms	< info string defense 336 379 1 2 139 140 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+460.477 ms	< info string defense 119 336 44 1 -140 -139 -140 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+460.478 ms	< info string question 4 c2d3 140 140 1 32000 44
+460.478 ms	< info string defense 381 382 3 3 -141 -140 -140 c3d4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.479 ms	< info string defense 381 385 2 3 -141 -140 1 c3d3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.48 ms	< info string defense 381 387 2 3 -141 -140 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.48 ms	< info string defense 381 389 2 3 -141 -140 9 c3b4 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.481 ms	< info string defense 381 391 2 3 -141 -140 9 c3d2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.482 ms	< info string defense 381 393 2 3 -141 -140 17 c3b3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.482 ms	< info string defense 381 395 2 3 -141 -140 17 c3c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.51 ms	< info string defense 381 397 2 3 -141 -140 25 c3b2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.511 ms	< info string defense 380 381 18 2 140 141 140 h8g7 0000 0000 c3d4 0000 0 0 0 0 0 0 0 0
+460.512 ms	< info string defense 119 380 19 1 -141 -140 -140 c2c3 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.513 ms	< info string question 4 c2c3 141 140 1 32000 19
+460.514 ms	< info string defense 400 401 2 3 -141 -140 124 c2d2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.515 ms	< info string defense 400 403 2 3 -141 -140 124 c2c3 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.515 ms	< info string defense 400 405 2 3 -141 -140 132 c2b3 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.516 ms	< info string defense 400 407 2 3 -141 -140 132 c2d1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.517 ms	< info string defense 400 409 2 3 -141 -140 140 c2b2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.517 ms	< info string defense 400 411 2 3 -141 -140 140 c2c1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.518 ms	< info string defense 400 413 2 3 -141 -140 148 c2b1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+460.519 ms	< info string defense 399 400 15 2 140 141 -124 d5e4 0000 0000 c2d2 0000 0 0 0 0 0 0 0 0
+460.519 ms	< info string defense 119 399 16 1 -141 -140 124 e3e4 0000 0000 d5e4 d5e4 0 0 0 0 1 0 0 0
+460.52 ms	< info string question 4 e3e4 141 -124 1 32000 16
+460.521 ms	< info string defense 416 417 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.543 ms	< info string defense 416 419 2 3 -141 -140 9 b3c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.544 ms	< info string defense 416 421 2 3 -141 -140 9 b3b4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.545 ms	< info string defense 416 423 2 3 -141 -140 17 b3a4 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.546 ms	< info string defense 416 425 2 3 -141 -140 17 b3c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.547 ms	< info string defense 416 427 2 3 -141 -140 25 b3a3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.547 ms	< info string defense 416 429 2 3 -141 -140 25 b3b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.548 ms	< info string defense 416 431 2 3 -141 -140 33 b3a2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.549 ms	< info string defense 415 416 17 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+460.55 ms	< info string defense 119 415 18 1 -141 -140 9 c2b3 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.55 ms	< info string question 4 c2b3 141 -9 1 32000 18
+460.57 ms	< info string defense 434 435 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.571 ms	< info string defense 434 437 2 3 -141 -140 9 d1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.572 ms	< info string defense 434 439 2 3 -141 -140 9 d1e2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.573 ms	< info string defense 434 441 2 3 -141 -140 17 d1e1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.574 ms	< info string defense 434 443 2 3 -141 -140 17 d1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.574 ms	< info string defense 434 445 2 3 -141 -140 25 d1c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.575 ms	< info string defense 433 434 13 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+460.576 ms	< info string defense 119 433 14 1 -141 -140 9 c2d1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.576 ms	< info string question 4 c2d1 141 -9 1 32000 14
+460.594 ms	< info string defense 448 449 2 3 -141 -140 9 b2c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.596 ms	< info string defense 448 451 2 3 -141 -140 17 b2c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.596 ms	< info string defense 448 453 2 3 -141 -140 17 b2b3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.597 ms	< info string defense 448 455 2 3 -141 -140 140 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.598 ms	< info string defense 448 457 2 3 -141 -140 25 b2a3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.598 ms	< info string defense 448 459 2 3 -141 -140 25 b2c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.599 ms	< info string defense 448 461 2 3 -141 -140 33 b2a2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.64 ms	< info string defense 448 463 2 3 -141 -140 33 b2b1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.642 ms	< info string defense 448 465 2 3 -141 -140 41 b2a1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+460.643 ms	< info string defense 447 448 19 2 140 141 -9 h8g7 0000 0000 b2c3 0000 0 0 0 0 0 0 0 0
+460.644 ms	< info string defense 119 447 20 1 -141 -140 9 c2b2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.645 ms	< info string question 4 c2b2 141 -9 1 32000 20
+460.645 ms	< info string defense 468 469 2 3 -141 -140 9 c1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.646 ms	< info string defense 468 471 2 3 -141 -140 17 c1d1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.647 ms	< info string defense 468 473 2 3 -141 -140 17 c1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.647 ms	< info string defense 468 475 2 3 -141 -140 140 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.648 ms	< info string defense 468 477 2 3 -141 -140 25 c1b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.649 ms	< info string defense 468 479 2 3 -141 -140 33 c1b1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.65 ms	< info string defense 467 468 13 2 140 141 -9 h8g7 0000 0000 c1d2 0000 0 0 0 0 0 0 0 0
+460.65 ms	< info string defense 119 467 14 1 -141 -140 9 c2c1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.674 ms	< info string question 4 c2c1 141 -9 1 32000 14
+460.675 ms	< info string defense 482 483 2 3 -141 -140 17 b1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.676 ms	< info string defense 482 485 2 3 -141 -140 25 b1c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.677 ms	< info string defense 482 487 2 3 -141 -140 25 b1b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.677 ms	< info string defense 482 489 2 3 -141 -140 148 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+460.678 ms	< info string defense 482 491 2 3 -141 -140 33 b1a2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.679 ms	< info string defense 482 493 2 3 -141 -140 41 b1a1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+460.68 ms	< info string defense 481 482 13 2 140 141 -17 h8g7 0000 0000 b1c2 0000 0 0 0 0 0 0 0 0
+460.68 ms	< info string defense 119 481 14 1 -141 -140 17 c2b1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+460.681 ms	< info string question 4 c2b1 141 -17 1 32000 14
+460.682 ms	< info string interval depth 4 lower 140 upper 29999
+460.682 ms	< info depth 4 score cp 140 lowerbound nodes 494 time 0 pv c2d3
+460.7 ms	< info string total nodes 494 qnodes 335 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 263 decisions 4 open 3 questions 42 interrupted 0
+460.702 ms	< bestmove c2d3
+460.838 ms	> isready
+460.917 ms	< readyok
+461.102 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+461.49 ms	> go nodes 155
+461.678 ms	< info string interval depth 1 lower 31 upper 29999
+461.681 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+461.714 ms	< info string interval depth 2 lower 15 upper 15
+461.716 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+461.717 ms	< info string candidate 3 c2d3 -29998 29999 32000
+461.718 ms	< info string candidate 3 c2d2 -29998 29999 32000
+461.718 ms	< info string candidate 3 c2c3 -29998 29999 32000
+461.719 ms	< info string candidate 3 e3e4 -29998 29999 32000
+461.72 ms	< info string candidate 3 c2b3 -29998 29999 32000
+461.721 ms	< info string candidate 3 c2d1 -29998 29999 32000
+461.721 ms	< info string candidate 3 c2b2 -29998 29999 32000
+461.722 ms	< info string candidate 3 c2c1 -29998 29999 32000
+461.723 ms	< info string candidate 3 c2b1 -29998 29999 32000
+461.724 ms	< info string question 3 c2d3 15 23 0 32000 9
+461.724 ms	< info string question 3 c2d2 24 16 1 32000 10
+461.747 ms	< info string question 3 c2c3 24 23 1 32000 10
+461.748 ms	< info string question 3 e3e4 24 -108 1 32000 9
+461.749 ms	< info string question 3 c2b3 24 8 1 32000 10
+461.75 ms	< info string question 3 c2d1 24 8 1 32000 8
+461.751 ms	< info string question 3 c2b2 24 7 1 32000 11
+461.751 ms	< info string question 3 c2c1 24 7 1 32000 8
+461.771 ms	< info string question 3 c2b1 24 -1 1 32000 8
+461.772 ms	< info string interval depth 3 lower 23 upper 29999
+461.773 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+461.774 ms	< info string candidate 4 c2d3 -29998 29999 32000
+461.774 ms	< info string candidate 4 c2d2 -29998 29999 32000
+461.775 ms	< info string candidate 4 c2c3 -29998 29999 32000
+461.776 ms	< info string candidate 4 e3e4 -29998 29999 32000
+461.777 ms	< info string candidate 4 c2b3 -29998 29999 32000
+461.777 ms	< info string candidate 4 c2d1 -29998 29999 32000
+461.778 ms	< info string candidate 4 c2b2 -29998 29999 32000
+461.779 ms	< info string candidate 4 c2c1 -29998 29999 32000
+461.78 ms	< info string candidate 4 c2b1 -29998 29999 32000
+461.797 ms	< info string defense 121 122 12 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+461.798 ms	< info string defense 120 121 13 2 22 23 23 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+461.799 ms	< info string defense 134 135 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+461.799 ms	< info string defense 120 134 8 2 22 23 23 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+461.815 ms	< info string defense 142 143 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+461.816 ms	< info string defense 120 142 8 2 22 23 23 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+461.817 ms	< info string defense 150 151 4 3 -23 -22 -156 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+461.818 ms	< info string defense 120 150 5 2 22 23 156 d5d4 0000 0000 d3d4 d3d4 0 0 0 0 1 0 0 0
+461.819 ms	< info string defense 119 120 35 1 -23 -22 -23 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+461.833 ms	< info string question 4 c2d3 23 23 0 32000 35
+461.834 ms	< info string total nodes 155 qnodes 110 time 0 tthits 2 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 109 decisions 3 open 2 questions 29 interrupted 1
+461.836 ms	< bestmove c2d3
+461.959 ms	> isready
+462.016 ms	< readyok
+462.079 ms	> setoption name TraceQuestions value false
+462.081 ms	> isready
+462.128 ms	< readyok
+462.166 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+462.537 ms	> go depth 4
+462.705 ms	< info string interval depth 1 lower 31 upper 29999
+462.709 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+462.739 ms	< info string interval depth 2 lower 15 upper 15
+462.741 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+462.774 ms	< info string interval depth 3 lower 23 upper 29999
+462.776 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+462.934 ms	< info string interval depth 4 lower 140 upper 29999
+462.936 ms	< info depth 4 score cp 140 lowerbound nodes 494 time 0 pv c2d3
+462.956 ms	< info string total nodes 494 qnodes 335 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 263 decisions 4 open 3 questions 42 interrupted 0
+462.958 ms	< bestmove c2d3
+463.02 ms	> isready
+463.069 ms	< readyok
+463.098 ms	> setoption name SearchMode value AlphaBeta
+463.099 ms	> isready
+463.138 ms	< readyok
+463.31 ms	> setoption name SearchMode value PVS
+463.313 ms	> setoption name TraceQuestions value true
+463.313 ms	> isready
+463.369 ms	< readyok
+463.429 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+463.82 ms	> go depth 4
+464.015 ms	< info depth 1 score cp 31 nodes 10 time 0 pv c2d3
+464.018 ms	< info depth 2 score cp 15 nodes 32 time 0 pv c2d3
+464.074 ms	< info depth 3 score cp 23 nodes 130 time 0 pv c2d3
+464.099 ms	< info string defense 133 134 17 3 -32000 32000 -140 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+464.1 ms	< info string defense 133 151 2 3 -141 -140 0 e3e4 0000 0000 d5e4 d5e4 0 0 0 0 1 0 0 0
+464.101 ms	< info string defense 133 153 2 3 -141 -140 9 d3c3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.102 ms	< info string defense 133 155 2 3 -141 -140 9 d3d2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.103 ms	< info string defense 133 157 2 3 -141 -140 9 d3e2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.103 ms	< info string defense 133 159 2 3 -141 -140 17 d3c2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.104 ms	< info string defense 132 133 28 2 -32000 32000 140 h8g7 0000 0000 d3d4 0000 0 0 0 0 0 0 0 0
+464.125 ms	< info string defense 161 162 11 3 -140 -139 -148 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+464.127 ms	< info string defense 132 161 12 2 139 140 148 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+464.127 ms	< info string defense 173 174 11 3 -140 -139 -148 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+464.128 ms	< info string defense 132 173 12 2 139 140 148 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+464.129 ms	< info string defense 185 186 4 3 -140 -139 -156 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+464.13 ms	< info string defense 132 185 5 2 139 140 156 d5d4 0000 0000 d3d4 d3d4 0 0 0 0 1 0 0 0
+464.148 ms	< info string defense 131 132 58 1 -32000 32000 -140 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+464.15 ms	< info string defense 191 192 2 3 -141 -140 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.15 ms	< info string defense 191 194 2 3 -141 -140 1 d2d3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.166 ms	< info string defense 191 196 2 3 -141 -140 9 d2e2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.167 ms	< info string defense 191 198 2 3 -141 -140 9 d2c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.168 ms	< info string defense 191 200 2 3 -141 -140 17 d2c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.21 ms	< info string defense 191 202 2 3 -141 -140 17 d2d1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.212 ms	< info string defense 191 204 2 3 -141 -140 17 d2e1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.213 ms	< info string defense 191 206 2 3 -141 -140 25 d2c1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.214 ms	< info string defense 190 191 17 2 140 141 -1 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+464.214 ms	< info string defense 131 190 18 1 -141 -140 1 c2d2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.215 ms	< info string defense 209 210 3 3 -141 -140 -140 c3d4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.216 ms	< info string defense 209 213 2 3 -141 -140 1 c3d3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.216 ms	< info string defense 209 215 2 3 -141 -140 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.217 ms	< info string defense 209 217 2 3 -141 -140 9 c3b4 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.218 ms	< info string defense 209 219 2 3 -141 -140 9 c3d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.219 ms	< info string defense 209 221 2 3 -141 -140 17 c3b3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.219 ms	< info string defense 209 223 2 3 -141 -140 17 c3c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.22 ms	< info string defense 209 225 2 3 -141 -140 25 c3b2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.221 ms	< info string defense 208 209 18 2 140 141 140 h8g7 0000 0000 c3d4 0000 0 0 0 0 0 0 0 0
+464.222 ms	< info string defense 131 208 19 1 -141 -140 -140 c2c3 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.222 ms	< info string defense 228 229 2 3 -141 -140 124 c2d2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.261 ms	< info string defense 228 231 2 3 -141 -140 124 c2c3 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.262 ms	< info string defense 228 233 2 3 -141 -140 132 c2b3 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.263 ms	< info string defense 228 235 2 3 -141 -140 132 c2d1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.264 ms	< info string defense 228 237 2 3 -141 -140 140 c2b2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.264 ms	< info string defense 228 239 2 3 -141 -140 140 c2c1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.265 ms	< info string defense 228 241 2 3 -141 -140 148 c2b1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+464.266 ms	< info string defense 227 228 15 2 140 141 -124 d5e4 0000 0000 c2d2 0000 0 0 0 0 0 0 0 0
+464.266 ms	< info string defense 131 227 16 1 -141 -140 124 e3e4 0000 0000 d5e4 d5e4 0 0 0 0 1 0 0 0
+464.267 ms	< info string defense 244 245 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.268 ms	< info string defense 244 247 2 3 -141 -140 9 b3c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.269 ms	< info string defense 244 249 2 3 -141 -140 9 b3b4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.269 ms	< info string defense 244 251 2 3 -141 -140 17 b3a4 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.27 ms	< info string defense 244 253 2 3 -141 -140 17 b3c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.271 ms	< info string defense 244 255 2 3 -141 -140 25 b3a3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.271 ms	< info string defense 244 257 2 3 -141 -140 25 b3b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.291 ms	< info string defense 244 259 2 3 -141 -140 33 b3a2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.292 ms	< info string defense 243 244 17 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+464.292 ms	< info string defense 131 243 18 1 -141 -140 9 c2b3 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.293 ms	< info string defense 262 263 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.294 ms	< info string defense 262 265 2 3 -141 -140 9 d1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.295 ms	< info string defense 262 267 2 3 -141 -140 9 d1e2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.295 ms	< info string defense 262 269 2 3 -141 -140 17 d1e1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.296 ms	< info string defense 262 271 2 3 -141 -140 17 d1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.297 ms	< info string defense 262 273 2 3 -141 -140 25 d1c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.312 ms	< info string defense 261 262 13 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+464.314 ms	< info string defense 131 261 14 1 -141 -140 9 c2d1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.314 ms	< info string defense 276 277 2 3 -141 -140 9 b2c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.315 ms	< info string defense 276 279 2 3 -141 -140 17 b2c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.316 ms	< info string defense 276 281 2 3 -141 -140 17 b2b3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.316 ms	< info string defense 276 283 2 3 -141 -140 140 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.332 ms	< info string defense 276 285 2 3 -141 -140 25 b2a3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.333 ms	< info string defense 276 287 2 3 -141 -140 25 b2c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.334 ms	< info string defense 276 289 2 3 -141 -140 33 b2a2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.335 ms	< info string defense 276 291 2 3 -141 -140 33 b2b1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.336 ms	< info string defense 276 293 2 3 -141 -140 41 b2a1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+464.337 ms	< info string defense 275 276 19 2 140 141 -9 h8g7 0000 0000 b2c3 0000 0 0 0 0 0 0 0 0
+464.391 ms	< info string defense 131 275 20 1 -141 -140 9 c2b2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.393 ms	< info string defense 296 297 2 3 -141 -140 9 c1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.394 ms	< info string defense 296 299 2 3 -141 -140 17 c1d1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.394 ms	< info string defense 296 301 2 3 -141 -140 17 c1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.395 ms	< info string defense 296 303 2 3 -141 -140 140 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.396 ms	< info string defense 296 305 2 3 -141 -140 25 c1b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.396 ms	< info string defense 296 307 2 3 -141 -140 33 c1b1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.397 ms	< info string defense 295 296 13 2 140 141 -9 h8g7 0000 0000 c1d2 0000 0 0 0 0 0 0 0 0
+464.402 ms	< info string defense 131 295 14 1 -141 -140 9 c2c1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.403 ms	< info string defense 310 311 2 3 -141 -140 17 b1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.404 ms	< info string defense 310 313 2 3 -141 -140 25 b1c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.404 ms	< info string defense 310 315 2 3 -141 -140 25 b1b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.405 ms	< info string defense 310 317 2 3 -141 -140 148 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+464.405 ms	< info string defense 310 319 2 3 -141 -140 33 b1a2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.406 ms	< info string defense 310 321 2 3 -141 -140 41 b1a1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+464.406 ms	< info string defense 309 310 13 2 140 141 -17 h8g7 0000 0000 b1c2 0000 0 0 0 0 0 0 0 0
+464.427 ms	< info string defense 131 309 14 1 -141 -140 17 c2b1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+464.429 ms	< info depth 4 score cp 140 nodes 322 time 0 pv c2d3
+464.429 ms	< info string total nodes 322 qnodes 200 time 0 tthits 11 ttbytes 125829120 peakbytes 131047424 mode PVS probes 58 researches 0 evaluations 187 decisions 4 open 0 questions 0 interrupted 0
+464.43 ms	< bestmove c2d3
+464.501 ms	> isready
+464.56 ms	< readyok
+464.788 ms	> setoption name ReuseDefense value true
+464.79 ms	> isready
+464.858 ms	< readyok
+464.875 ms	> setoption name ReuseDefense value yes
+464.877 ms	> isready
+464.939 ms	< info string errore ReuseDefense richiede true o false
+464.942 ms	< readyok
+465.007 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+465.419 ms	> go depth 4
+465.597 ms	< info depth 1 score cp 31 nodes 10 time 0 pv c2d3
+465.643 ms	< info depth 2 score cp 15 nodes 32 time 0 pv c2d3
+465.672 ms	< info depth 3 score cp 23 nodes 130 time 0 pv c2d3
+465.673 ms	< info string defense 133 134 17 3 -32000 32000 -140 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+465.674 ms	< info string defense 133 151 2 3 -141 -140 0 e3e4 0000 0000 d5e4 d5e4 0 0 0 0 1 0 0 0
+465.715 ms	< info string defense 133 153 2 3 -141 -140 9 d3c3 e3e4 d5e4 0000 g7f6 0 0 0 0 0 0 0 0
+465.716 ms	< info string defense 133 155 2 3 -141 -140 9 d3d2 d3c3 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.717 ms	< info string defense 133 157 2 3 -141 -140 9 d3e2 d3d2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.718 ms	< info string defense 133 159 2 3 -141 -140 17 d3c2 d3e2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.719 ms	< info string defense 132 133 28 2 -32000 32000 140 h8g7 0000 0000 d3d4 0000 0 0 0 0 0 0 0 0
+465.719 ms	< info string defense 161 162 11 3 -140 -139 -148 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+465.72 ms	< info string defense 132 161 12 2 139 140 148 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+465.721 ms	< info string defense 173 174 11 3 -140 -139 -148 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+465.722 ms	< info string defense 132 173 12 2 139 140 148 h8h7 h8g8 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+465.722 ms	< info string defense 185 186 4 3 -140 -139 -156 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+465.775 ms	< info string defense 132 185 5 2 139 140 156 d5d4 h8h7 d3d4 d3d4 d3d4 0 1 1 1 1 0 0 0
+465.777 ms	< info string defense 131 132 58 1 -32000 32000 -140 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+465.778 ms	< info string defense 191 192 2 3 -141 -140 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+465.778 ms	< info string defense 191 194 2 3 -141 -140 1 d2d3 e3e4 d5e4 0000 g7f6 0 0 0 0 0 0 0 0
+465.779 ms	< info string defense 191 196 2 3 -141 -140 9 d2e2 d2d3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+465.78 ms	< info string defense 191 198 2 3 -141 -140 9 d2c3 d2e2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+465.781 ms	< info string defense 191 200 2 3 -141 -140 17 d2c2 d2c3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+465.781 ms	< info string defense 191 202 2 3 -141 -140 17 d2d1 d2c2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.782 ms	< info string defense 191 204 2 3 -141 -140 17 d2e1 d2d1 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.783 ms	< info string defense 191 206 2 3 -141 -140 25 d2c1 d2e1 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.783 ms	< info string defense 190 191 17 2 140 141 -1 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+465.784 ms	< info string defense 131 190 18 1 -141 -140 1 c2d2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+465.785 ms	< info string defense 209 210 3 3 -141 -140 -140 c3d4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+465.785 ms	< info string defense 209 213 2 3 -141 -140 1 c3d3 c3d4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+465.786 ms	< info string defense 209 215 3 3 -141 -140 -140 e3e4 c3d3 g7f6 0000 g7f6 0 2 1 0 0 216 2 -140
+465.824 ms	< info string defense 209 218 2 3 -141 -140 9 c3b4 e3e4 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.825 ms	< info string defense 209 220 2 3 -141 -140 9 c3d2 c3b4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+465.826 ms	< info string defense 209 222 2 3 -141 -140 17 c3b3 c3d2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.827 ms	< info string defense 209 224 2 3 -141 -140 17 c3c2 c3b3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+465.828 ms	< info string defense 209 226 2 3 -141 -140 25 c3b2 c3c2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+465.828 ms	< info string defense 208 209 19 2 140 141 140 h8g7 0000 0000 c3d4 0000 0 0 0 0 0 0 0 0
+465.829 ms	< info string defense 131 208 20 1 -141 -140 -140 c2c3 c2d2 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+465.829 ms	< info string defense 229 230 2 3 -141 -140 124 c2d2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+465.83 ms	< info string defense 229 232 2 3 -141 -140 124 c2c3 c2d2 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+465.831 ms	< info string defense 229 234 2 3 -141 -140 132 c2b3 c2c3 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+465.832 ms	< info string defense 229 236 2 3 -141 -140 132 c2d1 c2b3 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+465.832 ms	< info string defense 229 238 2 3 -141 -140 140 c2b2 c2d1 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+465.833 ms	< info string defense 229 240 2 3 -141 -140 140 c2c1 c2b2 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+466.019 ms	< info string defense 229 242 2 3 -141 -140 148 c2b1 c2c1 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+466.022 ms	< info string defense 228 229 15 2 140 141 -124 d5e4 0000 0000 c2d2 0000 0 0 0 0 0 0 0 0
+466.023 ms	< info string defense 131 228 16 1 -141 -140 124 e3e4 c2c3 h8g7 d5e4 d5e4 0 2 2 0 1 0 0 0
+466.024 ms	< info string defense 245 246 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+466.025 ms	< info string defense 245 248 2 3 -141 -140 9 b3c3 e3e4 d5e4 g7f6 g7f6 0 0 0 0 0 0 0 0
+466.025 ms	< info string defense 245 250 2 3 -141 -140 9 b3b4 b3c3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.026 ms	< info string defense 245 252 2 3 -141 -140 17 b3a4 b3b4 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+466.027 ms	< info string defense 245 254 2 3 -141 -140 17 b3c2 b3a4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.028 ms	< info string defense 245 256 2 3 -141 -140 25 b3a3 b3c2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+466.028 ms	< info string defense 245 258 2 3 -141 -140 25 b3b2 b3a3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.029 ms	< info string defense 245 260 2 3 -141 -140 33 b3a2 b3b2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+466.03 ms	< info string defense 244 245 17 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+466.03 ms	< info string defense 131 244 18 1 -141 -140 9 c2b3 e3e4 d5e4 h8g7 h8g7 0 0 0 0 0 0 0 0
+466.031 ms	< info string defense 263 264 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+466.032 ms	< info string defense 263 266 2 3 -141 -140 9 d1d2 e3e4 d5e4 g7f6 g7f6 0 0 0 0 0 0 0 0
+466.032 ms	< info string defense 263 268 2 3 -141 -140 9 d1e2 d1d2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.033 ms	< info string defense 263 270 2 3 -141 -140 17 d1e1 d1e2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.034 ms	< info string defense 263 272 2 3 -141 -140 17 d1c2 d1e1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.034 ms	< info string defense 263 274 2 3 -141 -140 25 d1c1 d1c2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.035 ms	< info string defense 262 263 13 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+466.035 ms	< info string defense 131 262 14 1 -141 -140 9 c2d1 c2b3 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+466.036 ms	< info string defense 277 278 2 3 -141 -140 9 b2c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+466.037 ms	< info string defense 277 280 2 3 -141 -140 17 b2c2 b2c3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.037 ms	< info string defense 277 282 2 3 -141 -140 17 b2b3 b2c2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.038 ms	< info string defense 277 284 3 3 -141 -140 -124 e3e4 b2b3 g7f6 0000 g7f6 0 2 1 0 0 285 2 -124
+466.038 ms	< info string defense 277 287 2 3 -141 -140 25 b2a3 e3e4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.039 ms	< info string defense 277 289 2 3 -141 -140 25 b2c1 b2a3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.04 ms	< info string defense 277 291 2 3 -141 -140 33 b2a2 b2c1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.04 ms	< info string defense 277 293 2 3 -141 -140 33 b2b1 b2a2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+466.041 ms	< info string defense 277 295 2 3 -141 -140 41 b2a1 b2b1 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+466.042 ms	< info string defense 276 277 20 2 140 141 124 h8g7 0000 0000 b2c3 0000 0 0 0 0 0 0 0 0
+466.042 ms	< info string defense 131 276 21 1 -141 -140 -124 c2b2 c2d1 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+466.043 ms	< info string defense 298 299 2 3 -141 -140 9 c1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+466.043 ms	< info string defense 298 301 2 3 -141 -140 17 c1d1 c1d2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.044 ms	< info string defense 298 303 2 3 -141 -140 17 c1c2 c1d1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.045 ms	< info string defense 298 305 3 3 -141 -140 -124 e3e4 c1c2 g7f6 0000 g7f6 0 2 1 0 0 306 2 -124
+466.045 ms	< info string defense 298 308 2 3 -141 -140 25 c1b2 e3e4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.046 ms	< info string defense 298 310 2 3 -141 -140 33 c1b1 c1b2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.046 ms	< info string defense 297 298 14 2 140 141 124 h8g7 0000 0000 c1d2 0000 0 0 0 0 0 0 0 0
+466.047 ms	< info string defense 131 297 15 1 -141 -140 -124 c2c1 c2b2 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+466.048 ms	< info string defense 313 314 2 3 -141 -140 17 b1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+466.048 ms	< info string defense 313 316 2 3 -141 -140 25 b1c1 b1c2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.049 ms	< info string defense 313 318 2 3 -141 -140 25 b1b2 b1c1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.049 ms	< info string defense 313 320 3 3 -141 -140 -116 e3e4 b1b2 g7f6 0000 g7f6 0 2 1 0 0 321 2 -116
+466.05 ms	< info string defense 313 323 2 3 -141 -140 33 b1a2 e3e4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.05 ms	< info string defense 313 325 2 3 -141 -140 41 b1a1 b1a2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+466.051 ms	< info string defense 312 313 14 2 140 141 116 h8g7 0000 0000 b1c2 0000 0 0 0 0 0 0 0 0
+466.052 ms	< info string defense 131 312 15 1 -141 -140 -116 c2b1 c2c1 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+466.052 ms	< info depth 4 score cp 140 nodes 326 time 0 pv c2d3
+466.053 ms	< info string total nodes 326 qnodes 204 time 0 tthits 11 ttbytes 125829120 peakbytes 131047424 mode PVS probes 58 researches 0 evaluations 191 decisions 4 open 0 questions 0 interrupted 0
+466.054 ms	< bestmove c2d3
+466.14 ms	> isready
+466.187 ms	< readyok
+466.315 ms	> setoption name TraceQuestions value false
+466.317 ms	> isready
+466.377 ms	< readyok
+466.426 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+466.807 ms	> go nodes 216
+467.006 ms	< info depth 1 score cp 31 nodes 10 time 0 pv c2d3
+467.01 ms	< info depth 2 score cp 15 nodes 32 time 0 pv c2d3
+467.042 ms	< info depth 3 score cp 23 nodes 130 time 0 pv c2d3
+467.127 ms	< info string pvs interrupted probe
+467.157 ms	< info string total nodes 216 qnodes 153 time 0 tthits 11 ttbytes 125829120 peakbytes 131047424 mode PVS probes 52 researches 0 evaluations 140 decisions 3 open 0 questions 0 interrupted 0
+467.159 ms	< bestmove c2d3
+467.208 ms	> isready
+467.272 ms	< readyok
+467.32 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+467.751 ms	> go depth 4
+467.945 ms	< info depth 1 score cp 31 nodes 10 time 0 pv c2d3
+467.948 ms	< info depth 2 score cp 15 nodes 32 time 0 pv c2d3
+468.004 ms	< info depth 3 score cp 23 nodes 130 time 0 pv c2d3
+468.116 ms	< info depth 4 score cp 140 nodes 326 time 0 pv c2d3
+468.118 ms	< info string total nodes 326 qnodes 204 time 0 tthits 11 ttbytes 125829120 peakbytes 131047424 mode PVS probes 58 researches 0 evaluations 191 decisions 4 open 0 questions 0 interrupted 0
+468.119 ms	< bestmove c2d3
+468.266 ms	> isready
+468.336 ms	< readyok
+468.369 ms	> setoption name ReuseDefense value false
+468.37 ms	> isready
+468.413 ms	< readyok
+468.451 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+468.825 ms	> go depth 4
+469.007 ms	< info depth 1 score cp 31 nodes 10 time 0 pv c2d3
+469.01 ms	< info depth 2 score cp 15 nodes 32 time 0 pv c2d3
+469.078 ms	< info depth 3 score cp 23 nodes 130 time 0 pv c2d3
+469.181 ms	< info depth 4 score cp 140 nodes 322 time 0 pv c2d3
+469.183 ms	< info string total nodes 322 qnodes 200 time 0 tthits 11 ttbytes 125829120 peakbytes 131047424 mode PVS probes 58 researches 0 evaluations 187 decisions 4 open 0 questions 0 interrupted 0
+469.184 ms	< bestmove c2d3
+469.235 ms	> isready
+469.295 ms	< readyok
+469.372 ms	> setoption name SearchMode value SogliaConferma
+469.374 ms	> setoption name TraceQuestions value true
+469.375 ms	> isready
+469.437 ms	< readyok
+469.475 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+469.86 ms	> go depth 4
+470.046 ms	< info string interval depth 1 lower 31 upper 29999
+470.05 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+470.051 ms	< info string interval depth 2 lower 15 upper 15
+470.052 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+470.084 ms	< info string candidate 3 c2d3 -29998 29999 32000
+470.086 ms	< info string candidate 3 c2d2 -29998 29999 32000
+470.087 ms	< info string candidate 3 c2c3 -29998 29999 32000
+470.087 ms	< info string candidate 3 e3e4 -29998 29999 32000
+470.088 ms	< info string candidate 3 c2b3 -29998 29999 32000
+470.088 ms	< info string candidate 3 c2d1 -29998 29999 32000
+470.089 ms	< info string candidate 3 c2b2 -29998 29999 32000
+470.09 ms	< info string candidate 3 c2c1 -29998 29999 32000
+470.09 ms	< info string candidate 3 c2b1 -29998 29999 32000
+470.091 ms	< info string question 3 c2d3 15 23 0 32000 9
+470.091 ms	< info string question 3 c2d2 24 16 1 32000 10
+470.092 ms	< info string question 3 c2c3 24 23 1 32000 10
+470.093 ms	< info string question 3 e3e4 24 -108 1 32000 9
+470.116 ms	< info string question 3 c2b3 24 8 1 32000 10
+470.117 ms	< info string question 3 c2d1 24 8 1 32000 8
+470.118 ms	< info string question 3 c2b2 24 7 1 32000 11
+470.118 ms	< info string question 3 c2c1 24 7 1 32000 8
+470.119 ms	< info string question 3 c2b1 24 -1 1 32000 8
+470.12 ms	< info string interval depth 3 lower 23 upper 29999
+470.12 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+470.139 ms	< info string candidate 4 c2d3 -29998 29999 32000
+470.141 ms	< info string candidate 4 c2d2 -29998 29999 32000
+470.142 ms	< info string candidate 4 c2c3 -29998 29999 32000
+470.142 ms	< info string candidate 4 e3e4 -29998 29999 32000
+470.143 ms	< info string candidate 4 c2b3 -29998 29999 32000
+470.143 ms	< info string candidate 4 c2d1 -29998 29999 32000
+470.144 ms	< info string candidate 4 c2b2 -29998 29999 32000
+470.144 ms	< info string candidate 4 c2c1 -29998 29999 32000
+470.145 ms	< info string candidate 4 c2b1 -29998 29999 32000
+470.164 ms	< info string defense 121 122 12 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+470.165 ms	< info string defense 120 121 13 2 22 23 23 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.166 ms	< info string defense 134 135 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+470.167 ms	< info string defense 120 134 8 2 22 23 23 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.167 ms	< info string defense 142 143 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+470.168 ms	< info string defense 120 142 8 2 22 23 23 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.185 ms	< info string defense 150 151 4 3 -23 -22 -156 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+470.186 ms	< info string defense 120 150 5 2 22 23 156 d5d4 0000 0000 d3d4 d3d4 0 0 0 0 1 0 0 0
+470.187 ms	< info string defense 119 120 35 1 -23 -22 -23 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+470.187 ms	< info string question 4 c2d3 23 23 0 32000 35
+470.188 ms	< info string defense 156 157 13 3 -24 -23 -31 d3d4 0000 0000 g7f8 0000 0 0 0 0 0 0 0 0
+470.204 ms	< info string defense 155 156 14 2 23 24 31 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.205 ms	< info string defense 170 171 9 3 -24 -23 -31 d3d4 0000 0000 g8f8 0000 0 0 0 0 0 0 0 0
+470.206 ms	< info string defense 155 170 10 2 23 24 31 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.206 ms	< info string defense 180 181 9 3 -24 -23 -31 d3d4 0000 0000 h7g7 0000 0 0 0 0 0 0 0 0
+470.223 ms	< info string defense 155 180 10 2 23 24 31 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.224 ms	< info string defense 155 190 1 2 23 24 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+470.224 ms	< info string defense 119 155 36 1 -24 -23 -31 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+470.225 ms	< info string question 4 c2d3 24 31 2 32000 36
+470.225 ms	< info string defense 192 193 2 3 -32 -31 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.226 ms	< info string defense 192 195 2 3 -32 -31 1 d2d3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.241 ms	< info string defense 192 197 2 3 -32 -31 9 d2e2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.242 ms	< info string defense 192 199 2 3 -32 -31 9 d2c3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.243 ms	< info string defense 192 201 2 3 -32 -31 17 d2c2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.243 ms	< info string defense 192 203 2 3 -32 -31 17 d2d1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.244 ms	< info string defense 192 205 2 3 -32 -31 17 d2e1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.258 ms	< info string defense 192 207 2 3 -32 -31 25 d2c1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.259 ms	< info string defense 191 192 17 2 31 32 -1 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+470.26 ms	< info string defense 119 191 18 1 -32 -31 1 c2d2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.261 ms	< info string question 4 c2d2 32 -1 1 32000 18
+470.276 ms	< info string defense 210 211 16 3 -32 -31 -39 c3d4 0000 0000 g7h7 0000 0 0 0 0 0 0 0 0
+470.277 ms	< info string defense 209 210 17 2 31 32 39 h8g7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+470.278 ms	< info string defense 227 228 10 3 -32 -31 -39 c3d4 0000 0000 g8h7 0000 0 0 0 0 0 0 0 0
+470.279 ms	< info string defense 209 227 11 2 31 32 39 h8g8 0000 0000 0000 c3d4 0 0 0 0 0 0 0 0
+470.293 ms	< info string defense 238 239 10 3 -32 -31 -39 c3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+470.294 ms	< info string defense 209 238 11 2 31 32 39 h8h7 0000 0000 0000 c3d4 0 0 0 0 0 0 0 0
+470.295 ms	< info string defense 249 250 1 3 -32 -31 -156 c3d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+470.296 ms	< info string defense 209 249 2 2 31 32 156 d5d4 0000 0000 0000 c3d4 0 0 0 0 1 0 0 0
+470.296 ms	< info string defense 119 209 42 1 -32 -31 -39 c2c3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+470.297 ms	< info string question 4 c2c3 32 39 1 32000 42
+470.311 ms	< info string defense 252 253 16 3 -39 -38 -39 d3d4 0000 0000 g7h8 0000 0 0 0 0 0 0 0 0
+470.312 ms	< info string defense 251 252 17 2 38 39 39 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.313 ms	< info string defense 269 270 10 3 -39 -38 -39 d3d4 0000 0000 g8h8 0000 0 0 0 0 0 0 0 0
+470.314 ms	< info string defense 251 269 11 2 38 39 39 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.328 ms	< info string defense 280 281 10 3 -39 -38 -39 d3d4 0000 0000 h7h8 0000 0 0 0 0 0 0 0 0
+470.329 ms	< info string defense 251 280 11 2 38 39 39 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.33 ms	< info string defense 251 291 1 2 38 39 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+470.331 ms	< info string defense 119 251 41 1 -39 -38 -39 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+470.332 ms	< info string question 4 c2d3 39 39 1 32000 41
+470.346 ms	< info string defense 293 294 17 3 -40 -39 -140 c3d4 0000 0000 g7h8 0000 0 0 0 0 0 0 0 0
+470.348 ms	< info string defense 292 293 18 2 39 40 140 h8g7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+470.348 ms	< info string defense 311 312 11 3 -40 -39 -148 c3d4 0000 0000 g8h8 0000 0 0 0 0 0 0 0 0
+470.349 ms	< info string defense 292 311 12 2 39 40 148 h8g8 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+470.364 ms	< info string defense 323 324 11 3 -40 -39 -148 c3d4 0000 0000 h7h8 0000 0 0 0 0 0 0 0 0
+470.365 ms	< info string defense 292 323 12 2 39 40 148 h8h7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+470.365 ms	< info string defense 292 335 1 2 39 40 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+470.366 ms	< info string defense 119 292 44 1 -40 -39 -140 c2c3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+470.367 ms	< info string question 4 c2c3 40 140 1 32000 44
+470.398 ms	< info string defense 337 338 17 3 -140 -139 -140 d3d4 0000 0000 g7f6 0000 0 0 0 0 0 0 0 0
+470.399 ms	< info string defense 336 337 18 2 139 140 140 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.4 ms	< info string defense 355 356 11 3 -140 -139 -148 d3d4 0000 0000 g8f7 0000 0 0 0 0 0 0 0 0
+470.401 ms	< info string defense 336 355 12 2 139 140 148 h8g8 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.401 ms	< info string defense 367 368 11 3 -140 -139 -148 d3d4 0000 0000 h7g6 0000 0 0 0 0 0 0 0 0
+470.402 ms	< info string defense 336 367 12 2 139 140 148 h8h7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+470.402 ms	< info string defense 336 379 1 2 139 140 156 d5d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+470.403 ms	< info string defense 119 336 44 1 -140 -139 -140 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+470.404 ms	< info string question 4 c2d3 140 140 1 32000 44
+470.44 ms	< info string defense 381 382 3 3 -141 -140 -140 c3d4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.441 ms	< info string defense 381 385 2 3 -141 -140 1 c3d3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.442 ms	< info string defense 381 387 2 3 -141 -140 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.442 ms	< info string defense 381 389 2 3 -141 -140 9 c3b4 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.443 ms	< info string defense 381 391 2 3 -141 -140 9 c3d2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.444 ms	< info string defense 381 393 2 3 -141 -140 17 c3b3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.444 ms	< info string defense 381 395 2 3 -141 -140 17 c3c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.445 ms	< info string defense 381 397 2 3 -141 -140 25 c3b2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.445 ms	< info string defense 380 381 18 2 140 141 140 h8g7 0000 0000 c3d4 0000 0 0 0 0 0 0 0 0
+470.446 ms	< info string defense 119 380 19 1 -141 -140 -140 c2c3 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.447 ms	< info string question 4 c2c3 141 140 1 32000 19
+470.447 ms	< info string defense 400 401 2 3 -141 -140 124 c2d2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.505 ms	< info string defense 400 403 2 3 -141 -140 124 c2c3 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.506 ms	< info string defense 400 405 2 3 -141 -140 132 c2b3 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.507 ms	< info string defense 400 407 2 3 -141 -140 132 c2d1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.508 ms	< info string defense 400 409 2 3 -141 -140 140 c2b2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.508 ms	< info string defense 400 411 2 3 -141 -140 140 c2c1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.509 ms	< info string defense 400 413 2 3 -141 -140 148 c2b1 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+470.509 ms	< info string defense 399 400 15 2 140 141 -124 d5e4 0000 0000 c2d2 0000 0 0 0 0 0 0 0 0
+470.51 ms	< info string defense 119 399 16 1 -141 -140 124 e3e4 0000 0000 d5e4 d5e4 0 0 0 0 1 0 0 0
+470.511 ms	< info string question 4 e3e4 141 -124 1 32000 16
+470.511 ms	< info string defense 416 417 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.512 ms	< info string defense 416 419 2 3 -141 -140 9 b3c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.512 ms	< info string defense 416 421 2 3 -141 -140 9 b3b4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.513 ms	< info string defense 416 423 2 3 -141 -140 17 b3a4 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.514 ms	< info string defense 416 425 2 3 -141 -140 17 b3c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.514 ms	< info string defense 416 427 2 3 -141 -140 25 b3a3 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.515 ms	< info string defense 416 429 2 3 -141 -140 25 b3b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.515 ms	< info string defense 416 431 2 3 -141 -140 33 b3a2 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.516 ms	< info string defense 415 416 17 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+470.56 ms	< info string defense 119 415 18 1 -141 -140 9 c2b3 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.562 ms	< info string question 4 c2b3 141 -9 1 32000 18
+470.563 ms	< info string defense 434 435 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.564 ms	< info string defense 434 437 2 3 -141 -140 9 d1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.565 ms	< info string defense 434 439 2 3 -141 -140 9 d1e2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.565 ms	< info string defense 434 441 2 3 -141 -140 17 d1e1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.566 ms	< info string defense 434 443 2 3 -141 -140 17 d1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.567 ms	< info string defense 434 445 2 3 -141 -140 25 d1c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.567 ms	< info string defense 433 434 13 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+470.568 ms	< info string defense 119 433 14 1 -141 -140 9 c2d1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.568 ms	< info string question 4 c2d1 141 -9 1 32000 14
+470.569 ms	< info string defense 448 449 2 3 -141 -140 9 b2c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.569 ms	< info string defense 448 451 2 3 -141 -140 17 b2c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.57 ms	< info string defense 448 453 2 3 -141 -140 17 b2b3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.605 ms	< info string defense 448 455 2 3 -141 -140 140 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.606 ms	< info string defense 448 457 2 3 -141 -140 25 b2a3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.607 ms	< info string defense 448 459 2 3 -141 -140 25 b2c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.607 ms	< info string defense 448 461 2 3 -141 -140 33 b2a2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.608 ms	< info string defense 448 463 2 3 -141 -140 33 b2b1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.608 ms	< info string defense 448 465 2 3 -141 -140 41 b2a1 0000 0000 0000 g7f6 0 0 0 0 0 0 0 0
+470.609 ms	< info string defense 447 448 19 2 140 141 -9 h8g7 0000 0000 b2c3 0000 0 0 0 0 0 0 0 0
+470.61 ms	< info string defense 119 447 20 1 -141 -140 9 c2b2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.61 ms	< info string question 4 c2b2 141 -9 1 32000 20
+470.611 ms	< info string defense 468 469 2 3 -141 -140 9 c1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.612 ms	< info string defense 468 471 2 3 -141 -140 17 c1d1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.612 ms	< info string defense 468 473 2 3 -141 -140 17 c1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.613 ms	< info string defense 468 475 2 3 -141 -140 140 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.613 ms	< info string defense 468 477 2 3 -141 -140 25 c1b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.614 ms	< info string defense 468 479 2 3 -141 -140 33 c1b1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.633 ms	< info string defense 467 468 13 2 140 141 -9 h8g7 0000 0000 c1d2 0000 0 0 0 0 0 0 0 0
+470.635 ms	< info string defense 119 467 14 1 -141 -140 9 c2c1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.636 ms	< info string question 4 c2c1 141 -9 1 32000 14
+470.639 ms	< info string defense 482 483 2 3 -141 -140 17 b1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.639 ms	< info string defense 482 485 2 3 -141 -140 25 b1c1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.64 ms	< info string defense 482 487 2 3 -141 -140 25 b1b2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.64 ms	< info string defense 482 489 2 3 -141 -140 148 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+470.641 ms	< info string defense 482 491 2 3 -141 -140 33 b1a2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.642 ms	< info string defense 482 493 2 3 -141 -140 41 b1a1 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+470.659 ms	< info string defense 481 482 13 2 140 141 -17 h8g7 0000 0000 b1c2 0000 0 0 0 0 0 0 0 0
+470.66 ms	< info string defense 119 481 14 1 -141 -140 17 c2b1 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+470.661 ms	< info string question 4 c2b1 141 -17 1 32000 14
+470.662 ms	< info string interval depth 4 lower 140 upper 29999
+470.662 ms	< info depth 4 score cp 140 lowerbound nodes 494 time 0 pv c2d3
+470.663 ms	< info string total nodes 494 qnodes 335 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 263 decisions 4 open 3 questions 42 interrupted 0
+470.664 ms	< bestmove c2d3
+470.993 ms	> isready
+471.071 ms	< readyok
+471.337 ms	> setoption name ReuseDefense value true
+471.339 ms	> isready
+471.416 ms	< readyok
+471.433 ms	> setoption name ReuseDefense value yes
+471.434 ms	> isready
+471.499 ms	< info string errore ReuseDefense richiede true o false
+471.501 ms	< readyok
+471.55 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+471.921 ms	> go depth 4
+472.305 ms	< info string interval depth 1 lower 31 upper 29999
+472.309 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+472.31 ms	< info string interval depth 2 lower 15 upper 15
+472.311 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+472.312 ms	< info string candidate 3 c2d3 -29998 29999 32000
+472.313 ms	< info string candidate 3 c2d2 -29998 29999 32000
+472.313 ms	< info string candidate 3 c2c3 -29998 29999 32000
+472.314 ms	< info string candidate 3 e3e4 -29998 29999 32000
+472.314 ms	< info string candidate 3 c2b3 -29998 29999 32000
+472.315 ms	< info string candidate 3 c2d1 -29998 29999 32000
+472.315 ms	< info string candidate 3 c2b2 -29998 29999 32000
+472.316 ms	< info string candidate 3 c2c1 -29998 29999 32000
+472.317 ms	< info string candidate 3 c2b1 -29998 29999 32000
+472.318 ms	< info string question 3 c2d3 15 23 0 32000 9
+472.352 ms	< info string question 3 c2d2 24 16 1 32000 10
+472.353 ms	< info string question 3 c2c3 24 23 1 32000 10
+472.354 ms	< info string question 3 e3e4 24 -108 1 32000 9
+472.355 ms	< info string question 3 c2b3 24 8 1 32000 10
+472.355 ms	< info string question 3 c2d1 24 8 1 32000 8
+472.356 ms	< info string question 3 c2b2 24 7 1 32000 11
+472.357 ms	< info string question 3 c2c1 24 7 1 32000 8
+472.358 ms	< info string question 3 c2b1 24 -1 1 32000 8
+472.358 ms	< info string interval depth 3 lower 23 upper 29999
+472.359 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+472.359 ms	< info string candidate 4 c2d3 -29998 29999 32000
+472.36 ms	< info string candidate 4 c2d2 -29998 29999 32000
+472.382 ms	< info string candidate 4 c2c3 -29998 29999 32000
+472.383 ms	< info string candidate 4 e3e4 -29998 29999 32000
+472.384 ms	< info string candidate 4 c2b3 -29998 29999 32000
+472.385 ms	< info string candidate 4 c2d1 -29998 29999 32000
+472.386 ms	< info string candidate 4 c2b2 -29998 29999 32000
+472.386 ms	< info string candidate 4 c2c1 -29998 29999 32000
+472.387 ms	< info string candidate 4 c2b1 -29998 29999 32000
+472.387 ms	< info string defense 121 122 12 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+472.388 ms	< info string defense 120 121 13 2 22 23 23 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+472.406 ms	< info string defense 134 135 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+472.407 ms	< info string defense 120 134 8 2 22 23 23 h8g8 h8g7 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.408 ms	< info string defense 142 143 7 3 -23 -22 -23 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+472.408 ms	< info string defense 120 142 8 2 22 23 23 h8h7 h8g8 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.409 ms	< info string defense 150 151 4 3 -23 -22 -156 d3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+472.409 ms	< info string defense 120 150 5 2 22 23 156 d5d4 h8h7 d3d4 d3d4 d3d4 0 1 1 1 1 0 0 0
+472.425 ms	< info string defense 119 120 35 1 -23 -22 -23 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+472.426 ms	< info string question 4 c2d3 23 23 0 32000 35
+472.427 ms	< info string defense 156 157 13 3 -24 -23 -31 d3d4 0000 0000 g7f8 0000 0 0 0 0 0 0 0 0
+472.428 ms	< info string defense 155 156 14 2 23 24 31 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+472.445 ms	< info string defense 170 171 9 3 -24 -23 -31 d3d4 0000 0000 g8f8 0000 0 0 0 0 0 0 0 0
+472.446 ms	< info string defense 155 170 10 2 23 24 31 h8g8 h8g7 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.446 ms	< info string defense 180 181 9 3 -24 -23 -31 d3d4 0000 0000 h7g7 0000 0 0 0 0 0 0 0 0
+472.447 ms	< info string defense 155 180 10 2 23 24 31 h8h7 h8g8 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.447 ms	< info string defense 155 190 1 2 23 24 156 d5d4 h8h7 d3d4 0000 0000 1 0 0 0 0 0 0 0
+472.448 ms	< info string defense 119 155 36 1 -24 -23 -31 c2d3 0000 0000 h8g7 0000 0 0 0 0 0 0 0 0
+472.463 ms	< info string question 4 c2d3 24 31 2 32000 36
+472.464 ms	< info string defense 192 193 2 3 -32 -31 124 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+472.465 ms	< info string defense 192 195 2 3 -32 -31 1 d2d3 e3e4 d5e4 0000 g7f6 0 0 0 0 0 0 0 0
+472.466 ms	< info string defense 192 197 2 3 -32 -31 9 d2e2 d2d3 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.482 ms	< info string defense 192 199 2 3 -32 -31 9 d2c3 d2e2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.483 ms	< info string defense 192 201 2 3 -32 -31 17 d2c2 d2c3 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.483 ms	< info string defense 192 203 2 3 -32 -31 17 d2d1 d2c2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.484 ms	< info string defense 192 205 2 3 -32 -31 17 d2e1 d2d1 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.485 ms	< info string defense 192 207 2 3 -32 -31 25 d2c1 d2e1 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.499 ms	< info string defense 191 192 17 2 31 32 -1 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+472.5 ms	< info string defense 119 191 18 1 -32 -31 1 c2d2 0000 0000 h8g7 h8g7 0 0 0 0 0 0 0 0
+472.501 ms	< info string question 4 c2d2 32 -1 1 32000 18
+472.502 ms	< info string defense 210 211 16 3 -32 -31 -39 c3d4 0000 0000 g7h7 0000 0 0 0 0 0 0 0 0
+472.515 ms	< info string defense 209 210 17 2 31 32 39 h8g7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+472.516 ms	< info string defense 227 228 10 3 -32 -31 -39 c3d4 0000 0000 g8h7 0000 0 0 0 0 0 0 0 0
+472.517 ms	< info string defense 209 227 11 2 31 32 39 h8g8 h8g7 c3d4 0000 c3d4 0 1 1 0 0 0 0 0
+472.518 ms	< info string defense 238 239 10 3 -32 -31 -39 c3d4 0000 0000 0000 0000 0 0 0 0 0 0 0 0
+472.532 ms	< info string defense 209 238 11 2 31 32 39 h8h7 h8g8 c3d4 0000 c3d4 0 1 1 0 0 0 0 0
+472.533 ms	< info string defense 249 250 1 3 -32 -31 -156 c3d4 0000 0000 0000 0000 1 0 0 0 0 0 0 0
+472.534 ms	< info string defense 209 249 2 2 31 32 156 d5d4 h8h7 c3d4 0000 c3d4 0 1 1 1 1 0 0 0
+472.535 ms	< info string defense 119 209 42 1 -32 -31 -39 c2c3 c2d2 h8g7 h8g7 0000 0 1 1 0 0 0 0 0
+472.535 ms	< info string question 4 c2c3 32 39 1 32000 42
+472.55 ms	< info string defense 252 253 16 3 -39 -38 -39 d3d4 0000 0000 g7h8 0000 0 0 0 0 0 0 0 0
+472.55 ms	< info string defense 251 252 17 2 38 39 39 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+472.551 ms	< info string defense 269 270 10 3 -39 -38 -39 d3d4 0000 0000 g8h8 0000 0 0 0 0 0 0 0 0
+472.552 ms	< info string defense 251 269 11 2 38 39 39 h8g8 h8g7 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.567 ms	< info string defense 280 281 10 3 -39 -38 -39 d3d4 0000 0000 h7h8 0000 0 0 0 0 0 0 0 0
+472.568 ms	< info string defense 251 280 11 2 38 39 39 h8h7 h8g8 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.569 ms	< info string defense 251 291 1 2 38 39 156 d5d4 h8h7 d3d4 0000 0000 1 0 0 0 0 0 0 0
+472.569 ms	< info string defense 119 251 41 1 -39 -38 -39 c2d3 c2d2 h8g7 h8g7 0000 0 1 1 0 0 0 0 0
+472.57 ms	< info string question 4 c2d3 39 39 1 32000 41
+472.776 ms	< info string defense 293 294 17 3 -40 -39 -140 c3d4 0000 0000 g7h8 0000 0 0 0 0 0 0 0 0
+472.779 ms	< info string defense 292 293 18 2 39 40 140 h8g7 0000 0000 c3d4 c3d4 0 0 0 0 0 0 0 0
+472.78 ms	< info string defense 311 312 11 3 -40 -39 -148 c3d4 0000 0000 g8h8 0000 0 0 0 0 0 0 0 0
+472.781 ms	< info string defense 292 311 12 2 39 40 148 h8g8 h8g7 c3d4 c3d4 c3d4 0 1 1 0 0 0 0 0
+472.781 ms	< info string defense 323 324 11 3 -40 -39 -148 c3d4 0000 0000 h7h8 0000 0 0 0 0 0 0 0 0
+472.782 ms	< info string defense 292 323 12 2 39 40 148 h8h7 h8g8 c3d4 c3d4 c3d4 0 1 1 0 0 0 0 0
+472.782 ms	< info string defense 292 335 1 2 39 40 156 d5d4 h8h7 c3d4 0000 0000 1 0 0 0 0 0 0 0
+472.783 ms	< info string defense 119 292 44 1 -40 -39 -140 c2c3 c2d2 h8g7 h8g7 0000 0 1 1 0 0 0 0 0
+472.784 ms	< info string question 4 c2c3 40 140 1 32000 44
+472.784 ms	< info string defense 337 338 17 3 -140 -139 -140 d3d4 0000 0000 g7f6 0000 0 0 0 0 0 0 0 0
+472.785 ms	< info string defense 336 337 18 2 139 140 140 h8g7 0000 0000 d3d4 d3d4 0 0 0 0 0 0 0 0
+472.785 ms	< info string defense 355 356 11 3 -140 -139 -148 d3d4 0000 0000 g8f7 0000 0 0 0 0 0 0 0 0
+472.786 ms	< info string defense 336 355 12 2 139 140 148 h8g8 h8g7 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.786 ms	< info string defense 367 368 11 3 -140 -139 -148 d3d4 0000 0000 h7g6 0000 0 0 0 0 0 0 0 0
+472.787 ms	< info string defense 336 367 12 2 139 140 148 h8h7 h8g8 d3d4 d3d4 d3d4 0 1 1 0 0 0 0 0
+472.787 ms	< info string defense 336 379 1 2 139 140 156 d5d4 h8h7 d3d4 0000 0000 1 0 0 0 0 0 0 0
+472.788 ms	< info string defense 119 336 44 1 -140 -139 -140 c2d3 c2d2 h8g7 h8g7 0000 0 1 1 0 0 0 0 0
+472.788 ms	< info string question 4 c2d3 140 140 1 32000 44
+472.789 ms	< info string defense 381 382 3 3 -141 -140 -140 c3d4 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+472.79 ms	< info string defense 381 385 2 3 -141 -140 1 c3d3 c3d4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.79 ms	< info string defense 381 387 3 3 -141 -140 -140 e3e4 c3d3 g7f6 0000 g7f6 0 2 1 0 0 388 2 -140
+472.791 ms	< info string defense 381 390 2 3 -141 -140 9 c3b4 e3e4 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.792 ms	< info string defense 381 392 2 3 -141 -140 9 c3d2 c3b4 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.843 ms	< info string defense 381 394 2 3 -141 -140 17 c3b3 c3d2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.845 ms	< info string defense 381 396 2 3 -141 -140 17 c3c2 c3b3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.845 ms	< info string defense 381 398 2 3 -141 -140 25 c3b2 c3c2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.846 ms	< info string defense 380 381 19 2 140 141 140 h8g7 0000 0000 c3d4 0000 0 0 0 0 0 0 0 0
+472.846 ms	< info string defense 119 380 20 1 -141 -140 -140 c2c3 c2d2 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+472.847 ms	< info string question 4 c2c3 141 140 1 32000 20
+472.848 ms	< info string defense 401 402 2 3 -141 -140 124 c2d2 0000 0000 0000 h8g7 0 0 0 0 0 0 0 0
+472.848 ms	< info string defense 401 404 2 3 -141 -140 124 c2c3 c2d2 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+472.849 ms	< info string defense 401 406 2 3 -141 -140 132 c2b3 c2c3 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+472.85 ms	< info string defense 401 408 2 3 -141 -140 132 c2d1 c2b3 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+472.85 ms	< info string defense 401 410 2 3 -141 -140 140 c2b2 c2d1 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+472.851 ms	< info string defense 401 412 2 3 -141 -140 140 c2c1 c2b2 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+472.851 ms	< info string defense 401 414 2 3 -141 -140 148 c2b1 c2c1 h8g7 0000 h8g7 0 1 1 0 0 0 0 0
+472.852 ms	< info string defense 400 401 15 2 140 141 -124 d5e4 0000 0000 c2d2 0000 0 0 0 0 0 0 0 0
+472.853 ms	< info string defense 119 400 16 1 -141 -140 124 e3e4 c2c3 h8g7 d5e4 d5e4 0 2 2 0 1 0 0 0
+472.853 ms	< info string question 4 e3e4 141 -124 1 32000 16
+472.854 ms	< info string defense 417 418 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+472.854 ms	< info string defense 417 420 2 3 -141 -140 9 b3c3 e3e4 d5e4 g7f6 g7f6 0 0 0 0 0 0 0 0
+472.855 ms	< info string defense 417 422 2 3 -141 -140 9 b3b4 b3c3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.855 ms	< info string defense 417 424 2 3 -141 -140 17 b3a4 b3b4 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.856 ms	< info string defense 417 426 2 3 -141 -140 17 b3c2 b3a4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.856 ms	< info string defense 417 428 2 3 -141 -140 25 b3a3 b3c2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.858 ms	< info string defense 417 430 2 3 -141 -140 25 b3b2 b3a3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.858 ms	< info string defense 417 432 2 3 -141 -140 33 b3a2 b3b2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.859 ms	< info string defense 416 417 17 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+472.859 ms	< info string defense 119 416 18 1 -141 -140 9 c2b3 e3e4 d5e4 h8g7 h8g7 0 0 0 0 0 0 0 0
+472.86 ms	< info string question 4 c2b3 141 -9 1 32000 18
+472.86 ms	< info string defense 435 436 2 3 -141 -140 132 e3e4 0000 0000 0000 d5e4 0 0 0 0 1 0 0 0
+472.861 ms	< info string defense 435 438 2 3 -141 -140 9 d1d2 e3e4 d5e4 g7f6 g7f6 0 0 0 0 0 0 0 0
+472.862 ms	< info string defense 435 440 2 3 -141 -140 9 d1e2 d1d2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.862 ms	< info string defense 435 442 2 3 -141 -140 17 d1e1 d1e2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.863 ms	< info string defense 435 444 2 3 -141 -140 17 d1c2 d1e1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.863 ms	< info string defense 435 446 2 3 -141 -140 25 d1c1 d1c2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.864 ms	< info string defense 434 435 13 2 140 141 -9 h8g7 0000 0000 e3e4 0000 0 0 0 0 0 0 0 0
+472.864 ms	< info string defense 119 434 14 1 -141 -140 9 c2d1 c2b3 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+472.865 ms	< info string question 4 c2d1 141 -9 1 32000 14
+472.865 ms	< info string defense 449 450 2 3 -141 -140 9 b2c3 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+472.866 ms	< info string defense 449 452 2 3 -141 -140 17 b2c2 b2c3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.866 ms	< info string defense 449 454 2 3 -141 -140 17 b2b3 b2c2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.867 ms	< info string defense 449 456 3 3 -141 -140 -124 e3e4 b2b3 g7f6 0000 g7f6 0 2 1 0 0 457 2 -124
+472.867 ms	< info string defense 449 459 2 3 -141 -140 25 b2a3 e3e4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.868 ms	< info string defense 449 461 2 3 -141 -140 25 b2c1 b2a3 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.868 ms	< info string defense 449 463 2 3 -141 -140 33 b2a2 b2c1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.869 ms	< info string defense 449 465 2 3 -141 -140 33 b2b1 b2a2 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.869 ms	< info string defense 449 467 2 3 -141 -140 41 b2a1 b2b1 g7f6 0000 g7f6 0 1 1 0 0 0 0 0
+472.87 ms	< info string defense 448 449 20 2 140 141 124 h8g7 0000 0000 b2c3 0000 0 0 0 0 0 0 0 0
+472.87 ms	< info string defense 119 448 21 1 -141 -140 -124 c2b2 c2d1 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+472.871 ms	< info string question 4 c2b2 141 124 1 32000 21
+472.872 ms	< info string defense 470 471 2 3 -141 -140 9 c1d2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+472.872 ms	< info string defense 470 473 2 3 -141 -140 17 c1d1 c1d2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.873 ms	< info string defense 470 475 2 3 -141 -140 17 c1c2 c1d1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.907 ms	< info string defense 470 477 3 3 -141 -140 -124 e3e4 c1c2 g7f6 0000 g7f6 0 2 1 0 0 478 2 -124
+472.909 ms	< info string defense 470 480 2 3 -141 -140 25 c1b2 e3e4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.909 ms	< info string defense 470 482 2 3 -141 -140 33 c1b1 c1b2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.91 ms	< info string defense 469 470 14 2 140 141 124 h8g7 0000 0000 c1d2 0000 0 0 0 0 0 0 0 0
+472.911 ms	< info string defense 119 469 15 1 -141 -140 -124 c2c1 c2b2 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+472.911 ms	< info string question 4 c2c1 141 124 1 32000 15
+472.912 ms	< info string defense 485 486 2 3 -141 -140 17 b1c2 0000 0000 g7f6 g7f6 0 0 0 0 0 0 0 0
+472.912 ms	< info string defense 485 488 2 3 -141 -140 25 b1c1 b1c2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.913 ms	< info string defense 485 490 2 3 -141 -140 25 b1b2 b1c1 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.913 ms	< info string defense 485 492 3 3 -141 -140 -116 e3e4 b1b2 g7f6 0000 g7f6 0 2 1 0 0 493 2 -116
+472.914 ms	< info string defense 485 495 2 3 -141 -140 33 b1a2 e3e4 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.934 ms	< info string defense 485 497 2 3 -141 -140 41 b1a1 b1a2 g7f6 g7f6 g7f6 0 1 1 0 0 0 0 0
+472.935 ms	< info string defense 484 485 14 2 140 141 116 h8g7 0000 0000 b1c2 0000 0 0 0 0 0 0 0 0
+472.935 ms	< info string defense 119 484 15 1 -141 -140 -116 c2b1 c2c1 h8g7 h8g7 h8g7 0 1 1 0 0 0 0 0
+472.936 ms	< info string question 4 c2b1 141 116 1 32000 15
+472.937 ms	< info string interval depth 4 lower 140 upper 29999
+472.937 ms	< info depth 4 score cp 140 lowerbound nodes 498 time 0 pv c2d3
+472.938 ms	< info string total nodes 498 qnodes 339 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 267 decisions 4 open 3 questions 42 interrupted 0
+472.939 ms	< bestmove c2d3
+473.042 ms	> isready
+473.089 ms	< readyok
+473.213 ms	> setoption name TraceQuestions value false
+473.214 ms	> isready
+473.256 ms	< readyok
+473.293 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+473.714 ms	> go nodes 388
+473.894 ms	< info string interval depth 1 lower 31 upper 29999
+473.897 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+473.927 ms	< info string interval depth 2 lower 15 upper 15
+473.929 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+473.985 ms	< info string interval depth 3 lower 23 upper 29999
+473.986 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+474.096 ms	< info string total nodes 388 qnodes 288 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 216 decisions 3 open 2 questions 35 interrupted 1
+474.098 ms	< bestmove c2d3
+474.157 ms	> isready
+474.205 ms	< readyok
+474.254 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+474.62 ms	> go depth 4
+474.785 ms	< info string interval depth 1 lower 31 upper 29999
+474.789 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+474.82 ms	< info string interval depth 2 lower 15 upper 15
+474.821 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+474.842 ms	< info string interval depth 3 lower 23 upper 29999
+474.843 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+475.01 ms	< info string interval depth 4 lower 140 upper 29999
+475.012 ms	< info depth 4 score cp 140 lowerbound nodes 498 time 0 pv c2d3
+475.031 ms	< info string total nodes 498 qnodes 339 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 267 decisions 4 open 3 questions 42 interrupted 0
+475.032 ms	< bestmove c2d3
+475.09 ms	> isready
+475.139 ms	< readyok
+475.17 ms	> setoption name ReuseDefense value false
+475.171 ms	> isready
+475.212 ms	< readyok
+475.25 ms	> position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1
+475.616 ms	> go depth 4
+475.782 ms	< info string interval depth 1 lower 31 upper 29999
+475.785 ms	< info depth 1 score cp 31 lowerbound nodes 10 time 0 pv c2d3
+475.811 ms	< info string interval depth 2 lower 15 upper 15
+475.813 ms	< info depth 2 score cp 15 nodes 34 time 0 pv c2d3
+475.845 ms	< info string interval depth 3 lower 23 upper 29999
+475.847 ms	< info depth 3 score cp 23 lowerbound nodes 118 time 0 pv c2d3
+475.996 ms	< info string interval depth 4 lower 140 upper 29999
+475.998 ms	< info depth 4 score cp 140 lowerbound nodes 494 time 0 pv c2d3
+476.015 ms	< info string total nodes 494 qnodes 335 time 0 tthits 78 ttbytes 125829120 peakbytes 131047424 mode SogliaConferma probes 0 researches 0 evaluations 263 decisions 4 open 3 questions 42 interrupted 0
+476.017 ms	< bestmove c2d3
+476.069 ms	> isready
+476.116 ms	< readyok
+476.207 ms	> setoption name SearchMode value AlphaBeta
+476.21 ms	> isready
+476.268 ms	< readyok
+477.927 ms	> position startpos moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8
+478.793 ms	> go depth 1
+478.999 ms	< info depth 1 score cp 24 nodes 21 time 0 pv b1c3
+479.002 ms	< info string draw claim available now
+479.003 ms	< info string total nodes 21 qnodes 20 time 0 tthits 0 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 20 decisions 1 open 0 questions 0 interrupted 0
+479.035 ms	< bestmove b1c3
+479.107 ms	> isready
+479.158 ms	< readyok
+481.932 ms	> position startpos moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8
+482.82 ms	> go depth 1
+483.012 ms	< info string terminal fivefold repetition
+483.016 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+483.017 ms	< bestmove b1c3
+483.072 ms	> isready
+483.135 ms	< readyok
+483.181 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 100 51
+485.287 ms	> go depth 1
+485.51 ms	< info depth 1 score mate 1 nodes 24 time 0 pv g6g7
+485.513 ms	< info string draw claim available now
+485.515 ms	< info string total nodes 24 qnodes 23 time 0 tthits 0 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 10 decisions 1 open 0 questions 0 interrupted 0
+485.516 ms	< bestmove g6g7
+485.573 ms	> isready
+485.623 ms	< readyok
+485.668 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 150 76
+487.468 ms	> go depth 1
+487.65 ms	< info string terminal 75 moves
+487.655 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+487.685 ms	< bestmove g6e4
+487.732 ms	> isready
+487.777 ms	< readyok
+487.8 ms	> position fen 7k/8/8/8/8/8/P7/R3K3 w - - 150 76 moves a2a3
+487.801 ms	> isready
+487.868 ms	< info string errore mossa illegale a2a3
+487.87 ms	< readyok
+488.295 ms	> position fen 7k/8/5KQ1/8/8/8/8/8 w - - 149 76 moves g6g7
+488.328 ms	> go infinite
+488.329 ms	> stop
+488.33 ms	> stop
+488.487 ms	< info string terminal checkmate
+488.49 ms	< info string total nodes 1 qnodes 0 time 0 tthits 0 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 0 decisions 0 open 0 questions 0 interrupted 0
+488.492 ms	< bestmove 0000
+488.541 ms	> isready
+488.586 ms	< readyok
+488.652 ms	> position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1
+489.088 ms	> go depth 1
+489.263 ms	< info depth 1 score cp 524 nodes 10 time 0 pv c7c8r
+489.266 ms	< info string total nodes 10 qnodes 9 time 0 tthits 0 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 6 decisions 1 open 0 questions 0 interrupted 0
+489.267 ms	< bestmove c7c8r
+489.318 ms	> isready
+489.363 ms	< readyok
+489.505 ms	> ucinewgame
+489.508 ms	> isready
+489.557 ms	< readyok
+489.855 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1
+492.595 ms	> go depth 5
+492.794 ms	< info depth 1 score cp 948 nodes 34 time 0 pv e6e5
+492.839 ms	< info depth 2 score cp 932 nodes 91 time 0 pv e6e5
+493.425 ms	< info depth 3 score cp 940 nodes 1025 time 0 pv b1b2
+494.665 ms	< info depth 4 score cp 940 nodes 2537 time 2 pv b1b7
+508.396 ms	< info depth 5 score mate 3 nodes 26323 time 15 pv b1b7
+508.4 ms	< info string total nodes 26323 qnodes 23961 time 15 tthits 26 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 18946 decisions 5 open 0 questions 0 interrupted 0
+508.401 ms	< bestmove b1b7
+508.457 ms	> isready
+508.507 ms	< readyok
+509.435 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7
+509.486 ms	> go depth 5
+509.657 ms	< info depth 1 score cp -932 nodes 2 time 0 pv h8g8
+509.691 ms	< info depth 2 score cp -940 nodes 40 time 0 pv h8g8
+509.734 ms	< info depth 3 score cp -940 nodes 102 time 0 pv h8g8
+510.375 ms	< info depth 4 score mate -2 nodes 1214 time 0 pv h8g8
+511.62 ms	< info depth 5 score mate -2 nodes 2774 time 2 pv h8g8
+511.638 ms	< info string total nodes 2774 qnodes 1845 time 2 tthits 46 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 1519 decisions 5 open 0 questions 0 interrupted 0
+511.64 ms	< bestmove h8g8
+511.691 ms	> isready
+511.738 ms	< readyok
+512.4 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7 h8g8
+515.389 ms	> go depth 5
+515.603 ms	< info depth 1 score cp 940 nodes 37 time 0 pv e6e5
+515.655 ms	< info depth 2 score cp 940 nodes 98 time 0 pv b7e7
+516.288 ms	< info depth 3 score mate 2 nodes 1209 time 0 pv e6f6
+517.514 ms	< info depth 4 score mate 2 nodes 2768 time 2 pv e6f6
+531.417 ms	< info depth 5 score mate 2 nodes 27352 time 15 pv e6f6
+531.42 ms	< info string total nodes 27352 qnodes 24869 time 15 tthits 46 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 19430 decisions 5 open 0 questions 0 interrupted 0
+531.446 ms	< bestmove e6f6
+531.496 ms	> isready
+531.542 ms	< readyok
+533.067 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7 h8g8 e6f6
+533.15 ms	> go depth 5
+533.321 ms	< info depth 1 score cp -916 nodes 3 time 0 pv g8f8
+533.351 ms	< info depth 2 score mate -1 nodes 55 time 0 pv g8f8
+533.395 ms	< info depth 3 score mate -1 nodes 111 time 0 pv g8f8
+533.908 ms	< info depth 4 score mate -1 nodes 1001 time 0 pv g8f8
+534.984 ms	< info depth 5 score mate -1 nodes 2387 time 1 pv g8f8
+534.986 ms	< info string total nodes 2387 qnodes 1561 time 1 tthits 34 ttbytes 125829120 peakbytes 131047424 mode AlphaBeta probes 0 researches 0 evaluations 1300 decisions 5 open 0 questions 0 interrupted 0
+535.005 ms	< bestmove g8f8
+535.056 ms	> isready
+535.102 ms	< readyok
+536.45 ms	> position fen 7k/8/4K3/8/8/8/8/1Q6 w - - 0 1 moves b1b7 h8g8 e6f6 g8f8
+539.135 ms	> go depth 5
+539.415 ms	< info depth 1 score mate 1 nodes 32 time 0 pv b7f7
+539.447 ms	< info depth 2 score mate 1 nodes 85 time 0 pv b7f7
+539.953 ms	< info depth 3 score mate 1 nodes 972 time 0 pv b7f7
+541.013 ms	< info depth 4 score mate 1 nodes 2355 time 1 pv b7f7
+553.763 ms	< info depth 5 score mate 1 nodes 25051 time 14 pv b7f7
+553.766 ms	< info string total nodes 25051 qnodes 22854 time 14 tthits 34 ttbytes 125829120 peakbytes 131051520 mode AlphaBeta probes 0 researches 0 evaluations 17438 decisions 5 open 0 questions 0 interrupted 0
+553.768 ms	< bestmove b7f7
+553.835 ms	> isready
+553.886 ms	< readyok
+559.852 ms	> quit
