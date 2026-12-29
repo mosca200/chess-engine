@@ -1,0 +1,832 @@
+{
+  "verdict": "inconcludente",
+  "judge": {
+    "free": 400,
+    "forced": 504,
+    "max": 4,
+    "terminal": 26,
+    "claims": 0,
+    "rootClaims": 0,
+    "commonRoots": 11
+  },
+  "groups": {
+    "totale": {
+      "clusters": 192,
+      "nodi": {
+        "n": 400,
+        "same": 391,
+        "certain": 0,
+        "estimated": 9,
+        "favorable": 1,
+        "unfavorable": 2,
+        "neutral": 6,
+        "uncertain": 0,
+        "net": -1,
+        "delta": -0.25,
+        "worst": -0.25,
+        "best": -0.25,
+        "ci": [
+          -1.1869436201780414,
+          0.5249343832020997
+        ],
+        "depth": {
+          "1": {
+            "n": 6,
+            "same": 0,
+            "certain": 0,
+            "estimated": 6,
+            "favorable": 1,
+            "unfavorable": 1,
+            "neutral": 4,
+            "uncertain": 0,
+            "net": 0,
+            "delta": 0,
+            "worst": 0,
+            "best": 0
+          },
+          "-1": {
+            "n": 3,
+            "same": 0,
+            "certain": 0,
+            "estimated": 3,
+            "favorable": 0,
+            "unfavorable": 1,
+            "neutral": 2,
+            "uncertain": 0,
+            "net": -1,
+            "delta": -33.333333333333336,
+            "worst": -33.333333333333336,
+            "best": -33.333333333333336
+          }
+        },
+        "PVS": {
+          "meanDepth": 5.2,
+          "p50Depth": 5,
+          "capped": 0,
+          "meanNodes": 65536,
+          "meanMs": 46.0002785,
+          "p50Ms": 46.1463,
+          "p95Ms": 53.805,
+          "maxMs": 61.4928,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 317
+        },
+        "SogliaConferma": {
+          "meanDepth": 13.14,
+          "p50Depth": 5,
+          "capped": 26,
+          "meanNodes": 61295.745,
+          "meanMs": 43.02587975,
+          "p50Ms": 45.5151,
+          "p95Ms": 53.9924,
+          "maxMs": 61.5498,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 317
+        },
+        "common": {
+          "cp": 11,
+          "missedMate": 0,
+          "n": 11,
+          "roots": 11,
+          "same": 11,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 320
+        },
+        "solution": {
+          "n": 200,
+          "PVS": 177,
+          "SogliaConferma": 175,
+          "both": 175,
+          "neither": 23,
+          "ref": 184
+        }
+      },
+      "t50": {
+        "n": 800,
+        "same": 778,
+        "certain": 0,
+        "estimated": 22,
+        "favorable": 5,
+        "unfavorable": 2,
+        "neutral": 15,
+        "uncertain": 0,
+        "net": 3,
+        "delta": 0.375,
+        "worst": 0.375,
+        "best": 0.375,
+        "ci": [
+          -0.45317220543806647,
+          1.1513157894736843
+        ],
+        "depth": {
+          "1": {
+            "n": 15,
+            "same": 0,
+            "certain": 0,
+            "estimated": 15,
+            "favorable": 5,
+            "unfavorable": 0,
+            "neutral": 10,
+            "uncertain": 0,
+            "net": 5,
+            "delta": 33.333333333333336,
+            "worst": 33.333333333333336,
+            "best": 33.333333333333336
+          },
+          "-1": {
+            "n": 7,
+            "same": 0,
+            "certain": 0,
+            "estimated": 7,
+            "favorable": 0,
+            "unfavorable": 2,
+            "neutral": 5,
+            "uncertain": 0,
+            "net": -2,
+            "delta": -28.571428571428573,
+            "worst": -28.571428571428573,
+            "best": -28.571428571428573
+          }
+        },
+        "PVS": {
+          "meanDepth": 5.20875,
+          "p50Depth": 5,
+          "capped": 0,
+          "meanNodes": 66219.5,
+          "meanMs": 47.050083875,
+          "p50Ms": 47.0478,
+          "p95Ms": 47.0658,
+          "maxMs": 47.3433,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 626
+        },
+        "SogliaConferma": {
+          "meanDepth": 13.12875,
+          "p50Depth": 5,
+          "capped": 52,
+          "meanNodes": 61987.73875,
+          "meanMs": 44.04778475,
+          "p50Ms": 47.0465,
+          "p95Ms": 47.0657,
+          "maxMs": 47.163,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 630
+        },
+        "common": {
+          "cp": 22,
+          "missedMate": 0,
+          "n": 22,
+          "roots": 11,
+          "same": 22,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 635
+        },
+        "solution": {
+          "n": 400,
+          "PVS": 352,
+          "SogliaConferma": 350,
+          "both": 350,
+          "neither": 48,
+          "ref": 368
+        }
+      },
+      "t200": {
+        "n": 800,
+        "same": 780,
+        "certain": 0,
+        "estimated": 18,
+        "favorable": 4,
+        "unfavorable": 0,
+        "neutral": 14,
+        "uncertain": 2,
+        "net": 4,
+        "delta": 0.5,
+        "worst": 0.25,
+        "best": 0.75,
+        "ci": [
+          0,
+          1.2755102040816326
+        ],
+        "depth": {
+          "1": {
+            "n": 16,
+            "same": 0,
+            "certain": 0,
+            "estimated": 14,
+            "favorable": 4,
+            "unfavorable": 0,
+            "neutral": 10,
+            "uncertain": 2,
+            "net": 4,
+            "delta": 25,
+            "worst": 12.5,
+            "best": 37.5
+          },
+          "-1": {
+            "n": 4,
+            "same": 0,
+            "certain": 0,
+            "estimated": 4,
+            "favorable": 0,
+            "unfavorable": 0,
+            "neutral": 4,
+            "uncertain": 0,
+            "net": 0,
+            "delta": 0,
+            "worst": 0,
+            "best": 0
+          }
+        },
+        "PVS": {
+          "meanDepth": 6.3175,
+          "p50Depth": 6,
+          "capped": 0,
+          "meanNodes": 275014.51375,
+          "meanMs": 197.0665845,
+          "p50Ms": 197.0638,
+          "p95Ms": 197.0917,
+          "maxMs": 197.145,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 710
+        },
+        "SogliaConferma": {
+          "meanDepth": 14.17,
+          "p50Depth": 6,
+          "capped": 52,
+          "meanNodes": 257367.62125,
+          "meanMs": 184.31788175,
+          "p50Ms": 197.0645,
+          "p95Ms": 197.1007,
+          "maxMs": 197.1356,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 722
+        },
+        "common": {
+          "cp": 4,
+          "missedMate": 0,
+          "n": 4,
+          "roots": 2,
+          "same": 4,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 726
+        },
+        "solution": {
+          "n": 400,
+          "PVS": 356,
+          "SogliaConferma": 358,
+          "both": 356,
+          "neither": 42,
+          "ref": 368
+        }
+      }
+    },
+    "ordinaria": {
+      "clusters": 25,
+      "nodi": {
+        "n": 200,
+        "same": 193,
+        "certain": 0,
+        "estimated": 7,
+        "favorable": 1,
+        "unfavorable": 0,
+        "neutral": 6,
+        "uncertain": 0,
+        "net": 1,
+        "delta": 0.5,
+        "worst": 0.5,
+        "best": 0.5,
+        "ci": [
+          0,
+          1.530612244897959
+        ],
+        "depth": {
+          "1": {
+            "n": 5,
+            "same": 0,
+            "certain": 0,
+            "estimated": 5,
+            "favorable": 1,
+            "unfavorable": 0,
+            "neutral": 4,
+            "uncertain": 0,
+            "net": 1,
+            "delta": 20,
+            "worst": 20,
+            "best": 20
+          },
+          "-1": {
+            "n": 2,
+            "same": 0,
+            "certain": 0,
+            "estimated": 2,
+            "favorable": 0,
+            "unfavorable": 0,
+            "neutral": 2,
+            "uncertain": 0,
+            "net": 0,
+            "delta": 0,
+            "worst": 0,
+            "best": 0
+          }
+        },
+        "PVS": {
+          "meanDepth": 4.55,
+          "p50Depth": 5,
+          "capped": 0,
+          "meanNodes": 65536,
+          "meanMs": 47.665952,
+          "p50Ms": 47.4042,
+          "p95Ms": 53.7289,
+          "maxMs": 61.4928,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 133
+        },
+        "SogliaConferma": {
+          "meanDepth": 5.14,
+          "p50Depth": 5,
+          "capped": 1,
+          "meanNodes": 65210.185,
+          "meanMs": 47.126218,
+          "p50Ms": 47.4426,
+          "p95Ms": 53.773,
+          "maxMs": 61.5498,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 135
+        },
+        "common": {
+          "cp": 6,
+          "missedMate": 0,
+          "n": 6,
+          "roots": 6,
+          "same": 6,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 136
+        },
+        "solution": {
+          "n": 0,
+          "PVS": 0,
+          "SogliaConferma": 0,
+          "both": 0,
+          "neither": 0,
+          "ref": 0
+        }
+      },
+      "t50": {
+        "n": 400,
+        "same": 380,
+        "certain": 0,
+        "estimated": 20,
+        "favorable": 5,
+        "unfavorable": 0,
+        "neutral": 15,
+        "uncertain": 0,
+        "net": 5,
+        "delta": 1.25,
+        "worst": 1.25,
+        "best": 1.25,
+        "ci": [
+          0.24875621890547264,
+          2.525252525252525
+        ],
+        "depth": {
+          "1": {
+            "n": 15,
+            "same": 0,
+            "certain": 0,
+            "estimated": 15,
+            "favorable": 5,
+            "unfavorable": 0,
+            "neutral": 10,
+            "uncertain": 0,
+            "net": 5,
+            "delta": 33.333333333333336,
+            "worst": 33.333333333333336,
+            "best": 33.333333333333336
+          },
+          "-1": {
+            "n": 5,
+            "same": 0,
+            "certain": 0,
+            "estimated": 5,
+            "favorable": 0,
+            "unfavorable": 0,
+            "neutral": 5,
+            "uncertain": 0,
+            "net": 0,
+            "delta": 0,
+            "worst": 0,
+            "best": 0
+          }
+        },
+        "PVS": {
+          "meanDepth": 4.5325,
+          "p50Depth": 5,
+          "capped": 0,
+          "meanNodes": 63641.115,
+          "meanMs": 47.05158225,
+          "p50Ms": 47.0518,
+          "p95Ms": 47.0666,
+          "maxMs": 47.0932,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 260
+        },
+        "SogliaConferma": {
+          "meanDepth": 5.1075,
+          "p50Depth": 4,
+          "capped": 2,
+          "meanNodes": 63620.695,
+          "meanMs": 46.81915025,
+          "p50Ms": 47.0476,
+          "p95Ms": 47.066,
+          "maxMs": 47.163,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 266
+        },
+        "common": {
+          "cp": 12,
+          "missedMate": 0,
+          "n": 12,
+          "roots": 6,
+          "same": 12,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 269
+        },
+        "solution": {
+          "n": 0,
+          "PVS": 0,
+          "SogliaConferma": 0,
+          "both": 0,
+          "neither": 0,
+          "ref": 0
+        }
+      },
+      "t200": {
+        "n": 400,
+        "same": 384,
+        "certain": 0,
+        "estimated": 14,
+        "favorable": 2,
+        "unfavorable": 0,
+        "neutral": 12,
+        "uncertain": 2,
+        "net": 2,
+        "delta": 0.5,
+        "worst": 0,
+        "best": 1,
+        "ci": [
+          0,
+          1.5151515151515151
+        ],
+        "depth": {
+          "1": {
+            "n": 12,
+            "same": 0,
+            "certain": 0,
+            "estimated": 10,
+            "favorable": 2,
+            "unfavorable": 0,
+            "neutral": 8,
+            "uncertain": 2,
+            "net": 2,
+            "delta": 16.666666666666668,
+            "worst": 0,
+            "best": 33.333333333333336
+          },
+          "-1": {
+            "n": 4,
+            "same": 0,
+            "certain": 0,
+            "estimated": 4,
+            "favorable": 0,
+            "unfavorable": 0,
+            "neutral": 4,
+            "uncertain": 0,
+            "net": 0,
+            "delta": 0,
+            "worst": 0,
+            "best": 0
+          }
+        },
+        "PVS": {
+          "meanDepth": 5.49,
+          "p50Depth": 5,
+          "capped": 0,
+          "meanNodes": 262490.01,
+          "meanMs": 197.06945775,
+          "p50Ms": 197.0668,
+          "p95Ms": 197.0929,
+          "maxMs": 197.145,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 324
+        },
+        "SogliaConferma": {
+          "meanDepth": 6.0625,
+          "p50Depth": 5,
+          "capped": 2,
+          "meanNodes": 261997.9975,
+          "meanMs": 196.09262325,
+          "p50Ms": 197.0705,
+          "p95Ms": 197.1024,
+          "maxMs": 197.1356,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 332
+        },
+        "common": {
+          "cp": 2,
+          "missedMate": 0,
+          "n": 2,
+          "roots": 1,
+          "same": 2,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 336
+        },
+        "solution": {
+          "n": 0,
+          "PVS": 0,
+          "SogliaConferma": 0,
+          "both": 0,
+          "neither": 0,
+          "ref": 0
+        }
+      }
+    },
+    "tattica": {
+      "clusters": 180,
+      "nodi": {
+        "n": 200,
+        "same": 198,
+        "certain": 0,
+        "estimated": 2,
+        "favorable": 0,
+        "unfavorable": 2,
+        "neutral": 0,
+        "uncertain": 0,
+        "net": -2,
+        "delta": -1,
+        "worst": -1,
+        "best": -1,
+        "ci": [
+          -2.577319587628866,
+          0
+        ],
+        "depth": {
+          "1": {
+            "n": 1,
+            "same": 0,
+            "certain": 0,
+            "estimated": 1,
+            "favorable": 0,
+            "unfavorable": 1,
+            "neutral": 0,
+            "uncertain": 0,
+            "net": -1,
+            "delta": -100,
+            "worst": -100,
+            "best": -100
+          },
+          "-1": {
+            "n": 1,
+            "same": 0,
+            "certain": 0,
+            "estimated": 1,
+            "favorable": 0,
+            "unfavorable": 1,
+            "neutral": 0,
+            "uncertain": 0,
+            "net": -1,
+            "delta": -100,
+            "worst": -100,
+            "best": -100
+          }
+        },
+        "PVS": {
+          "meanDepth": 5.85,
+          "p50Depth": 6,
+          "capped": 0,
+          "meanNodes": 65536,
+          "meanMs": 44.334605,
+          "p50Ms": 43.6751,
+          "p95Ms": 53.805,
+          "maxMs": 55.9895,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 184
+        },
+        "SogliaConferma": {
+          "meanDepth": 21.14,
+          "p50Depth": 6,
+          "capped": 25,
+          "meanNodes": 57381.305,
+          "meanMs": 38.9255415,
+          "p50Ms": 42.815,
+          "p95Ms": 53.9924,
+          "maxMs": 57.8303,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 182
+        },
+        "common": {
+          "cp": 5,
+          "missedMate": 0,
+          "n": 5,
+          "roots": 5,
+          "same": 5,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 184
+        },
+        "solution": {
+          "n": 200,
+          "PVS": 177,
+          "SogliaConferma": 175,
+          "both": 175,
+          "neither": 23,
+          "ref": 184
+        }
+      },
+      "t50": {
+        "n": 400,
+        "same": 398,
+        "certain": 0,
+        "estimated": 2,
+        "favorable": 0,
+        "unfavorable": 2,
+        "neutral": 0,
+        "uncertain": 0,
+        "net": -2,
+        "delta": -0.5,
+        "worst": -0.5,
+        "best": -0.5,
+        "ci": [
+          -1.5544041450777202,
+          0
+        ],
+        "depth": {
+          "-1": {
+            "n": 2,
+            "same": 0,
+            "certain": 0,
+            "estimated": 2,
+            "favorable": 0,
+            "unfavorable": 2,
+            "neutral": 0,
+            "uncertain": 0,
+            "net": -2,
+            "delta": -100,
+            "worst": -100,
+            "best": -100
+          }
+        },
+        "PVS": {
+          "meanDepth": 5.885,
+          "p50Depth": 5,
+          "capped": 0,
+          "meanNodes": 68797.885,
+          "meanMs": 47.0485855,
+          "p50Ms": 47.044,
+          "p95Ms": 47.0629,
+          "maxMs": 47.3433,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 366
+        },
+        "SogliaConferma": {
+          "meanDepth": 21.15,
+          "p50Depth": 6,
+          "capped": 50,
+          "meanNodes": 60354.7825,
+          "meanMs": 41.27641925,
+          "p50Ms": 47.0456,
+          "p95Ms": 47.065,
+          "maxMs": 47.1291,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 364
+        },
+        "common": {
+          "cp": 10,
+          "missedMate": 0,
+          "n": 10,
+          "roots": 5,
+          "same": 10,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 366
+        },
+        "solution": {
+          "n": 400,
+          "PVS": 352,
+          "SogliaConferma": 350,
+          "both": 350,
+          "neither": 48,
+          "ref": 368
+        }
+      },
+      "t200": {
+        "n": 400,
+        "same": 396,
+        "certain": 0,
+        "estimated": 4,
+        "favorable": 2,
+        "unfavorable": 0,
+        "neutral": 2,
+        "uncertain": 0,
+        "net": 2,
+        "delta": 0.5,
+        "worst": 0.5,
+        "best": 0.5,
+        "ci": [
+          0,
+          1.5625
+        ],
+        "depth": {
+          "1": {
+            "n": 4,
+            "same": 0,
+            "certain": 0,
+            "estimated": 4,
+            "favorable": 2,
+            "unfavorable": 0,
+            "neutral": 2,
+            "uncertain": 0,
+            "net": 2,
+            "delta": 50,
+            "worst": 50,
+            "best": 50
+          }
+        },
+        "PVS": {
+          "meanDepth": 7.145,
+          "p50Depth": 7,
+          "capped": 0,
+          "meanNodes": 287539.0175,
+          "meanMs": 197.06371125,
+          "p50Ms": 197.0609,
+          "p95Ms": 197.0893,
+          "maxMs": 197.121,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 386
+        },
+        "SogliaConferma": {
+          "meanDepth": 22.2775,
+          "p50Depth": 7,
+          "capped": 50,
+          "meanNodes": 252737.245,
+          "meanMs": 172.54314025,
+          "p50Ms": 197.0581,
+          "p95Ms": 197.0963,
+          "maxMs": 197.1135,
+          "reserves": 0,
+          "overruns": 0,
+          "reference": 390
+        },
+        "common": {
+          "cp": 2,
+          "missedMate": 0,
+          "n": 2,
+          "roots": 1,
+          "same": 2,
+          "certain": 0,
+          "mateAgainst": 0,
+          "uncertain": 0,
+          "coincides": 390
+        },
+        "solution": {
+          "n": 400,
+          "PVS": 356,
+          "SogliaConferma": 358,
+          "both": 356,
+          "neither": 42,
+          "ref": 368
+        }
+      }
+    }
+  }
+}

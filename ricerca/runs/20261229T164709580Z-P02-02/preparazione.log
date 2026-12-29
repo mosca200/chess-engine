@@ -1,0 +1,112 @@
+> node ricerca/qualita/estrai.mjs ../old/ricerca/build/motore.exe
+Aperture, variante 1 radici 25 rimpiazzi in attesa 0
+Aperture, variante 2 radici 49 rimpiazzi in attesa 1
+Aperture, variante 3 radici 74 rimpiazzi in attesa 1
+Aperture, variante 4 radici 99 rimpiazzi in attesa 1
+Aperture, variante 5 radici 124 rimpiazzi in attesa 1
+Aperture, variante 6 radici 148 rimpiazzi in attesa 2
+Aperture, variante 7 radici 173 rimpiazzi in attesa 2
+Aperture, variante 8 radici 196 rimpiazzi in attesa 4
+Aperture, variante 9 radici 200 rimpiazzi in attesa 0
+Aperture, variante 10 radici 200 rimpiazzi in attesa 0
+Campione 400 esclusioni 53 calendario 4000
+{
+  'piano.json': '8064db28c9e5c48ecbcc0524ffbf8807037d671a196679ea4d3248cf5842d182',
+  'build.json': 'b0c5bcfcff3f7fabd3e8b266c76b3080596f62eb0a5ed1e28a02817533c20ceb',
+  'preparazione.json': '85c8cec06cf911e6a0993f2d7b9ccc1bb0592a11038e69d8f6256cffcaea3a56',
+  'preparazione.jsonl.gz': '80a6fd877dfa9997797b1f172cca9409543e931b13a4be03e6fc090b4458ca2f',
+  'campione.json': '0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42',
+  'esclusioni.json': '26e9bd8cd91e648fe4f8ce4946fceb53cb58295a9c00800bf23bde2107b1e31d',
+  'calendario.json': 'bfcb4217ef72b62be47c8b6970803163a36a7de097a16aca0a593df1856f51a1'
+}
+uscita 0
+
+> @'
+import {frozen} from './ricerca/qualita/confronto.mjs'
+import {read,plan,Chess} from './ricerca/qualita/base.mjs'
+import {keys} from './ricerca/replica/simmetrie.mjs'
+import assert from 'node:assert/strict'
+const {index,rows}=frozen()
+const sample=read('campione.json')
+const group=(entries,k)=>Object.fromEntries(Object.entries(Object.groupBy(entries,k)).map(([key,v])=>[key,v.length]))
+const warm=new Set(plan.warmup.map(x=>keys(x==='position startpos'?new Chess().fen():x.slice(13)).orbit))
+for(const row of sample){
+ const c=new Chess(row.fen)
+ assert(!warm.has(keys(row.fen).orbit))
+ assert(!row.solution && !row.answer)
+ if(row.group==='ordinaria'){
+ assert(!c.inCheck() && row.ply===row.moves.length && row.ply>=24 && row.ply<=40)
+ assert(c.board().flat().filter(Boolean).length>=16)
+ }else assert(row.row>=32769 && row.row<=82731 && row.moves.length===1)
+}
+for(const {budget,rounds} of plan.blocks)for(const p of sample){
+ const items=rows.filter(x=>x.id===p.id && x.budget===budget)
+ assert.equal(items.length,2*rounds)
+ assert.notEqual(items[0].mode,items[1].mode)
+ if(rounds===2)assert.equal(items[0].mode,items[3].mode)
+}
+console.log('Campione',group(sample,p=>p.group+'/'+p.turn))
+console.log('Famiglie ordinarie',group(sample.filter(p=>p.group==='ordinaria'),p=>p.family))
+console.log('Tattiche senza famiglia',sample.filter(p=>!p.family).length)
+console.log('Esclusioni',group(read('esclusioni.json'),p=>p.reason))
+console.log('Avvii',group(rows.filter(r=>r.slot===1),r=>r.budget+'/'+r.rep+'/'+r.mode))
+console.log('Preparazione',read('preparazione.json').count)
+console.log('Congelamento',read('congelamento.json').frozen)
+'@ | node --input-type=module
+Campione {
+  'ordinaria/w': 100,
+  'ordinaria/b': 100,
+  'tattica/w': 100,
+  'tattica/b': 100
+}
+Famiglie ordinarie {
+  Italian_Game: 9,
+  Ruy_Lopez: 9,
+  Scotch_Game: 9,
+  Four_Knights_Game: 9,
+  Vienna_Game: 8,
+  Petrovs_Defense: 8,
+  Philidor_Defense: 6,
+  Kings_Gambit_Accepted: 8,
+  Sicilian_Defense: 8,
+  French_Defense: 8,
+  'Caro-Kann_Defense': 8,
+  Scandinavian_Defense: 8,
+  Pirc_Defense: 8,
+  Alekhine_Defense: 8,
+  Modern_Defense: 8,
+  Queens_Gambit_Declined: 8,
+  Queens_Gambit_Accepted: 8,
+  Slav_Defense: 8,
+  'Nimzo-Indian_Defense': 8,
+  Kings_Indian_Defense: 8,
+  Grunfeld_Defense: 8,
+  Benoni_Defense: 6,
+  Dutch_Defense: 8,
+  English_Opening: 8,
+  Bird_Opening: 8
+}
+Tattiche senza famiglia 160
+Esclusioni {
+  scacco: 16,
+  'corrente.fen': 1,
+  'partita terminata': 7,
+  checkmate: 1,
+  'partita ripetuta': 3,
+  'quota.w': 25
+}
+Avvii {
+  'nodi/1/SogliaConferma': 200,
+  'nodi/1/PVS': 200,
+  't50/1/SogliaConferma': 200,
+  't50/1/PVS': 200,
+  't50/2/PVS': 200,
+  't50/2/SogliaConferma': 200,
+  't200/1/SogliaConferma': 200,
+  't200/1/PVS': 200,
+  't200/2/PVS': 200,
+  't200/2/SogliaConferma': 200
+}
+Preparazione 5516
+Congelamento 2026-12-29T16:53:20.189Z
+uscita 0

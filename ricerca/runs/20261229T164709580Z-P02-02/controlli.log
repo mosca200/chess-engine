@@ -1,0 +1,77 @@
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read} from 'node:fs'
+import {gunzipSync} from 'node:zlib'
+const run='ricerca/runs/20261229T164709580Z-P02-02/'
+const timed=gunzipSync(read(run+'misure.jsonl.gz')).toString().trimEnd().split('\n').map(s=>JSON.parse(s))
+const cal=JSON.parse(read(run+'calendario.json'))
+assert.equal(timed.length,cal.length+4)
+const seen=new Map(), buckets={}
+for(const [i,t] of timed.slice(4).entries()){
+ const {raw:{lines,ns},key:k,summary:m}=t
+ assert.deepEqual(k,cal[i])
+ assert.equal(lines.at(-1),'bestmove '+m.bestmove)
+ assert.equal(lines.filter(l=>l.startsWith('info depth ')).length,m.depth)
+ assert.equal(m.ns,ns)
+ assert.equal(m.nodes,+lines.at(-2).split(' ')[4])
+ const id=[k.budget,k.rep,k.id].join('/')
+ if(!seen.has(id))seen.set(id,{})
+ const pair=seen.get(id)
+ assert(!pair[k.mode])
+ pair[k.mode]=m
+ if(k.slot===2){
+  const p=pair.PVS,s=pair.SogliaConferma
+  const b=buckets[k.budget]??={n:0,different:0,reserve:0,overrun:0}
+  b.n++
+  b.different+=Number(p.bestmove!==s.bestmove)
+  for(const a of [p,s]){
+   if(k.budget==='nodi')assert(a.nodes===65536||a.depth===128)
+   b.reserve+=Number(a.depth===0)
+   b.overrun+=Number(k.budget!=='nodi'&&a.ns>Number(k.budget.slice(1))*1e6)
+  }
+ }
+}
+assert.equal(seen.size,2000)
+console.log('Controllo dei grezzi, riscaldamenti esclusi',buckets)
+for(const [key,items] of Object.entries(Object.groupBy(timed.slice(4),r=>r.key.budget+'/'+r.key.mode))){
+ const capped=items.filter(r=>r.summary.depth===128)
+ const roots=new Set(capped.map(r=>r.key.id))
+ console.log(key,'d128',capped.length,'radici',roots.size,'mate1',capped.filter(r=>r.raw.lines.some(l=>l.startsWith('info depth 128 score mate 1 '))).length,'nodi minimi',Math.min(...items.map(r=>r.summary.nodes)))
+}
+import {createRequire} from 'node:module'
+const {Chess}=createRequire(import.meta.url)('./laboratorio/tattica/node_modules/chess.js')
+const sample=JSON.parse(read(run+'campione.json'))
+const fen=new Map(sample.map(x=>[x.id,x.fen]))
+const capped=[...seen.entries()].filter(([,p])=>p.SogliaConferma.depth===128)
+for (const [k,p] of capped){
+ const root=fen.get(k.split('/')[2])
+ for(const mode of ['SogliaConferma','PVS']){
+  const board=new Chess(root)
+  board.move(p[mode].bestmove)
+  assert(board.isCheckmate())
+ }
+}
+console.log('d128 e matto in una verificato per entrambi',capped.length,'coppie, mosse diverse',capped.filter(([,p])=>p.SogliaConferma.bestmove!==p.PVS.bestmove).length)
+console.log('Famiglie totali',new Set(sample.map(p=>p.family).filter(Boolean)).size)
+for(const group of ['ordinaria','tattica']){
+ const roots=sample.filter(p=>p.group===group)
+ console.log(group, 'famiglie note',new Set(roots.map(p=>p.family).filter(Boolean)).size)
+}
+
+'@ | node --input-type=module
+Controllo dei grezzi, riscaldamenti esclusi {
+  nodi: { n: 400, different: 9, reserve: 0, overrun: 0 },
+  t50: { n: 800, different: 22, reserve: 0, overrun: 0 },
+  t200: { n: 800, different: 20, reserve: 0, overrun: 0 }
+}
+nodi/SogliaConferma d128 26 radici 26 mate1 26 nodi minimi 256
+nodi/PVS d128 0 radici 0 mate1 0 nodi minimi 65536
+t50/SogliaConferma d128 52 radici 26 mate1 52 nodi minimi 256
+t50/PVS d128 0 radici 0 mate1 0 nodi minimi 49485
+t200/SogliaConferma d128 52 radici 26 mate1 52 nodi minimi 256
+t200/PVS d128 0 radici 0 mate1 0 nodi minimi 206040
+d128 e matto in una verificato per entrambi 130 coppie, mosse diverse 0
+Famiglie totali 32
+ordinaria famiglie note 25
+tattica famiglie note 20
+uscita 0

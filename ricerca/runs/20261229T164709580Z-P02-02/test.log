@@ -1,0 +1,129 @@
+> node --test ricerca/qualita/test.mjs
+✔ prospettiva del giocatore alla radice, anche quando muove il Nero (13.2155ms)
+✔ ordine dei matti, soglie inclusive, perdite comuni (0.2617ms)
+✔ profondità dei due figli distinta dalla terna, vincolo strettamente maggiore (0.9929ms)
+✔ matto prima della 75ª, stallo e materiale insufficiente, profondità esatte (7.7967ms)
+✔ reclamo dichiarabile sulla mossa, corrente, terza e quinta occorrenza (8.7704ms)
+✔ orbite e trasposizioni anche con contatori diversi (4.4689ms)
+✔ ordine bilanciato per strato e invertito, repliche uniche, denominatori (8.2165ms)
+✔ famiglia condivisa e partita ignota, blocchi interi e denominatore estratto (10.5319ms)
+✔ criterio simmetrico e congiunto, nessun arrotondamento (0.2886ms)
+✔ protocollo incompleto rifiutato (1.5712ms)
+✔ un figlio per proposta distinta, inclusa la libera, massimo dodici ricerche (0.3031ms)
+✔ riserva e sforamento conservati, errore sulla mossa illegale (4.1474ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 152.9925
+uscita 0
+
+> node ricerca/qualita/estrai.mjs
+Campione 400 esclusioni 53 calendario 4000
+{
+  'piano.json': '8064db28c9e5c48ecbcc0524ffbf8807037d671a196679ea4d3248cf5842d182',
+  'build.json': 'b0c5bcfcff3f7fabd3e8b266c76b3080596f62eb0a5ed1e28a02817533c20ceb',
+  'preparazione.json': '85c8cec06cf911e6a0993f2d7b9ccc1bb0592a11038e69d8f6256cffcaea3a56',
+  'preparazione.jsonl.gz': '80a6fd877dfa9997797b1f172cca9409543e931b13a4be03e6fc090b4458ca2f',
+  'campione.json': '0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42',
+  'esclusioni.json': '26e9bd8cd91e648fe4f8ce4946fceb53cb58295a9c00800bf23bde2107b1e31d',
+  'calendario.json': 'bfcb4217ef72b62be47c8b6970803163a36a7de097a16aca0a593df1856f51a1'
+}
+uscita 0
+
+> node ricerca/qualita/rapporto.mjs crea
+crea senza motore, file verificati 16
+Coppie 2000 giudizio {
+  free: 400,
+  forced: 504,
+  max: 4,
+  terminal: 26,
+  claims: 0,
+  rootClaims: 0,
+  commonRoots: 11
+}
+nodi {
+  n: 400,
+  favorable: 1,
+  unfavorable: 2,
+  uncertain: 0,
+  delta: -0.25,
+  ci: [ -1.1869436201780414, 0.5249343832020997 ],
+  worst: -0.25,
+  best: -0.25,
+  common: 11
+}
+t50 {
+  n: 800,
+  favorable: 5,
+  unfavorable: 2,
+  uncertain: 0,
+  delta: 0.375,
+  ci: [ -0.45317220543806647, 1.1513157894736843 ],
+  worst: 0.375,
+  best: 0.375,
+  common: 22
+}
+t200 {
+  n: 800,
+  favorable: 4,
+  unfavorable: 0,
+  uncertain: 2,
+  delta: 0.5,
+  ci: [ 0, 1.2755102040816326 ],
+  worst: 0.25,
+  best: 0.75,
+  common: 4
+}
+Esito inconcludente
+uscita 0
+
+> node ricerca/qualita/rapporto.mjs verifica
+verifica senza motore, file verificati 16
+Coppie 2000 giudizio {
+  free: 400,
+  forced: 504,
+  max: 4,
+  terminal: 26,
+  claims: 0,
+  rootClaims: 0,
+  commonRoots: 11
+}
+nodi {
+  n: 400,
+  favorable: 1,
+  unfavorable: 2,
+  uncertain: 0,
+  delta: -0.25,
+  ci: [ -1.1869436201780414, 0.5249343832020997 ],
+  worst: -0.25,
+  best: -0.25,
+  common: 11
+}
+t50 {
+  n: 800,
+  favorable: 5,
+  unfavorable: 2,
+  uncertain: 0,
+  delta: 0.375,
+  ci: [ -0.45317220543806647, 1.1513157894736843 ],
+  worst: 0.375,
+  best: 0.375,
+  common: 22
+}
+t200 {
+  n: 800,
+  favorable: 4,
+  unfavorable: 0,
+  uncertain: 2,
+  delta: 0.5,
+  ci: [ 0, 1.2755102040816326 ],
+  worst: 0.25,
+  best: 0.75,
+  common: 4
+}
+Esito inconcludente
+uscita 0
