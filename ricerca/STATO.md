@@ -1,3 +1,13 @@
+# P02-06 · Bonus per i pedoni passati
+
+**29 dicembre 2026. Tecnicamente ammissibile al riesame.** [Mandato 28f18a8](https://github.com/mosca200/chess-engine/blob/28f18a817c1ba72a51f621e8f53ace0002f7e94d/ORCHESTRATORE.md) · [Piano](runs/P02-06/piano.json) · [Modifica 9bc4f69](https://github.com/mosca200/chess-engine/commit/9bc4f69db6931cc0d437d26dfbd332000f4e2195) · [Rapporto](runs/P02-06/RAPPORTO.md) · [Guida](README.md#p02-06--bonus-per-i-pedoni-passati)
+
+Sul ramo `esperimenti/p02-06` l’unico cambiamento di produzione è il bonus simmetrico in `evaluate`. Riferimento `2ec9b4b` ricompilato con hash conforme. La [prima suite](runs/P02-06/suite-iniziale/verifica.json) ha trovato una conferma divenuta positiva. Il caso è conservato con la nuova graduatoria dimostrata e un secondo caso copre ancora la conferma negativa e i suoi arresti. [Suite Release finale](runs/P02-06/suite/verifica.json) superata con 676 confronti minimax e 93 controlli mirati più 20.945 differenziali sul valutatore.
+
+- [Costo e diagnosi](runs/P02-06/diagnosi.md). A 52.428.800 nodi per binario il costo è **+0,1164%**. Un solo sforamento esterno, del riferimento a 50 ms, nessuna riserva. Su `0PU3m` il candidato sceglie `g4h4` in entrambi i giri a 50 ms, il riferimento `a7a5`.
+- [Pilota](runs/P02-06/pilota.md). 64 coppie valide, 60 vittorie, 21 patte e 47 sconfitte. **55,078%** dei punti con IC 95% da 47,656% a 61,719% per famiglia. Nessuna illegalità, crash o perdita per tempo. Il pilota lascia incerta la forza relativa.
+- [Verifica offline](runs/P02-06/offline.log) superata sul [commit 912a30f](https://github.com/mosca200/chess-engine/commit/912a30f6e4485774df28a666276b8c29d1799d4b) in un clone privo di eseguibili. Sette test, 42 hash e 128 PGN verificati. La decisione su `main` resta all’orchestratore.
+
 # P02-02 · Qualità delle mosse a tempo uguale
 
 **29 dicembre 2026. Esito inconcludente, pronto per il riesame.** [Mandato ebaf645](https://github.com/mosca200/chess-engine/blob/ebaf64579a4727519ee62591a64069d633710c47/ORCHESTRATORE.md) · [Piano](runs/20261229T164709580Z-P02-02/piano.json) · [Rapporto](runs/20261229T164709580Z-P02-02/RAPPORTO.md) · [Tabelle](runs/20261229T164709580Z-P02-02/risultati.md) · [Esempi](runs/20261229T164709580Z-P02-02/esempi.md) · [Guida](README.md#p02-02--qualità-delle-mosse-a-tempo-uguale)
