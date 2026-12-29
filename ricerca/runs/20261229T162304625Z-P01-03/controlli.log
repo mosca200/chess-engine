@@ -1,0 +1,50 @@
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read,existsSync} from 'node:fs'
+import {verifyBuild,hash} from './ricerca/build-tools/provenienza.mjs'
+const json=f=>JSON.parse(read(f))
+const dir='ricerca/runs/20261229T162304625Z-P01-03/', suite='ricerca/runs/P01-03-suite/'
+const old=json(dir+'build-old.json'), before=json(dir+'build-before.json'), current=verifyBuild()
+const report=json(suite+'verifica.json')
+const frozen=json('ricerca/runs/P01-02-suite/build.json')
+const same=(a,b,fields)=>{for(const f of fields)assert.deepEqual(a[f],b[f],f)}
+same(old,frozen,['inputs','artifacts'])
+same(before,old,['artifacts'])
+const fields=['toolchain','versions','sourceDateEpoch','configuration','dll','node']
+for(const build of [old,before,current])same(build,frozen,fields)
+assert.deepEqual(before.inputs,{...old.inputs,'tests/legalita.mjs':hash('ricerca/tests/legalita.mjs')})
+assert.deepEqual(current.inputs,{...before.inputs,'src/position/legal.cpp':hash('ricerca/src/position/legal.cpp')})
+assert.notEqual(before.inputs['src/position/legal.cpp'],current.inputs['src/position/legal.cpp'])
+assert.deepEqual(current,json(suite+'build.json'))
+const a=hash('ricerca/.tools/p01-03/old.exe'),b=hash('ricerca/build/motore.exe')
+assert.equal(a,'fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8')
+assert.equal(old.artifacts['build/motore.exe'],a)
+assert.notEqual(a,b)
+assert.equal(b,current.artifacts['build/motore.exe'])
+assert.equal(hash(suite+'build.json'),report.buildHash)
+assert(report.ok && report.id==='P01-03-suite' && report.tests.length===12 && report.tests.every(t=>t.code===0 && !t.signal))
+const reg=read(suite+'regole.log','utf8'),gen=read(suite+'generatore.log','utf8')
+const perft=[...reg.matchAll(/^Perft .*atteso=(\d+) osservato=(\d+)/gm)]
+assert.equal(perft.length,17)
+for(const [,expected,actual] of perft)assert.equal(actual,expected)
+assert.match(reg,/Undo casuali seed=20261223 sequenze=32 verifiche=3072 differenze=0/)
+assert.match(read(suite+'protocollo.log','utf8'),/Comandi go=92, bestmove=92/)
+assert.match(gen,/mosse=33932 differenze=0/)
+assert.match(gen,/casi=1622 make\/undo=51636 risposte=1678240 differenze=0/)
+assert.equal(hash(suite+'generatore.log'),hash('ricerca/runs/P01-02-suite/generatore.log'))
+assert.equal(hash(suite+'generatore.jsonl'),hash('ricerca/runs/P01-01-suite/generatore.jsonl'))
+assert.equal(hash('ricerca/tests/sequenza/attesi.jsonl.gz'),'37cfa359dfdcb98a4dfd3a89efb6ef896b426e8f732c5ae2c22eb431126298b0')
+assert(!existsSync(dir+'confronto'))
+console.log('old',a,'new',b)
+console.log('Gruppi',report.tests.length,'perft',perft.length,'ripristini 3072, UCI 92/92')
+console.log('P01-02, 1622 casi, 51636 make/undo, 1678240 risposte, log identico')
+for(const f of [dir+'build-old.json',dir+'build-before.json',suite+'build.json',suite+'verifica.json'])console.log(f,hash(f))
+'@ | node --input-type=module
+old fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8 new 2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c
+Gruppi 12 perft 17 ripristini 3072, UCI 92/92
+P01-02, 1622 casi, 51636 make/undo, 1678240 risposte, log identico
+ricerca/runs/20261229T162304625Z-P01-03/build-old.json dbcb11be3b6857a568fa3d5531ec708f477ce1a375920bc9e97359af9f767fe1
+ricerca/runs/20261229T162304625Z-P01-03/build-before.json da133288cf30cad5fa43d11a37757c3a0e442500e1c5c8a106bd8137e292974f
+ricerca/runs/P01-03-suite/build.json c028b55c04c281b934a3401abf5b1bfa4abbd2319a2051d969cdc6b4c400a475
+ricerca/runs/P01-03-suite/verifica.json 17d893c8f6b4818baf8bcb0727d3b71c3a39e2decc420f5225ebe646a9708aef
+uscita 0

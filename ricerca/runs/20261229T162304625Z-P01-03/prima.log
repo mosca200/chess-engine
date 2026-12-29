@@ -1,0 +1,84 @@
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\toolchain.ps1
+Estrazione verificata .\ricerca\.tools\llvm-mingw-20261215-ucrt-x86_64.zip
+Estrazione verificata .\ricerca\.tools\cmake-4.5.2-windows-x86_64.zip
+Estrazione verificata .\ricerca\.tools\ninja-win.zip
+uscita 0
+
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+1.13.2
+-- The CXX compiler identification is Clang 23.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/clang++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./ricerca/build
+[0/2] Re-checking globbed directories...
+[1/2] Cleaning all built files...
+Cleaning... 0 files.
+[0/2] Re-checking globbed directories...
+[1/38] Building CXX object CMakeFiles/scacchi.dir/src/board.cpp.obj
+[2/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/decision.cpp.obj
+[3/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/evaluation.cpp.obj
+[4/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/local.cpp.obj
+[5/38] Building CXX object CMakeFiles/scacchi.dir/src/position/legal.cpp.obj
+[6/38] Building CXX object CMakeFiles/scacchi.dir/src/position/notation.cpp.obj
+[7/38] Building CXX object CMakeFiles/scacchi.dir/src/position/result.cpp.obj
+[8/38] Building CXX object CMakeFiles/scacchi.dir/src/search.cpp.obj
+[9/38] Linking CXX static library libscacchi.a
+[10/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/observers.cpp.obj
+[11/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/options.cpp.obj
+[12/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/output.cpp.obj
+[13/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/parser.cpp.obj
+[14/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/session.cpp.obj
+[15/38] Linking CXX static library libprotocollo.a
+[16/38] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[17/38] Building CXX object CMakeFiles/regole.dir/tests/regole.cpp.obj
+[18/38] Building CXX object CMakeFiles/minimax.dir/tests/minimax.cpp.obj
+[19/38] Building CXX object CMakeFiles/controllo.dir/tests/controllo.cpp.obj
+[20/38] Building CXX object CMakeFiles/modulo_budget.dir/tests/modules/budget.cpp.obj
+[21/38] Building CXX object CMakeFiles/modulo_decision.dir/tests/modules/decision.cpp.obj
+[22/38] Building CXX object CMakeFiles/modulo_memory.dir/tests/modules/memory.cpp.obj
+[23/38] Building CXX object CMakeFiles/modulo_order.dir/tests/modules/order.cpp.obj
+[24/38] Building CXX object CMakeFiles/modulo_position.dir/tests/modules/position.cpp.obj
+[25/38] Building CXX object CMakeFiles/modulo_profile.dir/tests/modules/profile.cpp.obj
+[26/38] Building CXX object CMakeFiles/modulo_protocol.dir/tests/modules/protocol.cpp.obj
+[27/38] Linking CXX executable motore.exe
+[28/38] Linking CXX executable regole.exe
+[29/38] Linking CXX executable minimax.exe
+[30/38] Linking CXX executable controllo.exe
+[31/38] Linking CXX executable modulo_budget.exe
+[32/38] Linking CXX executable modulo_decision.exe
+[33/38] Linking CXX executable modulo_memory.exe
+[34/38] Linking CXX executable modulo_order.exe
+[35/38] Linking CXX executable modulo_position.exe
+[36/38] Linking CXX executable modulo_profile.exe
+[37/38] Linking CXX executable modulo_protocol.exe
+Dipendenze motore.exe KERNEL32.dll api-ms-win-crt-stdio-l1-1-0.dll api-ms-win-crt-locale-l1-1-0.dll api-ms-win-crt-runtime-l1-1-0.dll api-ms-win-crt-heap-l1-1-0.dll api-ms-win-crt-private-l1-1-0.dll api-ms-win-crt-string-l1-1-0.dll api-ms-win-crt-math-l1-1-0.dll api-ms-win-crt-environment-l1-1-0.dll api-ms-win-crt-time-l1-1-0.dll api-ms-win-crt-multibyte-l1-1-0.dll api-ms-win-crt-convert-l1-1-0.dll api-ms-win-crt-filesystem-l1-1-0.dll
+SHA-256 motore.exe fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8
+Registro .\ricerca\build\provenienza.json
+uscita 0
+
+> node ricerca/tests/legalita.mjs ../old/ricerca/build/regole.exe
+regole --sequenza, old 9982100f49adc115c16fa4ac17c0bbb40af06ab0dd07076ab555a7276ed9b0c7 in prova 9982100f49adc115c16fa4ac17c0bbb40af06ab0dd07076ab555a7276ed9b0c7
+pedone/w | k3r3/8/3p4/4P3/8/8/8/4K3 w - - 0 1 | e1f1 e1d1 e1e2 e1d2 e1f2 e5e6
+pedone/b | 4k3/8/8/8/4p3/3P4/8/K3R3 b - - 0 1 | e4e3 e8f8 e8d8 e8e7 e8d7 e8f7
+promozione/w | 3b1r1k/4P3/8/8/7K/8/8/8 w - - 0 1 | h4g4 h4h5 h4h3 h4g5 h4g3 e7d8q* e7d8r* e7d8b* e7d8n*
+promozione/b | 8/8/8/7k/8/8/4p3/3B1R1K b - - 0 1 | e2d1q* e2d1r* e2d1b* e2d1n* h5g5 h5h6 h5h4 h5g6 h5g4
+ep-scoperta/w | k7/8/8/r4pPK/8/8/8/8 w - f6 0 2 | g5g6 h5h6 h5h4 h5g6
+ep-scoperta/b | 8/8/8/8/R4Ppk/8/8/K7 b - f3 0 2 | g4g3 h4h5 h4h3 h4g3
+ep-schermo/w | k7/8/8/r3PpPK/8/8/8/8 w - f6 0 2 | e5e6 e5f6* g5g6 g5f6* h5h6 h5h4 h5g6
+ep-schermo/b | 8/8/8/8/R3pPpk/8/8/K7 b - f3 0 2 | e4e3 e4f3* g4g3 g4f3* h4h5 h4h3 h4g3
+due-inchiodature/w | k3r3/8/8/8/7b/8/4RN2/4K3 w - - 0 1 | e1f1 e1d1 e1d2 e2e3 e2e4 e2e5 e2e6 e2e7 e2e8*
+due-inchiodature/b | 4k3/4rn2/8/7B/8/8/8/K3R3 b - - 0 1 | e7e6 e7e5 e7e4 e7e3 e7e2 e7e1* e8f8 e8d8 e8d7
+evasione/w | k7/8/8/8/1b6/8/8/4K2R w K - 0 1 | e1f1 e1d1 e1e2 e1f2
+evasione/b | 4k2r/8/8/1B6/8/8/8/K7 b k - 0 1 | e8f8 e8d8 e8e7 e8f7
+ep-doppio/w | k7/8/8/4PpP1/8/8/8/4K3 w - f6 0 2 | e1f1 e1d1 e1e2 e1d2 e1f2 e5e6 e5f6* g5g6 g5f6*
+ep-doppio/b | 4k3/8/8/8/4pPp1/8/8/K7 b - f3 0 2 | e4e3 e4f3* g4g3 g4f3* e8f8 e8d8 e8e7 e8d7 e8f7
+OK casi 14 mosse 96 catture 18 risposte 1178 differenze 0
+uscita 0

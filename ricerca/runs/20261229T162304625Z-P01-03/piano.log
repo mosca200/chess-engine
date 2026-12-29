@@ -1,0 +1,50 @@
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {loadPlan,calendar,positions} from './ricerca/banco/piano.mjs'
+const sha=data=>createHash('sha256').update(data).digest('hex')
+const file='ricerca/banco/piani/p01-03.json'
+const {plan,sample}=loadPlan(file)
+const r=loadPlan('ricerca/banco/piani/p01-01.json')
+assert.deepEqual(sample,r.sample)
+const expected=r.plan
+expected.title='P01-03'
+expected.reference.commit='4af6f52a152958d07d2e0c7d685eb5a3f60ad9b0'
+expected.reference.sha256='fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8'
+expected.time.seed=51003
+assert.deepEqual(plan,expected)
+assert.equal(read(file,'utf8'),JSON.stringify(expected,null,2)+'\n')
+assert.equal(sha(read(plan.origin.file)),plan.origin.sha256)
+const original=JSON.parse(read(plan.origin.file)).config.cases
+assert.deepEqual(sample,original.map(item=>Object.fromEntries(plan.origin.fields.map(k=>[k,item[k]]))))
+const inputs=positions(plan,sample)
+for(const item of original) assert.deepEqual(inputs.get(item.id).legal,item.legal)
+const schedule=calendar(plan,sample,plan.phases.confronto)
+const counts=Object.fromEntries(Object.entries(schedule).map(([k,v])=>[k,v.length]))
+const digest=sha(JSON.stringify(schedule))
+console.log('Piano',sha(read(file)))
+console.log('Campione',sample.length,plan.groups,sha(read('ricerca/banco/campioni/sviluppo.jsonl')))
+console.log('Calendario',digest,counts)
+assert.equal(digest,'5a78a19c4b1eef0bad3abf5f87fa686258582a565aa0c879c5a346ff20e3b1bf')
+assert.deepEqual(counts,{identity:2240,trace:28,edges:290,mate:2,warmup:8,time:5120})
+for(const x of schedule.time)assert(!plan.configurations[x.code].reuse)
+console.log('Bootstrap',plan.time.bootstrap)
+'@ | node --input-type=module
+Piano bbdb4deb863283cfa7dbc39bc0a7cd3e760c2c5d24f219a3d9f9ac783fb26b63
+Campione 320 { breve: 160, lunga: 160 } b90c248484ddedf1d0523c79427838b270170252e345815f555f055bfb9901b4
+Calendario 5a78a19c4b1eef0bad3abf5f87fa686258582a565aa0c879c5a346ff20e3b1bf {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  warmup: 8,
+  time: 5120
+}
+Bootstrap {
+  seed: 123456789,
+  resamples: 10000,
+  percentile: [ 0.025, 0.975 ],
+  unit: 'id ASCII, common draws, sum ns across all rounds'
+}
+uscita 0
