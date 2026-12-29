@@ -1,0 +1,58 @@
+{
+  "head": "31bb84428e705cbc75035959a6d722e48648bb26",
+  "time": "2026-12-29T22:53:58.276Z",
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "bin": {
+    "stabile": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "osservato": "8f40c3df158db6d1945a0bbfed2f8668876abae9755a33ad9b6ec58e2608802d"
+  },
+  "scripts": {
+    "limiti/analisi.mjs": "a52391a8a44b640085cc4996e687a5219c1433e51bd071ca576db79c7b2c7daf",
+    "limiti/analisi.test.mjs": "137a60c22e17068869c442052c90fa718a61a50593029a9f17fa87e01c95ea5b",
+    "limiti/banco.mjs": "bf412e761511c4eaeca237dbafba9c6a61b5f852bc508ba90c134bbe9bb00211",
+    "limiti/base.mjs": "3c8dbd03635dfec64f5119cb9bc3feaac32be41cc8f8d6349a9c9e3f5a2b104a",
+    "limiti/impronte.mjs": "05c8238079cd07583f688bdd2b1c08800d1cad1ec579c4b0f90ad80d3769b046",
+    "limiti/prove.mjs": "023f0670c04e148dd6540309f96f9e89b07462ce62cd70d2d1b67f1202b3c8b9",
+    "limiti/prove.test.mjs": "84b90d76a21d7c000794583c4eb937277cbb05b96f6155603149f48bc75984e9",
+    "limiti/riesame.mjs": "99e677113b9db1b0af243d6b07922649f1a647d5f6b33aca5cab61e71e9d1024"
+  },
+  "files": {
+    "calendario.json": "8574d4241c18bbc887b759d7e0a480cae29ffba5ecdbbe4e3043c9ad6357cc71",
+    "campione.json": "0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42",
+    "comandi.md": "f33d5c547da5ea5406c2aec2fe852e965e05fb2c8a79cd1deb305afd09d64926",
+    "compilazione.log": "775b88f3eba2fff3aa3e7e561b83b407bcec94a45ca1491c42605072910f86d9",
+    "piano.json": "7160f3782c788d4123e955ab077780bcdf87535fb67d4133661040b001969b45",
+    "suite.log": "00dc1e3f49f0c19d30498ff03c0defc3fabda9a806f6996e43b8736da90d2a52",
+    "suite/build.json": "ecb75cfc489aace300154a56b1c76c34de4bc8d430398d97e509e4d0a636c18a",
+    "suite/controllo.log": "f7ccd4b25ca5588f1ebf1ea74e988d4aec1fe851e02569fc6a7899cbe5d454f5",
+    "suite/generatore.jsonl": "a6b36553b82e530722190c50759530296d5ba57b292f1e1db97553b076262be6",
+    "suite/generatore.log": "0fa40b34cfbef72162a014cf43057484a0c4bf653c48c322195b6dc83088ff96",
+    "suite/minimax.log": "9959ef9413cd222d246887e8c6f0235d86273b169e463f5900d35e20536a370e",
+    "suite/modulo_budget.log": "78b720bbeaadf8d629315380ef858358241dedf9ea5a49d24d043008acba9869",
+    "suite/modulo_decision.log": "14aa923fed87944209b58ca9b915a5bd1f37a9b2932a01eae65682e2cb7c4b0b",
+    "suite/modulo_evaluation.log": "589fdaeaa9128b257601694e65e961e30612df92a89b082210d1a60410ee76c2",
+    "suite/modulo_evidence.log": "f07da53fa2f8038903dc2e14cd2740b1323c645be99935a438ab8c746bcae663",
+    "suite/modulo_memory.log": "4993f8afb45acab6ab94eb1b39712794951144d1a4f1dce89820e70f9436582f",
+    "suite/modulo_order.log": "ce1d99c2edecf66df992cdcce64ecf888c5eda50e0d64114a664932d186c243e",
+    "suite/modulo_position.log": "3ba20e0eb5584658629ec2a085cbfba4f72eaa753522a6b13c913f273fc0fe93",
+    "suite/modulo_profile.log": "1b3cb8545f956c7e472ae4341d558d276ffb0369ea510f0592c7417d30a5c670",
+    "suite/modulo_protocol.log": "8db1713be0bcbbc073ec34a7095b5df79c5381c9ed363058c9ab3809930a8090",
+    "suite/partita.pgn": "0132030d3f87a1a0af7a832f3f8762ed74adb1bb7606987d0e4d9f8de8aebe2c",
+    "suite/protocollo.log": "bf83f6ff93a180ae8b1db76053274300dfbd08bb20ba8103f1cd29d58babd6ef",
+    "suite/regole.log": "0e6848425c5cf6880a31a1bfa69f36a1a28533916b9732da977504f8f90faab8",
+    "suite/uci.json": "14e10c0dff05a8a04a84a702e56e407daef992b5538bd9249c3f5c99f32dbf99",
+    "suite/uci.log": "299356a7b2754957991bf4303de1c84fdd6404c12043018c19a4649462ffb0db",
+    "suite/verifica.json": "bfec86acdf2451a59f3105bd41096461ca5dee44715f5fbee8350328784af74e",
+    "test.log": "c025ad7863e7aec51a2fbf06b54e7236c30f3a5ebdccf86b0de7bd3cd859a666"
+  }
+}
