@@ -1,3 +1,13 @@
+# P04-02 · Selezione del bonus per i pedoni passati
+
+**29 dicembre 2026. Selezione positiva, in attesa di riesame.** [Mandato 1e91385](https://github.com/mosca200/chess-engine/blob/1e913856f5b1534cd44a2083313f8d3e8ab93a12/ORCHESTRATORE.md) · [Piano preregistrato 10c7ebe](https://github.com/mosca200/chess-engine/commit/10c7ebe9e9bc3b1ae1479122a1bdc174f48d408a) · [Rapporto](runs/P04-02/RAPPORTO.md) · [Guida](README.md#p04-02--selezione-del-bonus-per-i-pedoni-passati)
+
+Sul solo ramo `esperimenti/p04-02` ho incorporato P02-06 con merge `5904c1d` e verificato le impronte dei due motori e dell’arbitro. Il mandato resta identico a quello di `origin/main`. C++, pesi, prove esistenti e archivi precedenti sono invariati rispetto al candidato `725989f`.
+
+- L’unica [serie](runs/P04-02/serie.json), partita da zero, si è fermata dopo 89 coppie in 912,729 s. Il candidato ha ottenuto **102,5 punti su 178 (57,584%)**, 97 vittorie, 11 patte e 70 sconfitte. Pentanomiale da 0 a 2 punti `[6, 3, 55, 8, 17]`. Nessuna illegalità, crash, perdita per tempo o coppia incompleta.
+- Il [LLR](runs/P04-02/andamento.csv) è passato da +2,92601747 alla 88ª coppia a **+2,94724734** alla 89ª. Prima soglia raggiunta +ln(19) ≈ +2,94443898, confermata dal [calcolo C++](runs/P04-02/riscontro.log). Il valore +30 Elo è l’ipotesi alternativa prefissata. Le 35 famiglie giocate possono introdurre correlazioni fra coppie.
+- [Ricalcolo offline](runs/P04-02/offline.log) sul [commit 0d09745](https://github.com/mosca200/chess-engine/commit/0d0974526a9c02a32c3abdd5af57c6e598fed81b) in un clone senza eseguibili. Nove test superati, 320 aperture ricostruite, 20 impronte verificate e 19.905 mosse fuori libro controllate. Serie chiusa. Nessuna promozione automatica su `main`.
+
 # P02-06 · Bonus per i pedoni passati
 
 **29 dicembre 2026. Tecnicamente ammissibile al riesame.** [Mandato 28f18a8](https://github.com/mosca200/chess-engine/blob/28f18a817c1ba72a51f621e8f53ace0002f7e94d/ORCHESTRATORE.md) · [Piano](runs/P02-06/piano.json) · [Modifica 9bc4f69](https://github.com/mosca200/chess-engine/commit/9bc4f69db6931cc0d437d26dfbd332000f4e2195) · [Rapporto](runs/P02-06/RAPPORTO.md) · [Guida](README.md#p02-06--bonus-per-i-pedoni-passati)

@@ -1,0 +1,191 @@
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\offline') {throw 'Destinazione esistente'}
+git clone --no-hardlinks --single-branch --branch esperimenti/p04-02 . ..\offline
+if ($LASTEXITCODE) {throw 'Clone'}
+Copy-Item -Recurse -LiteralPath 'laboratorio/tattica/node_modules' -Destination '..\offline\laboratorio\tattica\node_modules'
+Cloning into '..\offline'...
+done.
+uscita 0
+
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ((git rev-parse HEAD) -ne '0d0974526a9c02a32c3abdd5af57c6e598fed81b') {throw 'Commit diverso'}
+git status -sb
+if (git status --porcelain) {throw 'Clone modificato'}
+if ((Test-Path -LiteralPath 'ricerca/build') -or (Test-Path -LiteralPath 'ricerca/.tools')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -Force -File) {throw 'Eseguibile presente'}
+Write-Output 'Nessun eseguibile o build'
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+0d0974526a9c02a32c3abdd5af57c6e598fed81b
+## esperimenti/p04-02...origin/esperimenti/p04-02
+Nessun eseguibile o build
+v24.19.0
+1.4.0
+uscita 0
+
+> node --test ricerca/selezione/sprt.test.mjs ricerca/selezione/test.mjs
+✔ LLR pentanomiale dal lato del candidato, zeri e cella centrale aggregata (1.6579ms)
+✔ limiti applicati prima di arrotondare come nella stampa dell’arbitro (0.2227ms)
+✔ conteggi malformati rifiutati (4.4716ms)
+✔ grafie, sottovarianti e famiglie riservate (0.887ms)
+✔ ordine interno delle famiglie e alternanza (0.3106ms)
+✔ coppie complete, ordine cumulativo, partita singola rifiutata (4.9922ms)
+✔ prematuro, prima soglia anche sul limite, estensione e tetto senza decisione (0.9626ms)
+✔ lo stampato è un controllo, il verdetto usa il valore non arrotondato (1.3124ms)
+✔ patta per 50 mosse e triplice simultanee, rifiuto della causa non verificata (4.2594ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 127.7175
+uscita 0
+
+> node ricerca/selezione/aperture.mjs verifica
+Linee 320 famiglie 49
+{
+  source: 3865,
+  historicalOrbits: 3185,
+  blocked: [
+    'alekhinedefense',     'benkogambit',
+    'benonidefense',       'birdopening',
+    'bishopsopening',      'blackmardiemergambit',
+    'bogoindiandefense',   'budapestgambit',
+    'carokanndefense',     'catalanopening',
+    'centergame',          'dutchdefense',
+    'englishopening',      'fourknightsgame',
+    'frenchdefense',       'grobopening',
+    'grunfelddefense',     'horwitzdefense',
+    'italiangame',         'kingsgambit',
+    'kingsindiandefense',  'londonsystem',
+    'moderndefense',       'nimzoindiandefense',
+    'nimzolarsenattack',   'petrovsdefense',
+    'philidordefense',     'pircdefense',
+    'ponzianiopening',     'queensgambit',
+    'queensindiandefense', 'queenspawngame',
+    'retiopening',         'ruylopez',
+    'scandinaviandefense', 'scotchgame',
+    'siciliandefense',     'slavdefense',
+    'trompowskyattack',    'vantkruijsopening',
+    'viennagame'
+  ],
+  short: 0,
+  reserved: 2939,
+  quota: 15,
+  illegal: 0,
+  terminal: 0,
+  historical: 0,
+  collision: 0,
+  fallback: 0,
+  consecutive: 0,
+  sizes: {
+    amaropening: 2,
+    amazonattack: 1,
+    amsterdamattack: 1,
+    barnesopening: 3,
+    blumenfeldcountergambit: 4,
+    borgdefense: 1,
+    collesystem: 3,
+    czechdefense: 1,
+    danishgambit: 8,
+    dresdenopening: 1,
+    elephantgambit: 3,
+    englishdefense: 4,
+    englundgambit: 8,
+    formation: 2,
+    hippopotamusdefense: 1,
+    hungarianopening: 7,
+    indiandefense: 12,
+    irishgambit: 1,
+    kadasopening: 4,
+    kangaroodefense: 1,
+    kingsindianattack: 19,
+    kingsknightopening: 1,
+    kingspawngame: 18,
+    latviangambit: 24,
+    liondefense: 5,
+    marienbadsystem: 2,
+    mexicandefense: 1,
+    miesesopening: 1,
+    mikenasdefense: 3,
+    nimzowitschdefense: 24,
+    oldindiandefense: 11,
+    owendefense: 6,
+    polishdefense: 1,
+    polishopening: 13,
+    portugueseopening: 2,
+    pterodactyldefense: 24,
+    ratdefense: 3,
+    richterveresovattack: 8,
+    rubinsteinopening: 7,
+    sodiumattack: 2,
+    stgeorgedefense: 2,
+    tarraschdefense: 24,
+    threeknightsopening: 6,
+    torreattack: 6,
+    vangeetopening: 20,
+    vulturedefense: 1,
+    wareopening: 2,
+    zairedefense: 1,
+    zukertortopening: 15
+  }
+}
+{
+  bin: {
+    candidato: 'b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e',
+    riferimento: '2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c'
+  },
+  fastchess: 'a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b',
+  archive: 'e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033',
+  time: '2026-12-29T18:05:39.166Z',
+  head: '5904c1d4291bc90d6a07ffc0336b58e475592825',
+  environment: {
+    node: 'v24.19.0',
+    os: 'win32',
+    version: '10.0.26300',
+    arch: 'x64',
+    cpu: 'AMD Ryzen 7 5800X 8-Core Processor',
+    logical: 16,
+    ram: 34265096192,
+    chess: 'ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f',
+    lock: 'e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273'
+  },
+  files: {
+    'aperture.json': 'c457d42f24d88ee4f6c5f54cc547ae2309d21bd9ac219b9051a9ad7d29b123f2',
+    'aperture.pgn': 'd60d5210ce429926f970f8708837f916c252819fd5380f212ae51f7bf44359fa',
+    'fonte/LICENZA': 'a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499',
+    'fonte/a.tsv': '3282e4c9155289a29224f9a85fba0decb46efa35c2fa5e39662d2ac48fb0f793',
+    'fonte/b.tsv': '1caf6e1d6c95bb98a146d2fbd762aec8509941bc690629a7b32a97a236d7f6e1',
+    'fonte/c.tsv': 'ebae9b555b1d2b9384865f6085ee51c30779aa5d4572d447901b43d173a3f571',
+    'fonte/d.tsv': '1cf4057a8aece94f27bb3f278ad410ee2844831a642364eeceaafa091dbcceda',
+    'fonte/e.tsv': 'c77173d82ed8a4a08605857b2cabf93bdbd18d208c8158c38029ae4fbb6085f7',
+    'piano.json': 'c4c93270ddfed1d32cd82aa4ddc8492f210745b2810b84bfbacb09d9bb5b8814'
+  }
+}
+uscita 0
+
+> node ricerca/selezione/rapporto.mjs verifica
+verifica offline, impronte verificate 20
+PGN 178 V/P/S 97 11 70 punti 102.5
+Pentanomiale [ 6, 3, 55, 8, 17 ] LLR 2.9472473405804993 soglie ± 2.9444389791664403
+Arresto sprt_h1 selezione positiva
+Finali {
+  matto: 167,
+  '50 mosse': 4,
+  'triplice ripetizione': 5,
+  'materiale insufficiente': 2
+} mosse PVS 19905 avvisi 0
+Famiglie 35 riepiloghi confrontati 45
+uscita 0
+
+> git status -sb
+if (git status --porcelain) {throw 'File modificati'}
+git diff --exit-code HEAD
+if ($LASTEXITCODE) {throw 'Differenze'}
+Write-Output 'Ricalcolo senza modifiche'
+## esperimenti/p04-02...origin/esperimenti/p04-02
+Ricalcolo senza modifiche
+uscita 0

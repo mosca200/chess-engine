@@ -22,6 +22,23 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P04-02 · Selezione del bonus per i pedoni passati
+
+Il [rapporto della selezione](runs/P04-02/RAPPORTO.md) documenta l’unica serie, con le [320 aperture preregistrate](runs/P04-02/aperture.json) e il [piano](runs/P04-02/piano.json). Il [grafico](runs/P04-02/llr.svg) e il [CSV per coppia](runs/P04-02/andamento.csv) mostrano il primo superamento della soglia positiva alla 89ª coppia. La decisione sull’integrazione spetta all’orchestratore.
+
+Per controllare la consegna dalla radice del ramo `esperimenti/p04-02`, con Node.js 24.19.0, chess.js 1.4.0 già installato e terminazioni di riga originali, eseguire i tre comandi in lettura. Non servono rete, toolchain, arbitro o motori.
+
+```powershell
+node --test ricerca/selezione/sprt.test.mjs ricerca/selezione/test.mjs
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node ricerca/selezione/aperture.mjs verifica
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node ricerca/selezione/rapporto.mjs verifica
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+```
+
+Il [ricalcolo offline](runs/P04-02/offline.log) rigenera in memoria il libro dalle fonti archiviate, rigioca le mosse dei [PGN](runs/P04-02/partite.pgn) e confronta eventi, orologi, log UCI e risultati. Controlla il LLR senza arrotondamenti dopo ogni coppia e verifica i file ricalcolati contro le [20 impronte](runs/P04-02/SHA256SUMS). La serie è chiusa.
+
 ### P02-06 · Bonus per i pedoni passati
 
 Il [rapporto](runs/P02-06/RAPPORTO.md) presenta l’unica modifica al [valutatore](src/engine/evaluation.cpp), il [costo e le 11 radici note](runs/P02-06/diagnosi.md) e il [pilota da 64 coppie](runs/P02-06/pilota.md). Un pedone passato ottiene 0, 0, 5, 15, 30 o 60 cp dalle traverse relative 2–7. Conta solo il pedone più avanzato del colore sulla colonna. Un avversario lo blocca solo se è un pedone strettamente davanti sulla stessa colonna o su una adiacente. La [prova differenziale](tests/modules/evaluation.cpp) fa parte della suite Release.
