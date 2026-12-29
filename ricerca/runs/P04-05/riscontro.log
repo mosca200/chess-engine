@@ -1,0 +1,186 @@
+> node ricerca/esterno/rapporto.mjs crea
+crea offline, impronte verificate 22
+PGN 192 V/P/S 51 8 133 punti 55
+Risultato % 28.645833333333332 IC 95% [ 21.875, 35.416666666666664 ] confronto vantaggio di Stockfish
+Ranghi [ 250, 9750 ] mezzi punti [ 84, 136 ] campioni 10000
+Coppie per punteggio [ 50, 2, 31, 6, 7 ] riepiloghi 48
+Finali {
+  '50 mosse': 3,
+  matto: 184,
+  'triplice ripetizione': 4,
+  'materiale insufficiente': 1
+} mosse 18016 avvisi PV 4315
+Durata ms 934684.9417 residuo minimo ms 107 fine completed
+uscita 0
+
+> node --test ricerca/esterno/uci.test.mjs
+✔ tracce UCI distinte e avvisi riscontrati sulle varianti di Stockfish (418.052ms)
+✔ rifiuta impostazioni UCI sbagliate o assegnate al motore sbagliato (132.9686ms)
+✔ rifiuta comandi di ponder e avvisi di altra natura (58.7784ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 937.0808
+uscita 0
+
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as file} from 'node:fs'
+import {createHash} from 'node:crypto'
+const dir='ricerca/runs/P04-05/'
+const raw=name=>file(dir+name,'utf8')
+const plan=JSON.parse(raw('piano.json'))
+const report=JSON.parse(raw('risultati.json'))
+const split=name=>raw(name).trim().split(/\r?\n\r?\n(?=\[Event ")/)
+const tag=(s,k)=>s.match(new RegExp('^\\['+k+' "(.*)"\\]','m'))[1]
+const keys=["benonidefense","carokanndefense","catalanopening","dutchdefense","englishopening","frenchdefense","grunfelddefense","italiangame","kingsgambit","kingsindiandefense","nimzoindiandefense","queensgambit","queensindiandefense","ruylopez","siciliandefense","slavdefense"]
+assert.deepEqual(keys,plan.families)
+assert.deepEqual(keys,plan.bootstrap.order)
+const families=split('aperture.pgn').map(s=>tag(s,'Family'))
+const pgn=split('partite.pgn')
+assert.equal(families.length,96)
+assert.equal(pgn.length,192)
+const groups=keys.map(()=>[])
+const colors=[[0,0,0],[0,0,0]]
+const tally=a=>[a[2],a[1],a[0],a[2]+a[1]/2]
+const card=o=>[o.wins,o.draws,o.losses,o.points]
+for(const [i,s] of pgn.entries()){
+  const opening=i>>1
+  assert.equal(+tag(s,'GameId'),i+1)
+  assert.equal(+tag(s,'Round'),opening+1)
+  assert.equal(tag(s,'Event'),'P04-05')
+  assert.equal(tag(s,'Termination'),'normal')
+  const result=tag(s,'Result')
+  assert(s.endsWith(result))
+  const n=['0-1','1/2-1/2','1-0'].indexOf(result)
+  assert(n>=0)
+  const black=Number(tag(s,'Black')==='Andrea')
+  assert.equal(black,i%2)
+  assert.equal(tag(s,'White'),black?'Stockfish':'Andrea')
+  const value=black?2-n:n
+  groups[keys.indexOf(families[opening])].push(value)
+  colors[black][value]++
+}
+for(const [i,o] of [report.white,report.black].entries())assert.deepEqual(tally(colors[i]),card(o))
+assert.deepEqual(tally(colors[0].map((n,i)=>n+colors[1][i])),card(report))
+for(const [i,g] of groups.entries()){
+  assert.equal(g.length,12)
+  const counts=[0,1,2].map(n=>g.filter(x=>x===n).length)
+  assert.equal(report.families[i].family,keys[i])
+  assert.deepEqual(tally(counts),card(report.families[i]))
+}
+// Mulberry32 con prodotti esatti in BigInt e riduzioni modulo 2^32.
+// Ogni indice estrae materialmente tutte le 12 partite, anche se gia' uscito.
+const low=n=>n&0xffffffffn
+let state=54055n
+function index(){
+  state=low(state+0x6d2b79f5n)
+  let a=low((state^(state>>15n))*(state|1n))
+  a=a^low(a+((a^(a>>7n))*(a|61n)))
+  return Number(((a^(a>>14n))*16n)>>32n)
+}
+const frequency=new Uint32Array(385), values=[]
+for(let i=0;i<10000;i++){
+  let h=0
+  for(let j=0;j<16;j++) for(const score of groups[index()]) h+=score
+  frequency[h]++
+  values.push(h)
+}
+assert.deepEqual(values,report.bootstrap.halfPoints)
+function rank(r){
+  for(const [h,count] of frequency.entries())if((r-=count)<=0)return h
+}
+const lo=rank(250),hi=rank(9750)
+assert.deepEqual([lo,hi],report.bootstrap.boundsHalfPoints)
+const verdict=lo===hi?'inconcludente':lo>192?'vantaggio di Andrea':hi<192?'vantaggio di Stockfish':'inconcludente'
+assert.equal(verdict,report.verdict)
+console.log('PGN',pgn.length,'V/P/S e punti',card(report),'colori e famiglie verificati')
+console.log('SHA-256 JSON compatto dei 10000 campioni',createHash('sha256').update(JSON.stringify(values)).digest('hex'))
+console.log('Ranghi 250 e 9750',lo,hi,'su 384, verdetto',verdict)
+
+'@ | node --input-type=module
+PGN 192 V/P/S e punti [ 51, 8, 133, 55 ] colori e famiglie verificati
+SHA-256 JSON compatto dei 10000 campioni a2d66b5629c37fb5e96a9a8047c08223a9e44e731821115566d4954ad38ff99d
+Ranghi 250 e 9750 84 136 su 384, verdetto vantaggio di Stockfish
+uscita 0
+
+> node ricerca/esterno/diagnosi.mjs
+Sconfitte con matto inevitabile all’ultima decisione 133 con mossa unica 80
+Decisione precedente, difese contro matto entro due mosse [
+  {
+    "id": 4,
+    "fen": "rnbq1b1r/pp2p1p1/2p1k1Bp/7Q/5B2/2p5/PPP2RpP/R5K1 b - - 5 15",
+    "tail": [
+      "Kf6",
+      "Bc7+",
+      "Ke6",
+      "Qf5#"
+    ],
+    "replies": [
+      "Bf5",
+      "Ke6"
+    ],
+    "alternatives": 23,
+    "escapes": [
+      "Qd5",
+      "Qd3",
+      "Qd1+",
+      "Qa5"
+    ]
+  },
+  {
+    "id": 122,
+    "fen": "5rk1/4qp1R/4n1p1/rpp1n3/p7/B1P4Q/P1B3PP/5RK1 b - - 5 28",
+    "tail": [
+      "Qe8",
+      "Rh8+",
+      "Kg7",
+      "Qh6#"
+    ],
+    "replies": [
+      "Kg7"
+    ],
+    "alternatives": 34,
+    "escapes": [
+      "Qf6",
+      "Qh4",
+      "f6",
+      "f5",
+      "Nf4",
+      "Nf3+"
+    ]
+  },
+  {
+    "id": 129,
+    "fen": "r1bk4/7q/pP1p4/2pPbPpr/4PP2/2NB4/1P3R2/R2Q2K1 w - - 1 23",
+    "tail": [
+      "b7",
+      "Rh1+",
+      "Kg2",
+      "Qh3#"
+    ],
+    "replies": [
+      "Kg2"
+    ],
+    "alternatives": 45,
+    "escapes": [
+      "Rf3",
+      "Rg2",
+      "Rh2",
+      "Rf1",
+      "Re2",
+      "Rd2",
+      "Rc2",
+      "Qf3",
+      "Qg4",
+      "Qxh5",
+      "Kg2",
+      "Kf1"
+    ]
+  }
+]
+uscita 0
