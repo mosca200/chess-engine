@@ -1,83 +1,69 @@
-# Direzione del progetto · R01
+# Riesame di R01 · Motore e banco di prova
 
-**Incarico attivo `R01` · Refactor completo del motore e degli strumenti di ricerca, con verifica prima e dopo**
+**Incarico attivo `R01-REV1` · Correggere quattro problemi riprodotti nel protocollo UCI e nel banco.**
 
-Sei la chat di sviluppo. Lavora nel repository [mosca200/chess-engine](https://github.com/mosca200/chess-engine), in italiano. **Realizza e verifica il refactor in questa consegna.** Hai un solo incarico articolato in passaggi interni. Procedi autonomamente fino al rapporto e al push. Il direttore mantiene questo file. L’incarico sostituisce le istruzioni di avvio e di attesa dei documenti precedenti.
+Codex in Visual Studio cura sviluppo, test e pubblicazione. Il revisore mantiene questo file. Lavora in italiano su [mosca200/chess-engine](https://github.com/mosca200/chess-engine). Consegna le quattro correzioni e fermati per il riesame.
 
-## Decisione del direttore
+## Esito della review su [469a167](https://github.com/mosca200/chess-engine/commit/469a1678607b6835d2d6080edd58ba1af3806561)
 
-Approvo [T03-04, d5894d7](https://github.com/mosca200/chess-engine/commit/d5894d75ffe76d24f8d91b0f28375b1e92ff30f3) come esperimento concluso con esito negativo. **Archivio il riuso sistematico delle difese.** Conserva l’opzione `ReuseDefense` spenta e riproducibile, senza estensione o replica. Mantieni AlphaBeta predefinito, PVS come riferimento, SogliaConferma senza riuso come controllo sperimentale e tutte le modalità storiche utilizzabili.
+Ho ricostruito le raccolte `parita` e `finale` dai dati pubblicati. Coincidono le risposte deterministiche su 2.240 coppie, 28 coppie con traccia e 290 confronti di confine per raccolta. Ho verificato la continuità fra le due raccolte. Su una compilazione temporanea MSVC x64 dei sorgenti invariati passano anche `modulo_protocol` e [il test UCI](ricerca/tests/uci.mjs) con 92 comandi `go` e 92 risposte `bestmove`. Le controprove sotto coprono casi che questi controlli lasciano aperti.
 
-| Evidenza pubblicata | Decisione |
+Conservo i risultati del [rapporto R01](ricerca/runs/20261224T104958708Z-R01/RAPPORTO.md). Prima dell’esperimento sulla scelta della prima verifica serve poter usare R01 come riferimento e distinguere una conclusione legittima da una ricerca incompleta. Il [mandato R01](https://github.com/mosca200/chess-engine/blob/faa22eb3b97a89ac903e0595096f327a016baee8/ORCHESTRATORE.md) resta nello storico.
+
+## Avvio
+
+Esegui `git status -sb`, `git fetch origin` e `git show origin/main:ORCHESTRATORE.md`. Se l’incarico attivo è cambiato, segnala il cambio e fermati. Aggiorna la copia preservando il lavoro locale. Leggi [stato](ricerca/STATO.md) e [guida](ricerca/README.md). Se `R01-REV1` è già consegnato, restituisci commit e verifiche. Se è in corso, riprendi dal primo controllo aperto.
+
+Prima di correggere il parser conserva un eseguibile separato di `469a167` con configurazione e hash. Per ogni rilievo aggiungi un test che riproduca il problema, registra l’esito iniziale e ripetilo dopo la correzione. Usa copie in memoria o cartelle temporanee per i dati alterati.
+
+## 1 · Alta priorità · Orologio del lato al tratto assente
+
+In [`readGo`](ricerca/src/uci/parser.cpp#L38-L78) il tempo dell’avversario viene ignorato. Se manca il tempo del giocatore al tratto, anche incremento e mosse al controllo lasciano la scadenza al massimo. Senza altri limiti la [sessione](ricerca/src/uci/session.cpp#L61-L81) avvia comunque la ricerca. Ho dovuto inviare `stop` con un timer esterno da 250 ms in tutti e cinque i casi. Esegui ogni `go` separatamente.
+
+| Posizione | Comandi da rifiutare | Controllo valido |
+|---|---|---|
+| `position startpos` | `go btime 1200`, `go winc 30`, `go movestogo 30` | `go wtime 1200` |
+| `position startpos moves e2e4` | `go wtime 1200`, `go binc 30` | `go btime 1200` |
+
+- Se un comando contiene campi di orologio senza il tempo del lato al tratto, accettalo solo se specifica anche `depth`, `nodes`, `movetime` o `infinite`. Negli altri casi con orologio incompleto emetti una diagnostica chiara e un solo `bestmove 0000` senza avviare la ricerca.
+- Verifica il parser e il processo UCI con timeout esterno. Dopo ogni rifiuto invia `isready`, attendi `readyok` e verifica una risposta legale a `go depth 2` sulla stessa posizione, con opzioni invariate. Preserva il tempo residuo zero come valore valido, `go btime 1200 nodes 1` col Bianco, `go infinite` con `stop` e il comportamento di `go` senza parametri.
+
+## 2 · Alta priorità · Posizioni terminali nel confronto
+
+In [`factory().verify`](ricerca/banco/confronto.mjs#L38-L52) il banco pretende il consumo esatto di `go nodes N` anche quando la [radice è già terminale](ricerca/src/search.cpp#L18-L27). A profondità fissa basta invece una riga `info string terminal` per saltare il controllo della profondità. Ho riprodotto entrambi gli errori nella fase `edges` usando la stessa risposta nei due lati del comparatore in memoria.
+
+| Prova | Risultato da accettare |
 |---|---|
-| [T03-03](ricerca/runs/20261223T230937570Z-T03-03-d4/risultati.md) · Su 960 nuove posizioni SogliaConferma risparmia il 2,51% delle visite a d4 rispetto a Soglia. Anche scegliendo perfettamente fra le due rimarrebbe il 3,86% di visite in più di PVS. | Manteniamo il risultato. Rimandiamo l’addestramento su questa sola scelta. |
-| [T03-04](ricerca/runs/20261223T233846980Z-T03-04-d4/risultati.md) · 5.120 ricerche complete. Con il riuso SogliaConferma richiede il 14,36% di visite in più a d4 e l’8,82% di tempo in più. PVS peggiora del 17,47% e del 10,83%. | Il divario si riduce perché PVS peggiora di più. Nessun vantaggio pratico. |
-| In SogliaConferma 510.532 delle 522.013 visite extra sono in quiescenza. In PVS, caso `03SUf`, due risposte tagliano entrambe, ma un figlio costa 14 visite e l’altro 4. | Misurare il costo dell’intera decisione. La sede delle visite aggiuntive non identifica da sola la causa né il tempo CPU. |
+| `7k/6Q1/6K1/8/8/8/8/8 b - - 0 1` | Matto, `bestmove 0000` |
+| `7k/5Q2/6K1/8/8/8/8/8 b - - 0 1` | Stallo, `bestmove 0000` |
+| `7k/8/5KQ1/8/8/8/8/8 w - - 150 76` | Patta automatica per 75 mosse, riserva legale |
 
-**Direzione.** Vogliamo imparare quale verifica migliori la mossa disponibile allo scadere del tempo. Per poterlo misurare occorre separare la scelta della domanda, la ricerca che la risolve e l’uso della risposta. Il refactor riesce se possiamo sostituire una politica senza riscrivere il motore o gli strumenti e possiamo dimostrare cosa sia cambiato. La forza rimane da misurare in partita.
+Per ciascuna FEN prova `go nodes 0`, `go nodes 1`, `go nodes 4096` e `go depth 2`. Verifica zero livelli completati, causa corretta e una sola visita, salvo zero visite a budget nullo. Oggi a 4.096 il banco segnala `Budget di visite inatteso` per tutte e tre.
 
-## 1 · Congela il riferimento prima di modificare i sorgenti
+Come prova negativa prendi la risposta reale a `position startpos` e `go nodes 1`, anteponi `info string terminal stalemate` a entrambe le copie e verificale come `go depth 2`. Oggi passano a profondità zero. Devono fallire. Determina l’esito atteso indipendentemente dalle risposte, usando posizione, storia e regole documentate. Distingui le patte reclamabili da quelle automatiche. Conserva i controlli stretti su profondità e visite per le prove ordinarie.
 
-- Controlla stato e cronologia, esegui `git fetch origin` e leggi `git show origin/main:ORCHESTRATORE.md`. Se è attivo un altro incarico, segnalalo e fermati. Aggiorna la copia preservando il lavoro locale. Se R01 è già concluso restituisci il commit, se è in corso riparti dal primo controllo aperto.
-- Leggi [STATO.md](ricerca/STATO.md), [documentazione](ricerca/README.md), [piano](PROMPT_ALGORITMO.md) e [pilota](laboratorio/RAPPORTO.md). Lavora sul motore in `ricerca/`, sui suoi strumenti, test, build e documentazione, compreso il README principale. Conserva `laboratorio/` come archivio di ricerca e fonte esplicita di dati storici. Non cambiare questo prompt, il piano originale o gli archivi esistenti.
-- Prima della prima riscrittura conserva **separatamente** il binario Release di `d5894d75ffe76d24f8d91b0f28375b1e92ff30f3` e la sua identità. Il [rapporto della suite](ricerca/runs/20261223T233528650Z-T03-04/verifica.json) contiene gli hash. Se serve, ricostruiscilo dai sorgenti esatti in una directory isolata. Verifica toolchain e configurazione e documenta eventuali differenze. Evita confronti fra due percorsi che puntano entrambi al nuovo binario.
-- **Lega build e verifica.** Oggi `verifica.ps1` può avviare i test dei binari già presenti in `build`. Gli hash registrati insieme ai sorgenti non provano che siano stati compilati da quei sorgenti. Fai eseguire la build incrementale corretta o rifiuta una build obsoleta. Registra input, toolchain, configurazione e artefatti all’atto della compilazione. Prova in una copia isolata un file annidato, una modifica successiva di un sorgente e un binario sostituito.
-- Prepara prima il confronto automatico fra due eseguibili UCI. Congela opzioni, FEN, storie, budget, semi, ordine e criteri. Dimostra che rileva una divergenza intenzionale in una copia di una risposta. Esegui i test di partenza. Registra eventuali limiti preesistenti separatamente.
-- Mantieni Windows x64, PowerShell con percorsi contenenti spazi, C++20 Release, Node.js 24 per gli strumenti, un thread di ricerca e TT da 120 MiB. Usa il PC locale, senza servizi esterni necessari al gioco. Procedi per commit piccoli e verificabili con prefisso `R01`. Puoi dividere revisioni e moduli tra agenti con responsabilità separate. Esegui i confronti cronometrati in serie.
+## 3 · Annunci UCI con R01 come riferimento
 
-## 2 · Riorganizza la base C++
+[`checkGreeting`](ricerca/banco/resoconto.mjs#L14-L23) toglie `ProfileSearch` solo da `new`. Dall’[indice finale](ricerca/runs/20261224T104958708Z-R01/finale/grezzi/indice.json) prendi `greetings.identity.new` e usalo sia come `old` sia come `new` in un test della funzione. Due annunci identici falliscono con `Identificazione e opzioni storiche`.
 
-Usa questi confini di responsabilità. Scegli i file adatti al codice reale, evita gerarchie o interfacce che aggiungano lavoro a ogni nodo. Mantieni un solo nucleo di ricerca locale condiviso.
+Accetta due annunci moderni identici e conserva il confronto storico che ammette l’aggiunta di `ProfileSearch`. Verifica che opzioni duplicate, rimosse o con valori predefiniti alterati continuino a causare un errore. Controlla sia l’acquisizione sia la rilettura.
 
-| Area | Risultato da ottenere |
-|---|---|
-| Posizione e regole | Separa conversione FEN e mosse, generazione e legalità, stato reversibile, storia e risultati di partita. Una sola definizione per ogni regola. Preserva ordine legale, chiavi, en passant effettivo, arrocco, promozioni, reclami immediati e con mossa dichiarata, stallo e precedenza del matto. |
-| Valutazione e ordine | Estrai da `search.cpp` valutatore e ordinamento stabile, condividendo le primitive utili. Congela pesi, punteggi, priorità e spareggi. Distingui precedenza per le parità e ordine di visita. |
-| Memoria | Isola accesso e aggiornamento della TT. Distingui un suggerimento legale da un valore riutilizzabile. Preserva generazione, storia, profondità, verso dei limiti, distanze di matto, indice e sostituzione. Evita cambi nella dimensione delle voci che alterino i conteggi. |
-| Ricerca locale | Rendi espliciti ricerca ordinaria, finestra PVS e quiescenza. Mantieni identici contatori, controlli terminali, evasioni complete in scacco, valutazione di arresto, catture, promozioni e reclami su mosse tranquille. Nessuna visita aggiunta passando da ricerca ordinaria a quiescenza. |
-| Decisione alla radice | Separa approfondimento iterativo, stato della decisione e politiche. Rendi leggibile la sequenza **scegli domanda → verifica → applica risposta**. Sposta le condizioni sperimentali oggi sparse su d3/d4 in configurazioni esplicite delle politiche esistenti. Mantieni identico il loro ambito. |
-| Budget e interruzioni | Distingui esito completo, limite inferiore o superiore e interruzione. Una verifica interrotta non restringe intervalli. Pubblica solo decisioni complete, altrimenti conserva quella precedente o la riserva legale. Controlla l’ultima visita disponibile, stop, scadenza, ripartenza e limite di sicurezza. |
-| UCI e diagnostica | Separa parsing, opzioni, gestione della sessione e del thread, risposte e osservatori. Un solo catalogo per nomi e valori predefiniti. Conserva comandi, dati, formati storici, risposta a input errati, un solo `bestmove` per `go`, `isready` e `stop` anche durante la ricerca. Il nucleo non scrive sulle pipe o su disco. |
+## 4 · Risposta a `go mate 1` per ciascun eseguibile
 
-Tieni distinta la situazione disponibile **prima** di una scelta dagli esiti misurati **dopo**. Nelle prove rendi osservabili candidata, finestra, profondità, limiti, budget e lavoro già speso. Una risposta deve permettere di ricostruire valore, tipo di limite, costo e motivo di interruzione. Sfrutta gli osservatori esistenti. Niente copie dell’albero o della TT per ogni nodo.
+In [`examiner`](ricerca/banco/resoconto.mjs#L42-L50) il ruolo `old` impone sempre lo stop esterno. Ho passato a `check('mate', { engine: 'old' }, raw)` il secondo record `raw` dei [dati finali](ricerca/runs/20261224T104958708Z-R01/finale/grezzi/mate.jsonl.gz). R01 rifiuta subito il comando e riparte a d2. Il banco risponde `Comportamento storico inatteso`.
 
-**Verifica architetturale obbligatoria.** Riproduci il medesimo stato subito prima della prima rivale in un caso idoneo. Con lo stesso contratto, Soglia deve proporre la rivale e SogliaConferma la domanda sulla favorita. Esegui le due scelte separatamente con lo stesso risolutore locale, a parità di prefisso, storia e TT. Verifica sia la risposta completa sia l’interruzione senza aggiornamento. Il passaggio fra le due politiche non deve richiedere modifiche al risolutore, alla TT o al trasporto UCI.
+Rendi esplicita nel piano l’attesa per ciascun eseguibile. Per i piani già pubblicati mantieni le attese originali. Copri le tre coppie `timeout/timeout`, `timeout/refused` e `refused/refused`. Una risposta diversa da quella prevista deve fallire. Mantieni i controlli di [diagnostica, stop e ripartenza](ricerca/banco/orologi.mjs#L115-L135).
 
-Caratterizza i limiti preesistenti. Usa un orologio controllabile nei test per far scadere il tempo nell’ultima foglia, separatamente dall’esaurimento esatto del budget di nodi. Controlla con un timeout esterno il caso `go mate 1` che il parser attuale può accettare senza impostare il limite richiesto. Documenta i limiti sulle posizioni morte. Per difetti confermati di scadenza o di input, aggiungi regressioni e una gestione esplicita e sicura in commit correttivi distinti **dopo** la parità del refactor. Ripeti sul binario finale le verifiche interessate e spiega ogni differenza attesa. Mantieni intatti gli oracoli.
+## Verifica e consegna
 
-## 3 · Unifica gli strumenti e conserva la riproducibilità
+1. Mantieni invariati algoritmi, pesi, modalità predefinita, TT e opzioni. Lascia intatti il piano R01, gli archivi, i risultati già pubblicati e questo file. Rinvia nuovi esperimenti e addestramento.
+2. Segui il [README](README.md) per dipendenze, build Release e suite completa. Esegui anche i test del banco interessati. Con un nuovo piano minimo confronta il binario R01 conservato con quello corretto, distinti per file e contenuto. Includi una posizione ordinaria, le tre terminali e il rifiuto di `go mate 1` da entrambi. Congela, acquisisci, genera il rapporto e rileggilo senza eseguibili. Verifica che i casi ordinari coincidano.
+3. Dalla radice verifica che entrambe le raccolte storiche si ricostruiscano byte per byte. Controlla l’esito di ciascun comando.
 
-- Le cartelle `misure/`, `ordine/`, `replica/` e `difese/` ripetono parti di acquisizione, statistiche e controllo. Realizza un solo percorso attivo per configurare e ripetere una prova. Riusa la logica valida. Separa campione e piano congelato, trasporto UCI con timeout e chiusura affidabile, acquisizione, verifica, analisi appaiata e rapporto. Usa questa base sia per l’equivalenza sia per le misure di costo. Evita un quinto insieme di programmi vincolati all’ID o alla profondità di un singolo esperimento.
-- Un manifesto versionato identifica commit, eventuali differenze locali, hash dei binari e dei file necessari, configurazione, ambiente, semi, comandi, calendario e dati. Estendi il rilevamento dei sorgenti e test alle sottocartelle. Elimina dal percorso attivo l’ID fisso in `tests/verifica.mjs`, la scelta implicita dell’ultima cartella e la necessità di ricaricare a catena gli esperimenti precedenti. Una prova deve poter partire da un campione autonomo e rigenerare il resoconto senza rilanciare il motore.
-- Conserva dati grezzi immutabili, risultati derivati e controlli degli hash separati. Prevedi lettura a flusso per le tracce grandi, esclusione dei duplicati e rilevamento di copie troncate, file alterati, configurazioni mescolate e prove mancanti. Verifica gli errori su copie temporanee.
-- Mantieni la ricostruzione **byte per byte** di T02-01C, T03-01, T03-02, T03-03 e T03-04. Attenzione agli hash in `replica/protocollo.mjs` e `difese/piano.mjs`. Se gli strumenti attuali cambiano, crea un comando per verificare gli archivi correnti con gli strumenti originali di `d5894d7` in un’area isolata, confrontando i file storici correnti col riferimento. Usa i byte originali anche su Windows, controllando eventuali conversioni LF/CRLF. Verifica i dati presenti nella copia di lavoro. Nessuna riscrittura dei vecchi risultati o sostituzione degli hash attesi.
-- Aggiorna CMake e gli script PowerShell. Mantieni semplici l’avvio da un clone pulito e i comandi ordinari di compilazione e verifica. Aggiorna entrambi i README con le opzioni effettive, il percorso del binario, una mappa dei moduli, i comandi provati e la distinzione tra ricerca attiva e archivio.
+```powershell
+node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/parita
+node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/finale
+node .\ricerca\banco\test\continuita.mjs 20261224T104958708Z-R01/parita 20261224T104958708Z-R01/finale
+```
 
-## 4 · Dimostra l’equivalenza e misura i costi
-
-Esegui tutti i controlli in Release. Alla prima differenza conserva comando, FEN o sequenza, opzioni e prima divergenza. Risolvi le regressioni e ripeti i controlli interessati.
-
-1. **Suite.** Mantieni tutti i gruppi esistenti, perft, ripristini, confronto con chess.js, minimax esaustivo con e senza TT, test delle domande, arresti, protocollo e PGN. Conserva l’indipendenza dei controlli, compreso il secondo generatore. Aggiungi prove di confine per i moduli estratti e per i casi descritti sopra.
-2. **Confronto fra binari.** Sulle 320 FEN di sviluppo di T03-02 confronta vecchio e nuovo a `go depth 4` nelle cinque modalità storiche, più PVS e SogliaConferma con riuso attivo. Sono 2.240 confronti appaiati. Richiedi zero divergenze per livello su mossa, intervallo o punteggio e visite cumulative, poi sulla decisione finale e su tutti i contatori deterministici disponibili. Verifica le tracce su una selezione fissa che includa `03SUf`, `03eEH`, `022Py` e `02y4j`. Escludi dal confronto esatto solo grandezze dipendenti dall’ambiente quali tempo e memoria osservata.
-3. **Oltre d4.** Prima della raccolta fissa un piccolo insieme riproducibile con entrambi i colori, casi tattici, posizioni ordinarie e storie di ripetizione. Confronta anche d5, limiti in nodi compresi 0 e 1, arresto durante una domanda o una seconda ricerca PVS e due `go` consecutivi. Usa budget deterministici per l’identità. Per orologi reali controlla legalità, risposta unica, recupero, latenza e sforamenti. Non pretendere identità di mosse a scadenze di orologio variabili.
-4. **Prestazioni.** Congela i binari prima della misura. Incrocia PVS e SogliaConferma senza riuso con vecchio e nuovo eseguibile sulle stesse 320 FEN a d4. Quattro repliche per configurazione, 5.120 ricerche, seme `41001`, posti e precedenze bilanciati per FEN come in T03-04. Due processi persistenti preriscaldati fuori campione, una sola ricerca attiva alla volta e nessun altro carico sperimentale in parallelo. Misura da `go` a `bestmove` senza tracce o scritture durante il calcolo. Riporta tempo totale, mediana, p95, memoria e variazione percentuale del rapporto delle somme con intervallo al 95% da 10.000 ricampionamenti appaiati per FEN, repliche unite, seme `123456789`. Fisso un margine pratico del +3% sul tempo totale per ciascun metodo. Intervallo interamente sopra il margine significa regressione da risolvere, estremo superiore entro il margine significa controllo superato, altrimenti esito inconcludente da segnalare. Conserva anche le misure precedenti se correggi il codice. Non ripetere una prova invariata per ottenere un esito favorevole.
-5. **Diagnosi della quiescenza.** Esegui obbligatoriamente il profilo in una sessione separata sulle 320 FEN a d4 per i due metodi senza riuso. Lascialo spento durante il gioco e le misure di tempo. Distingui per livello visite ordinarie, primi ingressi in quiescenza e visite ricorsive, uscite immediate TT, arresti sulla valutazione statica, scacchi ed evasioni, catture e promozioni. Misura la distribuzione del costo di una sequenza tattica e individua dove si concentra il lavoro. Verifica per ogni livello che le visite totali coincidano con la somma di ordinarie, primi ingressi e ricorsive di quiescenza. Scacchi, catture e promozioni sono attributi che possono sovrapporsi. Controlla che la strumentazione non alteri nodi o risposte a profondità fissa. Tieni separati conteggi e tempo CPU. Conserva esempi dettagliati solo per casi rappresentativi.
-6. **Partite di collaudo.** Riusa la sessione UCI e l’arbitro indipendente per far giocare il vecchio e il nuovo binario con PVS identico, su due aperture legali prefissate e a colori invertiti. Quattro partite, 4.096 nodi per mossa, storia completa, una partita per volta. Registra mosse, PGN riletto, causa del termine, errori e timeout. Se raggiungi 200 semimosse senza esito, registra partita incompleta. Queste partite verificano il banco di prova. Non assegnare Elo.
-
-## 5 · Quale architettura merita il prossimo esperimento?
-
-Nel rapporto consegna una raccomandazione motivata, separata dai cambiamenti già eseguiti. Confronta tre direzioni sugli stessi criteri di costo, rischio, beneficio atteso e possibilità di smentirle.
-
-- Ridurre il costo di ogni foglia mantenendo lo stesso albero. Verifica dove pesano generazione legale completa, ordinamento e valutazione. Una scorciatoia deve preservare scacco, stallo e diritti di patta.
-- Imparare il costo complessivo di verifiche alternative dallo stesso stato, inclusi tentativi falliti, variazioni della TT e seguito tattico. Una conferma riuscita può costare più della linea che sostituisce.
-- Imparare dai risultati di partite proprie con un valutatore incrementale piccolo, comune a PVS e Soglia. Stimare il guadagno a tempo uguale dopo aver addebitato l’inferenza.
-
-Per la direzione consigliata specifica **un solo esperimento successivo**, controllo semplice, dati necessari, rischio di contaminazione, costo stimato sul PC e condizione per abbandonarlo. La mia ipotesi centrale è che il valore di una verifica dipenda dalla mossa che rimane disponibile alla scadenza. Prima di addestrare un selettore servirà provare due azioni dallo stesso prefisso, con storia, TT e budget equivalenti, poi misurare quante volte cambia la decisione e quanto potrebbe guadagnare una scelta perfetta. Evita di attribuire al modello informazioni note solo dopo la scelta.
-
-Il [valore di un passo di ricerca](https://ijcai.org/proceedings/1989/53), le [euristiche per trovare tagli economici](https://ijcai.org/proceedings/2009/89) e la [stima del lavoro di prova](https://www.ijcai.org/proceedings/2024/774) hanno precedenti. Sono spunti per esperimenti negli scacchi. **Non introdurre in R01 nuovi algoritmi di gioco, potature, pesi, addestramenti o campagne Elo.** L’obiettivo di forza richiederà confronti separati su posizioni nuove e partite appaiate a parità di risorse.
-
-## Consegna su Git
-
-Salva in `ricerca/runs/<id>/` risultati, manifesti, log essenziali, dati compressi e PGN. Evita binari, dipendenze, copie delle vecchie raccolte e tracce ridondanti. Aggiorna `ricerca/STATO.md` con mappa prima/dopo, comandi effettivi, matrice atteso/osservato, anomalie, misure, limiti, raccomandazione e modo di ripristinare il riferimento. Verifica una ricostruzione dei risultati e l’integrità degli archivi.
-
-Controlla il diff e lo stato Git. Pubblica i soli commit pertinenti su `origin/main` senza forzare né sovrascrivere cambiamenti altrui. Verifica l’hash remoto. Restituisci link all’intervallo di commit, al rapporto e alla prima eventuale verifica aperta. Se rimane un blocco, documenta prove e stato senza dichiarare il refactor completato. **Fermati per il riesame del direttore.**
+Aggiorna `ricerca/STATO.md` e la guida con i comportamenti verificati. In `ricerca/runs/<id>/` conserva comandi, hash, risultati prima e dopo e log essenziali. Pubblica solo i file pertinenti con commit `R01-REV1` su `origin/main`, senza forzare. Verifica l’hash remoto e restituisci il link ai commit, l’esito dei quattro punti e gli eventuali controlli aperti. **Fermati per la review.**
