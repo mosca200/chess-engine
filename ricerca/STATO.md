@@ -1,3 +1,13 @@
+# P02-03 · Prove concluse nel livello PVS interrotto
+
+**29 dicembre 2026. Segnale sotto soglia, consegna per il riesame.** [Mandato 7691ea3](https://github.com/mosca200/chess-engine/blob/7691ea362281238e6a5d494820f3135a00f40487/ORCHESTRATORE.md) · [Rapporto](runs/P02-03/RAPPORTO.md) · [Guida](README.md#p02-03--prove-concluse-nel-livello-pvs-interrotto)
+
+Ramo `esperimenti/p02-03` dalla stabile 5fc9244 al commit del mandato. Nessuna integrazione dei rami Scudo o dei confronti esterni. [Codice e piano](https://github.com/mosca200/chess-engine/commit/31bb84428e705cbc75035959a6d722e48648bb26) e [congelamento](https://github.com/mosca200/chess-engine/commit/a491ea2d5fa94cf7c6659df53974a2c62508baf8) prima delle ricerche.
+
+- Osservatore PVS attivabile nel banco. Nessun cambiamento alla mossa pubblicata, al punteggio o alla profondità. Suite Release superata con sei alberi esaustivi. Parità delle tracce su 400 radici a 65.536 nodi.
+- [Acquisizione](https://github.com/mosca200/chess-engine/commit/8ec2da1e76eba97586e641602fbc38a388e4a917) con 24 alternative, 7 basate solo sulla prova stretta e 17 sul figlio completo. Le 48 ricerche AlphaBeta della stabile stimano 2 miglioramenti, 1 peggioramento, 21 cambi sotto soglia e 0 incerti. Saldo +0,25 per 100 anche nel caso peggiore. Concordanza tattica da 176 a 177 su 200.
+- [Riscontro locale](https://github.com/mosca200/chess-engine/commit/e067c37846080e7c945e584eb5faf4defc936110) sulle 65 risposte decisive e [ricalcolo offline](runs/P02-03/offline.log) riusciti. Nessuna nuova campagna di partite o conclusione sulla forza di gioco. Regola e campione invariati.
+
 # P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 **29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)

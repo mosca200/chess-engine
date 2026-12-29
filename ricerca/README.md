@@ -22,6 +22,22 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P02-03 · Prove concluse nel livello PVS interrotto
+
+Sul ramo `esperimenti/p02-03` l'[osservatore](src/engine/evidence.hpp) è spento per impostazione iniziale. Il banco avvia la versione sperimentale con `--p02-03`. In PVS aggiunge una sola riga `info string p0203` prima del risultato. Mossa, punteggio e profondità pubblicati restano quelli dell'ultima decisione completa. L'alternativa richiede un livello successivo interrotto per nodi e un limite inferiore di una rivale strettamente superiore al limite superiore della scelta pubblicata.
+
+[Rapporto](runs/P02-03/RAPPORTO.md) · [Piano](runs/P02-03/piano.json) · [Formato e comandi](runs/P02-03/comandi.md) · [Banco](limiti)
+
+Il saldo di +0,25 scelte per 100 non raggiunge la soglia per ulteriori verifiche. Per riprodurre le verifiche offline con Node e chess.js, dalla radice e senza avviare i motori, eseguire i comandi seguenti.
+
+```powershell
+node --test ricerca/limiti/analisi.test.mjs ricerca/limiti/prove.test.mjs
+node ricerca/limiti/impronte.mjs verifica
+node ricerca/limiti/base.mjs verifica
+node ricerca/limiti/riesame.mjs verifica
+node ricerca/runs/P02-03/riscontro.mjs verifica
+```
+
 ### P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 Il [rapporto](runs/P04-05/RAPPORTO.md) presenta l’unica serie da 96 coppie a 2 s + 20 ms per mossa. Andrea ottiene **55/192 (28,646%)** contro Stockfish 19 con `UCI_Elo=1800`. L’intervallo al 95% dal 21,875% al 35,417% indica un vantaggio di Stockfish a questa impostazione. Il campione è esplorativo e non stima l’Elo assoluto.
