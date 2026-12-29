@@ -1,0 +1,54 @@
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {loadPlan,calendar,positions} from './ricerca/banco/piano.mjs'
+const sha=data=>createHash('sha256').update(data).digest('hex')
+const file='ricerca/banco/piani/p01-01.json'
+const {plan,sample}=loadPlan(file)
+const r=loadPlan('ricerca/banco/piani/r01.json')
+assert.deepEqual(sample,r.sample)
+const expected=r.plan
+expected.version=3
+expected.title='P01-01'
+expected.reference={commit:'a2f1619fb12c3de564ec996d4d891dbabef84120',sha256:'583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3'}
+expected.catalogs={old:'modern',new:'modern'}
+expected.phases={confronto:['identity','trace','edges','mate','time']}
+for(const k of ['clocks','games','profile'])delete expected[k]
+expected.mate.expect={old:'refused',new:'refused'}
+expected.time.seed=51001
+expected.time.marginPercent=0
+assert.deepEqual(plan,expected)
+assert.equal(sha(read(plan.origin.file)),plan.origin.sha256)
+const original=JSON.parse(read(plan.origin.file)).config.cases
+assert.deepEqual(sample,original.map(item=>Object.fromEntries(plan.origin.fields.map(k=>[k,item[k]]))))
+const inputs=positions(plan,sample)
+for(const item of original) assert.deepEqual(inputs.get(item.id).legal,item.legal)
+const schedule=calendar(plan,sample,plan.phases.confronto)
+const counts=Object.fromEntries(Object.entries(schedule).map(([k,v])=>[k,v.length]))
+const digest=sha(JSON.stringify(schedule))
+console.log('Piano',sha(read(file)))
+console.log('Campione',sample.length,plan.groups,sha(read('ricerca/banco/campioni/sviluppo.jsonl')))
+console.log('Calendario',digest,counts)
+assert.equal(digest,'ce58c2320908353b7319cf985dfab170aaef2a205b0ae8741a65830be5c13566')
+assert.deepEqual(counts,{identity:2240,trace:28,edges:290,mate:2,warmup:8,time:5120})
+for(const x of schedule.time)assert(!plan.configurations[x.code].reuse)
+console.log('Bootstrap',plan.time.bootstrap)
+'@ | node --input-type=module
+Piano 3a94f1a79f8ae00c389227155c52e6c87ae658d49eb0ddcf27e855ab73d2bb0e
+Campione 320 { breve: 160, lunga: 160 } b90c248484ddedf1d0523c79427838b270170252e345815f555f055bfb9901b4
+Calendario ce58c2320908353b7319cf985dfab170aaef2a205b0ae8741a65830be5c13566 {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  warmup: 8,
+  time: 5120
+}
+Bootstrap {
+  seed: 123456789,
+  resamples: 10000,
+  percentile: [ 0.025, 0.975 ],
+  unit: 'id ASCII, common draws, sum ns across all rounds'
+}
+uscita 0

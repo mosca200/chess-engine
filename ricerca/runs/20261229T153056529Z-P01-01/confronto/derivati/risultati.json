@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "digest": "c3f3e0adf4f00507ac66ec227122460375f7becec2ef4dafba621a2b4ca7df45",
+  "stage": "confronto",
+  "rows": {
+    "identity": 2240,
+    "trace": 28,
+    "edges": 290,
+    "mate": 2,
+    "warmup": 8,
+    "time": 5120
+  },
+  "differences": 0,
+  "identity": {
+    "AlphaBeta": {
+      "pairs": 320,
+      "nodes": 5541942,
+      "qnodes": 5071028,
+      "tthits": 259497,
+      "evaluations": 4228692,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    },
+    "PVS": {
+      "pairs": 320,
+      "nodes": 4448713,
+      "qnodes": 3975114,
+      "tthits": 229947,
+      "evaluations": 3334877,
+      "probes": 125995,
+      "researches": 2343,
+      "decisions": 1280,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    },
+    "Soglia": {
+      "pairs": 320,
+      "nodes": 4720500,
+      "qnodes": 4207298,
+      "tthits": 280047,
+      "evaluations": 3527869,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1154,
+      "questions": 50401,
+      "interrupted": 0
+    },
+    "SogliaU3": {
+      "pairs": 320,
+      "nodes": 4721170,
+      "qnodes": 4207961,
+      "tthits": 280016,
+      "evaluations": 3528748,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1154,
+      "questions": 50401,
+      "interrupted": 0
+    },
+    "SogliaConferma": {
+      "pairs": 320,
+      "nodes": 4680059,
+      "qnodes": 4160379,
+      "tthits": 282987,
+      "evaluations": 3488595,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1094,
+      "questions": 50648,
+      "interrupted": 0
+    },
+    "PVS+": {
+      "pairs": 320,
+      "nodes": 5039629,
+      "qnodes": 4566927,
+      "tthits": 218674,
+      "evaluations": 3887137,
+      "probes": 127130,
+      "researches": 2413,
+      "decisions": 1280,
+      "open": 0,
+      "questions": 0,
+      "interrupted": 0
+    },
+    "SogliaConferma+": {
+      "pairs": 320,
+      "nodes": 5202072,
+      "qnodes": 4670911,
+      "tthits": 288399,
+      "evaluations": 3966199,
+      "probes": 0,
+      "researches": 0,
+      "decisions": 1280,
+      "open": 1094,
+      "questions": 51056,
+      "interrupted": 0
+    }
+  },
+  "traces": [
+    {
+      "id": "03SUf",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "03SUf",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2520
+    },
+    {
+      "id": "03SUf",
+      "code": "Soglia",
+      "questions": 106,
+      "candidates": 106,
+      "defenses": 0
+    },
+    {
+      "id": "03SUf",
+      "code": "SogliaU3",
+      "questions": 106,
+      "candidates": 106,
+      "defenses": 0
+    },
+    {
+      "id": "03SUf",
+      "code": "SogliaConferma",
+      "questions": 107,
+      "candidates": 106,
+      "defenses": 1777
+    },
+    {
+      "id": "03SUf",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2510
+    },
+    {
+      "id": "03SUf",
+      "code": "SogliaConferma+",
+      "questions": 107,
+      "candidates": 106,
+      "defenses": 1775
+    },
+    {
+      "id": "03eEH",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "03eEH",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2078
+    },
+    {
+      "id": "03eEH",
+      "code": "Soglia",
+      "questions": 109,
+      "candidates": 94,
+      "defenses": 0
+    },
+    {
+      "id": "03eEH",
+      "code": "SogliaU3",
+      "questions": 109,
+      "candidates": 94,
+      "defenses": 0
+    },
+    {
+      "id": "03eEH",
+      "code": "SogliaConferma",
+      "questions": 109,
+      "candidates": 94,
+      "defenses": 2452
+    },
+    {
+      "id": "03eEH",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 2078
+    },
+    {
+      "id": "03eEH",
+      "code": "SogliaConferma+",
+      "questions": 174,
+      "candidates": 94,
+      "defenses": 5042
+    },
+    {
+      "id": "022Py",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "022Py",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1903
+    },
+    {
+      "id": "022Py",
+      "code": "Soglia",
+      "questions": 136,
+      "candidates": 84,
+      "defenses": 0
+    },
+    {
+      "id": "022Py",
+      "code": "SogliaU3",
+      "questions": 136,
+      "candidates": 84,
+      "defenses": 0
+    },
+    {
+      "id": "022Py",
+      "code": "SogliaConferma",
+      "questions": 136,
+      "candidates": 84,
+      "defenses": 2520
+    },
+    {
+      "id": "022Py",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1768
+    },
+    {
+      "id": "022Py",
+      "code": "SogliaConferma+",
+      "questions": 133,
+      "candidates": 84,
+      "defenses": 2390
+    },
+    {
+      "id": "02y4j",
+      "code": "AlphaBeta",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 0
+    },
+    {
+      "id": "02y4j",
+      "code": "PVS",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1399
+    },
+    {
+      "id": "02y4j",
+      "code": "Soglia",
+      "questions": 66,
+      "candidates": 66,
+      "defenses": 0
+    },
+    {
+      "id": "02y4j",
+      "code": "SogliaU3",
+      "questions": 66,
+      "candidates": 66,
+      "defenses": 0
+    },
+    {
+      "id": "02y4j",
+      "code": "SogliaConferma",
+      "questions": 67,
+      "candidates": 66,
+      "defenses": 1247
+    },
+    {
+      "id": "02y4j",
+      "code": "PVS+",
+      "questions": 0,
+      "candidates": 0,
+      "defenses": 1399
+    },
+    {
+      "id": "02y4j",
+      "code": "SogliaConferma+",
+      "questions": 67,
+      "candidates": 66,
+      "defenses": 1247
+    }
+  ],
+  "edges": {
+    "commands": {
+      "go depth 5": {
+        "pairs": 56,
+        "nodes": 576648,
+        "qnodes": 481088,
+        "tthits": 31923,
+        "evaluations": 453489,
+        "probes": 3716,
+        "researches": 38,
+        "decisions": 280,
+        "open": 108,
+        "questions": 2763,
+        "interrupted": 0
+      },
+      "go nodes 0": {
+        "pairs": 56,
+        "nodes": 0,
+        "qnodes": 0,
+        "tthits": 0,
+        "evaluations": 0,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 1": {
+        "pairs": 56,
+        "nodes": 56,
+        "qnodes": 0,
+        "tthits": 0,
+        "evaluations": 32,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 4096": {
+        "pairs": 112,
+        "nodes": 458752,
+        "qnodes": 326196,
+        "tthits": 25516,
+        "evaluations": 295398,
+        "probes": 6972,
+        "researches": 44,
+        "decisions": 552,
+        "open": 212,
+        "questions": 5116,
+        "interrupted": 64
+      },
+      "go nodes 3": {
+        "pairs": 1,
+        "nodes": 3,
+        "qnodes": 2,
+        "tthits": 0,
+        "evaluations": 1,
+        "probes": 1,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 12": {
+        "pairs": 2,
+        "nodes": 24,
+        "qnodes": 20,
+        "tthits": 0,
+        "evaluations": 16,
+        "probes": 1,
+        "researches": 1,
+        "decisions": 1,
+        "open": 1,
+        "questions": 9,
+        "interrupted": 1
+      },
+      "go nodes 62": {
+        "pairs": 1,
+        "nodes": 62,
+        "qnodes": 51,
+        "tthits": 0,
+        "evaluations": 30,
+        "probes": 15,
+        "researches": 2,
+        "decisions": 1,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 10": {
+        "pairs": 1,
+        "nodes": 10,
+        "qnodes": 9,
+        "tthits": 0,
+        "evaluations": 9,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 1,
+        "interrupted": 1
+      },
+      "go nodes 155": {
+        "pairs": 1,
+        "nodes": 155,
+        "qnodes": 110,
+        "tthits": 2,
+        "evaluations": 109,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 3,
+        "open": 2,
+        "questions": 29,
+        "interrupted": 1
+      },
+      "go nodes 388": {
+        "pairs": 1,
+        "nodes": 388,
+        "qnodes": 288,
+        "tthits": 78,
+        "evaluations": 216,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 3,
+        "open": 2,
+        "questions": 35,
+        "interrupted": 1
+      },
+      "go nodes 20": {
+        "pairs": 1,
+        "nodes": 20,
+        "qnodes": 19,
+        "tthits": 0,
+        "evaluations": 19,
+        "probes": 0,
+        "researches": 0,
+        "decisions": 0,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      },
+      "go nodes 21": {
+        "pairs": 2,
+        "nodes": 42,
+        "qnodes": 40,
+        "tthits": 0,
+        "evaluations": 40,
+        "probes": 19,
+        "researches": 0,
+        "decisions": 2,
+        "open": 0,
+        "questions": 0,
+        "interrupted": 0
+      }
+    },
+    "consecutive": 56,
+    "targeted": [
+      {
+        "id": "infilata",
+        "code": "PVS",
+        "go": "go nodes 3",
+        "expect": "probe",
+        "move": "a1d1",
+        "depth": 0,
+        "nodes": 3,
+        "interrupted": 0
+      },
+      {
+        "id": "infilata",
+        "code": "PVS",
+        "go": "go nodes 12",
+        "expect": "research",
+        "move": "a1d1",
+        "depth": 0,
+        "nodes": 12,
+        "interrupted": 0
+      },
+      {
+        "id": "promozione",
+        "code": "PVS",
+        "go": "go nodes 62",
+        "expect": "research",
+        "move": "c7c8r",
+        "depth": 1,
+        "nodes": 62,
+        "interrupted": 0
+      },
+      {
+        "id": "infilata",
+        "code": "Soglia",
+        "go": "go nodes 10",
+        "expect": "question",
+        "move": "a1d1",
+        "depth": 0,
+        "nodes": 10,
+        "interrupted": 1
+      },
+      {
+        "id": "promozione",
+        "code": "Soglia",
+        "go": "go nodes 12",
+        "expect": "question",
+        "move": "c7c8r",
+        "depth": 1,
+        "nodes": 12,
+        "interrupted": 1
+      },
+      {
+        "id": "pedoni",
+        "code": "SogliaConferma",
+        "go": "go nodes 155",
+        "expect": "question",
+        "move": "c2d3",
+        "depth": 3,
+        "nodes": 155,
+        "interrupted": 1
+      },
+      {
+        "id": "pedoni",
+        "code": "SogliaConferma+",
+        "go": "go nodes 388",
+        "expect": "question",
+        "move": "c2d3",
+        "depth": 3,
+        "nodes": 388,
+        "interrupted": 1
+      },
+      {
+        "id": "inizio",
+        "code": "AlphaBeta",
+        "go": "go nodes 20",
+        "expect": "d0",
+        "move": "b1c3",
+        "depth": 0,
+        "nodes": 20,
+        "interrupted": 0
+      },
+      {
+        "id": "inizio",
+        "code": "AlphaBeta",
+        "go": "go nodes 21",
+        "expect": "d1",
+        "move": "b1c3",
+        "depth": 1,
+        "nodes": 21,
+        "interrupted": 0
+      },
+      {
+        "id": "inizio",
+        "code": "PVS",
+        "go": "go nodes 21",
+        "expect": "d1",
+        "move": "b1c3",
+        "depth": 1,
+        "nodes": 21,
+        "interrupted": 0
+      }
+    ]
+  },
+  "mate": {
+    "old": {
+      "go": "go mate 1",
+      "timeoutMs": 250,
+      "forcedStop": false,
+      "elapsedMs": 0.1707,
+      "depth": 0,
+      "rejected": true,
+      "recoveryMove": "b1c3"
+    },
+    "new": {
+      "go": "go mate 1",
+      "timeoutMs": 250,
+      "forcedStop": false,
+      "elapsedMs": 0.1277,
+      "depth": 0,
+      "rejected": true,
+      "recoveryMove": "b1c3"
+    }
+  },
+  "costs": {
+    "positions": 320,
+    "searches": 5120,
+    "pairs": 2560,
+    "rounds": 4,
+    "processPeakBytes": {
+      "old": 130711552,
+      "new": 130686976
+    },
+    "bootstrap": {
+      "seed": 123456789,
+      "resamples": 10000,
+      "percentile": [
+        0.025,
+        0.975
+      ],
+      "unit": "id ASCII, common draws, sum ns across all rounds"
+    },
+    "marginPercent": 0,
+    "methods": [
+      {
+        "code": "PVS",
+        "old": {
+          "count": 1280,
+          "medianMs": 17.807,
+          "p95Ms": 52.9627,
+          "totalNs": 27398465500,
+          "totalMs": 27398.4655,
+          "meanMs": 21.405051171874998
+        },
+        "new": {
+          "count": 1280,
+          "medianMs": 12.54255,
+          "p95Ms": 45.6992,
+          "totalNs": 21105380100,
+          "totalMs": 21105.3801,
+          "meanMs": 16.488578203124998
+        },
+        "delta": {
+          "count": 1280,
+          "medianMs": -4.6318,
+          "p95Ms": -1.0416,
+          "totalNs": -6293085400,
+          "totalMs": -6293.0854,
+          "meanMs": -4.91647296875,
+          "faster": 1280,
+          "equal": 0,
+          "slower": 0
+        },
+        "perFen": {
+          "count": 320,
+          "medianMs": -4.6084625,
+          "p95Ms": -1.039975,
+          "faster": 320,
+          "equal": 0,
+          "slower": 0
+        },
+        "roundDeltaMs": [
+          -1579.2209,
+          -1575.1613,
+          -1585.1447,
+          -1553.5585
+        ],
+        "nodesPerPass": 4448713,
+        "qnodesPerPass": 3975114,
+        "percent": -22.968751297403863,
+        "ci95": [
+          -24.441544414118788,
+          -21.590146261946508
+        ],
+        "verdict": "superato"
+      },
+      {
+        "code": "SogliaConferma",
+        "old": {
+          "count": 1280,
+          "medianMs": 18.0086,
+          "p95Ms": 52.8652,
+          "totalNs": 28467933300,
+          "totalMs": 28467.9333,
+          "meanMs": 22.240572890625
+        },
+        "new": {
+          "count": 1280,
+          "medianMs": 12.74515,
+          "p95Ms": 44.2158,
+          "totalNs": 22078087700,
+          "totalMs": 22078.0877,
+          "meanMs": 17.248506015625
+        },
+        "delta": {
+          "count": 1280,
+          "medianMs": -4.70705,
+          "p95Ms": -1.016,
+          "totalNs": -6389845600,
+          "totalMs": -6389.8456,
+          "meanMs": -4.992066875,
+          "faster": 1279,
+          "equal": 0,
+          "slower": 1
+        },
+        "perFen": {
+          "count": 320,
+          "medianMs": -4.7096125,
+          "p95Ms": -1.0499,
+          "faster": 320,
+          "equal": 0,
+          "slower": 0
+        },
+        "roundDeltaMs": [
+          -1612.4797,
+          -1582.0773,
+          -1599.0165,
+          -1596.2721
+        ],
+        "nodesPerPass": 4680059,
+        "qnodesPerPass": 4160379,
+        "percent": -22.44576567137032,
+        "ci95": [
+          -23.853204692974966,
+          -21.109866468359808
+        ],
+        "verdict": "superato"
+      }
+    ]
+  }
+}

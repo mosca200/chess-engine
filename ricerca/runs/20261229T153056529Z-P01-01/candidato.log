@@ -1,0 +1,97 @@
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\compila.ps1
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+LLD 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3) (compatible with GNU linkers)
+cmake version 4.5.2
+1.13.2
+-- The CXX compiler identification is Clang 23.1.8
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: ./ricerca/.tools/llvm-mingw-20261215-ucrt-x86_64/bin/clang++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: ./ricerca/build
+[0/2] Re-checking globbed directories...
+[1/2] Cleaning all built files...
+Cleaning... 13 files.
+[0/2] Re-checking globbed directories...
+[1/38] Building CXX object CMakeFiles/scacchi.dir/src/board.cpp.obj
+[2/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/decision.cpp.obj
+[3/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/evaluation.cpp.obj
+[4/38] Building CXX object CMakeFiles/scacchi.dir/src/engine/local.cpp.obj
+[5/38] Building CXX object CMakeFiles/scacchi.dir/src/position/legal.cpp.obj
+[6/38] Building CXX object CMakeFiles/scacchi.dir/src/position/notation.cpp.obj
+[7/38] Building CXX object CMakeFiles/scacchi.dir/src/position/result.cpp.obj
+[8/38] Building CXX object CMakeFiles/scacchi.dir/src/search.cpp.obj
+[9/38] Linking CXX static library libscacchi.a
+[10/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/observers.cpp.obj
+[11/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/options.cpp.obj
+[12/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/output.cpp.obj
+[13/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/parser.cpp.obj
+[14/38] Building CXX object CMakeFiles/protocollo.dir/src/uci/session.cpp.obj
+[15/38] Linking CXX static library libprotocollo.a
+[16/38] Building CXX object CMakeFiles/motore.dir/src/uci.cpp.obj
+[17/38] Building CXX object CMakeFiles/regole.dir/tests/regole.cpp.obj
+[18/38] Building CXX object CMakeFiles/minimax.dir/tests/minimax.cpp.obj
+[19/38] Building CXX object CMakeFiles/controllo.dir/tests/controllo.cpp.obj
+[20/38] Building CXX object CMakeFiles/modulo_budget.dir/tests/modules/budget.cpp.obj
+[21/38] Building CXX object CMakeFiles/modulo_decision.dir/tests/modules/decision.cpp.obj
+[22/38] Building CXX object CMakeFiles/modulo_memory.dir/tests/modules/memory.cpp.obj
+[23/38] Building CXX object CMakeFiles/modulo_order.dir/tests/modules/order.cpp.obj
+[24/38] Building CXX object CMakeFiles/modulo_position.dir/tests/modules/position.cpp.obj
+[25/38] Building CXX object CMakeFiles/modulo_profile.dir/tests/modules/profile.cpp.obj
+[26/38] Building CXX object CMakeFiles/modulo_protocol.dir/tests/modules/protocol.cpp.obj
+[27/38] Linking CXX executable motore.exe
+[28/38] Linking CXX executable regole.exe
+[29/38] Linking CXX executable minimax.exe
+[30/38] Linking CXX executable controllo.exe
+[31/38] Linking CXX executable modulo_budget.exe
+[32/38] Linking CXX executable modulo_decision.exe
+[33/38] Linking CXX executable modulo_memory.exe
+[34/38] Linking CXX executable modulo_order.exe
+[35/38] Linking CXX executable modulo_position.exe
+[36/38] Linking CXX executable modulo_profile.exe
+[37/38] Linking CXX executable modulo_protocol.exe
+Dipendenze motore.exe KERNEL32.dll api-ms-win-crt-stdio-l1-1-0.dll api-ms-win-crt-locale-l1-1-0.dll api-ms-win-crt-runtime-l1-1-0.dll api-ms-win-crt-heap-l1-1-0.dll api-ms-win-crt-private-l1-1-0.dll api-ms-win-crt-string-l1-1-0.dll api-ms-win-crt-math-l1-1-0.dll api-ms-win-crt-environment-l1-1-0.dll api-ms-win-crt-time-l1-1-0.dll api-ms-win-crt-multibyte-l1-1-0.dll api-ms-win-crt-convert-l1-1-0.dll api-ms-win-crt-filesystem-l1-1-0.dll
+SHA-256 motore.exe fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8
+Registro .\ricerca\build\provenienza.json
+uscita 0
+
+> .\ricerca\build\modulo_order.exe
+Seme 51001, posizioni generate distinte 1536, bianco 762, nero 774
+OK ordine stabile, liste 9293, mosse 380363, posizioni invariate, scambio a pari merito rilevato
+uscita 0
+
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as read, existsSync} from 'node:fs'
+import {verifyBuild, hash} from './ricerca/build-tools/provenienza.mjs'
+const json=f=>JSON.parse(read(f))
+const old=json('ricerca/runs/20261229T153056529Z-P01-01/build-old.json'), n=verifyBuild()
+const suite='ricerca/runs/P01-01-suite'
+assert.deepEqual(n,json(suite+'/build.json'))
+const report=json(suite+'/verifica.json')
+assert(report.ok && report.tests.every(t=>t.code===0 && !t.signal))
+for(const field of ['toolchain','versions','sourceDateEpoch','dll','node']) assert.deepEqual(n[field],old[field],field)
+const added='tests/modules/order.cpp'
+const cfg=structuredClone(n.configuration)
+cfg.units=cfg.units.filter(u=>u!==added)
+assert.deepEqual(cfg,old.configuration)
+const delta=Array.from(new Set([...Object.keys(n.inputs),...Object.keys(old.inputs)])).filter(f=>old.inputs[f]!==n.inputs[f]).sort()
+assert.deepEqual(delta,['src/engine/order.hpp',added])
+const orig=hash('ricerca/.tools/p01-01/old.exe'), candidate=hash('ricerca/build/motore.exe')
+assert.equal(orig,'583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3')
+assert.equal(orig,old.artifacts['build/motore.exe'])
+assert.notEqual(orig,candidate)
+assert(!existsSync('ricerca/runs/20261229T153056529Z-P01-01/confronto'))
+console.log('old',orig,'new',candidate)
+console.log('Input',Object.keys(old.inputs).length,Object.keys(n.inputs).length,delta)
+console.log('Registro new',hash(suite+'/build.json'))
+console.log('Suite',report.id,report.tests.length,'gruppi OK',hash(suite+'/verifica.json'))
+'@ | node --input-type=module
+old 583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3 new fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8
+Input 55 56 [ 'src/engine/order.hpp', 'tests/modules/order.cpp' ]
+Registro new 3986ccfd38473e851f3ca5f3056ef9d124d24a62dc0ba4749e5cef81d3b73026
+Suite P01-01-suite 12 gruppi OK 0b3f9c170f65138d539f566711076d75fcced3cb79285cf09ff1afced04989dd
+uscita 0
