@@ -22,6 +22,23 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P04-04 · Replica indipendente del bonus per i pedoni passati
+
+Il [rapporto della replica](runs/P04-04/RAPPORTO.md) descrive l’unica serie di 288 coppie su nove famiglie nuove. Il [calendario](runs/P04-04/aperture.json) distingue i prefissi di catalogo dalle continuazioni aggiunte. Il [piano](runs/P04-04/piano.json) fissa l’ordine delle famiglie e l’unico criterio di decisione. Sono disponibili [tabelle per colore e famiglia](runs/P04-04/risultati.md) e [10.000 campioni bootstrap](runs/P04-04/bootstrap.csv).
+
+Per ripetere la verifica sul ramo `esperimenti/p04-04`, dalla radice con Node.js 24.19.0, chess.js 1.4.0 già installato e terminazioni di riga originali, usare i seguenti comandi in lettura. Non servono rete, toolchain, arbitro o motori.
+
+```powershell
+node --test ricerca/conferma/replica/aperture.test.mjs ricerca/conferma/replica/statistiche.test.mjs
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node ricerca/conferma/replica/aperture.mjs verifica
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node ricerca/conferma/replica/rapporto.mjs verifica
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+```
+
+Il [ricalcolo offline](runs/P04-04/offline.log) ricostruisce le aperture, verifica la [separazione](runs/P04-04/separazione.json) e confronta PGN, eventi, log UCI e orologi. Il calcolo statistico considera solo le partite della replica. Serie conclusa, integrazione riservata all’orchestratore.
+
 ### P04-03 · Conferma del bonus per i pedoni passati
 
 Il [rapporto](runs/P04-03/RAPPORTO.md) documenta la serie fissa da 288 coppie. Il [calendario](runs/P04-03/aperture.json) distingue i prefissi di catalogo dalle continuazioni aggiunte. Il [piano](runs/P04-03/piano.json) fissa l’unico criterio di conferma. Le [tabelle per colore e famiglia](runs/P04-03/risultati.md) e i [campioni bootstrap](runs/P04-03/bootstrap.csv) consentono il riscontro dei risultati.

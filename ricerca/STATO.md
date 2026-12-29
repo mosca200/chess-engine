@@ -1,3 +1,13 @@
+# P04-04 · Replica indipendente del bonus per i pedoni passati
+
+**29 dicembre 2026. Replica positiva, in attesa di riesame.** [Mandato c8bc839](https://github.com/mosca200/chess-engine/blob/c8bc8396048f2eb82204abf9e059c3f67a2fb06d/ORCHESTRATORE.md) · [Preregistrazione 55b182a](https://github.com/mosca200/chess-engine/commit/55b182a096427d404e6caac25d06c4679be7a2d4) · [Rapporto](runs/P04-04/RAPPORTO.md) · [Guida](README.md#p04-04--replica-indipendente-del-bonus-per-i-pedoni-passati)
+
+Ho incorporato P04-03 soltanto su `esperimenti/p04-04` con il merge `1356338`. Mandato invariato. Eseguibili del candidato `725989f`, del riferimento `2ec9b4b` e di fastchess riutilizzati con SHA-256 conformi. Motori, pesi, prove esistenti e archivi precedenti intatti.
+
+- [Calendario](runs/P04-04/aperture.json) da 32 blocchi di nove famiglie nuove. Il [controllo](runs/P04-04/separazione.json) esclude collisioni con 120.216 gruppi di posizioni storiche equivalenti, comprese le continuazioni di addestramento e tutte le posizioni di P04-03.
+- [Unica serie](runs/P04-04/serie.json) completata in 49 min 15 s, senza anomalie. **328 punti su 576 (56,944%)**, 284 vittorie, 88 patte e 204 sconfitte. [Bootstrap per famiglia](runs/P04-04/risultati.md) con seme 54044, 10.000 campioni e intervallo al 95% da **52,778% a 60,764%**. La cadenza breve e le sole nove famiglie laterali limitano la generalizzazione.
+- [Verifica offline](runs/P04-04/offline.log) sul [commit 5bbe537](https://github.com/mosca200/chess-engine/commit/5bbe537254345c3e9d1c7625cb66e8d24f527443) in un clone senza eseguibili. Sette test superati, 19 impronte verificate e 64.707 mosse fuori libro controllate. [Secondo calcolo](runs/P04-04/riscontro.log) concorde su tutti i campioni. Serie chiusa, nessuna promozione automatica su `main`.
+
 # P04-03 · Conferma del bonus per i pedoni passati
 
 **29 dicembre 2026. Conferma positiva, in attesa di riesame.** [Mandato 260376c](https://github.com/mosca200/chess-engine/blob/260376cb510d63832a05069031d4cd43828d7eae/ORCHESTRATORE.md) · [Preregistrazione e9b1f83](https://github.com/mosca200/chess-engine/commit/e9b1f835ed9098a53875f85622b5c476874d8564) · [Rapporto](runs/P04-03/RAPPORTO.md) · [Guida](README.md#p04-03--conferma-del-bonus-per-i-pedoni-passati)
