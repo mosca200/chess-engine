@@ -5,12 +5,12 @@ import { gunzipSync } from 'node:zlib'
 import { hash } from '../build-tools/provenienza.mjs'
 import { Chess } from '../qualita/base.mjs'
 import { engineTrace, parsePgn, terminal } from '../passati/partite.mjs'
-import { path, plan, read, roles } from './base.mjs'
+import * as selection from './base.mjs'
 
 const names = ['Candidato', 'Riferimento']
 const draw = '1/2-1/2'
 
-function load(log, name) {
+function load(path, log, name) {
   const file = path(name)
   assert.equal(hash(file), log.files[name].stored)
   const data = name.endsWith('.gz') ? gunzipSync(readFileSync(file)) : readFileSync(file)
@@ -38,12 +38,12 @@ export function checkEnd(board, reported) {
   return [result, option[0]]
 }
 
-function game(pgn, id, book, events, trace) {
+function game(pgn, id, book, events, trace, event) {
   const { tags, moves } = parsePgn(pgn)
   const board = new Chess()
   const opening = Math.ceil(id / 2)
   const prefix = book[opening - 1].moves
-  assert.equal(tags.Event, plan.id)
+  assert.equal(tags.Event, event)
   assert.equal(tags.GameId, String(id))
   assert.equal(tags.Round, String(opening))
   assert.equal(tags.TimeControl, '2+0.02')
@@ -106,7 +106,7 @@ function game(pgn, id, book, events, trace) {
     plies: moves.length, durationMs, usedMs, minMs, final: board.fen() }
 }
 
-export function verifySeries(book) {
+export function verifySeries(book, { path, plan, read, roles } = selection) {
   const freeze = read('congelamento.json'), log = read('serie.json')
   assert.equal(log.status.code, 0)
   assert.equal(log.status.signal, null)
@@ -119,13 +119,13 @@ export function verifySeries(book) {
   for (const role of roles)
     assert.equal(log.processes.find(p => p.role === role).hash, plan.bin[role])
   // Il lettore condiviso controlla le opzioni e tutti i totali UCI. Non
-  // accede alle partite del pilota. La differenza fra i piani è lo SPRT.
-  const trace = { ...engineTrace(load(log, 'arbitro.log.gz')), cursor: 0 }
+  // accede alle partite del pilota.
+  const trace = { ...engineTrace(load(path, log, 'arbitro.log.gz')), cursor: 0 }
   assert.deepEqual(trace.starts.toSorted(), names)
-  const rows = load(log, 'eventi.jsonl.gz').trim().split('\n').map(s => JSON.parse(s))
-  const games = load(log, 'partite.pgn').trim().split(/\n\n(?=\[Event ")/)
-  const output = load(log, 'stdout.log.gz')
-  const stderr = load(log, 'stderr.log.gz')
+  const rows = load(path, log, 'eventi.jsonl.gz').trim().split('\n').map(s => JSON.parse(s))
+  const games = load(path, log, 'partite.pgn').trim().split(/\n\n(?=\[Event ")/)
+  const output = load(path, log, 'stdout.log.gz')
+  const stderr = load(path, log, 'stderr.log.gz')
   const events = {
     cursor: 0,
     next(event, id) {
@@ -139,10 +139,10 @@ export function verifySeries(book) {
   assert.deepEqual(start.engines, names)
   assert.equal(start.version, 'alpha 1.8.3')
   assert(start.total_games === 2 * plan.rounds && !start.resumed && start.games_played === 0 &&
-    start.concurrency === 1 && start.sprt && start.variant === 'standard')
+    start.concurrency === 1 && start.sprt === Boolean(plan.sprt) && start.variant === 'standard')
   assert(games.length > 0 && games.length <= 2 * plan.rounds && games.length % 2 === 0, 'Serie incompleta')
   const checked = games.map((pgn, i) => {
-    try { return game(pgn, i + 1, book, events, trace) }
+    try { return game(pgn, i + 1, book, events, trace, plan.id) }
     catch (error) { throw new Error('Partita ' + (i + 1) + ', controllo non superato', { cause: error }) }
   })
   const end = events.next('tournament_finished')
