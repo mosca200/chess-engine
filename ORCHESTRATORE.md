@@ -1,12 +1,12 @@
 # P04-06 · Andrea contro Stockfish 19 a 1800, con e senza scudo del re
 
-**Sei lo sviluppatore. Esegui e pubblica il confronto.** Gioca 192 nuove partite di Andrea Stabile contro Stockfish 19 e 192 di Andrea Scudo contro lo stesso avversario. In totale **384 partite, quattro in parallelo**. Misura quanto cambia il punteggio di Andrea a parità di aperture, colori, cadenza e carico. Fermati alla consegna.
+**Sei lo sviluppatore. Esegui e pubblica il confronto.** Gioca 192 nuove partite di Andrea Stabile contro Stockfish 19 e 192 di Andrea Scudo contro lo stesso avversario. In totale **384 partite, otto in parallelo**. Misura quanto cambia il punteggio di Andrea a parità di aperture, colori, cadenza e carico. Fermati alla consegna.
 
 Ho riesaminato [P02-07](https://github.com/mosca200/chess-engine/blob/2d134d3262be499ddd082eb3dfc47c2103963f42/ricerca/runs/P02-07/RAPPORTO.md). Lo scudo costa il 2,42% in più a nodi fissi e ha ottenuto 78,5/128 contro la stabile nel pilota interno. È ammesso a questa prova esterna. La stabile resta invariata. Il precedente [55/192 contro Stockfish](ricerca/runs/P04-05/RAPPORTO.md) era a una partita alla volta. Tienilo separato da tutti i calcoli di questa serie.
 
 ## Versioni congelate
 
-Aggiornati da GitHub. In una copia pulita crea `esperimenti/p04-06` da `origin/main` al commit di questo mandato. **Solo sul nuovo ramo sperimentale** incorpora la consegna P02-07 con `git merge --no-ff --no-edit 2d134d3262be499ddd082eb3dfc47c2103963f42`. Conserva questo mandato. Lascia intatti il codice dei motori, i parametri, le campagne precedenti, le partite private e i profili Cute Chess. Adatta solo gli strumenti di misura, i relativi controlli e la documentazione.
+Aggiornati da GitHub. In una copia pulita crea `esperimenti/p04-06` da `origin/main` al commit di questo mandato. **Solo sul nuovo ramo sperimentale** incorpora la consegna P02-07 con `git merge --no-ff --no-edit 2d134d3262be499ddd082eb3dfc47c2103963f42`. Se hai già preparato il ramo con il mandato precedente, incorpora l’aggiornamento da `origin/main` prima di giocare e riusa il lavoro già fatto. Conserva questo mandato. Lascia intatti il codice dei motori, i parametri, le campagne precedenti, le partite private e i profili Cute Chess. Adatta solo gli strumenti di misura, i relativi controlli e la documentazione.
 
 | Motore | Commit del codice | SHA-256 Release |
 |---|---|---|
@@ -17,18 +17,19 @@ Riusa copie verificate o ricompila separatamente i commit. Entrambe le versioni 
 
 ## Un solo calendario
 
-Riusa esattamente le [96 aperture di P04-05](ricerca/runs/P04-05/aperture.pgn) con [ID globale `n`, blocco e famiglia](ricerca/runs/P04-05/aperture.json). Per ogni apertura ciascuna versione di Andrea gioca una volta col Bianco e una col Nero contro Stockfish. Conserva l’ordine originale nei blocchi assegnati.
+Riusa esattamente le [96 aperture di P04-05](ricerca/runs/P04-05/aperture.pgn) con [ID globale `n`, blocco e famiglia](ricerca/runs/P04-05/aperture.json). Per ogni apertura ciascuna versione di Andrea gioca una volta col Bianco e una col Nero contro Stockfish. Distribuisci le aperture in quattro gruppi secondo il resto di `(n − 1) mod 4`, in ordine crescente di ID. Ogni gruppo contiene quattro aperture per ciascuno dei sei blocchi. Le due istanze dello stesso gruppo usano lo stesso libro da 24 aperture, ciascuna per 48 partite.
 
-| Istanza | Andrea | Blocchi | Aperture | Partite |
-|---|---|---|---:|---:|
-| 1 | Stabile | 1, 3, 5 | 48 | 96 |
-| 2 | Scudo | 1, 3, 5 | 48 | 96 |
-| 3 | Scudo | 2, 4, 6 | 48 | 96 |
-| 4 | Stabile | 2, 4, 6 | 48 | 96 |
+| Gruppo | ID originali | Istanza Stabile | Istanza Scudo |
+|---|---|---:|---:|
+| 0 | 1, 5, 9, …, 93 | 1 | 2 |
+| 1 | 2, 6, 10, …, 94 | 4 | 3 |
+| 2 | 3, 7, 11, …, 95 | 5 | 6 |
+| 3 | 4, 8, 12, …, 96 | 8 | 7 |
 
 - Stessa macchina, priorità normale, un thread e 120 MiB di tabella per motore. Andrea usa `SearchMode=PVS`, `ProfileSearch=Off`, `TraceQuestions=false` e `ReuseDefense=false`. Solo su Stockfish imposta `Threads=1`, `Hash=120`, `UCI_LimitStrength=true` e `UCI_Elo=1800`. Niente ponder, tablebase, SPRT o aggiudicazioni anticipate.
-- Congela in Git prima della prima partita il piano, le impronte, il calendario con le corrispondenze locali e globali, i comandi e il metodo di analisi. Parti a macchina libera. Avvia insieme quattro fastchess indipendenti, ciascuno con `-each tc=2+0.02 -rounds 48 -games 2 -concurrency 1`, aperture sequenziali e `-srand 52602`. Cartelle, copie degli eseguibili, PGN e log distinti. Riusa il lancio e il monitor di `ricerca/scudo/` e i controlli di [P04-05](ricerca/esterno/).
-- Verifica ogni flusso separatamente, inclusi processi, identità, opzioni UCI, aperture, mosse legali, orologi e risultati. Controlla che ogni terna (versione, ID originale, colore di Andrea) compaia esattamente una volta. Documenta dalle marche temporali la sovrapposizione reale, la durata, le partite al minuto e il carico esterno.
+- Congela in Git prima della prima partita il piano, le impronte, il calendario con le corrispondenze locali e globali, i comandi e il metodo di analisi. Parti a macchina libera. Avvia insieme **otto istanze indipendenti di fastchess**, quattro per versione, ciascuna con `-each tc=2+0.02 -rounds 24 -games 2 -concurrency 1`, aperture sequenziali e `-srand 52602`. Cartelle, copie degli eseguibili, PGN e log distinti.
+- Riusa i controlli di [P04-05](ricerca/esterno/). Adatta gli strumenti di `ricerca/scudo/` in una cartella dedicata a P04-06. In particolare, `carico.ps1` deve riconoscere le cartelle da 1 a 8 e i nomi effettivi degli eseguibili. Verifica i 24 processi a pieno carico (otto arbitri e sedici motori) e aggiorna in `tempi.mjs` il conteggio delle partite simultanee nei PGN.
+- Verifica ogni flusso separatamente, inclusi processi, identità, opzioni UCI, aperture, mosse legali, orologi e risultati. Controlla che ogni terna (versione, ID originale, colore di Andrea) compaia esattamente una volta. Documenta dalle marche temporali per quanto tempo hanno giocato davvero otto partite insieme. Riporta durata totale, partite al minuto, carico CPU e carico esterno.
 - Nessuna estensione, sostituzione o ripetizione selettiva. In caso di crash, illegalità, perdita per tempo, partita mancante, doppione o altro difetto grave conserva i dati e dichiara il confronto tecnicamente non valido.
 
 ## Risultato da consegnare
