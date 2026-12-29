@@ -1,3 +1,13 @@
+# P04-06 · Stabile e Scudo contro Stockfish 19 a 1800
+
+**29 dicembre 2026. Confronto tecnicamente non valido per due perdite per tempo.** [Mandato a otto istanze](https://github.com/mosca200/chess-engine/blob/6ff594c75a4065d70714c484d027697dd7d4524a/ORCHESTRATORE.md) · [Rapporto](runs/P04-06/RAPPORTO.md) · [Ricalcolo offline](runs/P04-06/diagnosi/README.md)
+
+Sul solo ramo `esperimenti/p04-06`, [merge di P02-07](https://github.com/mosca200/chess-engine/commit/ccb027bd77e076457c796ad07e9c33a27df65bc1) e [congelamento del calendario](https://github.com/mosca200/chess-engine/commit/86e17d915d43a9aa586da2488f8bf6306dee5be8). Nessun intervento sui motori. Undici prove degli strumenti superate. Tutte le impronte delle copie corrispondono al piano.
+
+- [Archiviati i flussi originali](https://github.com/mosca200/chess-engine/commit/bfd7382473dda500c048a60899df3f5f7e78bed8) con 384 terne uniche. Osservati 24 processi previsti, gioco a otto per 195,195 s su 268,872 s complessivi, 85,69 partite/minuto.
+- [Diagnosi successiva](https://github.com/mosca200/chess-engine/commit/c786218fa3b874e2b499b5a7d412d3793dac855f) separata dai controlli congelati. Partita 242, Scudo perde di 865 ms. Partita 290, Stockfish perde di 1.212 ms. I due avvisi distano 135 µs. Causa non determinata. Nessuna sostituzione o ripetizione.
+- [Totali grezzi](runs/P04-06/diagnosi/grezzi.md) di 62,5/192 per Stabile e 81/192 per Scudo, differenza +9,64 punti percentuali. Nessuna conclusione sulla forza o promozione. [Verifica offline](runs/P04-06/offline.log) eseguita senza motori, con riproduzione del rifiuto e controllo della diagnosi.
+
 # P02-07 · Scudo pedonale del re
 
 **29 dicembre 2026. Pilota tecnicamente valido, in attesa di riesame.** [Mandato bcb01f9](https://github.com/mosca200/chess-engine/blob/bcb01f91a05e8d170237653aa74b96a830efa3d2/ORCHESTRATORE.md) · [Rapporto](runs/P02-07/RAPPORTO.md) · [Guida](README.md#p02-07--scudo-pedonale-del-re)

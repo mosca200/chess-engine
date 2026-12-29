@@ -22,6 +22,21 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P04-06 · Stabile e Scudo contro Stockfish 19 a 1800
+
+**Confronto tecnicamente non valido per due perdite per tempo.** [Rapporto](runs/P04-06/RAPPORTO.md) · [Piano e comandi degli arbitri](runs/P04-06/piano.json) · [Diagnosi](runs/P04-06/diagnosi/README.md)
+
+Su `esperimenti/p04-06` la consegna P02-07 è incorporata con un merge. Il codice di Andrea coincide con Scudo di e506d6c. Per l'altra versione si usa la Release verificata di Stabile 5fc9244. Il banco [duello](duello) lancia otto istanze indipendenti di fastchess con un libro da 24 aperture ciascuna. Le 96 aperture sono quelle di P04-05, i 384 risultati sono nuovi. La serie è conclusa e non va ripetuta durante la verifica.
+
+Per ricalcolare senza motori, dalla radice con Node e chess.js, eseguire i comandi separatamente. Il terzo riproduce il rifiuto all'istanza 6 con codice 1. Il quarto verifica la diagnosi completa, inclusa l'istanza 7, e restituisce codice 0 mantenendo il verdetto di invalidità.
+
+```powershell
+node ricerca/duello/impronte.mjs verifica
+node ricerca/duello/congela.mjs verifica
+node ricerca/duello/riesame.mjs verifica
+node ricerca/runs/P04-06/diagnosi/riscontro.mjs verifica
+```
+
 ### P02-07 · Scudo pedonale del re
 
 Sul ramo `esperimenti/p02-07`, [evaluate](src/engine/evaluation.cpp) usa le maschere dei pedoni per riconoscere la copertura di un re sulla prima o seconda traversa relativa. Su tre colonne conta il pedone amico più vicino davanti al re, 12 cp sulla seconda traversa o 6 sulla terza. Il peso della differenza fra gli scudi cresce linearmente da 0 a 1 quando il materiale complessivo diverso da re e pedoni passa da 1.800 a 5.000 cp. Il ramo parte dalla stabile 5fc9244, senza la modifica di quiescenza P02-08.
