@@ -1,0 +1,230 @@
+{
+  "version": 3,
+  "title": "P01-01",
+  "reference": {
+    "commit": "a2f1619fb12c3de564ec996d4d891dbabef84120",
+    "sha256": "583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3"
+  },
+  "catalogs": {
+    "old": "modern",
+    "new": "modern"
+  },
+  "sample": "../campioni/sviluppo.jsonl",
+  "origin": {
+    "file": "ricerca/runs/20261223T224025893Z-T03-02-d4/manifest.json",
+    "sha256": "c9e0b69faceb1ae359714437db98ab52fc95755bfe1723a9e2a97c93cea8c33f",
+    "fields": [
+      "id",
+      "fen",
+      "group"
+    ]
+  },
+  "count": 320,
+  "groups": {
+    "breve": 160,
+    "lunga": 160
+  },
+  "ttBytes": 125829120,
+  "threads": 1,
+  "timeoutMs": 30000,
+  "phases": {
+    "confronto": [
+      "identity",
+      "trace",
+      "edges",
+      "mate",
+      "time"
+    ]
+  },
+  "configurations": {
+    "AlphaBeta": {
+      "mode": "AlphaBeta",
+      "reuse": false
+    },
+    "PVS": {
+      "mode": "PVS",
+      "reuse": false
+    },
+    "Soglia": {
+      "mode": "Soglia",
+      "reuse": false
+    },
+    "SogliaU3": {
+      "mode": "SogliaU3",
+      "reuse": false
+    },
+    "SogliaConferma": {
+      "mode": "SogliaConferma",
+      "reuse": false
+    },
+    "PVS+": {
+      "mode": "PVS",
+      "reuse": true
+    },
+    "SogliaConferma+": {
+      "mode": "SogliaConferma",
+      "reuse": true
+    }
+  },
+  "identity": {
+    "go": "go depth 4",
+    "order": "sample/configuration/old-new",
+    "ignore": [
+      "time",
+      "peakbytes",
+      "ns"
+    ]
+  },
+  "trace": [
+    "03SUf",
+    "03eEH",
+    "022Py",
+    "02y4j"
+  ],
+  "edges": {
+    "positions": [
+      {
+        "id": "inizio",
+        "position": "position startpos"
+      },
+      {
+        "id": "siciliana",
+        "position": "position startpos moves e2e4 c7c5 g1f3"
+      },
+      {
+        "id": "infilata",
+        "position": "position fen 4q3/8/8/4k3/8/8/8/R6K w - - 0 1"
+      },
+      {
+        "id": "promozione",
+        "position": "position fen 8/k1P5/2K5/8/8/8/8/8 w - - 0 1"
+      },
+      {
+        "id": "pedoni",
+        "position": "position fen 7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1"
+      },
+      {
+        "id": "triplice",
+        "position": "position startpos moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1 f6g8"
+      },
+      {
+        "id": "dichiarata",
+        "position": "position startpos moves g1f3 g8f6 f3g1 f6g8 g1f3 g8f6 f3g1"
+      },
+      {
+        "id": "nero",
+        "position": "position fen 7k/8/8/3p4/4P3/8/2K5/8 b - - 0 1"
+      }
+    ],
+    "commands": [
+      "go depth 5",
+      "go nodes 0",
+      "go nodes 1",
+      "go nodes 4096",
+      "go nodes 4096"
+    ],
+    "targeted": [
+      {
+        "id": "infilata",
+        "code": "PVS",
+        "go": "go nodes 3",
+        "expect": "probe"
+      },
+      {
+        "id": "infilata",
+        "code": "PVS",
+        "go": "go nodes 12",
+        "expect": "research"
+      },
+      {
+        "id": "promozione",
+        "code": "PVS",
+        "go": "go nodes 62",
+        "expect": "research"
+      },
+      {
+        "id": "infilata",
+        "code": "Soglia",
+        "go": "go nodes 10",
+        "expect": "question"
+      },
+      {
+        "id": "promozione",
+        "code": "Soglia",
+        "go": "go nodes 12",
+        "expect": "question"
+      },
+      {
+        "id": "pedoni",
+        "code": "SogliaConferma",
+        "go": "go nodes 155",
+        "expect": "question"
+      },
+      {
+        "id": "pedoni",
+        "code": "SogliaConferma+",
+        "go": "go nodes 388",
+        "expect": "question"
+      },
+      {
+        "id": "inizio",
+        "code": "AlphaBeta",
+        "go": "go nodes 20",
+        "expect": "d0"
+      },
+      {
+        "id": "inizio",
+        "code": "AlphaBeta",
+        "go": "go nodes 21",
+        "expect": "d1"
+      },
+      {
+        "id": "inizio",
+        "code": "PVS",
+        "go": "go nodes 21",
+        "expect": "d1"
+      }
+    ]
+  },
+  "mate": {
+    "command": "go mate 1",
+    "timeoutMs": 250,
+    "expect": {
+      "old": "refused",
+      "new": "refused"
+    }
+  },
+  "time": {
+    "codes": [
+      "PVS",
+      "SogliaConferma"
+    ],
+    "warmup": [
+      "position startpos",
+      "position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1"
+    ],
+    "shuffle": "Mulberry32/Fisher-Yates",
+    "seed": 51001,
+    "sequences": [
+      "ABDC",
+      "BCAD",
+      "CDBA",
+      "DACB"
+    ],
+    "timer": "process.hrtime.bigint, go -> bestmove",
+    "bootstrap": {
+      "seed": 123456789,
+      "resamples": 10000,
+      "percentile": [
+        0.025,
+        0.975
+      ],
+      "unit": "id ASCII, common draws, sum ns across all rounds"
+    },
+    "change": "100 * (sumNew - sumOld) / sumOld",
+    "marginPercent": 0,
+    "pass": "upper <= margin",
+    "fail": "lower > margin",
+    "otherwise": "inconclusive"
+  }
+}
