@@ -1,8 +1,8 @@
-# P04-03 · Conferma del bonus per i pedoni passati
+# P04-04 · Replica indipendente del bonus per i pedoni passati
 
-**Sei lo sviluppatore.** Prepara e gioca una sola serie di **288 coppie, 576 partite**. Misura se il candidato supera il 50% dei punti su famiglie di aperture nuove. Pubblica la consegna sul ramo sperimentale e fermati per il riesame.
+**Sei lo sviluppatore.** Gioca una sola serie di **288 coppie, 576 partite** su nuove aperture. Misura se il vantaggio si ripete a motori e cadenza invariati. Pubblica i risultati sul ramo sperimentale e fermati per il riesame.
 
-Ho approvato la [selezione P04-02](https://github.com/mosca200/chess-engine/blob/d7a6240fe0bc29857e6c28421fcbb14e2e3616b6/ricerca/runs/P04-02/RAPPORTO.md). Alla 89ª coppia il candidato ha superato per la prima volta il limite positivo con 102,5 punti su 178. La conferma parte da zero. Escludi tutti i risultati precedenti.
+Ho approvato la [conferma P04-03](https://github.com/mosca200/chess-engine/blob/7d3da6b0f10e9649154258d7e35f15510f2119e2/ricerca/runs/P04-03/RAPPORTO.md). Il candidato ha ottenuto 318,5 punti su 576 con intervallo al 95% da 51,823% a 58,420%. La replica ha un verdetto proprio. Riparti da zero ed escludi dal calcolo ogni partita precedente.
 
 ## Due versioni dello stesso motore
 
@@ -11,36 +11,36 @@ Ho approvato la [selezione P04-02](https://github.com/mosca200/chess-engine/blob
 | Candidato con il bonus | [725989f](https://github.com/mosca200/chess-engine/commit/725989fa4c186de8233af06cb2c313814526d983) | `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e` |
 | Riferimento senza il bonus | [2ec9b4b](https://github.com/mosca200/chess-engine/commit/2ec9b4b80bb9d6cf4cb6518803b19ecb8e0298b7) | `2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c` |
 
-Aggiornati da GitHub e preserva il lavoro locale. Crea `esperimenti/p04-03` da `origin/main` al commit di questo mandato. **Solo sul ramo sperimentale** esegui `git merge --no-ff --no-edit d7a6240fe0bc29857e6c28421fcbb14e2e3616b6`. Mantieni invariati mandato, motori, pesi, test esistenti e archivi precedenti. Riusa i binari verificandone le impronte oppure ricompila i due commit in copie separate. Riusa il verificatore delle partite e limita le aggiunte agli strumenti necessari per questa conferma.
+Aggiornati da GitHub e preserva il lavoro locale. Crea `esperimenti/p04-04` da `origin/main` al commit di questo mandato. **Solo sul ramo sperimentale** esegui `git merge --no-ff --no-edit 7d3da6b0f10e9649154258d7e35f15510f2119e2`. Verifica che il mandato resti invariato. Mantieni intatti motori, pesi, test e archivi precedenti. Riusa i binari se le impronte coincidono, altrimenti ricompila i due commit in copie separate. Riusa gli strumenti di `ricerca/conferma/` e limita le modifiche a quanto serve per questa replica.
 
-## Campione da congelare prima di giocare
+## Aperture indipendenti
 
-Usa i prefissi del catalogo già archiviato in `ricerca/runs/P04-02/fonte/` e le chiavi di `ricerca/selezione/famiglie.mjs`. Prepara **24 aperture per ciascuna delle 12 famiglie** seguenti.
+Usa il catalogo in `ricerca/runs/P04-02/fonte/` e la classificazione di `ricerca/selezione/famiglie.mjs`. Prepara **32 aperture per ciascuna delle 9 famiglie** seguenti, elencate nell’ordine da usare per il calcolo statistico.
 
 ```text
-anderssensopening  carrdefense  waredefense  saragossaopening
-valenciaopening  wadedefense  canardopening  palefaceattack
-dorydefense  gunderamdefense  laskersimulspecial  lemmingdefense
+australiandefense  barnesdefense  basqueopening
+clemenzopening  durasgambit  eastindiandefense
+goldsmithdefense  montevideodefense  zukertortdefense
 ```
 
-- I prefissi sono brevi. Completa ciascuno con continuazioni plausibili e diversificate fino a 10–14 semimosse totali, usando più diramazioni per famiglia. Distingui nel materiale pubblicato il prefisso originale dalle mosse aggiunte. Documenta fonte, ECO, nome, regola di generazione e filtri. Nessuna scelta basata su valutazioni, partite di prova o risultati dei motori.
-- Verifica la famiglia sul prefisso di catalogo più lungo applicabile. Escludi le famiglie note di P02-02, quelle del pilota e **tutto** il calendario P04-02, comprese le linee mai giocate. Scarta linee illegali o terminali e radici duplicate, trasposte o equivalenti per simmetria anche rispetto agli archivi storici. Escludi le radici incontrate in eventuali continuazioni di addestramento.
-- Alterna le famiglie in 24 blocchi da 12, una linea per famiglia in ciascun blocco. Usa il seme `54003` per mescolare linee e ordine delle famiglie. Prima della prima partita registra in un commit piano, generatore, verifiche di separazione, PGN ordinato, comandi, impronte e procedura statistica riproducibile.
+- Riprendi la procedura di P04-03. Usa il prefisso di catalogo più lungo applicabile e distingui le mosse aggiunte. Costruisci linee plausibili di 10, 12 o 14 semimosse totali, diversificando le diramazioni prima delle ultime due semimosse. Nessun filtro basato su valutazioni, partite di prova o risultati dei motori.
+- Conserva tutte le esclusioni storiche della conferma, incluso l’intero calendario P04-02. Aggiungi le 12 famiglie, i prefissi, le radici e le posizioni incontrate nelle 576 partite di P04-03. Verifica la separazione delle nuove radici dallo storico e dalle continuazioni di addestramento. Scarta linee illegali o terminali, radici duplicate, trasposizioni e simmetrie anche rispetto alle posizioni intermedie delle altre linee.
+- Usa il seme `54004` e la stessa procedura di mescolamento della conferma. Forma 32 blocchi da 9 aperture, una per famiglia in ciascun blocco. Prima di giocare registra in un commit piano, generatore, verifiche di separazione, calendario PGN ordinato, comandi, ambiente, impronte e procedura statistica.
 
-## Serie a numerosità fissa
+## Una sola serie a numerosità fissa
 
-Riprendi [configurazione e impronte di P04-02](https://github.com/mosca200/chess-engine/blob/d7a6240fe0bc29857e6c28421fcbb14e2e3616b6/ricerca/runs/P04-02/serie.json). Stesso hardware, fastchess v1.8.3-alpha, candidato per primo, PVS su entrambi, un thread e TT da 120 MiB per motore, 2 secondi + 20 ms per mossa. Gioca ogni apertura due volte scambiando i colori.
+Riprendi il [comando di P04-03](https://github.com/mosca200/chess-engine/blob/7d3da6b0f10e9649154258d7e35f15510f2119e2/ricerca/runs/P04-03/serie.json) con il nuovo calendario e `-event P04-04`. Stessa macchina, fastchess v1.8.3-alpha con la stessa impronta, candidato per primo, PVS su entrambi, un thread e TT da 120 MiB per motore, 2 secondi + 20 ms per mossa. Gioca ogni apertura due volte scambiando i colori. Mantieni `-rounds 288 -games 2 -concurrency 1` senza SPRT.
 
-Imposta `-rounds 288 -games 2 -concurrency 1 -event P04-03` e rimuovi interamente `-sprt` con i suoi parametri. Nessun arresto in base al punteggio, estensione, sostituzione o seconda serie. Verifica dai PGN, eventi e log le identità dei processi, gli orologi, le mosse, i colori e i risultati. In caso di illegalità, crash, perdita per tempo, coppia incompleta o altra anomalia grave, conserva le evidenze e dichiara la prova tecnicamente non valida.
+Nessun arresto basato sul punteggio, estensione, sostituzione o seconda serie. Verifica dai PGN, eventi e log l’identità dei processi, gli orologi, le mosse, i colori e i risultati. In caso di illegalità, crash, perdita per tempo, coppia incompleta o altra anomalia grave, conserva le evidenze e dichiara la replica tecnicamente non valida.
 
-## Un solo criterio di conferma
+## Decisione prefissata
 
-Calcola il punteggio percentuale del candidato come `100 × (vittorie + 0,5 × patte) / 576`. Stima l’intervallo al 95% con bootstrap per famiglia. Con seme `54033` genera 10.000 campioni, ciascuno estraendo 12 famiglie con reinserimento. Per ogni estrazione includi tutte le 24 coppie della famiglia, con entrambi i colori, contando le ripetizioni. Indica il generatore pseudocasuale e l’ordine iniziale delle chiavi. Ordina i 10.000 punteggi e usa i ranghi 250 e 9.750 contando da uno.
+Calcola la percentuale di punti del candidato come `100 × (vittorie + 0,5 × patte) / 576`. Stima l’intervallo al 95% con bootstrap per famiglia. Usa Mulberry32 con seme `54044` e genera 10.000 campioni. Per ciascuno estrai 9 famiglie con reinserimento dall’elenco sopra. Ogni estrazione include tutte le 32 coppie della famiglia con entrambi i colori, contando le ripetizioni. Ordina i totali in mezzi punti e usa i ranghi 250 e 9.750 contando da uno, senza interpolazione.
 
-Decidi a serie completa e valida, prima di arrotondare. Se l’intervallo è degenere, esito **inconcludente**. Altrimenti la conferma è **positiva** se il limite inferiore supera il 50%, **negativa** se il superiore è sotto il 50%, **inconcludente** negli altri casi. Nessuna promozione in `main`.
+Decidi a serie completa e valida prima di arrotondare. Se l’intervallo è degenere, esito **inconcludente**. Altrimenti la replica è **positiva** se il limite inferiore supera il 50%, **negativa** se il superiore è sotto il 50%, **inconcludente** negli altri casi. Lascia all’orchestratore la decisione sull’integrazione in `main`.
 
 ## Consegna
 
-In `ricerca/runs/P04-03/` conserva piano, ambiente, comandi, aperture, hash, PGN, eventi e log compressi, con ricalcolo offline e controlli mirati della nuova analisi. Riporta avversari e versioni, vittorie, patte, sconfitte, punti complessivi, per colore e per famiglia, intervallo, verdetto, durata e anomalie. Spiega quanto le aperture laterali e la cadenza limitano la generalizzazione. Aggiorna guida e stato.
+In `ricerca/runs/P04-04/` conserva piano, comandi, ambiente, aperture, impronte, PGN, eventi e log compressi. Documenta il ricalcolo offline e i controlli mirati sugli adattamenti. Riporta avversari e versioni, vittorie, patte, sconfitte, punti complessivi, per colore e per famiglia, intervallo, verdetto, durata e anomalie. Indica i limiti dovuti alla cadenza breve e alle sole nove famiglie laterali. Aggiorna guida e stato.
 
-Pubblica soltanto su **`origin/esperimenti/p04-03`** senza forzare, qualunque sia l’esito. Verifica il commit remoto e restituisci link al rapporto e verdetto.
+Pubblica soltanto su **`origin/esperimenti/p04-04`** senza forzare, qualunque sia l’esito. Verifica il commit remoto e restituisci il link al rapporto con il verdetto.
