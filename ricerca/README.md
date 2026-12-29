@@ -44,6 +44,8 @@ Per cambiare la scelta della domanda intervenire nel selettore e nella configura
 Per verificare le raccolte pubblicate eseguire dalla radice i comandi seguenti. Servono Node e le dipendenze del lockfile. La lettura non richiede build o eseguibili UCI.
 
 ```powershell
+node .\ricerca\banco\prova.mjs verifica 20261229T153056529Z-P01-01/confronto
+if ($LASTEXITCODE) { throw 'Confronto P01-01' }
 node .\ricerca\banco\prova.mjs verifica 20261229T142904084Z-R01-REV2/confronto
 if ($LASTEXITCODE) { throw 'Confronto REV2' }
 node .\ricerca\banco\prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto
@@ -78,6 +80,12 @@ if ($LASTEXITCODE) { throw 'Verifica fallita' }
 - [Acquisizione](banco/raccolta.mjs) in serie con [sessioni UCI](banco/sessione.mjs), timeout e barriere `isready`. La fase dei tempi riusa i due processi preriscaldati. La configurazione e le scritture si svolgono fuori da `go` → `bestmove`. Una divergenza ferma la raccolta e conserva il contesto in `prima-divergenza.json`. I [dati grezzi](banco/grezzi.mjs) in `grezzi/*.jsonl.gz` sono membri gzip concatenati, con indice e impronte separati.
 - [Controllo](banco/confronto.mjs) delle righe, dei livelli, dei contatori e della legalità. [Orologi](banco/orologi.mjs) e [arbitro](banco/partite.mjs) usano lo stesso trasporto. Le partite mantengono la storia completa e il PGN viene riletto.
 - [Ricostruzione](banco/resoconto.mjs) a flusso con [analisi appaiata](banco/statistiche.mjs) e [profilo](banco/profilo.mjs). `rapporto` crea `derivati` se manca. Su prodotti già presenti, sia `rapporto` sia `verifica` esigono identità byte per byte dopo il ricalcolo in memoria. `verifica` richiede tutti i prodotti e i sigilli. Gli ID sono sempre espliciti.
+
+### P01-01 · Verificare il costo dell'ordinamento
+
+Il [piano P01-01](banco/piani/p01-01.json) confronta il riferimento `a2f1619` con la modifica a [order](src/engine/order.hpp). Nel candidato un inserimento stabile usa 64 punteggi locali per le liste brevi. Per liste più lunghe, un vettore temporaneo conserva tutte le mosse con le rispettive priorità e viene ordinato con `std::stable_sort`. Il [test Release](tests/modules/order.cpp) confronta la sequenza completa con il comparatore originale. Dopo la compilazione si può eseguire separatamente con `.\ricerca\build\modulo_order.exe` o nella suite standard.
+
+Il [rapporto](runs/20261229T153056529Z-P01-01/RAPPORTO.md) riporta i due SHA-256, le prove prima e dopo, le 5.120 misure sui quattro giri e il [controllo dal CSV](runs/20261229T153056529Z-P01-01/statistiche.log). Il banco ricalcola i derivati dai grezzi. Il mandato aggiunge al margine automatico zero due condizioni sui valori non arrotondati per ciascun metodo, Δ ≤ −3% e limite superiore dell'IC 95% < 0%. PVS (−22,97%) e SogliaConferma (−22,45%) le soddisfano entrambe sul campione di sviluppo. La misura riguarda l'intera ricerca.
 
 ### R01-REV3 · Verificare la ripartenza e i dati riletti
 

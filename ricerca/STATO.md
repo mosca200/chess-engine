@@ -1,3 +1,18 @@
+# P01-01 · Ordinamento stabile pronto per il riesame
+
+**29 dicembre 2026.** [Mandato fba091c](https://github.com/mosca200/chess-engine/blob/fba091cd7bc10392ab3f37f9affc0b5ea7e9f96d/ORCHESTRATORE.md) · [Modifica 612a0a6](https://github.com/mosca200/chess-engine/commit/612a0a61ba6970b9c66740eda806118f06e0b1d6) · [Rapporto e comandi](runs/20261229T153056529Z-P01-01/RAPPORTO.md) · [Guida](README.md#p01-01--verificare-il-costo-dellordinamento)
+
+**Ammissibile al riesame per l'integrazione.** Sul ramo `esperimenti/p01-01`, `order` calcola al massimo una priorità per elemento e preserva l'ordine dei pareggi. Il riferimento ricompilato coincide con il binario atteso. Piano registrato prima della modifica. Unica acquisizione sul campione di sviluppo con calendario conforme.
+
+| Metodo | Δ tempo totale | IC 95% appaiato | FEN più rapide / uguali / più lente |
+|---|---:|---|---:|
+| PVS | −22,9688% | da −24,4415% a −21,5901% | 320 / 0 / 0 |
+| SogliaConferma | −22,4458% | da −23,8532% a −21,1099% | 320 / 0 / 0 |
+
+Il [test di sequenza](tests/modules/order.cpp) passa prima e dopo su 9.293 liste e 380.363 mosse e rileva lo scambio artificiale. [Suite](runs/P01-01-suite/verifica.json) 12/12. Zero divergenze su 2.240 coppie, 8.960 livelli per binario, 28 tracce e 290 confronti di confine. Due rifiuti validi di `go mate 1` con ripartenza a d2.
+
+Tutte le 5.120 misure sono incluse, anche la singola replica più lenta di SogliaConferma. Confermati sul CSV i due criteri congiunti (Δ ≤ −3% e limite superiore < 0%) e ricostruiti i derivati senza eseguibili. Il risultato riguarda i tempi su questa macchina a profondità 4. Integrazione in `main` in attesa della decisione dell'orchestratore.
+
 # R01-REV3 · Controlli del banco pronti per il riesame
 
 **29 dicembre 2026.** [Mandato f6e45a6](https://github.com/mosca200/chess-engine/blob/f6e45a655c58bacc26643df5dcb6dc10fea769ac/ORCHESTRATORE.md) · [Codice 9c7aa62](https://github.com/mosca200/chess-engine/commit/9c7aa6218476a0d600242aaf12c680b95445adfe) · [Rapporto e comandi](runs/20261229T150505303Z-R01-REV3/RAPPORTO.md) · [Guida](README.md#r01-rev3--verificare-la-ripartenza-e-i-dati-riletti)

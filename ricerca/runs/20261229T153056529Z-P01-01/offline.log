@@ -1,0 +1,36 @@
+> $ErrorActionPreference='Stop'
+if ((git rev-parse HEAD) -ne '261ce5f4192a4772e17e8deb4f8379402e69aed5') {throw 'Commit diverso'}
+if ((Test-Path 'ricerca/build') -or (Test-Path 'ricerca/.tools')) {throw 'Strumenti locali'}
+$files=@(Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -File -Force)
+if ($files.Count -ne 0) {throw 'Eseguibili presenti'}
+Write-Output "File .exe trovati $($files.Count)"
+git status -sb
+git rev-parse HEAD
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+File .exe trovati 0
+## esperimenti/p01-01...origin/esperimenti/p01-01
+261ce5f4192a4772e17e8deb4f8379402e69aed5
+v24.19.0
+1.4.0
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T153056529Z-P01-01/confronto
+20261229T153056529Z-P01-01/confronto ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  warmup: 8,
+  time: 5120
+}
+PVS -22.968751297403863 [ -24.441544414118788, -21.590146261946508 ] superato
+SogliaConferma -22.44576567137032 [ -23.853204692974966, -21.109866468359808 ] superato
+uscita 0
+
+> if (git status --porcelain) {throw 'Variazioni dopo la rilettura'};git status -sb;Get-Content -Encoding UTF8 'ricerca/runs/20261229T153056529Z-P01-01/confronto/derivati/SHA256SUMS'
+## esperimenti/p01-01...origin/esperimenti/p01-01
+d47e73450a800a0d9d9e58e2af7a02944dd42b01c05f050f7a3b5757e2e8055a  risultati.json
+3ac0edddc55e269c6299e39cacab7932fffa60edcaced3eb8c1518cca3c55da2  risultati.md
+4f8c3e291a49e8689ebfe763b8869b61f0e6141eec4a7a870192bdeb570620a0  tempi.csv
+uscita 0
