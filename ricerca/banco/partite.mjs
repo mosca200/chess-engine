@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
-import { recordPosition } from './ripetizioni.mjs'
+import { positionKey, recordPosition } from './ripetizioni.mjs'
 import { isProfile, isTrace, parse } from './risposta.mjs'
 
 const require = createRequire(new URL('../../laboratorio/tattica/package.json', import.meta.url))
@@ -37,16 +37,33 @@ function gameFromStart(line, maxPlies = Infinity, source = 'Apertura') {
     assert(!end(), source + ' oltre il termine della partita')
     play(move)
   }
-  return { board, moves, play, end }
+  return { board, moves, play, end, history }
 }
 
-export function legalAnswer(board, raw, mode) {
+// I turni arbitrati, gli orologi e il collaudo mate partono da radici ordinarie.
+export function assertOrdinary({ lines }) {
+  assert(!lines.some(s => s.startsWith('info string terminal ')), 'Terminale inatteso in una ricerca ordinaria')
+}
+
+// Quando l'arbitro chiede una mossa, un reclamo immediato avrebbe già
+// chiuso la partita. La FEN dopo la mossa legale non modifica lo storico.
+function checkGameClaim(history, lines, move, after) {
+  const claims = lines.filter(s => s.startsWith('info string draw claim available '))
+  if (!claims.length) return
+  assert.deepEqual(claims, ['info string draw claim available with ' + move], 'Reclamo incompatibile con la mossa')
+  const previous = history.get(positionKey(after)) ?? 0
+  assert(previous >= 2 || Number(after.split(' ')[4]) >= 100, 'Reclamo incompatibile con la storia')
+}
+
+export function legalAnswer(board, raw, mode, gameHistory) {
+  assertOrdinary(raw)
   const result = parse(raw, mode)
   assert(!raw.lines.some(s => isTrace(s) || isProfile(s) || s.startsWith('info string limite di sicurezza')))
   assert.equal(result.ttbytes, 120 * 2 ** 20)
-  const legal = new Set(board.moves({ verbose: true }).map(m => m.lan))
+  const legal = new Map(board.moves({ verbose: true }).map(m => [m.lan, m.after]))
   for (const { move } of [result, ...result.levels])
     assert(legal.has(move), 'Mossa illegale ' + move + ' da ' + board.fen())
+  if (gameHistory) checkGameClaim(gameHistory, raw.lines, result.move, legal.get(result.move))
   return result
 }
 
@@ -83,14 +100,14 @@ function schedule({ openings, white, mode, nodes, maxPlies, timeoutMs }) {
 // Lo stesso arbitro guida la raccolta e il rigioco. I comandi conservano
 // l'intera storia, compresa l'apertura, anche a seguito di una cattura.
 function referee(plan, config) {
-  const { board, moves, play, end } = gameFromStart(plan.opening, plan.maxPlies)
+  const { board, moves, play, end, history } = gameFromStart(plan.opening, plan.maxPlies)
   const spent = []
   function request() {
     return { engine: board.turn() === 'w' ? plan.white : plan.black, ply: moves.length + 1,
       position: position(moves), go: plan.go, timeoutMs: plan.timeoutMs }
   }
   function apply(raw) {
-    const { move, nodes } = legalAnswer(board, raw, config.mode)
+    const { move, nodes } = legalAnswer(board, raw, config.mode, history)
     assert(nodes > 0 && nodes <= config.nodes, 'Budget di partita')
     play(move)
     spent.push(nodes)
@@ -126,22 +143,43 @@ export async function games(sessions, config = gamePlan) {
   return records
 }
 
+// Formato interno da startpos, con le sole intestazioni emesse dal banco.
+// Si leggono i tag consecutivi prima che loadPgn sovrascriva duplicati o
+// Result. Al primo elemento del testo delle mosse termina l'intestazione.
+function checkHeaders(text, expected) {
+  const tag = /\s*\[\s*(\w+)\s+"([^"\r\n]*)"\s*\]/y
+  const seen = new Set()
+  let offset = 0
+  while (true) {
+    const field = tag.exec(text)
+    if (!field) break
+    const [, name, value] = field
+    assert(!seen.has(name) && Object.hasOwn(expected, name) && value === expected[name],
+      'Intestazione PGN ' + name)
+    seen.add(name)
+    offset = tag.lastIndex
+  }
+  assert(!/^\s*\[/.test(text.slice(offset)), 'Intestazione PGN malformata')
+  for (const name of Object.keys(expected)) assert(seen.has(name), 'Intestazione PGN ' + name + ' mancante')
+}
+
 function renderPGN(ref, plan, end) {
   const headers = { Event: plan.options[1].split(' ').at(-1) + ' ' + plan.go, Site: 'Locale',
     Date: '????.??.??', Round: String(plan.round), White: plan.white, Black: plan.black,
     Result: end.result, Termination: end.reason }
   for (const [k, v] of Object.entries(headers)) ref.board.setHeader(k, v)
   const text = ref.board.pgn({ maxWidth: 80 })
+  checkHeaders(text, headers)
   const check = startBoard()
+  const initial = check.fen()
   check.loadPgn(text, { strict: true })
-  const moves = check.history({ verbose: true }).map(m => m.lan)
+  const history = check.history({ verbose: true })
+  assert.equal(history[0]?.before ?? check.fen(), initial, 'Posizione iniziale PGN diversa da startpos')
+  const moves = history.map(m => m.lan)
   const replay = gameFromStart(moves, plan.maxPlies, 'PGN')
   assert.deepEqual(replay.end(), end, 'Esito del PGN incoerente')
   assert.deepEqual(moves, ref.moves)
   assert.equal(check.fen(), ref.board.fen())
-  // loadPgn può sovrascrivere un tag duplicato o Result col marcatore finale.
-  assert.deepEqual(text.match(/^\[Result .+$/gm), ['[Result "' + end.result + '"]'], 'Intestazione PGN Result')
-  assert.deepEqual(text.match(/^\[Termination .+$/gm), ['[Termination "' + end.reason + '"]'], 'Intestazione PGN Termination')
   assert.equal(text.trimEnd().split(/\s+/).at(-1), end.result, 'Risultato finale del PGN')
   for (const [key, value] of Object.entries(headers))
     assert.equal(check.getHeaders()[key], value, 'Intestazione PGN ' + key)

@@ -30,9 +30,14 @@ function fixture() {
       console.log('readyok')
     } else if (line === 'go mate 1') {
       if (process.argv[3] === 'new') console.log('info string errore parametro go non supportato mate\nbestmove 0000')
-    } else if (process.argv[3] && (line === 'stop' || line === 'go depth 2'))
-      console.log(answer('AlphaBeta', 'e2e4').lines.join('\n'))
-    else if (line === 'go exit') process.exit(1)
+    } else if (process.argv[3] && (line === 'stop' || line === 'go depth 2')) {
+      // Recupero simulato con una visita di quiescenza oltre il minimo.
+      console.log('info depth 1 score cp 0 nodes 21 time 0 pv e2e4')
+      console.log('info depth 2 score cp 0 nodes 82 time 0 pv e2e4')
+      console.log('info string total nodes 82 qnodes 60 time 0 tthits 0 ttbytes 125829120 peakbytes 1 ' +
+        'mode AlphaBeta probes 0 researches 0 evaluations 60 decisions 2 open 0 questions 0 interrupted 0')
+      console.log('bestmove e2e4')
+    } else if (line === 'go exit') process.exit(1)
     else if (line === 'go stderr') console.error('dati inattesi')
     else if (line === 'go infinite' || line === 'go timeout') console.log('info depth 1')
     else if (line === 'stop') console.log('bestmove e2e4')

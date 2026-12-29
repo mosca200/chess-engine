@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { dirname, resolve } from 'node:path'
+import { parseUnique } from './json.mjs'
 import { validateCatalogs } from './cataloghi.mjs'
 import { recordPosition } from './ripetizioni.mjs'
 
@@ -44,20 +45,14 @@ export function positionData(position) {
 
 const distinct = (list, label) => assert.equal(new Set(list).size, list.length, 'Duplicato ' + label)
 
-// JSON.parse conserva solo l'ultimo valore delle chiavi ripetute. In JSON
-// valido ogni ':' fuori dalle stringhe corrisponde a un campo. Se il conteggio
-// diminuisce, è andata persa almeno una dichiarazione, anche con nomi in escape.
 export function readDocument(file) {
-  const text = readFileSync(file, 'utf8')
-  const data = JSON.parse(text)
-  const fields = json => json.replace(/"(?:\\.|[^"\\])*"/g, '').split(':').length - 1
-  assert.equal(fields(text), fields(JSON.stringify(data)), 'Chiavi duplicate nel documento JSON')
-  return data
+  return parseUnique(readFileSync(file, 'utf8'), file)
 }
 
 export function loadPlan(file, executables) {
   const plan = readDocument(file)
-  const sample = readFileSync(resolve(dirname(file), plan.sample), 'utf8').trimEnd().split('\n').map(l => JSON.parse(l))
+  const sample = readFileSync(resolve(dirname(file), plan.sample), 'utf8').trimEnd().split('\n')
+    .map((line, i) => parseUnique(line, plan.sample + ' · riga ' + (i + 1)))
   validatePlan(plan, sample, executables)
   return { plan, sample }
 }

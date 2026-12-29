@@ -4,6 +4,7 @@ import { closeSync, createReadStream, lstatSync, mkdirSync, openSync, readdirSyn
 import { isAbsolute, join } from 'node:path'
 import { pipeline } from 'node:stream/promises'
 import { createGunzip, gzipSync } from 'node:zlib'
+import { parseUnique } from './json.mjs'
 
 const hash = data => createHash('sha256').update(data).digest('hex')
 const filename = phase => phase + '.jsonl.gz'
@@ -113,7 +114,8 @@ export async function crea(dir, digest, schedule) {
 
 // Il decodificatore mantiene l'eventuale carattere UTF-8 a cavallo dei blocchi.
 // Non si accettano una riga vuota o un ultimo record privo del terminatore LF.
-async function* records(chunks) {
+async function* records(chunks, phase) {
+  let row = 0
   const decoder = new TextDecoder('utf-8', { fatal: true })
   let tail = ''
   // In caso di divergenza lascia chiudere lo stream a pipeline, preservando
@@ -124,7 +126,7 @@ async function* records(chunks) {
       const line = tail + lines[i]
       tail = ''
       assert(line.length && !line.includes('\r'), 'Riga JSONL vuota o terminatore errato')
-      yield JSON.parse(line)
+      yield parseUnique(line, phase + ' · riga ' + ++row)
     }
     tail += lines.at(-1)
   }
@@ -137,7 +139,7 @@ export async function rileggi(dir, digest, schedule, inspect) {
   const phases = phasesOf(schedule)
   const indexBytes = readFileSync(join(root, 'indice.json'))
   assert.equal(readFileSync(join(root, 'indice.sha256'), 'utf8'), seal(indexBytes), 'Hash indice diverso')
-  const index = JSON.parse(indexBytes)
+  const index = parseUnique(new TextDecoder('utf-8', { fatal: true }).decode(indexBytes), 'indice.json')
   assert(index.version === 1 && index.ok === true, 'Raccolta incompleta o versione incompatibile')
   assert.equal(index.digest, digest, 'Indice di un altro manifesto')
   assert.deepEqual(Object.keys(index.files), phases, 'Fasi mancanti o fuori ordine')
@@ -160,7 +162,7 @@ export async function rileggi(dir, digest, schedule, inspect) {
     const path = join(root, filename(phase))
     let n = 0
     await pipeline(createReadStream(path), createGunzip(), async stream => {
-      for await (const { raw, ...key } of records(stream)) {
+      for await (const { raw, ...key } of records(stream, phase)) {
         const row = schedule[phase][n++]
         assert(row && raw && typeof raw === 'object', phase + ' · prova assente o in eccesso')
         assert.deepEqual(key, { digest, phase, index: n, row }, phase + ' · riga inattesa ' + n)

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { compare } from './risposta.mjs'
-import { legalAnswer, position, settings, startBoard } from './partite.mjs'
+import { assertOrdinary, legalAnswer, position, settings, startBoard } from './partite.mjs'
 
 export const clockPlan = {
   engines: ['old', 'new'], modes: ['PVS', 'SogliaConferma'],
@@ -39,7 +39,9 @@ export async function clocks(sessions, config = clockPlan) {
   const raw = []
   for (const item of schedule(config)) {
     try {
-      raw.push({ ...item, response: await sessions[item.engine].search(item.request) })
+      const response = await sessions[item.engine].search(item.request)
+      raw.push({ ...item, response })
+      assertOrdinary(response)
     } catch (error) {
       error.clocks = { raw, pending: item }
       throw error
@@ -104,7 +106,9 @@ export async function mate(session, timeoutMs = 250) {
   const request = { position: 'position startpos', go: 'go mate 1',
     stopAfterMs: timeoutMs, timeoutMs: timeoutMs + 2000 }
   const response = await session.search(request)
+  assertOrdinary(response)
   const recovery = await session.search({ go: 'go depth 2', timeoutMs: 2000 })
+  assertOrdinary(recovery)
   return { request, response, recovery }
 }
 
@@ -126,18 +130,30 @@ export function verifyMate({ request, response, recovery }, fixed = false) {
     assert(!rejected && Number.isSafeInteger(stopNs) && stopNs > 0 && stopNs < ns, 'Comportamento storico inatteso')
     depth = legalAnswer(board, response, 'AlphaBeta').decisions
   }
-  const restart = legalAnswer(board, recovery, 'AlphaBeta')
   // Da startpos a d2 AlphaBeta pubblica due punteggi esatti in cp,
   // il totale e bestmove. Nessun reclamo, terminale o stop è previsto.
-  assert(recovery.stopNs == null && recovery.lines.length === 4 && restart.decisions === 2 &&
+  assert(recovery.stopNs == null && recovery.lines.length === 4 &&
     recovery.lines.slice(0, 2).every(line => line.includes(' score cp ')), 'Ripartenza ordinaria a d2 attesa')
+  const restart = legalAnswer(board, recovery, 'AlphaBeta')
+  assert.equal(restart.decisions, 2, 'Ripartenza ordinaria a d2 attesa')
   assert.equal(restart.nodes, restart.levels.at(-1).nodes, 'Ripartenza con visite incoerenti')
   const [first, second] = restart.levels
   assert(first.ms <= second.ms && second.ms <= restart.time, 'Ripartenza con tempi incoerenti')
   assert(restart.levels.every(level => Math.abs(level.lower) <= 28000), 'Ripartenza con punteggio fuori scala')
-  // AlphaBeta valuta solo in quiescenza, dopo le uscite risolutive dalla TT.
-  assert(restart.evaluations <= restart.qnodes && restart.evaluations + restart.tthits <= restart.nodes,
+  // Solo per AlphaBeta da startpos con TT fredda. A d1 ogni figlio è
+  // quieto. A d2 le visite ordinarie cumulate sono le due radici e i
+  // figli della seconda iterazione, tutti distinti a quella profondità.
+  const moves = board.moves().length
+  assert.equal(first.nodes, 1 + moves, 'Ripartenza con visite incoerenti a d1')
+  assert.equal(restart.nodes - restart.qnodes, 2 + moves, 'Ripartenza con visite ordinarie incoerenti')
+  // Il primo figlio a finestra piena vede tutte le repliche del Nero
+  // (tante quante le mosse iniziali), gli altri almeno una. Le posizioni
+  // a due tratti sono distinte, fuori scacco e richiedono la valutazione.
+  const minimum = moves + moves + (moves - 1)
+  assert(restart.evaluations >= minimum && restart.evaluations <= restart.qnodes,
     'Ripartenza con valutazioni incoerenti')
+  // Un hit risolutivo è possibile solo in quiescenza e salta la valutazione.
+  assert(restart.tthits <= restart.qnodes - restart.evaluations, 'Ripartenza con uscite TT incoerenti')
   for (const field of ['probes', 'researches', 'open', 'questions', 'interrupted'])
     assert.equal(restart[field], 0, 'Ripartenza AlphaBeta, contatore inatteso ' + field)
   return { go: request.go, timeoutMs, forcedStop, elapsedMs: ms(ns), depth, rejected, recoveryMove: restart.move }
