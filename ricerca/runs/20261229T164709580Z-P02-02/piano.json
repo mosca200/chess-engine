@@ -1,0 +1,493 @@
+{
+  "id": "20261229T164709580Z-P02-02",
+  "title": "P02-02",
+  "mandate": "ebaf64579a4727519ee62591a64069d633710c47",
+  "commit": "bd21237932581b11d9f78e8bf897590e561b46ab",
+  "sha256": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c",
+  "node": "v24.19.0",
+  "chess": "1.4.0",
+  "threads": 1,
+  "ttBytes": 125829120,
+  "timeoutMs": 30000,
+  "settings": [
+    "ucinewgame",
+    "setoption name TraceQuestions value false",
+    "setoption name ReuseDefense value false",
+    "setoption name ProfileSearch value Off"
+  ],
+  "seeds": {
+    "ply": 52020,
+    "puzzles": 52021,
+    "order": 52022,
+    "bootstrap": 52023
+  },
+  "rng": "Mulberry32 e Fisher-Yates discendente. Stato indipendente per seme.",
+  "exclusions": {
+    "historical": "20261223T230937570Z-T03-03-d4",
+    "digest": "23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d",
+    "history": "25d58b138de3013f605d5f61a8f751bbd9e7034b723dfe3635a7a8f5beeb9af8",
+    "rules": "Storico laboratorio incluse le 320 di sviluppo, T03-03 e campione corrente. Escludere ID, partita, FEN, chiave o orbita in comune, finali a tre pezzi, terminali e meno di due mosse legali. Riservare anche le orbite di riscaldamento."
+  },
+  "quota": {
+    "w": 100,
+    "b": 100
+  },
+  "ordinary": {
+    "go": "go nodes 4096",
+    "mode": "AlphaBeta",
+    "minPieces": 16,
+    "first": 24,
+    "last": 40,
+    "policy": "Basi e varianti SAN. Per indice di variante da 1 a 8 e poi per famiglia nel file, pari al Nero e dispari al Bianco. Prima radice idonea nella permutazione dei ply di quel colore, mai in scacco. Proseguire fino al primo ply sorteggiato, poi fino a 40 se escluso, o fine partita. Scartare partite con le stesse prime 24 semimosse. Sostituire gli insuccessi in ordine FIFO con le varianti 9 e 10, stesso ordine per famiglia e colore da rimpiazzare. Se mancano posti interrompere. Nessun filtro sul punteggio. Una radice a partita, massimo dieci a famiglia."
+  },
+  "tactics": {
+    "first": 32769,
+    "last": 82731,
+    "sha256": "020fc5041cb06bc96e02a17f994d41189b237b41683d5dbc104ff54c11d06936",
+    "policy": "Dopo le ordinarie, permutare le righe complete in ordine di fonte. Applicare la prima mossa. Primi casi idonei per colore, sostituire ogni scarto con il seguente. Nessun filtro per tema o difficoltà. Primo OpeningTags se presente. Prima risposta della soluzione consultata solo nel rapporto."
+  },
+  "modes": [
+    "PVS",
+    "SogliaConferma"
+  ],
+  "warmup": [
+    "position startpos",
+    "position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1"
+  ],
+  "warmGo": "go nodes 16384",
+  "blocks": [
+    {
+      "budget": "nodi",
+      "go": "go nodes 65536",
+      "rounds": 1
+    },
+    {
+      "budget": "t50",
+      "go": "go movetime 50",
+      "rounds": 2
+    },
+    {
+      "budget": "t200",
+      "go": "go movetime 200",
+      "rounds": 2
+    }
+  ],
+  "schedule": "Riscaldamento sulle due posizioni per entrambi i metodi. Per ogni budget, permutare ciascuno strato ordinario w, ordinario b, tattica w, tattica b. Primi 50 con PVS primo, altri 50 con SogliaConferma primo. Permutare le 400 coppie insieme. Secondo giro stesso ordine di radici e metodi invertiti. Dopo le misure giudizio per ID ASCII, riscaldamento separato AlphaBeta.",
+  "judge": {
+    "mode": "AlphaBeta",
+    "go": "go nodes 1048576",
+    "limit": 12,
+    "policy": "Libera poi un figlio per mossa distinta inclusa la libera in ordine UCI ASCII. Massima profondità comune dei figli stimati per singolo confronto, aggiungere 1 e superare entrambi i metodi. Segno invertito. Terminali esatti, reclamo dichiarabile sulla mossa a zero salvo matto, reclamo corrente come pavimento a zero. Stessa mossa o stesso segno di matto neutri. Confronto a tre distinto per errori comuni."
+  },
+  "analysis": {
+    "primary": "t50",
+    "difference": 50,
+    "common": 100,
+    "commonPolicy": "Entrambi perdono almeno 100 cp rispetto alla libera o mancano un suo matto favorevole. Sconfitta per matto contro riferimento ordinario separata. Incertezze escluse dal numeratore, denominatori fissi.",
+    "resamples": 10000,
+    "bootstrap": "Cluster per famiglia nota condivisa anche tra gruppi, altrimenti per partita. Ordine ASCII, estrazioni con reinserimento in numero pari ai cluster, tutte le repliche unite, rapporto sui denominatori estratti. Un flusso per totale, ordinarie e tattiche in questo ordine. Intervallo percentile ranghi 250 e 9750.",
+    "gate": "Saldo per 100 di SogliaConferma meno PVS, incerti nulli. Promettente solo con almeno 1 per 100 a 50 ms, IC che esclude zero, segno resistente a tutti gli incerti sfavorevoli e concorde a 200 ms. Altrimenti inconcludente."
+  },
+  "book": [
+    {
+      "family": "Italian_Game",
+      "base": "e4 e5 Nf3 Nc6 Bc4",
+      "variants": [
+        "Bc5",
+        "Nf6",
+        "Be7",
+        "d6",
+        "h6",
+        "g6",
+        "f5",
+        "Nd4",
+        "Bc5 c3",
+        "Bc5 d3"
+      ]
+    },
+    {
+      "family": "Ruy_Lopez",
+      "base": "e4 e5 Nf3 Nc6 Bb5",
+      "variants": [
+        "a6",
+        "Nf6",
+        "d6",
+        "f5",
+        "Bc5",
+        "g6",
+        "Nge7",
+        "Nd4",
+        "a6 Ba4 Nf6",
+        "a6 Bxc6"
+      ]
+    },
+    {
+      "family": "Scotch_Game",
+      "base": "e4 e5 Nf3 Nc6 d4 exd4",
+      "variants": [
+        "Nxd4",
+        "Bc4",
+        "c3",
+        "Bb5",
+        "Nxd4 Bc5",
+        "Nxd4 Nf6",
+        "Nxd4 Qh4",
+        "Nxd4 Qf6",
+        "Bc4 Bc5",
+        "Bc4 Nf6"
+      ]
+    },
+    {
+      "family": "Four_Knights_Game",
+      "base": "e4 e5 Nf3 Nc6 Nc3 Nf6",
+      "variants": [
+        "Bb5",
+        "Bc4",
+        "d4",
+        "g3",
+        "Be2",
+        "d3",
+        "Nxe5",
+        "h3",
+        "Bb5 Bb4",
+        "d4 exd4"
+      ]
+    },
+    {
+      "family": "Vienna_Game",
+      "base": "e4 e5 Nc3",
+      "variants": [
+        "Nf6",
+        "Nc6",
+        "Bc5",
+        "d6",
+        "Bb4",
+        "c6",
+        "Ne7",
+        "g6",
+        "Nf6 f4",
+        "Nc6 Bc4"
+      ]
+    },
+    {
+      "family": "Petrovs_Defense",
+      "base": "e4 e5 Nf3 Nf6",
+      "variants": [
+        "Nxe5",
+        "d4",
+        "Nc3",
+        "Bc4",
+        "d3",
+        "Qe2",
+        "Nxe5 d6",
+        "Nxe5 Nxe4",
+        "d4 exd4",
+        "d4 Nxe4"
+      ]
+    },
+    {
+      "family": "Philidor_Defense",
+      "base": "e4 e5 Nf3 d6",
+      "variants": [
+        "d4",
+        "Bc4",
+        "Nc3",
+        "c3",
+        "d3",
+        "h3",
+        "d4 exd4",
+        "d4 Nd7",
+        "d4 Nf6",
+        "d4 f5"
+      ]
+    },
+    {
+      "family": "Kings_Gambit_Accepted",
+      "base": "e4 e5 f4 exf4",
+      "variants": [
+        "Nf3",
+        "Bc4",
+        "Nc3",
+        "d4",
+        "Be2",
+        "Nf3 g5",
+        "Nf3 d6",
+        "Nf3 d5",
+        "Nf3 Be7",
+        "Bc4 Nf6"
+      ]
+    },
+    {
+      "family": "Sicilian_Defense",
+      "base": "e4 c5",
+      "variants": [
+        "Nf3",
+        "Nc3",
+        "c3",
+        "d4",
+        "f4",
+        "g3",
+        "b3",
+        "Nf3 d6",
+        "Nf3 Nc6",
+        "Nf3 e6"
+      ]
+    },
+    {
+      "family": "French_Defense",
+      "base": "e4 e6 d4 d5",
+      "variants": [
+        "Nc3",
+        "Nd2",
+        "e5",
+        "exd5",
+        "Bd3",
+        "Nc3 Bb4",
+        "Nc3 Nf6",
+        "Nd2 c5",
+        "e5 c5",
+        "exd5 exd5"
+      ]
+    },
+    {
+      "family": "Caro-Kann_Defense",
+      "base": "e4 c6 d4 d5",
+      "variants": [
+        "e5",
+        "Nc3",
+        "Nd2",
+        "exd5",
+        "f3",
+        "e5 Bf5",
+        "e5 c5",
+        "Nc3 dxe4",
+        "exd5 cxd5",
+        "Nd2 dxe4"
+      ]
+    },
+    {
+      "family": "Scandinavian_Defense",
+      "base": "e4 d5 exd5",
+      "variants": [
+        "Qxd5",
+        "Nf6",
+        "c6",
+        "e6",
+        "Qxd5 Nc3 Qa5",
+        "Qxd5 Nc3 Qd8",
+        "Qxd5 Nc3 Qd6",
+        "Nf6 d4",
+        "Nf6 c4",
+        "Nf6 Nf3"
+      ]
+    },
+    {
+      "family": "Pirc_Defense",
+      "base": "e4 d6 d4 Nf6 Nc3 g6",
+      "variants": [
+        "f4",
+        "Nf3",
+        "Be3",
+        "Bg5",
+        "h3",
+        "g3",
+        "Be2",
+        "f3",
+        "Bc4",
+        "Qd2"
+      ]
+    },
+    {
+      "family": "Alekhine_Defense",
+      "base": "e4 Nf6",
+      "variants": [
+        "e5",
+        "Nc3",
+        "d3",
+        "e5 Nd5 d4",
+        "e5 Nd5 c4",
+        "e5 Nd5 Nc3",
+        "e5 Nd5 Nf3",
+        "e5 Nd5 Bc4",
+        "e5 Nd5 d4 d6",
+        "e5 Nd5 c4 Nb6"
+      ]
+    },
+    {
+      "family": "Modern_Defense",
+      "base": "e4 g6 d4 Bg7",
+      "variants": [
+        "Nc3",
+        "Nf3",
+        "c4",
+        "f4",
+        "Be3",
+        "c3",
+        "h4",
+        "Bc4",
+        "Nc3 d6",
+        "Nc3 c6"
+      ]
+    },
+    {
+      "family": "Queens_Gambit_Declined",
+      "base": "d4 d5 c4 e6",
+      "variants": [
+        "Nc3",
+        "Nf3",
+        "cxd5",
+        "g3",
+        "Bf4",
+        "e3",
+        "Nc3 Nf6",
+        "Nf3 Nf6",
+        "Nc3 Be7",
+        "Nc3 c6"
+      ]
+    },
+    {
+      "family": "Queens_Gambit_Accepted",
+      "base": "d4 d5 c4 dxc4",
+      "variants": [
+        "Nf3",
+        "e4",
+        "e3",
+        "Nc3",
+        "Qa4+",
+        "g3",
+        "Nf3 Nf6",
+        "e4 e5",
+        "e4 c5",
+        "e3 e5"
+      ]
+    },
+    {
+      "family": "Slav_Defense",
+      "base": "d4 d5 c4 c6",
+      "variants": [
+        "Nf3",
+        "Nc3",
+        "cxd5",
+        "e3",
+        "g3",
+        "Bf4",
+        "Nf3 Nf6",
+        "Nc3 Nf6",
+        "cxd5 cxd5",
+        "Nf3 dxc4"
+      ]
+    },
+    {
+      "family": "Nimzo-Indian_Defense",
+      "base": "d4 Nf6 c4 e6 Nc3 Bb4",
+      "variants": [
+        "e3",
+        "Qc2",
+        "Nf3",
+        "a3",
+        "Bg5",
+        "f3",
+        "g3",
+        "Qb3",
+        "Bd2",
+        "e3 O-O"
+      ]
+    },
+    {
+      "family": "Kings_Indian_Defense",
+      "base": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6",
+      "variants": [
+        "Nf3",
+        "f3",
+        "f4",
+        "Be2",
+        "h3",
+        "Bg5",
+        "Nge2",
+        "g3",
+        "Be3",
+        "Nf3 O-O"
+      ]
+    },
+    {
+      "family": "Grunfeld_Defense",
+      "base": "d4 Nf6 c4 g6 Nc3 d5",
+      "variants": [
+        "cxd5",
+        "Nf3",
+        "Bf4",
+        "Bg5",
+        "e3",
+        "Qb3",
+        "g3",
+        "f3",
+        "cxd5 Nxd5",
+        "Nf3 Bg7"
+      ]
+    },
+    {
+      "family": "Benoni_Defense",
+      "base": "d4 Nf6 c4 c5 d5",
+      "variants": [
+        "e6",
+        "d6",
+        "g6",
+        "e5",
+        "b5",
+        "e6 Nc3",
+        "e6 Nf3",
+        "d6 Nc3",
+        "g6 Nc3",
+        "e6 Nc3 exd5"
+      ]
+    },
+    {
+      "family": "Dutch_Defense",
+      "base": "d4 f5",
+      "variants": [
+        "g3",
+        "c4",
+        "Nf3",
+        "Nc3",
+        "e4",
+        "Bg5",
+        "Bf4",
+        "e3",
+        "g3 Nf6",
+        "c4 Nf6"
+      ]
+    },
+    {
+      "family": "English_Opening",
+      "base": "c4",
+      "variants": [
+        "e5",
+        "c5",
+        "Nf6",
+        "e6",
+        "c6",
+        "g6",
+        "f5",
+        "d6",
+        "e5 Nc3",
+        "c5 Nc3"
+      ]
+    },
+    {
+      "family": "Bird_Opening",
+      "base": "f4",
+      "variants": [
+        "d5",
+        "Nf6",
+        "e5",
+        "g6",
+        "c5",
+        "e6",
+        "d6",
+        "b6",
+        "d5 Nf3",
+        "Nf6 Nf3"
+      ]
+    }
+  ]
+}
