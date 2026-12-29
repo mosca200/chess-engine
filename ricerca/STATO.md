@@ -1,3 +1,14 @@
+# P02-07 · Scudo pedonale del re
+
+**29 dicembre 2026. Pilota tecnicamente valido, in attesa di riesame.** [Mandato bcb01f9](https://github.com/mosca200/chess-engine/blob/bcb01f91a05e8d170237653aa74b96a830efa3d2/ORCHESTRATORE.md) · [Rapporto](runs/P02-07/RAPPORTO.md) · [Guida](README.md#p02-07--scudo-pedonale-del-re)
+
+Ramo `esperimenti/p02-07` dalla stabile 5fc9244 al commit del mandato. Unica modifica di produzione in [evaluation.cpp](src/engine/evaluation.cpp). P02-08 resta sul proprio ramo. Nessun aggiornamento della stabile.
+
+- [Codice e piano](https://github.com/mosca200/chess-engine/commit/e506d6cdf8c1cea4100940147f62bb7d5e567753) e [congelamento](https://github.com/mosca200/chess-engine/commit/8188bb17cdb652f6176dfd486ec242f3f18e2ca1) prima delle misure. Suite Release superata con 50 controlli specifici, 20.945 confronti differenziali e minimax invariato. Unica deroga autorizzata nella Benoni fra la radice 10 e la linea 40. [Motivazione e verifica](runs/P02-07/benoni.json).
+- [Ammissione](https://github.com/mosca200/chess-engine/commit/be75a8cd61cbae4abe995a048925372b90d3c716) dopo 3.200 ricerche appaiate. Costo +2,42247% a 65.536 nodi. Nessuno sforamento, riserva o soluzione persa. A 50 ms recuperato un problema in entrambi i giri.
+- [Archivio delle quattro istanze](https://github.com/mosca200/chess-engine/commit/5a7b436cef77143c93fc960126418c038109eed3) con 64 coppie complete in 169,793 s. Scudo ottiene 70 vittorie, 17 patte e 41 sconfitte, 78,5/128 (61,33%). Intervallo descrittivo al 95% da 54,30% a 67,97% ricampionando famiglie. [Riproduzione offline](runs/P02-07/offline.log) riuscita su copia pulita senza motori.
+- Nessuna promozione o stima Elo. I dati si riferiscono alle otto famiglie e alla cadenza 2 s + 20 ms con quattro partite in parallelo.
+
 # P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 **29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)

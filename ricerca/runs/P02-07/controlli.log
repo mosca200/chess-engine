@@ -1,0 +1,15 @@
+> node --test ricerca/scudo/aperture.test.mjs ricerca/scudo/statistiche.test.mjs
+✔ P02-07, storico completo e unica sovrapposizione autorizzata nella Benoni (11986.9798ms)
+✔ Copertura, colori, famiglie e istanze indipendenti dall’ordine di arrivo (12.0094ms)
+✔ Bootstrap per famiglia con reinserimento, ranghi da uno e CSV integrali (8.4142ms)
+✔ Famiglie a pari punti, intervallo degenere (2.0753ms)
+✔ Rifiuto di omissioni, doppioni, assegnazioni errate e risultati incoerenti (7.4827ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12133.6266
+uscita 0

@@ -1,0 +1,283 @@
+[
+  {
+    "instance": 1,
+    "head": "be75a8cd61cbae4abe995a048925372b90d3c716",
+    "start": "2026-12-29T22:05:57.333Z",
+    "end": "2026-12-29T22:08:33.437Z",
+    "wallMs": 156104.3346,
+    "stop": "completed",
+    "moves": 3312,
+    "starts": [
+      "Candidato",
+      "Riferimento"
+    ],
+    "warnings": [],
+    "stderr": "",
+    "minMs": 280,
+    "uci": {
+      "Candidato": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1658,
+        "ready": 5022,
+        "answers": 5022,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      },
+      "Riferimento": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1654,
+        "ready": 5010,
+        "answers": 5010,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      }
+    },
+    "plies": 3774,
+    "bookPlies": 462,
+    "summaries": 8,
+    "reasons": {
+      "matto": 29,
+      "materiale insufficiente": 1,
+      "triplice ripetizione": 2
+    }
+  },
+  {
+    "instance": 2,
+    "head": "be75a8cd61cbae4abe995a048925372b90d3c716",
+    "start": "2026-12-29T22:05:57.541Z",
+    "end": "2026-12-29T22:08:45.706Z",
+    "wallMs": 168165.274,
+    "stop": "completed",
+    "moves": 3658,
+    "starts": [
+      "Candidato",
+      "Riferimento"
+    ],
+    "warnings": [],
+    "stderr": "",
+    "minMs": 308,
+    "uci": {
+      "Candidato": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1830,
+        "ready": 5538,
+        "answers": 5538,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      },
+      "Riferimento": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1828,
+        "ready": 5532,
+        "answers": 5532,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      }
+    },
+    "plies": 4158,
+    "bookPlies": 500,
+    "summaries": 8,
+    "reasons": {
+      "matto": 26,
+      "50 mosse": 2,
+      "materiale insufficiente": 4
+    }
+  },
+  {
+    "instance": 3,
+    "head": "be75a8cd61cbae4abe995a048925372b90d3c716",
+    "start": "2026-12-29T22:05:57.742Z",
+    "end": "2026-12-29T22:08:39.879Z",
+    "wallMs": 162136.3818,
+    "stop": "completed",
+    "moves": 3425,
+    "starts": [
+      "Candidato",
+      "Riferimento"
+    ],
+    "warnings": [],
+    "stderr": "",
+    "minMs": 250,
+    "uci": {
+      "Candidato": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1714,
+        "ready": 5190,
+        "answers": 5190,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      },
+      "Riferimento": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1711,
+        "ready": 5181,
+        "answers": 5181,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      }
+    },
+    "plies": 3911,
+    "bookPlies": 486,
+    "summaries": 8,
+    "reasons": {
+      "matto": 30,
+      "triplice ripetizione": 1,
+      "materiale insufficiente": 1
+    }
+  },
+  {
+    "instance": 4,
+    "head": "be75a8cd61cbae4abe995a048925372b90d3c716",
+    "start": "2026-12-29T22:05:57.945Z",
+    "end": "2026-12-29T22:08:47.126Z",
+    "wallMs": 169180.54140000002,
+    "stop": "completed",
+    "moves": 3784,
+    "starts": [
+      "Candidato",
+      "Riferimento"
+    ],
+    "warnings": [],
+    "stderr": "",
+    "minMs": 222,
+    "uci": {
+      "Candidato": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1893,
+        "ready": 5727,
+        "answers": 5727,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      },
+      "Riferimento": {
+        "identity": [
+          "uci",
+          "id name Ricerca 0.1",
+          "id author Progetto Ricerca",
+          "uciok"
+        ],
+        "options": [
+          "setoption name SearchMode value PVS",
+          "setoption name ProfileSearch value Off",
+          "setoption name TraceQuestions value false",
+          "setoption name ReuseDefense value false"
+        ],
+        "games": 32,
+        "moves": 1891,
+        "ready": 5721,
+        "answers": 5721,
+        "closing": [
+          "stop",
+          "quit"
+        ]
+      }
+    },
+    "plies": 4220,
+    "bookPlies": 436,
+    "summaries": 8,
+    "reasons": {
+      "matto": 26,
+      "triplice ripetizione": 3,
+      "materiale insufficiente": 2,
+      "50 mosse": 1
+    }
+  }
+]
