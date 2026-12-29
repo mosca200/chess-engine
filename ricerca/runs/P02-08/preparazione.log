@@ -1,0 +1,15 @@
+> node ricerca/matto/base.mjs congela
+congela c0dea3d00285f7b4999b9bde23cf768794d80028 {
+  riferimento: 'b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e',
+  candidato: '32183f00df23206217ea40054d20efb231e096cd24cb7bc7c25675b0e9d253f3'
+}
+Campione 400 casi 3 richieste 3234 impronte 41 14
+uscita 0
+
+> node ricerca/matto/base.mjs verifica
+verifica c0dea3d00285f7b4999b9bde23cf768794d80028 {
+  riferimento: 'b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e',
+  candidato: '32183f00df23206217ea40054d20efb231e096cd24cb7bc7c25675b0e9d253f3'
+}
+Campione 400 casi 3 richieste 3234 impronte 41 14
+uscita 0

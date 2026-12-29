@@ -1,0 +1,92 @@
+Prima suite e controlli mirati sullo stesso eseguibile candidato.
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1 -Id P02-08-suite -Strumenti '<strumenti>'
+Run .\ricerca\runs\P02-08-suite
+Minimax P02-08 foglie=16 coppie=8 confronti=80 differenze=0
+Stop PVS tt=0 d=1 fase=sondaggio budget=3 nodes=3 probes=1 researches=0 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=0 d=1 fase=seconda-ricerca budget=12 nodes=12 probes=1 researches=1 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+ERRORE controllo: Serve un cambio di decisione per provare le interruzioni PVS
+Test fallito controllo
+ERRORE 10027 ms P02-08-suite
+uscita 1
+Log completi del primo controllo nella cartella suite-iniziale.
+
+> powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1 -Id P02-08-suite2 -Strumenti '<strumenti>'
+ERRORE minimax: Prefisso piu' lungo caso=cambio-q metodo=SogliaU3 tt=0 d=1 FEN=8/2P5/2K5/k7/8/8/8/8 w - - 0 1
+Test fallito minimax
+ERRORE 9881 ms P02-08-suite2
+uscita 1
+Log completi del secondo controllo nella cartella suite-intermedia.
+
+La prima prova sul nuovo caso cambio-q fermava l’oracolo a d2, mentre il confronto con la traccia di Soglia richiede d4. Il test definitivo completa d1-d4 in tutte le modalità.
+
+> @'
+import {open} from './ricerca/banco/sessione.mjs'
+import {Chess} from './ricerca/qualita/base.mjs'
+let engine=await open('ricerca/build/motore.exe')
+const run=async(fen,go,mode='PVS')=>(await engine.search({options:['ucinewgame','setoption name SearchMode value '+mode],position:'position fen '+fen,go})).lines
+try {
+const orig='8/k1P5/2K5/8/8/8/8/8 w - - 0 1'
+for (const mode of ['PVS','Soglia','SogliaU3']){
+ const out=await engine.search({options:['ucinewgame','setoption name SearchMode value '+mode,'setoption name TraceQuestions value true'],position:'position fen '+orig,go:'go depth 4'})
+ console.log(mode, out.lines.filter(l=>l.startsWith('info depth ')||l.match(/^info string question 4 \S+ -?\d+ -?\d+ 1 /)).slice(0,5))
+}
+
+for(const fen of [orig,'8/2P5/2K5/k7/8/8/8/8 w - - 0 1','8/2P5/2K5/8/1k6/8/8/8 w - - 0 1']){
+ const lv=(await run(fen,'go depth 2')).filter(l=>l.startsWith('info depth '))
+ const [d1,d2]=lv.map(l=>+l.split(' nodes ')[1].split(' ')[0])
+ const steps={}
+ for (let b=d1+1;b<d2;b++){
+  const line=(await run(fen,'go nodes '+b)).find(l=>l.includes('pvs interrupted'))
+  if(line)steps[line.split(' ').at(-1)]??=b
+ }
+ console.log(fen,lv,steps)
+}
+}finally{await engine.close()}
+'@ | node --input-type=module
+PVS [
+  'info depth 1 score cp 524 nodes 11 time 0 pv c7c8r',
+  'info depth 2 score mate 2 nodes 50 time 0 pv c7c8r',
+  'info depth 3 score mate 2 nodes 127 time 1 pv c7c8r',
+  'info depth 4 score mate 2 nodes 279 time 1 pv c7c8r'
+]
+Soglia [
+  'info depth 1 score cp 524 lowerbound nodes 10 time 0 pv c7c8r',
+  'info depth 2 score mate 2 lowerbound nodes 49 time 0 pv c7c8r',
+  'info depth 3 score mate 2 lowerbound nodes 114 time 0 pv c7c8r',
+  'info string question 4 c7c8q 29998 0 1 32000 1',
+  'info string question 4 c7c8b 29998 0 1 32000 1'
+]
+SogliaU3 [
+  'info depth 1 score cp 524 lowerbound nodes 10 time 0 pv c7c8r',
+  'info depth 2 score mate 2 lowerbound nodes 49 time 0 pv c7c8r',
+  'info depth 3 score mate 2 lowerbound nodes 114 time 0 pv c7c8r',
+  'info string question 4 c6d5 29998 916 1 924 24',
+  'info string question 4 c6d6 29998 908 1 916 24'
+]
+8/k1P5/2K5/8/8/8/8/8 w - - 0 1 [
+  'info depth 1 score cp 524 nodes 11 time 0 pv c7c8r',
+  'info depth 2 score mate 2 nodes 50 time 0 pv c7c8r'
+] { probe: 19 }
+8/2P5/2K5/k7/8/8/8/8 w - - 0 1 [
+  'info depth 1 score cp 908 nodes 10 time 0 pv c7c8q',
+  'info depth 2 score cp 916 nodes 67 time 0 pv c6d5'
+] { probe: 15, research: 34 }
+8/2P5/2K5/8/1k6/8/8/8 w - - 0 1 [
+  'info depth 1 score cp 900 nodes 10 time 0 pv c7c8q',
+  'info depth 2 score cp 908 nodes 89 time 0 pv c6d5'
+] { probe: 19, research: 41 }
+uscita 0
+
+> node --test ricerca/matto/piano.test.mjs
+✔ storie complete e budget del confronto esterno (89.5963ms)
+✔ ordine appaiato e invertito su tutte le radici di sviluppo (53.6303ms)
+✔ il costo del 10% esatto passa, un nanosecondo in più no (0.177ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 250.854
+uscita 0

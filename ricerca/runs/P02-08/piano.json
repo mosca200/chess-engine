@@ -1,0 +1,40 @@
+{
+  "id": "P02-08",
+  "mandate": "dd0ae4a4819b99644360700aa4da5cf3bfc4a04b",
+  "reference": "5fc9244b7bf9d40b176607ae7f0535885868d572",
+  "production": "725989fa4c186de8233af06cb2c313814526d983",
+  "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+  "variant": "Un solo candidato. Fuori scacco dopo i tagli preservare in quiescenza anche le tranquille che danno matto immediato. Profilare il filtro nel tempo di generazione e visitare i figli terminali nel normale ciclo. Invariati ordine, valutazione, ricerca in scacco, TT, gestione del tempo e scelta fra iterazioni.",
+  "threads": 1,
+  "ttBytes": 125829120,
+  "mode": "PVS",
+  "options": [
+    "ucinewgame",
+    "setoption name SearchMode value PVS",
+    "setoption name ProfileSearch value Off",
+    "setoption name TraceQuestions value false",
+    "setoption name ReuseDefense value false"
+  ],
+  "sample": "20261229T164709580Z-P02-02",
+  "sampleSha256": "0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42",
+  "roles": [
+    "riferimento",
+    "candidato"
+  ],
+  "warmup": [
+    "position startpos",
+    "position fen r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1"
+  ],
+  "warmGo": "go nodes 16384",
+  "timeoutMs": 30000,
+  "blocks": [
+    "go nodes 65536",
+    "go movetime 50"
+  ],
+  "seed": 52601,
+  "schedule": "Due riscaldamenti esterni per binario prima dei blocchi. Sulle 400 radici con storia, per ciascun budget permutare ordinaria w, ordinaria b, tattica w, tattica b con Fisher-Yates discendente. Primi 50 di ciascuno strato col riferimento per primo, altri 50 col candidato. Permutare le 400 coppie insieme. Secondo giro stesso ordine delle radici e binari invertiti. Un solo go alla volta, nessun taglio di tempi o riserve. Conservare casi ed errori, nessuna ripetizione selettiva.",
+  "known": "Dai PGN di P04-05, partite 4, 122 e 129, ricostruire la storia prima di Kf6, Qe8 e b7. Dopo il riscaldamento eseguire le tre coppie a profondità 3, poi a 64233, 61220 e 70471 nodi rispettivamente, poi tre giri con gli orologi originali di posizioni.log. Alternare il primo motore a ogni coppia. Separare ultima profondità completata e visite ulteriori. Verificare su tutte le scelte il matto entro due mosse avversarie con chess.js e storia completa.",
+  "development": "Seguono i due blocchi appaiati di P02-06 a 65.536 nodi e 50 ms, stessi primi 3.200 elementi del calendario e stesse 400 radici di sviluppo. Un solo go in corso. Contare anche le riserve e gli sforamenti esterni. Per le 200 tattiche indicare accordi con la prima risposta Lichess, soluzioni perse e recuperate. Escludere riscaldamento e regressioni dai totali di sviluppo.",
+  "cost": "100 × (ns totali candidato / ns totali riferimento − 1) fra go e bestmove su tutti i 2 × 400 confronti a 65.536 visite. Verificare 10 × ns candidato ≤ 11 × ns riferimento prima di arrotondare.",
+  "decision": "Ammissibile tecnicamente solo con correttezza, nessuna grave regressione, difese su tutti e tre i casi a profondità 3 e costo entro il 10% incluso. Risultati a nodi e orologio originali separati. Nessuna seconda variante, partita, stima di forza o promozione."
+}

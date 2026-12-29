@@ -1,0 +1,17 @@
+Tabella byte=125829120
+Interruzioni=13 differenze=0, replica d4 identica
+startpos d=1 best=b1c3 cp=24 nodes=21 qnodes=20 tthits=0 ms=0
+startpos d=2 best=b1c3 cp=0 nodes=81 qnodes=59 tthits=0 ms=0
+startpos d=3 best=b1c3 cp=24 nodes=607 qnodes=525 tthits=0 ms=0
+startpos d=4 best=b1c3 cp=0 nodes=2075 qnodes=1469 tthits=124 ms=1
+Senza TT d=4 best=b1c3 cp=0 nodes=2265 ms=1
+Ricerca: matto preferito a reclamo, patte automatiche verificate
+Selettore conferma: parita', rivale unica, intervallo chiuso, esclusione di B, cambio favorita, rinuncia definitiva
+Ordine difese: TT coincidente, prioritaria o illegale, mosse stabili, promozioni distinte
+Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=0
+Difesa tranquilla PVS tt=0 padre=302 origine=b2b3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-139 visite=2 stop=310 d3=c2d3 d5 senza interventi
+Difesa tranquilla SogliaConferma tt=0 padre=486 origine=b2b3 sorella=e3e4 risposta=g7f6 posto=2->1 beta=-140 valore=-139 visite=2 stop=494 d3=c2d3 d5 senza interventi
+Stessa candidata tt=0 mossa=d5d4 risposta non anticipata=d2d3
+Stop PVS tt=0 d=1 fase=sondaggio budget=3 nodes=3 probes=1 researches=0 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+Stop PVS tt=0 d=1 fase=seconda-ricerca budget=12 nodes=12 probes=1 researches=1 completata=0 mantenuta=a1d1 a-fine-livello=a1e1
+ERRORE controllo: Serve un cambio di decisione per provare le interruzioni PVS
