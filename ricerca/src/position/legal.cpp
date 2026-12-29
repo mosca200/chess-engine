@@ -75,13 +75,38 @@ std::vector<Move> Board::legal() {
     std::vector<Move> moves;
     moves.reserve(48);
     const bool w = white();
+    const bool checked = inCheck();
+    std::array<bool, 64> pinned{};
+    if (!checked) {
+        // Una mossa ordinaria lascia occupata la destinazione. Solo la
+        // partenza puo' liberare un raggio fra il re e un attaccante.
+        const auto nextOccupied = [&](int sq, int d) {
+            do {
+                sq = step[sq][d];
+            } while (sq >= 0 && piece(sq) == '.');
+            return sq;
+        };
+        for (int d = 0; d < 8; ++d) {
+            const int first = nextOccupied(state_.king[w], d);
+            if (first < 0 || !mine(piece(first), w)) continue;
+            const int second = nextOccupied(first, d);
+            if (second < 0) continue;
+            const char attacker = piece(second);
+            if (attacker == colored('q', !w) || attacker == colored(d < 4 ? 'r' : 'b', !w))
+                pinned[first] = true;
+        }
+    }
+
     for (int from = 0; from < 64; ++from) {
         const char moving = piece(from);
         if (!mine(moving, w)) continue;
         const char type = kind(moving);
+        // Un pezzo inchiodato puo' ancora muoversi sulla linea o catturare.
+        const bool verify = checked || type == 'k' || pinned[from];
         if (type == 'p') {
             auto addPawn = [&](int to) {
-                if (!safe(from, to)) return;
+                // In en passant si libera anche la casa del pedone catturato.
+                if ((verify || to == state_.ep) && !safe(from, to)) return;
                 if (rank(to) == (w ? 7 : 0)) {
                     for (char c : {'q', 'r', 'b', 'n'}) moves.push_back({from, to, c});
                 } else {
@@ -101,9 +126,10 @@ std::vector<Move> Board::legal() {
             }
         } else if (type == 'n' || type == 'k') {
             for (int to : (type == 'n' ? knight : step)[from])
-                if (to >= 0 && !mine(piece(to), w) && safe(from, to)) moves.push_back({from, to});
+                if (to >= 0 && !mine(piece(to), w) && (!verify || safe(from, to)))
+                    moves.push_back({from, to});
 
-            if (type != 'k' || !(state_.rights & lostRights[from]) || inCheck()) continue;
+            if (type != 'k' || !(state_.rights & lostRights[from]) || checked) continue;
             const auto free = [&](int sq) { return piece(sq) == '.' && !attacked(sq, !w); };
             for (const bool shortSide : {true, false}) {
                 const Castle& c = castle(w, shortSide);
@@ -116,7 +142,7 @@ std::vector<Move> Board::legal() {
             for (int d = type == 'b' ? 4 : 0; d < end; ++d) {
                 for (int to = step[from][d]; to >= 0; to = step[to][d]) {
                     if (mine(piece(to), w)) break;
-                    if (safe(from, to)) moves.push_back({from, to});
+                    if (!verify || safe(from, to)) moves.push_back({from, to});
                     if (piece(to) != '.') break;
                 }
             }
