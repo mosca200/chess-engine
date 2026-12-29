@@ -22,6 +22,22 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P02-07 · Scudo pedonale del re
+
+Sul ramo `esperimenti/p02-07`, [evaluate](src/engine/evaluation.cpp) usa le maschere dei pedoni per riconoscere la copertura di un re sulla prima o seconda traversa relativa. Su tre colonne conta il pedone amico più vicino davanti al re, 12 cp sulla seconda traversa o 6 sulla terza. Il peso della differenza fra gli scudi cresce linearmente da 0 a 1 quando il materiale complessivo diverso da re e pedoni passa da 1.800 a 5.000 cp. Il ramo parte dalla stabile 5fc9244, senza la modifica di quiescenza P02-08.
+
+[Rapporto](runs/P02-07/RAPPORTO.md) · [Piano](runs/P02-07/piano.json) · [Comandi e dati](runs/P02-07/comandi.md) · [Controlli della valutazione](tests/modules/evaluation.cpp)
+
+Il pilota interno di 128 partite ha dato 78,5 punti a Scudo con un costo a nodi fissi di +2,42247%. Risultato sperimentale in attesa di riesame. Per ricalcolare usando Node e chess.js, dalla radice e senza avviare i motori, eseguire i comandi seguenti.
+
+```powershell
+node --test ricerca/scudo/aperture.test.mjs ricerca/scudo/statistiche.test.mjs
+node ricerca/scudo/impronte.mjs verifica
+node ricerca/scudo/congela.mjs verifica
+node ricerca/scudo/costo.mjs verifica
+node ricerca/scudo/pilota.mjs verifica
+```
+
 ### P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 Il [rapporto](runs/P04-05/RAPPORTO.md) presenta l’unica serie da 96 coppie a 2 s + 20 ms per mossa. Andrea ottiene **55/192 (28,646%)** contro Stockfish 19 con `UCI_Elo=1800`. L’intervallo al 95% dal 21,875% al 35,417% indica un vantaggio di Stockfish a questa impostazione. Il campione è esplorativo e non stima l’Elo assoluto.
