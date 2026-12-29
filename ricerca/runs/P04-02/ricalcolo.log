@@ -1,0 +1,33 @@
+> node --test ricerca/selezione/sprt.test.mjs ricerca/selezione/test.mjs
+✔ LLR pentanomiale dal lato del candidato, zeri e cella centrale aggregata (1.6824ms)
+✔ limiti applicati prima di arrotondare come nella stampa dell’arbitro (0.2265ms)
+✔ conteggi malformati rifiutati (4.8589ms)
+✔ grafie, sottovarianti e famiglie riservate (0.9158ms)
+✔ ordine interno delle famiglie e alternanza (0.3597ms)
+✔ coppie complete, ordine cumulativo, partita singola rifiutata (5.339ms)
+✔ prematuro, prima soglia anche sul limite, estensione e tetto senza decisione (1.0101ms)
+✔ lo stampato è un controllo, il verdetto usa il valore non arrotondato (1.3488ms)
+✔ patta per 50 mosse e triplice simultanee, rifiuto della causa non verificata (4.604ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 127.7831
+uscita 0
+
+> node ricerca/selezione/rapporto.mjs crea
+crea offline, impronte verificate 20
+PGN 178 V/P/S 97 11 70 punti 102.5
+Pentanomiale [ 6, 3, 55, 8, 17 ] LLR 2.9472473405804993 soglie ± 2.9444389791664403
+Arresto sprt_h1 selezione positiva
+Finali {
+  matto: 167,
+  '50 mosse': 4,
+  'triplice ripetizione': 5,
+  'materiale insufficiente': 2
+} mosse PVS 19905 avvisi 0
+Famiglie 35 riepiloghi confrontati 45
+uscita 0

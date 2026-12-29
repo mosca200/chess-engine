@@ -1,0 +1,24 @@
+> $ErrorActionPreference='Stop'
+New-Item -ItemType Directory -Path 'ricerca/.tools/p02-06' | Out-Null
+Set-Location -LiteralPath 'ricerca/.tools/p02-06'
+curl.exe --fail -L --silent --show-error --retry 2 -o fastchess-windows-x86-64.zip 'https://github.com/Disservin/fastchess/releases/download/v1.8.3-alpha/fastchess-windows-x86-64.zip'
+if ($LASTEXITCODE) {throw 'Archivio'}
+$sha=(Get-FileHash -LiteralPath 'fastchess-windows-x86-64.zip' -Algorithm SHA256).Hash.ToLowerInvariant()
+if ($sha -ne 'e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033') {throw 'SHA-256 archivio'}
+Write-Output $sha
+curl.exe --fail -L --silent --show-error -o man.md 'https://raw.githubusercontent.com/Disservin/fastchess/v1.8.3-alpha/man.md'
+if ($LASTEXITCODE) {throw 'Manuale'}
+e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033
+uscita 0
+
+> Set-Location -LiteralPath 'ricerca/.tools/p02-06'
+if ((Get-FileHash -LiteralPath fastchess-windows-x86-64.zip -Algorithm SHA256).Hash -ne 'e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033') {throw 'Archivio errato'}
+tar.exe -xf fastchess-windows-x86-64.zip fastchess-windows-x86-64/fastchess.exe fastchess-windows-x86-64/LICENSE
+if ($LASTEXITCODE) {throw 'estrazione'}
+Get-FileHash -Algorithm SHA256 -LiteralPath 'fastchess-windows-x86-64/fastchess.exe','man.md','fastchess-windows-x86-64.zip' | ForEach-Object {Write-Output ($_.Hash.ToLowerInvariant()+' '+(Split-Path -Leaf $_.Path))}
+.\fastchess-windows-x86-64\fastchess.exe --version
+a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b fastchess.exe
+11f7a2ce6f8abc2121075d4fe1b633d3be53a336eadf6e18a46c2abc58ca3b68 man.md
+e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033 fastchess-windows-x86-64.zip
+fastchess alpha 1.8.3 compiled for windows-latest 20261107-d7b47e8 (CI)
+uscita 0

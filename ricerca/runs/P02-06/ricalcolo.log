@@ -1,0 +1,53 @@
+> node ricerca/passati/rapporto.mjs crea
+crea senza eseguibili, hash verificati 42
+{
+  suite: true,
+  cost: 0.11642902949748901,
+  within: true,
+  validPairs: 64,
+  faults: 0,
+  eligible: true
+}
+PGN 128 V/P/S 60 21 47 punti % 55.078125 IC [ 47.65625, 61.71875 ] coppie [ 5, 8, 34, 3, 14 ]
+Finali {
+  matto: 107,
+  'triplice ripetizione': 16,
+  'materiale insufficiente': 5
+} mosse PVS 13890 avvisi 0
+uscita 0
+
+> node --test ricerca/passati/test.mjs
+✔ Due giri bilanciati per strato e invertiti per ciascuna radice (5.3065ms)
+✔ Costo sulle somme, soglia inclusiva sui ns, nessun arrotondamento (3.6472ms)
+✔ Riserve e sforamenti nel denominatore, soluzioni solo per le tattiche (0.3666ms)
+✔ Punteggio per colore e tutti i cinque risultati di coppia (7.3197ms)
+✔ Ricampionamento di famiglie intere con entrambe le partite (4.1256ms)
+✔ PGN troncato o con risultato discordante, finali dalle regole (7.4923ms)
+✔ avvio dei due binari e PVS in ogni ricerca (2.0387ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.7609
+uscita 0
+
+> node ricerca/passati/rapporto.mjs verifica
+verifica senza eseguibili, hash verificati 42
+{
+  suite: true,
+  cost: 0.11642902949748901,
+  within: true,
+  validPairs: 64,
+  faults: 0,
+  eligible: true
+}
+PGN 128 V/P/S 60 21 47 punti % 55.078125 IC [ 47.65625, 61.71875 ] coppie [ 5, 8, 34, 3, 14 ]
+Finali {
+  matto: 107,
+  'triplice ripetizione': 16,
+  'materiale insufficiente': 5
+} mosse PVS 13890 avvisi 0
+uscita 0

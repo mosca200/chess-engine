@@ -1,0 +1,465 @@
+{
+  "stats": {
+    "sources": [
+      {
+        "file": "ricerca/runs/20261223T230937570Z-T03-03-d4/storico.jsonl.gz",
+        "sha256": "25d58b138de3013f605d5f61a8f751bbd9e7034b723dfe3635a7a8f5beeb9af8",
+        "positions": 1760,
+        "orbits": 1760,
+        "added": 1760
+      },
+      {
+        "file": "ricerca/runs/20261223T230937570Z-T03-03-d4/manifest.json",
+        "sha256": "23e3954919f4d9f85344352d8aa73b7a0f91336ed2a71787e8f2a0a6f0288b2d",
+        "roots": 960,
+        "warmup": 2,
+        "positions": 962,
+        "orbits": 962,
+        "added": 962
+      },
+      {
+        "file": "ricerca/runs/20261229T164709580Z-P02-02/campione.json",
+        "sha256": "0c53b3fcda07f755ad8c8839dd19a56f1c1ff25e389c1d05bcd65692a91a8d42",
+        "positions": 400,
+        "orbits": 400,
+        "added": 400
+      },
+      {
+        "file": "ricerca/banco/campioni/sviluppo.jsonl",
+        "sha256": "b90c248484ddedf1d0523c79427838b270170252e345815f555f055bfb9901b4",
+        "positions": 320,
+        "orbits": 320,
+        "added": 0
+      },
+      {
+        "file": "ricerca/banco/campioni/r01-rev1.jsonl",
+        "sha256": "a1cfa4e3bbc4d068764111afbad69fff547759f990f0d82c5f64b4d89b63c834",
+        "positions": 1,
+        "orbits": 1,
+        "added": 0
+      },
+      {
+        "file": "ricerca/runs/20261224T104958708Z-R01/finale/derivati/partite.pgn",
+        "sha256": "f1cc19fd3c9178c273a01e1d737ebc1bb1ce7a87a2a3ddf822bcbb98c6904c1f",
+        "games": 4,
+        "positions": 448,
+        "orbits": 224,
+        "added": 221
+      },
+      {
+        "file": "ricerca/runs/P02-06/aperture.pgn",
+        "sha256": "3203be1e38f2d40e252b612a13f026cb6c5b86d1f986fc0ebc09ea2e7b14ca6d",
+        "openings": 64,
+        "positions": 896,
+        "orbits": 642,
+        "added": 636
+      },
+      {
+        "file": "ricerca/runs/P02-06/eventi.jsonl.gz",
+        "sha256": "1741f1f4b2ec99707ae388487a3bc817c649181ec5a2c91208174b2b4b143aec",
+        "games": 128,
+        "positions": 13890,
+        "orbits": 11904,
+        "added": 11904
+      },
+      {
+        "file": "ricerca/runs/P04-02/aperture.pgn",
+        "sha256": "d60d5210ce429926f970f8708837f916c252819fd5380f212ae51f7bf44359fa",
+        "openings": 320,
+        "positions": 2558,
+        "orbits": 1042,
+        "added": 1014
+      },
+      {
+        "file": "ricerca/runs/P04-02/eventi.jsonl.gz",
+        "sha256": "55862e99ef8d598e915047cebbfa6adb709b4d71738bd079daca0e821e5ea273",
+        "games": 178,
+        "positions": 19905,
+        "orbits": 16903,
+        "added": 16861
+      },
+      {
+        "file": "laboratorio/risultati/partite-Q.jsonl.gz",
+        "sha256": "e68080e74034546c7a2d2c1d18767160dea6115af47458f8763fdbbff9f50989",
+        "roots": 2000,
+        "lines": 4000,
+        "positions": 10521,
+        "orbits": 7798,
+        "added": 7729
+      },
+      {
+        "file": "laboratorio/risultati/partite-R.jsonl.gz",
+        "sha256": "4d8a1aebc36264e032c4d6aea36eb0b7b640ad088b5a4e81a789f0fcdcd94bb1",
+        "roots": 2000,
+        "lines": 4000,
+        "positions": 13084,
+        "orbits": 9588,
+        "added": 9554
+      },
+      {
+        "file": "laboratorio/risultati/partite-P.jsonl.gz",
+        "sha256": "832817438f53deaa082bc674b7f56c12dfd6d576a6dbc5ec9e32d69f853e61ce",
+        "roots": 2000,
+        "lines": 4000,
+        "positions": 14223,
+        "orbits": 14223,
+        "added": 14199
+      },
+      {
+        "file": "laboratorio/risultati/immediata-partite-P.jsonl.gz",
+        "sha256": "f6b50c6d7205afd9d1e11487e9b07b8d143c8705076f9f15e445da7ea88fa857",
+        "roots": 2000,
+        "lines": 4000,
+        "positions": 12278,
+        "orbits": 12278,
+        "added": 0
+      }
+    ],
+    "orbits": 65240,
+    "trainingLines": 16000
+  },
+  "catalog": 3865,
+  "reserved": [
+    "alekhinedefense",
+    "amaropening",
+    "amazonattack",
+    "amsterdamattack",
+    "barnesopening",
+    "benkogambit",
+    "benonidefense",
+    "birdopening",
+    "bishopsopening",
+    "blackmardiemergambit",
+    "blumenfeldcountergambit",
+    "bogoindiandefense",
+    "borgdefense",
+    "budapestgambit",
+    "carokanndefense",
+    "catalanopening",
+    "centergame",
+    "collesystem",
+    "czechdefense",
+    "danishgambit",
+    "dresdenopening",
+    "dutchdefense",
+    "elephantgambit",
+    "englishdefense",
+    "englishopening",
+    "englundgambit",
+    "formation",
+    "fourknightsgame",
+    "frenchdefense",
+    "grobopening",
+    "grunfelddefense",
+    "hippopotamusdefense",
+    "horwitzdefense",
+    "hungarianopening",
+    "indiandefense",
+    "irishgambit",
+    "italiangame",
+    "kadasopening",
+    "kangaroodefense",
+    "kingsgambit",
+    "kingsindianattack",
+    "kingsindiandefense",
+    "kingsknightopening",
+    "kingspawngame",
+    "latviangambit",
+    "liondefense",
+    "londonsystem",
+    "marienbadsystem",
+    "mexicandefense",
+    "miesesopening",
+    "mikenasdefense",
+    "moderndefense",
+    "nimzoindiandefense",
+    "nimzolarsenattack",
+    "nimzowitschdefense",
+    "oldindiandefense",
+    "owendefense",
+    "petrovsdefense",
+    "philidordefense",
+    "pircdefense",
+    "polishdefense",
+    "polishopening",
+    "ponzianiopening",
+    "portugueseopening",
+    "pterodactyldefense",
+    "queensgambit",
+    "queensindiandefense",
+    "queenspawngame",
+    "ratdefense",
+    "retiopening",
+    "richterveresovattack",
+    "rubinsteinopening",
+    "ruylopez",
+    "scandinaviandefense",
+    "scotchgame",
+    "siciliandefense",
+    "slavdefense",
+    "sodiumattack",
+    "stgeorgedefense",
+    "tarraschdefense",
+    "threeknightsopening",
+    "torreattack",
+    "trompowskyattack",
+    "vangeetopening",
+    "vantkruijsopening",
+    "viennagame",
+    "vulturedefense",
+    "wareopening",
+    "zairedefense",
+    "zukertortopening"
+  ],
+  "counts": [
+    {
+      "family": "anderssensopening",
+      "generated": 108,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 9,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 6,
+          "name": "Anderssen's Opening",
+          "selected": 21
+        },
+        {
+          "file": "a.tsv",
+          "line": 7,
+          "name": "Anderssen's Opening: Polish Gambit",
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "family": "carrdefense",
+      "generated": 108,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 9,
+      "prefixes": [
+        {
+          "file": "b.tsv",
+          "line": 7,
+          "name": "Carr Defense",
+          "selected": 21
+        },
+        {
+          "file": "b.tsv",
+          "line": 8,
+          "name": "Carr Defense: Zilbermints Gambit",
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "family": "waredefense",
+      "generated": 108,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 9,
+      "prefixes": [
+        {
+          "file": "b.tsv",
+          "line": 83,
+          "name": "Ware Defense",
+          "selected": 21
+        },
+        {
+          "file": "b.tsv",
+          "line": 84,
+          "name": "Ware Defense: Snagglepuss Defense",
+          "selected": 3
+        }
+      ]
+    },
+    {
+      "family": "saragossaopening",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 7,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 98,
+          "name": "Saragossa Opening",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "valenciaopening",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 7,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 103,
+          "name": "Valencia Opening",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "wadedefense",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 8,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 553,
+          "name": "Wade Defense",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "canardopening",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 6,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 585,
+          "name": "Canard Opening",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "palefaceattack",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 6,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 602,
+          "name": "Paleface Attack",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "dorydefense",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 8,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 615,
+          "name": "Döry Defense",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "gunderamdefense",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 8,
+      "prefixes": [
+        {
+          "file": "c.tsv",
+          "line": 562,
+          "name": "Gunderam Defense",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "laskersimulspecial",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 8,
+      "prefixes": [
+        {
+          "file": "a.tsv",
+          "line": 67,
+          "name": "Lasker Simul Special",
+          "selected": 24
+        }
+      ]
+    },
+    {
+      "family": "lemmingdefense",
+      "generated": 72,
+      "longer": 0,
+      "illegal": 0,
+      "terminal": 0,
+      "historical": 0,
+      "duplicate": 0,
+      "intermediate": 0,
+      "branches": 8,
+      "prefixes": [
+        {
+          "file": "b.tsv",
+          "line": 16,
+          "name": "Lemming Defense",
+          "selected": 24
+        }
+      ]
+    }
+  ],
+  "unique": 288,
+  "overlap": 0,
+  "consecutive": 0
+}

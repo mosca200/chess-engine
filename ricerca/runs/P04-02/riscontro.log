@@ -1,0 +1,176 @@
+Controllo ausiliario del calcolo numerico, senza giocare partite.
+Sorgenti invariati da https://github.com/Disservin/fastchess/tree/v1.8.3-alpha/app/src/matchmaking/sprt
+Cartella locale di controllo ricerca/.tools/sprt-check con i due file in matchmaking/sprt.
+Il comando di compilazione da questa cartella con clang++ è
+> clang++.exe -std=c++20 -O3 -DNDEBUG -static -I. matchmaking/sprt/sprt.cpp verifica.cpp -o verifica.exe
+
+Impronte e riscontri dalla radice del progetto
+> Get-FileHash ricerca/.tools/sprt-check/matchmaking/sprt/sprt.cpp,ricerca/.tools/sprt-check/matchmaking/sprt/sprt.hpp | ForEach-Object { Write-Output ($_.Hash.ToLowerInvariant()+' '+(Split-Path -Leaf $_.Path)) }
+f07fe4c2617a0b13b6b18075401bcfcc2824d07305e8355fa7612978cb7794db sprt.cpp
+0b0da5d2971b0a698b034ce60fbe9111fe7fbfbbed9d8583b757e9458d7c8b00 sprt.hpp
+uscita 0
+
+> Get-Content -Raw -Encoding UTF8 ricerca/.tools/sprt-check/serie.mjs | node --input-type=module
+052014741513f7055c5aa01828fa862d2a1e4cbe340226e7b25330b8e89d43cc ricerca/runs/P04-02/partite.pgn
+f07fe4c2617a0b13b6b18075401bcfcc2824d07305e8355fa7612978cb7794db ricerca/.tools/sprt-check/matchmaking/sprt/sprt.cpp
+f3ae4f51b71ccfde27a57900ec022df718f5a62bc0a9c813811a2ed3fc624be8 ricerca/.tools/sprt-check/verifica.exe
+Partite 178 prefissi completi 89 limite assoluto 2.9444389791664403
+LL LD WL DD WD WW 6 3 55 0 8 17
+Massimo scarto assoluto 8.43769498715119e-15 alla coppia 78
+Decisioni discordanti 0
+Coppia 88 pentanomiale 6 3 54 8 17 LLR C++ 2.926017470307598 LLR JS 2.9260174703076016
+Coppia 89 pentanomiale 6 3 55 8 17 LLR C++ 2.947247340580496 LLR JS 2.9472473405804993
+Prima soglia H1 alla coppia 89
+uscita 0
+
+> Get-Content -Raw -Encoding UTF8 ricerca/.tools/sprt-check/verifica-sintetica.mjs | node --input-type=module
+[ 0, 0, 0, 0, 0 ] -0.000037177677609236266 2 -0.000037177677609236266 0
+[ 1, 0, 0, 0, 0 ] -0.0902571153804506 2 -0.09025711538045049 1.1102230246251565e-16
+[ 0, 1, 0, 0, 0 ] -0.09017112099621417 2 -0.09017112099621417 0
+[ 0, 0, 1, 0, 0 ] -0.08528819294105613 2 -0.08528819294105613 0
+[ 0, 0, 0, 1, 0 ] 0.08268107306046096 2 0.08268107306046096 0
+[ 0, 0, 0, 0, 1 ] 0.08278065172102027 2 0.08278065172102027 0
+[ 10, 20, 45, 20, 15 ] 0.0717728094351823 2 0.07177280943517772 4.579669976578771e-15
+[ 0, 0, 320, 0, 0 ] -28.803045902424408 0 -28.803045902424405 3.552713678800501e-15
+[ 0, 0, 0, 0, 320 ] 26.439731071695824 1 26.439731071695824 0
+[ 320, 0, 0, 0, 0 ] -28.8226561808285 0 -28.8226561808285 0
+[ 68, 56, 67, 58, 63 ] [ -2.9442330150669145, 2 ]
+[ 58, 60, 68, 57, 56 ] [ -2.9446152037402102, 0 ]
+[ 8, 11, 20, 14, 27 ] [ 2.9393568154094742, 2 ]
+[ 44, 29, 48, 41, 67 ] [ 2.950078422235955, 1 ]
+N 27210 max |delta| 5.684341886080802e-14 discordanze 0
+uscita 0
+
+File ausiliari per ripetere il confronto facoltativo, inclusi i sostituti minimi
+delle dipendenze estranee al calcolo di SPRT. Percorsi relativi alla cartella di controllo.
+
+===== core/logger/logger.hpp =====
+#pragma once
+#define LOG_TRACE(...)
+namespace fastchess {
+struct Logger {
+    enum class Level { WARN };
+    template<Level> static void print(const char*) {}
+};
+}
+namespace fmt {
+    template<typename... Args> std::string format(const char*, Args...) { return {}; }
+}
+
+===== matchmaking/stats.hpp =====
+#pragma once
+namespace fastchess {
+class Stats {
+  public:
+    int penta_LL, penta_LD, penta_WL, penta_DD, penta_WD, penta_WW;
+    int wins=0, draws=0, losses=0;
+};
+}
+
+===== types/exception.hpp =====
+#pragma once
+namespace fastchess { using fastchess_exception = std::runtime_error; }
+
+===== verifica.cpp =====
+#include <iostream>
+#include <iomanip>
+#include <matchmaking/stats.hpp>
+#include <matchmaking/sprt/sprt.hpp>
+int main() {
+    const fastchess::SPRT test(0.05, 0.05, 0, 30, "logistic", true);
+    fastchess::Stats s{};
+    while (std::cin >> s.penta_LL >> s.penta_LD >> s.penta_WL >> s.penta_DD >> s.penta_WD >> s.penta_WW) {
+        const double value = test.getLLR(s, true);
+        std::cout << std::setprecision(17) << value << ' ' << test.getResult(value) << '\n';
+    }
+}
+
+===== serie.mjs =====
+import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import { llr, limit } from './ricerca/selezione/sprt.mjs'
+
+const dir = 'ricerca/.tools/sprt-check/'
+const path = 'ricerca/runs/P04-02/partite.pgn'
+for (const file of [path, dir + 'matchmaking/sprt/sprt.cpp', dir + 'verifica.exe'])
+  console.log(createHash('sha256').update(readFileSync(file)).digest('hex'), file)
+const games = readFileSync(path, 'utf8').trim().split(/\r?\n\r?\n(?=\[Event )/)
+assert(games.length > 0 && games.length <= 640 && games.length % 2 === 0)
+const scores = games.map((game, i) => {
+  const tags = Object.fromEntries([...game.matchAll(/^\[(\w+) "(.*)"\]$/gm)].map(m => [m[1], m[2]]))
+  assert.equal(+tags.GameId, i + 1)
+  assert.equal(+tags.Round, 1 + Math.floor(i / 2))
+  assert.equal(tags.White, i % 2 ? 'Riferimento' : 'Candidato')
+  assert.equal(tags.Black, i % 2 ? 'Candidato' : 'Riferimento')
+  assert.equal(tags.Termination, 'normal')
+  const index = ['0-1', '1/2-1/2', '1-0'].indexOf(tags.Result)
+  assert(index >= 0 && game.endsWith(tags.Result))
+  return i % 2 ? 2 - index : index
+})
+const counts = [0, 0, 0, 0, 0, 0] // LL LD WL DD WD WW
+const prefixes = []
+for (let i = 0; i < scores.length; i += 2) {
+  const a = scores[i], b = scores[i + 1]
+  counts[a === 1 && b === 1 ? 3 : [0, 1, 2, 4, 5][a + b]]++
+  prefixes.push([...counts])
+}
+const run = spawnSync(dir + 'verifica.exe', [], {
+  input: prefixes.map(p => p.join(' ')).join('\n') + '\n', encoding: 'utf8', windowsHide: true
+})
+assert.equal(run.status, 0, run.stderr)
+const ref = run.stdout.trim().split('\n').map(s => s.trim().split(' ').map(Number))
+assert.equal(ref.length, prefixes.length)
+const checks = prefixes.map(([l, ld, wl, dd, wd, w], i) => {
+  const penta = [l, ld, wl + dd, wd, w]
+  const js = llr(penta)
+  const [cpp, result] = ref[i]
+  const decision = js <= -limit ? 0 : js >= limit ? 1 : 2
+  return { pair: i + 1, penta, cpp, js, delta: Math.abs(js - cpp), result, decision }
+})
+const first = checks.find(t => t.result !== 2)
+const worst = checks.reduce((a, b) => a.delta >= b.delta ? a : b)
+const diff = checks.filter(t => t.result !== t.decision)
+console.log('Partite', games.length, 'prefissi completi', checks.length, 'limite assoluto', limit)
+console.log('LL LD WL DD WD WW', counts.join(' '))
+console.log('Massimo scarto assoluto', worst.delta, 'alla coppia', worst.pair)
+console.log('Decisioni discordanti', diff.length)
+for (const row of checks.slice(-2))
+  console.log('Coppia', row.pair, 'pentanomiale', row.penta.join(' '), 'LLR C++', row.cpp, 'LLR JS', row.js)
+console.log('Prima soglia', first ? 'H' + first.result + ' alla coppia ' + first.pair : 'nessuna')
+assert(worst.delta < 1e-11)
+assert.equal(diff.length, 0)
+assert.equal(first?.pair ?? 320, checks.length)
+
+===== verifica-sintetica.mjs =====
+import {spawnSync} from 'node:child_process'
+import {llr,limit} from './ricerca/selezione/sprt.mjs'
+import {random} from './ricerca/banco/piano.mjs'
+const rng=random(54002)
+const data=[[0,0,0,0,0],[1,0,0,0,0],[0,1,0,0,0],[0,0,1,0,0],[0,0,0,1,0],[0,0,0,0,1],[10,20,45,20,15],[0,0,320,0,0],[0,0,0,0,320],[320,0,0,0,0]]
+for(let n=1;n<=320;n++){
+  for(let k=0;k<5;k++) data.push([0,1,2,3,4].map(i=>i===k?n:0))
+  for(let t=0;t<80;t++){
+    const cells = [0,0,0,0,0]
+    rng() // un’estrazione riservata per la riproducibilità delle fixture
+    for(let i=0;i<n;i++)cells[Math.floor(rng()*5)]++
+    data.push(cells)
+  }
+}
+const input=data.map(([ll,ld,wl,wd,ww])=>[ll,ld,Math.floor(wl/2),Math.ceil(wl/2),wd,ww].join(' ')).join('\n')+'\n'
+const check=spawnSync('./ricerca/.tools/sprt-check/verifica.exe',[],{windowsHide:true, input,encoding:'utf8',maxBuffer:1e7})
+if(check.status!==0)throw Error(check.stderr)
+const ref=check.stdout.trim().split('\n').map(l=>l.trim().split(' ').map(Number))
+if(ref.length!==data.length)throw Error(String(ref.length))
+let max=0, mismatch=0, nearest=[Infinity,Infinity,Infinity,Infinity], idx=[0,0,0,0]
+for(const [i,row] of data.entries()){
+  const [value,side]=ref[i], local=llr(row), delta=Math.abs(value-local)
+  if(i<10)console.log(row,value,side,local,delta)
+  if(delta>max)max=delta
+  if(side!==(local<=-limit?0:local>=limit?1:2))mismatch++
+  const j=(value>0?2:0)+(Math.abs(value)>=limit?1:0), ratio=Math.abs(Math.abs(value)-limit)
+  if(ratio<nearest[j]) {nearest[j]=ratio;idx[j]=i}
+}
+for(const i of idx)console.log(data[i],ref[i])
+console.log('N',data.length,'max |delta|',max,'discordanze',mismatch)

@@ -1,0 +1,132 @@
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\offline') {throw 'Destinazione esistente'}
+git clone --no-hardlinks --single-branch --branch esperimenti/p04-03 . ..\offline
+if ($LASTEXITCODE) {throw 'Clone'}
+Copy-Item -Recurse -LiteralPath 'laboratorio/tattica/node_modules' -Destination '..\offline\laboratorio\tattica\node_modules'
+Cloning into '..\offline'...
+done.
+uscita 0
+
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ((git rev-parse HEAD) -ne '13425ab57d12b4aadef391a2e2b2b9ada5dcf8cd') {throw 'Commit diverso'}
+git status -sb
+if (git status --porcelain) {throw 'Clone modificato'}
+if ((Test-Path -LiteralPath 'ricerca/build') -or (Test-Path -LiteralPath 'ricerca/.tools')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -Force -File) {throw 'Eseguibile presente'}
+Write-Output 'Nessun eseguibile o build'
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+13425ab57d12b4aadef391a2e2b2b9ada5dcf8cd
+## esperimenti/p04-03...origin/esperimenti/p04-03
+Nessun eseguibile o build
+v24.19.0
+1.4.0
+uscita 0
+
+> node --test ricerca/conferma/aperture.test.mjs ricerca/conferma/statistiche.test.mjs
+✔ il prefisso più lungo prevale anche se cambia famiglia (20.9582ms)
+✔ blocchi, separazione, catalogo intero e replay indipendente delle 288 linee (4110.4639ms)
+✔ schede dal lato candidato per serie, famiglia e colore (7.7391ms)
+✔ bootstrap di famiglie intere con ripetizioni, ordine ASCII e ranghi da uno (12.363ms)
+✔ conferma solo con intervallo non degenere e interamente sopra o sotto il 50% (14.4908ms)
+✔ rifiuto di serie incomplete, estese, mescolate o incoerenti (2.4476ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4256.7539
+uscita 0
+
+> node ricerca/conferma/aperture.mjs verifica
+verifica 288 linee, blocchi 24 famiglie 12
+Orbite storiche 65240 continuazioni di addestramento 16000
+Radici distinte 288 collisioni 0 consecutive 0
+Prefissi e diramazioni [
+  [ 'anderssensopening', [ 21, 3 ], 9 ],
+  [ 'carrdefense', [ 21, 3 ], 9 ],
+  [ 'waredefense', [ 21, 3 ], 9 ],
+  [ 'saragossaopening', [ 24 ], 7 ],
+  [ 'valenciaopening', [ 24 ], 7 ],
+  [ 'wadedefense', [ 24 ], 8 ],
+  [ 'canardopening', [ 24 ], 6 ],
+  [ 'palefaceattack', [ 24 ], 6 ],
+  [ 'dorydefense', [ 24 ], 8 ],
+  [ 'gunderamdefense', [ 24 ], 8 ],
+  [ 'laskersimulspecial', [ 24 ], 8 ],
+  [ 'lemmingdefense', [ 24 ], 8 ]
+]
+{
+  bin: {
+    candidato: 'b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e',
+    riferimento: '2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c'
+  },
+  fastchess: 'a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b',
+  archive: 'e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033',
+  time: '2026-12-29T18:39:47.877Z',
+  head: '3d63a275b5806fdc7614fba598310f65f28a9347',
+  environment: {
+    node: 'v24.19.0',
+    os: 'win32',
+    version: '10.0.26300',
+    arch: 'x64',
+    cpu: 'AMD Ryzen 7 5800X 8-Core Processor',
+    logical: 16,
+    ram: 34265096192,
+    chess: 'ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f',
+    lock: 'e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273'
+  },
+  files: {
+    'aperture.json': '0eacc40a9d665458d1ac21fbb4830dfd85cc19209abf28cec3547da50785e54e',
+    'aperture.pgn': 'c3302ba684ef82e6e1fd42861f7f9c579e9df82e4b8cc95e645d195321d6f7fc',
+    'comandi.md': '9648269a093b504f7316bc334b86e7180b38b2b69967aee85ebe9627abf0baff',
+    'piano.json': '07043d7fa05ab02360f61800443eaa5c38d8550d8b3e836c7ad7b33b3f80f83e',
+    'separazione.json': 'ae7add18d8db75997ca83a52a20f8be159b45c1ff5735411599557c8523cd2ad'
+  },
+  scripts: {
+    'banco/piano.mjs': '5415db9108c72a866f4f644c85af5b8b5b245ba456c99774a31cde31be9408dd',
+    'conferma/aperture.mjs': 'b821d8960f676b6360924667170db642ed44e99e0fbd3048eae720954ae95694',
+    'conferma/aperture.test.mjs': '1a192d8eda4be9d9235312035a59310196cdcaab773008abb5d0131b9586ceda',
+    'conferma/base.mjs': '0f97cacc502e3a753489618940745ce4e481cff6ed08c50003dc7a9910a8bd7a',
+    'conferma/gioca.mjs': '404bf50c4ab89e6b45e025d05f26d05f7332eae384353dd68b7166ec6ee0edb8',
+    'conferma/linee.mjs': 'e0e15e1b039264c2d9dcf8bb9f93eaacc37337e5671bd4ca7c33e860f43a5fd8',
+    'conferma/statistiche.mjs': 'e2fcf6686bd53ba6aa54c9daf533895e45397f86ae1dc681c915dcbcf0f1a898',
+    'conferma/statistiche.test.mjs': '4f99a9b4bed5e70cdefb65acfd3b3e63f0afa4dbf823a8cbdd6b7dfd18f75f66',
+    'conferma/storico.mjs': '107b171dfe5d827a43be13733a6a8fd5dc62b0b67dc2636d5deac46e055cfbc4',
+    'passati/partite.mjs': '4cfcf54508b90037cad17f14a7ce84090eed7ef05afc8d4a8d8c030330965b6d',
+    'passati/statistiche.mjs': '801b6ea8aa2b53ade89817a14a592be6dbc3df191a045d43ffdcfc8eb6f6e370',
+    'qualita/base.mjs': 'eedfca3ac6c29c566ffbcfa24221ae88e86fe90546250bec41a3b4ed75880541',
+    'replica/simmetrie.mjs': 'f954557c80a39b1710cdbc126d7a6df4e83438b8d16477670605ff96f1d79098',
+    'selezione/famiglie.mjs': 'd1c8879a49e7ba7b9ee69f2039970be21ff5d2ce72bb1833aa850496c5522202',
+    'selezione/gioca.mjs': 'c76d258a017b911e511727365c392be34632853adcaf415fc7b4abc32bc05483',
+    'selezione/partite.mjs': '1821b4b78841d3136e02e98006e9dcb0acd6ca089841caf804445da4a8d8a7ee'
+  }
+}
+uscita 0
+
+> node ricerca/conferma/rapporto.mjs verifica
+verifica offline, impronte verificate 19
+PGN 576 V/P/S 276 85 215 punti 318.5
+Risultato % 55.295138888888886 IC 95% [ 51.822916666666664, 58.420138888888886 ] conferma positiva
+Ranghi [ 250, 9750 ] mezzi punti [ 597, 673 ] campioni 10000
+Coppie per punteggio [ 29, 27, 143, 32, 57 ] riepiloghi 144
+Finali {
+  matto: 491,
+  'materiale insufficiente': 24,
+  'triplice ripetizione': 49,
+  '50 mosse': 12
+} mosse PVS 63081 avvisi 0
+Durata ms 2909278.7291 residuo minimo ms 222 fine completed
+uscita 0
+
+> git status -sb
+if (git status --porcelain) {throw 'File modificati'}
+git diff --exit-code HEAD
+if ($LASTEXITCODE) {throw 'Differenze'}
+Write-Output 'Ricalcolo senza modifiche'
+## esperimenti/p04-03...origin/esperimenti/p04-03
+Ricalcolo senza modifiche
+uscita 0

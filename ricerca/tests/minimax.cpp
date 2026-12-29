@@ -466,8 +466,13 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
                         if (name == "conferma-si")
                             check(proof.gain > 0 && ref.optimal.size() == 2 && r.best.uci() == "c2d3",
                                   mode + " conferma riuscita o spareggio assente");
-                        if (name == "conferma-no")
-                            check(proof.confirmed && !proof.gain && r.best != last.best,
+                        if (name == "conferma-passato" || name == "difesa-conferma")
+                            check(proof.gain > 0 && r.best == last.best && r.best.uci() == "c3c4" &&
+                                  ref.optimal.size() == 1 && ref.score == 137,
+                                  mode + " la spinta del passato non e' confermata");
+                        if (name == "conferma-no" || name == "difesa-conferma-negativa")
+                            check(proof.confirmed && !proof.gain && last.best.uci() == "c3c4" &&
+                                  r.best.uci() == "c2d3" && ref.optimal.size() == 1 && ref.score == 130,
                                   mode + " conferma fallita senza cambio della favorita");
                         if (name == "unica-rivale")
                             check(proof.firstRivals == 1 && proof.firstRaised && !proof.confirmed,
@@ -571,14 +576,17 @@ void confirmationTests(Search& tt, Search& plain) {
         compare(name, Board(fen), variants, count, 4);
     };
     test("conferma-si", "7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1");
-    test("conferma-no", "8/8/5k2/8/8/2P5/3K4/8 w - - 0 1");
+    // A d4 c3c4 passa da 123 a 137 cp e supera d2d3, che resta a 130.
+    // Con il re in c2 la conferma fallisce e a d4 prevale c2d3.
+    test("conferma-passato", "8/8/5k2/8/8/2P5/3K4/8 w - - 0 1");
+    test("conferma-no", "8/8/5k2/8/8/2P5/2K5/8 w - - 0 1");
     test("unica-rivale", "7k/8/6P1/8/8/5K2/8/8 b - - 0 51");
     test("minimo-reclamo", "7k/8/8/8/8/8/P7/K7 b - - 99 51");
     test("decisione-chiusa", "7k/8/5KQ1/8/8/8/8/8 w - - 0 1");
     for (const auto& v : variants) {
         check(v.comparisons == 4 * count.positions && v.tiedBestD4, "Copertura " + v.label());
         if (v.mode == SearchMode::SogliaConferma)
-            check(v.successes == 1 && v.failures == 1, "Conferme inattese " + v.label());
+            check(v.successes == 2 && v.failures == 1, "Conferme inattese " + v.label());
         std::cout << "Conferma d4 " << v.label() << " confrontiD1D4=" << v.comparisons
                   << " domandeD1D4=" << v.questions << " domandeD4=" << v.questionsD4
                   << " nodiD4=" << v.nodesD4 << " riuscite=" << v.successes
@@ -602,6 +610,7 @@ void defenseTests(Search& tt, Search& plain) {
     test("tranquilla", "7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1");
     test("stessa-candidata", "7k/8/8/3p4/4P3/8/2K5/8 b - - 0 1");
     test("conferma", "8/8/5k2/8/8/2P5/3K4/8 w - - 0 1");
+    test("conferma-negativa", "8/8/5k2/8/8/2P5/2K5/8 w - - 0 1");
     test("promozione", "8/k1P5/2K5/8/8/8/8/8 w - - 0 1");
     test("en-passant", "k7/8/8/3pP3/4K3/8/8/8 w - d6 0 2");
     test("reclamo", "7k/8/8/8/8/8/P7/K7 b - - 99 51");

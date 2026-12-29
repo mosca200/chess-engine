@@ -1,3 +1,33 @@
+# P04-03 · Conferma del bonus per i pedoni passati
+
+**29 dicembre 2026. Conferma positiva, in attesa di riesame.** [Mandato 260376c](https://github.com/mosca200/chess-engine/blob/260376cb510d63832a05069031d4cd43828d7eae/ORCHESTRATORE.md) · [Preregistrazione e9b1f83](https://github.com/mosca200/chess-engine/commit/e9b1f835ed9098a53875f85622b5c476874d8564) · [Rapporto](runs/P04-03/RAPPORTO.md) · [Guida](README.md#p04-03--conferma-del-bonus-per-i-pedoni-passati)
+
+Ho incorporato P04-02 soltanto su `esperimenti/p04-03` con il merge `3d63a27`. Il mandato resta invariato. Eseguibili del candidato `725989f`, del riferimento `2ec9b4b` e di fastchess riutilizzati con SHA-256 conformi. Motori, pesi, prove esistenti e archivi precedenti intatti.
+
+- [Calendario](runs/P04-03/aperture.json) da 24 blocchi di 12 famiglie nuove. Il [controllo](runs/P04-03/separazione.json) esclude collisioni con 65.240 gruppi di posizioni storiche equivalenti, comprese le aperture mai giocate della selezione e le continuazioni di addestramento.
+- [Unica serie](runs/P04-03/serie.json) completata in 48 min 29 s, senza anomalie. **318,5 punti su 576 (55,295%)**, 276 vittorie, 85 patte e 215 sconfitte. [Bootstrap per famiglia](runs/P04-03/risultati.md) con 10.000 campioni e intervallo al 95% da **51,823% a 58,420%**. Le aperture laterali e la cadenza breve limitano la generalizzazione.
+- [Verifica offline](runs/P04-03/offline.log) sul [commit 13425ab](https://github.com/mosca200/chess-engine/commit/13425ab57d12b4aadef391a2e2b2b9ada5dcf8cd) in un clone senza eseguibili. Sei test superati, 19 impronte verificate e 63.081 mosse fuori libro controllate. [Secondo calcolo](runs/P04-03/riscontro.log) concorde su tutti i campioni. Serie chiusa, nessuna promozione automatica su `main`.
+
+# P04-02 · Selezione del bonus per i pedoni passati
+
+**29 dicembre 2026. Selezione positiva, in attesa di riesame.** [Mandato 1e91385](https://github.com/mosca200/chess-engine/blob/1e913856f5b1534cd44a2083313f8d3e8ab93a12/ORCHESTRATORE.md) · [Piano preregistrato 10c7ebe](https://github.com/mosca200/chess-engine/commit/10c7ebe9e9bc3b1ae1479122a1bdc174f48d408a) · [Rapporto](runs/P04-02/RAPPORTO.md) · [Guida](README.md#p04-02--selezione-del-bonus-per-i-pedoni-passati)
+
+Sul solo ramo `esperimenti/p04-02` ho incorporato P02-06 con merge `5904c1d` e verificato le impronte dei due motori e dell’arbitro. Il mandato resta identico a quello di `origin/main`. C++, pesi, prove esistenti e archivi precedenti sono invariati rispetto al candidato `725989f`.
+
+- L’unica [serie](runs/P04-02/serie.json), partita da zero, si è fermata dopo 89 coppie in 912,729 s. Il candidato ha ottenuto **102,5 punti su 178 (57,584%)**, 97 vittorie, 11 patte e 70 sconfitte. Pentanomiale da 0 a 2 punti `[6, 3, 55, 8, 17]`. Nessuna illegalità, crash, perdita per tempo o coppia incompleta.
+- Il [LLR](runs/P04-02/andamento.csv) è passato da +2,92601747 alla 88ª coppia a **+2,94724734** alla 89ª. Prima soglia raggiunta +ln(19) ≈ +2,94443898, confermata dal [calcolo C++](runs/P04-02/riscontro.log). Il valore +30 Elo è l’ipotesi alternativa prefissata. Le 35 famiglie giocate possono introdurre correlazioni fra coppie.
+- [Ricalcolo offline](runs/P04-02/offline.log) sul [commit 0d09745](https://github.com/mosca200/chess-engine/commit/0d0974526a9c02a32c3abdd5af57c6e598fed81b) in un clone senza eseguibili. Nove test superati, 320 aperture ricostruite, 20 impronte verificate e 19.905 mosse fuori libro controllate. Serie chiusa. Nessuna promozione automatica su `main`.
+
+# P02-06 · Bonus per i pedoni passati
+
+**29 dicembre 2026. Tecnicamente ammissibile al riesame.** [Mandato 28f18a8](https://github.com/mosca200/chess-engine/blob/28f18a817c1ba72a51f621e8f53ace0002f7e94d/ORCHESTRATORE.md) · [Piano](runs/P02-06/piano.json) · [Modifica 9bc4f69](https://github.com/mosca200/chess-engine/commit/9bc4f69db6931cc0d437d26dfbd332000f4e2195) · [Rapporto](runs/P02-06/RAPPORTO.md) · [Guida](README.md#p02-06--bonus-per-i-pedoni-passati)
+
+Sul ramo `esperimenti/p02-06` l’unico cambiamento di produzione è il bonus simmetrico in `evaluate`. Riferimento `2ec9b4b` ricompilato con hash conforme. La [prima suite](runs/P02-06/suite-iniziale/verifica.json) ha trovato una conferma divenuta positiva. Il caso è conservato con la nuova graduatoria dimostrata e un secondo caso copre ancora la conferma negativa e i suoi arresti. [Suite Release finale](runs/P02-06/suite/verifica.json) superata con 676 confronti minimax e 93 controlli mirati più 20.945 differenziali sul valutatore.
+
+- [Costo e diagnosi](runs/P02-06/diagnosi.md). A 52.428.800 nodi per binario il costo è **+0,1164%**. Un solo sforamento esterno, del riferimento a 50 ms, nessuna riserva. Su `0PU3m` il candidato sceglie `g4h4` in entrambi i giri a 50 ms, il riferimento `a7a5`.
+- [Pilota](runs/P02-06/pilota.md). 64 coppie valide, 60 vittorie, 21 patte e 47 sconfitte. **55,078%** dei punti con IC 95% da 47,656% a 61,719% per famiglia. Nessuna illegalità, crash o perdita per tempo. Il pilota lascia incerta la forza relativa.
+- [Verifica offline](runs/P02-06/offline.log) superata sul [commit 912a30f](https://github.com/mosca200/chess-engine/commit/912a30f6e4485774df28a666276b8c29d1799d4b) in un clone privo di eseguibili. Sette test, 42 hash e 128 PGN verificati. La decisione su `main` resta all’orchestratore.
+
 # P02-02 · Qualità delle mosse a tempo uguale
 
 **29 dicembre 2026. Esito inconcludente, pronto per il riesame.** [Mandato ebaf645](https://github.com/mosca200/chess-engine/blob/ebaf64579a4727519ee62591a64069d633710c47/ORCHESTRATORE.md) · [Piano](runs/20261229T164709580Z-P02-02/piano.json) · [Rapporto](runs/20261229T164709580Z-P02-02/RAPPORTO.md) · [Tabelle](runs/20261229T164709580Z-P02-02/risultati.md) · [Esempi](runs/20261229T164709580Z-P02-02/esempi.md) · [Guida](README.md#p02-02--qualità-delle-mosse-a-tempo-uguale)
