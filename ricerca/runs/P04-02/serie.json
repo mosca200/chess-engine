@@ -1,0 +1,105 @@
+{
+  "head": "10c7ebe9e9bc3b1ae1479122a1bdc174f48d408a",
+  "start": "2026-12-29T18:06:13.222Z",
+  "bin": {
+    "candidato": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "riferimento": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c"
+  },
+  "arbiter": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "args": [
+    "-engine",
+    "cmd=candidato.exe",
+    "name=Candidato",
+    "-engine",
+    "cmd=riferimento.exe",
+    "name=Riferimento",
+    "-each",
+    "tc=2+0.02",
+    "option.SearchMode=PVS",
+    "option.ProfileSearch=Off",
+    "option.TraceQuestions=false",
+    "option.ReuseDefense=false",
+    "-rounds",
+    "320",
+    "-games",
+    "2",
+    "-concurrency",
+    "1",
+    "-openings",
+    "file=aperture.pgn",
+    "format=pgn",
+    "order=sequential",
+    "-srand",
+    "52602",
+    "-pgnout",
+    "file=partite.pgn",
+    "append=false",
+    "timeleft=true",
+    "-log",
+    "file=arbitro.log",
+    "level=trace",
+    "append=false",
+    "engine=true",
+    "-events",
+    "file=eventi.jsonl",
+    "-site",
+    "Locale",
+    "-event",
+    "P04-02",
+    "-report",
+    "penta=true",
+    "-ratinginterval",
+    "2",
+    "-sprt",
+    "elo0=0",
+    "elo1=30",
+    "alpha=0.05",
+    "beta=0.05",
+    "model=logistic",
+    "-autosaveinterval",
+    "0"
+  ],
+  "book": "d60d5210ce429926f970f8708837f916c252819fd5380f212ae51f7bf44359fa",
+  "processes": [
+    {
+      "role": "candidato",
+      "pid": 18004,
+      "hash": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e"
+    },
+    {
+      "role": "riferimento",
+      "pid": 8460,
+      "hash": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c"
+    }
+  ],
+  "files": {
+    "arbitro.log.gz": {
+      "original": "be5baa7571f7995a92f4f430c2ab8c48a574e28400f1b35a41b84027c5030e5f",
+      "stored": "4ae50c5b82437a5ee4426f3705e337084ffb53e94ebde8ff8f63ec82df823ca0"
+    },
+    "eventi.jsonl.gz": {
+      "original": "605b6e4538daf82257c6be5bac3dcb43f8b570d7882c3a5f0f04a0c66cce2781",
+      "stored": "55862e99ef8d598e915047cebbfa6adb709b4d71738bd079daca0e821e5ea273"
+    },
+    "stdout.log.gz": {
+      "original": "3d73c18f46a6932fe001d03d1f2a8c1c5ed9e8834b875755752d6b226e9b2151",
+      "stored": "78e3aecebf8f38a1fa8402bc11f81d3fc9942e082043f53121ec3b2c462606fa"
+    },
+    "stderr.log.gz": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored": "9e72928e7a01615b4cf090daa617b4ca9d68531748f887f323f695eb4ca3ef63"
+    },
+    "partite.pgn": {
+      "original": "052014741513f7055c5aa01828fa862d2a1e4cbe340226e7b25330b8e89d43cc",
+      "stored": "052014741513f7055c5aa01828fa862d2a1e4cbe340226e7b25330b8e89d43cc"
+    }
+  },
+  "pid": 9652,
+  "observed": "2026-12-29T18:06:17.918Z",
+  "durationMs": 912729.1475,
+  "end": "2026-12-29T18:21:25.956Z",
+  "status": {
+    "code": 0,
+    "signal": null
+  }
+}
