@@ -1,0 +1,31 @@
+{
+  "phase": "preparazione",
+  "start": "2026-12-29T16:52:52.070Z",
+  "commit": "3b2b60002d6529405f9f4a079cd37f4cd9caab92",
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "engine": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c",
+  "greeting": [
+    "id name Ricerca 0.1",
+    "id author Progetto Ricerca",
+    "option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma",
+    "option name TraceQuestions type check default false",
+    "option name ReuseDefense type check default false",
+    "option name ProfileSearch type combo default Off var Off var Summary var Detail",
+    "uciok"
+  ],
+  "end": "2026-12-29T16:53:20.175Z",
+  "count": 5516,
+  "hashes": {
+    "preparazione.jsonl.gz": "80a6fd877dfa9997797b1f172cca9409543e931b13a4be03e6fc090b4458ca2f"
+  }
+}
