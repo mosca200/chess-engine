@@ -1,0 +1,189 @@
+{
+  "id": "P04-05",
+  "mandate": "2797945d25f2c86ebe27b6d13909d0757cb687ae",
+  "andrea": "725989fa4c186de8233af06cb2c313814526d983",
+  "production": "05193037fc7959a55062a0cac67cfb720d0e3401",
+  "stockfish": {
+    "release": "sf_19",
+    "platform": "Windows x86-64 universal",
+    "network": "nn-1a298aa575a0.nnue",
+    "source": "https://github.com/official-stockfish/Stockfish/releases/tag/sf_19",
+    "documentation": "https://official-stockfish.github.io/docs/stockfish-wiki/UCI-Protocol-and-Stockfish-Commands.html"
+  },
+  "bin": {
+    "andrea": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "stockfish": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+  },
+  "names": {
+    "andrea": "Ricerca 0.1",
+    "stockfish": "Stockfish 19"
+  },
+  "fastchess": {
+    "version": "v1.8.3-alpha",
+    "exe": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+    "args": [
+      "-engine",
+      "cmd=andrea.exe",
+      "name=Andrea",
+      "option.SearchMode=PVS",
+      "option.ProfileSearch=Off",
+      "option.TraceQuestions=false",
+      "option.ReuseDefense=false",
+      "-engine",
+      "cmd=stockfish.exe",
+      "name=Stockfish",
+      "option.Threads=1",
+      "option.Hash=120",
+      "option.UCI_LimitStrength=true",
+      "option.UCI_Elo=1800",
+      "-each",
+      "tc=2+0.02",
+      "-rounds",
+      "96",
+      "-games",
+      "2",
+      "-concurrency",
+      "1",
+      "-openings",
+      "file=aperture.pgn",
+      "format=pgn",
+      "order=sequential",
+      "-srand",
+      "52602",
+      "-pgnout",
+      "file=partite.pgn",
+      "append=false",
+      "timeleft=true",
+      "-log",
+      "file=arbitro.log",
+      "level=trace",
+      "append=false",
+      "engine=true",
+      "-events",
+      "file=eventi.jsonl",
+      "-site",
+      "Locale",
+      "-event",
+      "P04-05",
+      "-report",
+      "penta=true",
+      "-ratinginterval",
+      "2",
+      "-autosaveinterval",
+      "0"
+    ]
+  },
+  "options": {
+    "andrea": [
+      "SearchMode=PVS",
+      "ProfileSearch=Off",
+      "TraceQuestions=false",
+      "ReuseDefense=false"
+    ],
+    "stockfish": [
+      "Threads=1",
+      "Hash=120",
+      "UCI_LimitStrength=true",
+      "UCI_Elo=1800"
+    ]
+  },
+  "threads": 1,
+  "ttBytes": 125829120,
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "source": {
+    "repo": "https://github.com/lichess-org/chess-openings",
+    "commit": "468fab651fdf9d85683f1536b60a90c069b45c32",
+    "files": [
+      "a.tsv",
+      "b.tsv",
+      "c.tsv",
+      "d.tsv",
+      "e.tsv"
+    ],
+    "license": "CC0-1.0",
+    "licenseFile": "COPYING.txt",
+    "sha256": {
+      "a.tsv": "3282e4c9155289a29224f9a85fba0decb46efa35c2fa5e39662d2ac48fb0f793",
+      "b.tsv": "1caf6e1d6c95bb98a146d2fbd762aec8509941bc690629a7b32a97a236d7f6e1",
+      "c.tsv": "ebae9b555b1d2b9384865f6085ee51c30779aa5d4572d447901b43d173a3f571",
+      "d.tsv": "1cf4057a8aece94f27bb3f278ad410ee2844831a642364eeceaafa091dbcceda",
+      "e.tsv": "c77173d82ed8a4a08605857b2cabf93bdbd18d208c8158c38029ae4fbb6085f7",
+      "LICENZA": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "dir": "ricerca/runs/P04-02/fonte"
+  },
+  "families": [
+    "benonidefense",
+    "carokanndefense",
+    "catalanopening",
+    "dutchdefense",
+    "englishopening",
+    "frenchdefense",
+    "grunfelddefense",
+    "italiangame",
+    "kingsgambit",
+    "kingsindiandefense",
+    "nimzoindiandefense",
+    "queensgambit",
+    "queensindiandefense",
+    "ruylopez",
+    "siciliandefense",
+    "slavdefense"
+  ],
+  "rounds": 96,
+  "blocks": 6,
+  "seed": 54005,
+  "purpose": "Confronto esterno esplorativo per orientare la scelta degli avversari e la diagnosi di errori. Nessun riuso di punteggi precedenti, stima Elo assoluta, conclusione sulla forza massima o uso come prova finale di superiorità.",
+  "generation": "Righe complete del catalogo archiviato, da 8 a 22 semimosse. Famiglie classificate con selezione/famiglie.mjs. Escludere ogni codice ECO riconoscibile in un prefisso di catalogo nelle sequenze disponibili di P02-02, P02-06, P04-02, P04-03 e P04-04, compresi calendari interi e partite. Nessun filtro sulle valutazioni o sugli esiti.",
+  "separation": "Seguire lo storico della replica e aggiungere i prefissi, le radici e le posizioni incontrate nelle partite di P04-04. Applicare le simmetrie del banco ignorando i contatori. Escludere illegalità, posizioni terminali, storiche, duplicate, trasposte o simmetriche, anche rispetto alle posizioni intermedie delle altre linee.",
+  "schedule": "Un solo flusso Mulberry32 del banco con seme 54005 e Fisher-Yates discendente. Nell’ordine families mescolare ogni bacino in partenza ordinato per file e riga. Alternare i codici ECO in ordine di prima occorrenza dopo il mescolamento, in ogni giro prendendo la prima linea idonea rimasta per codice. Per ognuno dei 6 blocchi mescolare le 16 chiavi, ripetendo il mescolamento se la prima coincide con l’ultima del blocco precedente. Usare le sei linee per famiglia nell’ordine di estrazione.",
+  "series": "Un solo confronto a priorità normale da 192 partite. Andrea prima bianco poi nero per ciascuna linea, ordine sequenziale, un thread, 120 MiB per motore, 2 s + 20 ms per mossa. Ponder spento, niente libri interni, tablebase, aggiudicazioni anticipate, SPRT, arresto per punteggio, estensione, sostituzione o nuova serie. Stockfish non guida Andrea.",
+  "monitor": {
+    "intervalMs": 5000,
+    "aggregatePercent": 25,
+    "otherCore": 0.75,
+    "chessCore": 0.1,
+    "rule": "Prima dell’avvio due intervalli liberi consecutivi. Controllare CPU totale e quota per processo osservabile. Segnalare CPU complessiva almeno al 25%, un altro processo con almeno 0,75 core o un altro programma scacchistico con almeno 0,10 core. Verificare anche la presenza di altri motori o arbitri visibili. GUI inattive consentite. Durante la serie registrare le sovrapposizioni senza modificare il calendario o escludere dati."
+  },
+  "validity": "Verificare impronte, identità, opzioni inviate, rete, PGN, eventi, orologi, mosse e colori. In caso di illegalità, crash, perdita per tempo, coppia incompleta o altra grave anomalia conservare le evidenze e dichiarare la prova tecnicamente non valida.",
+  "bootstrap": {
+    "generator": "Mulberry32",
+    "order": [
+      "benonidefense",
+      "carokanndefense",
+      "catalanopening",
+      "dutchdefense",
+      "englishopening",
+      "frenchdefense",
+      "grunfelddefense",
+      "italiangame",
+      "kingsgambit",
+      "kingsindiandefense",
+      "nimzoindiandefense",
+      "queensgambit",
+      "queensindiandefense",
+      "ruylopez",
+      "siciliandefense",
+      "slavdefense"
+    ],
+    "seed": 54055,
+    "samples": 10000,
+    "draws": 16,
+    "ranks": [
+      250,
+      9750
+    ],
+    "unit": "Intera famiglia di 6 coppie a colori scambiati. Per campione 16 estrazioni con reinserimento, indice floor(16 × random()) da zero, contando tutte le ripetizioni. Un unico flusso nuovo. Ordinare i totali in mezzi punti interi, ranghi da uno senza interpolazione. Percentuale di Andrea 100 × (V + P/2) / 192."
+  },
+  "decision": "Unico criterio a serie completa e valida, prima dell’arrotondamento. Intervallo degenere inconcludente. Altrimenti vantaggio di Andrea per limite inferiore > 50%, vantaggio di Stockfish per superiore < 50%, inconcludente negli altri casi. Vale solo a questa impostazione."
+}

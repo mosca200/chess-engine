@@ -1,0 +1,45 @@
+> @'
+import {spawnSync} from 'node:child_process'
+import assert from 'node:assert/strict'
+for(const name of ['andrea','stockfish','fastchess']){
+ const result=spawnSync('./'+name+'.exe', name==='fastchess'?['-version']:[], {cwd:'ricerca/.tools', input:name==='fastchess'?'':'uci\nisready\nquit\n',encoding:'utf8', windowsHide:true})
+ console.log(name, result.status, result.stdout.replaceAll('\r','').trim(),result.stderr)
+ assert.equal(result.status,0)
+ if(name!=='fastchess')assert(result.stdout.includes('uciok') && result.stdout.includes('readyok'))
+}
+'@ | node --input-type=module
+andrea 0 id name Ricerca 0.1
+id author Progetto Ricerca
+option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma
+option name TraceQuestions type check default false
+option name ReuseDefense type check default false
+option name ProfileSearch type combo default Off var Off var Summary var Detail
+uciok
+readyok
+stockfish 0 Stockfish 19 by the Stockfish developers (see AUTHORS file)
+id name Stockfish 19
+id author the Stockfish developers (see AUTHORS file)
+
+option name Debug Log File type string default <empty>
+option name NumaPolicy type string default auto
+option name Threads type spin default 1 min 1 max 1024
+option name Hash type spin default 16 min 1 max 33554432
+option name Clear Hash type button
+option name Ponder type check default false
+option name MultiPV type spin default 1 min 1 max 256
+option name Skill Level type spin default 20 min 0 max 20
+option name Move Overhead type spin default 10 min 0 max 5000
+option name nodestime type spin default 0 min 0 max 10000
+option name UCI_Chess960 type check default false
+option name UCI_LimitStrength type check default false
+option name UCI_Elo type spin default 1320 min 1320 max 3190
+option name UCI_ShowWDL type check default false
+option name SyzygyPath type string default <empty>
+option name SyzygyProbeDepth type spin default 1 min 1 max 100
+option name Syzygy50MoveRule type check default true
+option name SyzygyProbeLimit type spin default 7 min 0 max 7
+option name EvalFile type string default nn-1a298aa575a0.nnue
+uciok
+readyok
+fastchess 0 fastchess alpha 1.8.3 compiled for windows-latest 20261107-d7b47e8 (CI)
+uscita 0
