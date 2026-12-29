@@ -1,46 +1,56 @@
-# P04-04 · Replica indipendente del bonus per i pedoni passati
+# P04-05 · Andrea Engine contro Stockfish 19 a forza limitata
 
-**Sei lo sviluppatore.** Gioca una sola serie di **288 coppie, 576 partite** su nuove aperture. Misura se il vantaggio si ripete a motori e cadenza invariati. Pubblica i risultati sul ramo sperimentale e fermati per il riesame.
+**Sei lo sviluppatore.** Gioca un unico confronto esterno di **96 coppie, 192 partite**. Misura il punteggio di Andrea a 2 s + 20 ms per mossa contro Stockfish 19 impostato a `UCI_Elo=1800`. L’obiettivo è scegliere il livello degli avversari e individuare errori ricorrenti. Pubblica i risultati e fermati per il riesame.
 
-Ho approvato la [conferma P04-03](https://github.com/mosca200/chess-engine/blob/7d3da6b0f10e9649154258d7e35f15510f2119e2/ricerca/runs/P04-03/RAPPORTO.md). Il candidato ha ottenuto 318,5 punti su 576 con intervallo al 95% da 51,823% a 58,420%. La replica ha un verdetto proprio. Riparti da zero ed escludi dal calcolo ogni partita precedente.
+## Base approvata
 
-## Due versioni dello stesso motore
+Ho integrato il bonus per i pedoni passati. La [conferma](ricerca/runs/P04-03/RAPPORTO.md) ha dato 318,5/576, la [replica](ricerca/runs/P04-04/RAPPORTO.md) 328/576. Entrambi i limiti inferiori al 95% superano il 50%. Nelle ultime 101 partite della replica c’è stato altro carico scacchistico sulla macchina. È un limite della misura. Nessuna caduta di bandierina e tutte le coppie mantenute. Prima della sovrapposizione il candidato aveva ottenuto 266,5 punti nelle prime 237 coppie complete.
 
-| Ruolo | Commit | SHA-256 Release di motore.exe |
+Aggiornati da GitHub. Crea `esperimenti/p04-05` da `origin/main` al commit di questo mandato. Usa una copia di lavoro pulita, separata dai file privati. Mantieni intatti mandato, sorgenti e pesi dei motori, test e archivi precedenti. Lascia fuori da Git la cartella locale `partite/`, binari, reti e percorsi personali. Riusa gli strumenti esistenti e limita gli adattamenti agli aspetti del confronto esterno.
+
+## Motori e arbitro congelati
+
+| Programma | Versione | SHA-256 dell’eseguibile |
 |---|---|---|
-| Candidato con il bonus | [725989f](https://github.com/mosca200/chess-engine/commit/725989fa4c186de8233af06cb2c313814526d983) | `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e` |
-| Riferimento senza il bonus | [2ec9b4b](https://github.com/mosca200/chess-engine/commit/2ec9b4b80bb9d6cf4cb6518803b19ecb8e0298b7) | `2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c` |
+| Andrea Engine | [725989f](https://github.com/mosca200/chess-engine/commit/725989fa4c186de8233af06cb2c313814526d983), stesso codice di produzione di [0519303](https://github.com/mosca200/chess-engine/commit/05193037fc7959a55062a0cac67cfb720d0e3401) | `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e` |
+| [Stockfish 19](https://github.com/official-stockfish/Stockfish/releases/tag/sf_19) | Windows x86-64 universal, rete incorporata `nn-1a298aa575a0.nnue` | `45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0` |
+| fastchess | [v1.8.3-alpha](https://github.com/Disservin/fastchess/releases/tag/v1.8.3-alpha) | `a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b` |
 
-Aggiornati da GitHub e preserva il lavoro locale. Crea `esperimenti/p04-04` da `origin/main` al commit di questo mandato. **Solo sul ramo sperimentale** esegui `git merge --no-ff --no-edit 7d3da6b0f10e9649154258d7e35f15510f2119e2`. Verifica che il mandato resti invariato. Mantieni intatti motori, pesi, test e archivi precedenti. Riusa i binari se le impronte coincidono, altrimenti ricompila i due commit in copie separate. Riusa gli strumenti di `ricerca/conferma/` e limita le modifiche a quanto serve per questa replica.
+Lavora con copie verificate in una cartella temporanea. Su questo PC trovi i motori sotto `%LOCALAPPDATA%\AndreaChess\Motori`, in `Stabile\motore.exe` e `Stockfish19\stockfish-windows-x86-64-universal.exe`. Usa gli eseguibili direttamente a priorità normale. Lascia intatti i profili Cute Chess. Non usare valutazioni o mosse di Stockfish per guidare Andrea.
 
-## Aperture indipendenti
+- **Andrea per primo.** PVS, un thread, TT da 120 MiB, `ProfileSearch=Off`, `TraceQuestions=false`, `ReuseDefense=false`.
+- **Solo su Stockfish.** `Threads=1`, `Hash=120`, `UCI_LimitStrength=true`, `UCI_Elo=1800`. Verifica nome, rete e opzioni UCI effettivamente inviate. La [documentazione ufficiale](https://official-stockfish.github.io/docs/stockfish-wiki/UCI-Protocol-and-Stockfish-Commands.html) indica una cadenza di calibrazione diversa. Il numero 1800 identifica l’impostazione dell’avversario. Escludi stime di Elo assoluto e conclusioni sulla forza massima di Stockfish.
+- **Entrambi.** Stessa macchina, `tc=2+0.02`, ponder spento, niente tablebase, libri interni o aggiudicazioni anticipate. Una sola partita alla volta. Prima di partire verifica che non siano in corso altri incontri o carichi pesanti. I processi inattivi della GUI possono restare aperti. Se compare un carico concorrente, documenta periodo e conseguenze senza eliminare risultati.
 
-Usa il catalogo in `ricerca/runs/P04-02/fonte/` e la classificazione di `ricerca/selezione/famiglie.mjs`. Prepara **32 aperture per ciascuna delle 9 famiglie** seguenti, elencate nell’ordine da usare per il calcolo statistico.
+## Calendario nuovo da fissare prima di giocare
+
+Per questo confronto esplorativo campiona aperture comuni. Le famiglie generali possono ricorrere rispetto allo sviluppo. Richiedi **varianti ECO e radici nuove**. Non usare questo campione per la prova finale di superiorità.
+
+Prendi 6 linee in ciascuna delle 16 famiglie seguenti, con le chiavi di [famiglie.mjs](ricerca/selezione/famiglie.mjs).
 
 ```text
-australiandefense  barnesdefense  basqueopening
-clemenzopening  durasgambit  eastindiandefense
-goldsmithdefense  montevideodefense  zukertortdefense
+benonidefense  carokanndefense  catalanopening  dutchdefense
+englishopening  frenchdefense  grunfelddefense  italiangame
+kingsgambit  kingsindiandefense  nimzoindiandefense  queensgambit
+queensindiandefense  ruylopez  siciliandefense  slavdefense
 ```
 
-- Riprendi la procedura di P04-03. Usa il prefisso di catalogo più lungo applicabile e distingui le mosse aggiunte. Costruisci linee plausibili di 10, 12 o 14 semimosse totali, diversificando le diramazioni prima delle ultime due semimosse. Nessun filtro basato su valutazioni, partite di prova o risultati dei motori.
-- Conserva tutte le esclusioni storiche della conferma, incluso l’intero calendario P04-02. Aggiungi le 12 famiglie, i prefissi, le radici e le posizioni incontrate nelle 576 partite di P04-03. Verifica la separazione delle nuove radici dallo storico e dalle continuazioni di addestramento. Scarta linee illegali o terminali, radici duplicate, trasposizioni e simmetrie anche rispetto alle posizioni intermedie delle altre linee.
-- Usa il seme `54004` e la stessa procedura di mescolamento della conferma. Forma 32 blocchi da 9 aperture, una per famiglia in ciascun blocco. Prima di giocare registra in un commit piano, generatore, verifiche di separazione, calendario PGN ordinato, comandi, ambiente, impronte e procedura statistica.
+1. Usa le righe complete da 8 a 22 semimosse del [catalogo archiviato](ricerca/runs/P04-02/fonte). Scarta la riga se il suo codice ECO è già comparso in un prefisso di catalogo riconoscibile nelle sequenze disponibili di P02-02, del pilota, della selezione, della conferma o della replica. Considera calendari interi e partite. Elenca i codici esclusi e documenta i limiti di classificazione.
+2. Estendi i filtri di [P04-04](ricerca/conferma/replica/storico.mjs) alle sue aperture e posizioni di partita. Escludi radici illegali, terminali, storiche, duplicate, trasposte o equivalenti per simmetria. Evita radici coincidenti con posizioni intermedie delle altre linee. Nessuna selezione basata sui risultati o sulle valutazioni.
+3. Usa Mulberry32 con seme `54005` per mescolare ciascun bacino ed estrai a rotazione fra i codici ECO disponibili. Forma sei blocchi con una linea per famiglia in ordine mescolato. Registra in Git prima del via piano, codice di campionamento e analisi, fonti, esclusioni, PGN ordinato, impronte, comandi e ambiente.
 
-## Una sola serie a numerosità fissa
+## Serie e decisione
 
-Riprendi il [comando di P04-03](https://github.com/mosca200/chess-engine/blob/7d3da6b0f10e9649154258d7e35f15510f2119e2/ricerca/runs/P04-03/serie.json) con il nuovo calendario e `-event P04-04`. Stessa macchina, fastchess v1.8.3-alpha con la stessa impronta, candidato per primo, PVS su entrambi, un thread e TT da 120 MiB per motore, 2 secondi + 20 ms per mossa. Gioca ogni apertura due volte scambiando i colori. Mantieni `-rounds 288 -games 2 -concurrency 1` senza SPRT.
+In fastchess imposta `-rounds 96 -games 2 -concurrency 1 -event P04-05`, aperture sequenziali e colori invertiti in ogni coppia. Nessuno SPRT, arresto per punteggio, estensione, sostituzione o seconda serie. Conserva PGN, eventi, log UCI e orologi. Verifica dai grezzi le identità, le opzioni specifiche per motore, i colori, la legalità, le terminazioni e i tempi. Le due implementazioni emettono informazioni UCI diverse. In caso di crash, illegalità, perdita per tempo, coppia incompleta o altra anomalia grave, conserva l’evidenza e segnala la prova come tecnicamente non valida.
 
-Nessun arresto basato sul punteggio, estensione, sostituzione o seconda serie. Verifica dai PGN, eventi e log l’identità dei processi, gli orologi, le mosse, i colori e i risultati. In caso di illegalità, crash, perdita per tempo, coppia incompleta o altra anomalia grave, conserva le evidenze e dichiara la replica tecnicamente non valida.
+A serie completa e valida calcola il punteggio di Andrea `100 × (vittorie + 0,5 × patte) / 192`. Intervallo al 95% come in P04-04 con Mulberry32, seme `54055`, 10.000 campioni, 16 estrazioni con reinserimento dall’elenco in ordine ASCII per campione. Ogni estrazione vale tutte le sei coppie della famiglia con le ripetizioni. Usa i ranghi 250 e 9.750 contando da uno, prima di arrotondare.
 
-## Decisione prefissata
-
-Calcola la percentuale di punti del candidato come `100 × (vittorie + 0,5 × patte) / 576`. Stima l’intervallo al 95% con bootstrap per famiglia. Usa Mulberry32 con seme `54044` e genera 10.000 campioni. Per ciascuno estrai 9 famiglie con reinserimento dall’elenco sopra. Ogni estrazione include tutte le 32 coppie della famiglia con entrambi i colori, contando le ripetizioni. Ordina i totali in mezzi punti e usa i ranghi 250 e 9.750 contando da uno, senza interpolazione.
-
-Decidi a serie completa e valida prima di arrotondare. Se l’intervallo è degenere, esito **inconcludente**. Altrimenti la replica è **positiva** se il limite inferiore supera il 50%, **negativa** se il superiore è sotto il 50%, **inconcludente** negli altri casi. Lascia all’orchestratore la decisione sull’integrazione in `main`.
+- Intervallo non degenere interamente sopra il 50% → vantaggio di Andrea a questa impostazione.
+- Intervallo non degenere interamente sotto il 50% → vantaggio di Stockfish a questa impostazione.
+- Negli altri casi → inconcludente. Nessuna dichiarazione di equivalenza.
 
 ## Consegna
 
-In `ricerca/runs/P04-04/` conserva piano, comandi, ambiente, aperture, impronte, PGN, eventi e log compressi. Documenta il ricalcolo offline e i controlli mirati sugli adattamenti. Riporta avversari e versioni, vittorie, patte, sconfitte, punti complessivi, per colore e per famiglia, intervallo, verdetto, durata e anomalie. Indica i limiti dovuti alla cadenza breve e alle sole nove famiglie laterali. Aggiorna guida e stato.
+In `ricerca/runs/P04-05/` pubblica piano, calendario, comandi, ambiente, impronte, dati grezzi con log compressi, ricalcolo offline e controlli mirati. Riporta vittorie, patte, sconfitte, punti complessivi, per colore e per famiglia, intervallo, verdetto, durata e anomalie. Per orientare il lavoro tecnico descrivi al massimo tre posizioni istruttive delle partite, con FEN, mossa, continuazione effettiva e limite dell’interpretazione. Distingui gli errori dimostrabili dalle ipotesi.
 
-Pubblica soltanto su **`origin/esperimenti/p04-04`** senza forzare, qualunque sia l’esito. Verifica il commit remoto e restituisci il link al rapporto con il verdetto.
+Aggiorna guida e stato. Pubblica solo su **`origin/esperimenti/p04-05`** senza forzare, qualunque sia l’esito. Verifica il commit remoto e restituisci il link al rapporto con il verdetto.
