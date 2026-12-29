@@ -102,6 +102,34 @@ void parser() {
         rejects([&] { go(std::string("nodes ") + value); }, "parametro non valido per nodes");
 }
 
+void clocks() {
+    const auto missing = "orologio mancante per il lato al tratto";
+    Options options;
+    options.mode = SearchMode::PVS;
+    options.trace = options.reuseDefense = true;
+    options.profile = ProfileMode::Summary;
+    const auto saved = options;
+    for (const auto line : {"btime 1200", "winc 30", "movestogo 30", "binc 0 btime 0 movestogo 1"})
+        rejects([&] { go(line, true, options); }, missing);
+    for (const auto line : {"wtime 1200", "binc 30", "winc 0", "movestogo 30"})
+        rejects([&] { go(line, false, options); }, missing);
+    check(options == saved, "Rifiuto ha cambiato le opzioni");
+    const auto budget = [](const Request& req) { return req.limits.deadline - req.limits.start; };
+    check(budget(go("wtime 1200")) == 36ms && budget(go("btime 1200", false)) == 36ms,
+          "Orologio del solo lato al tratto");
+    check(budget(go("btime 1 wtime 0")) == 0ms && budget(go("binc 20 btime 0", false)) == 0ms,
+          "Tempo residuo nullo");
+    check(go("btime 1200 nodes 1").limits.nodes == 1 && go("nodes 0 winc 30").limits.nodes == 0 &&
+          go("binc 30 depth 2", false).limits.depth == 2 && budget(go("movetime 50 movestogo 30")) == 47ms,
+          "Limite esplicito con orologio parziale");
+    check(go("nodes 18446744073709551615 btime 1").limits.nodes == std::numeric_limits<std::uint64_t>::max() &&
+          go("btime 1 depth 128").limits.depth == MaxDepth, "Limite esplicito uguale al predefinito");
+    const auto bare = go("");
+    check(!bare.infinite && bare.limits.deadline == Clock::time_point::max() &&
+          go("infinite wtime 10", false).infinite && go("movestogo 30 infinite").infinite,
+          "go senza parametri o infinito");
+}
+
 void output() {
     std::ostringstream stream;
     Output out(stream);
@@ -192,11 +220,12 @@ int main() {
     try {
         catalog();
         parser();
+        clocks();
         output();
         profiles();
         rejectedGo();
         session();
-        std::cout << "OK catalogo, parsing, storia, limiti, osservatori, profilo JSON, formati e sessione UCI\n";
+        std::cout << "OK catalogo, parsing, orologi, storia, limiti, osservatori, profilo JSON, formati e sessione UCI\n";
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;

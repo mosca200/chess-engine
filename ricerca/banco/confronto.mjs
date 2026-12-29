@@ -25,7 +25,7 @@ export function factory(plan, inputs) {
 
   function verify(phase, row, raw) {
     const req = request(phase, row)
-    const { position, legal } = inputs.get(row.id)
+    const { position, legal, terminal } = inputs.get(row.id)
     const expected = row.engine ? [row.engine] : engines
     assert.deepEqual(Object.keys(raw), expected)
     const context = { id: row.id, code: row.code, position, ...req }
@@ -39,16 +39,21 @@ export function factory(plan, inputs) {
       assert.equal(parsed.ttbytes, plan.ttBytes)
       assert(legal.length ? legal.includes(parsed.move) : parsed.move === '0000', 'Risposta illegale ' + row.id)
       for (const level of parsed.levels) assert(legal.includes(level.move))
+      assert.match(req.go, /^go (depth [1-9]\d*|nodes \d+)$/)
       const [_, budget, number] = req.go.split(' ')
-      if (budget === 'depth') {
-        if (!lines.some(l => l.startsWith('info string terminal '))) {
+      if (terminal) {
+        // Prima del totale e di bestmove deve esserci solo la causa prevista.
+        assert.deepEqual(lines.slice(0, -2), ['info string terminal ' + terminal], 'Terminale discordante')
+        assert.equal(parsed.decisions, 0)
+        assert.equal(parsed.interrupted, 0)
+        assert.equal(parsed.nodes, budget === 'nodes' && +number === 0 ? 0 : 1, 'Visite alla radice terminale')
+      } else {
+        assert(!lines.some(l => l.startsWith('info string terminal ')), 'Terminale inatteso')
+        if (budget === 'depth') {
           assert.equal(parsed.decisions, +number, 'Profondità incompleta')
           assert.equal(parsed.nodes, parsed.levels.at(-1).nodes)
-        }
-        assert.equal(parsed.interrupted, 0)
-      } else {
-        assert.equal(budget, 'nodes')
-        assert.equal(parsed.nodes, +number, 'Budget di visite inatteso')
+          assert.equal(parsed.interrupted, 0)
+        } else assert.equal(parsed.nodes, +number, 'Budget di visite inatteso')
       }
       if (row.expect === 'question') assert.equal(parsed.interrupted, 1)
       if (['research', 'probe'].includes(row.expect))
@@ -58,7 +63,7 @@ export function factory(plan, inputs) {
       const profiled = lines.some(isProfile)
       assert.equal(profiled, phase === 'profile')
       if (phase !== 'trace') assert(!detailed)
-      else if (mode !== 'AlphaBeta' && +number >= 4) assert(detailed, 'Traccia vuota')
+      else if (!terminal && mode !== 'AlphaBeta' && +number >= 4) assert(detailed, 'Traccia vuota')
       const simple = detailed || profiled ? lines.filter(l => !isTrace(l) && !isProfile(l)) : lines
       const id = key(row)
       // I due go successivi non reinviano position né modificano opzioni.

@@ -6,16 +6,42 @@ import { dirname, resolve } from 'node:path'
 const require = createRequire(new URL('../../laboratorio/tattica/package.json', import.meta.url))
 const { Chess } = require('chess.js')
 
+// L'analisi UCI continua dopo una triplice o 50 mosse reclamabili.
+// Stessa precedenza di Board::result, con il generatore indipendente chess.js.
+function terminalReason(board, moves, repetitions) {
+  if (!moves.length) return board.isCheck() ? 'checkmate' : 'stalemate'
+  if (board.isInsufficientMaterial()) return 'dead position'
+  // Una cattura forzata può lasciare solo materiale morto. Una promozione
+  // consente sempre la scelta della donna, una mossa tranquilla non toglie pezzi.
+  if (moves.every(m => m.captured && !m.promotion) &&
+      moves.every(m => new Chess(m.after).isInsufficientMaterial())) return 'dead position'
+  if (repetitions >= 5) return 'fivefold repetition'
+  if (Number(board.fen().split(' ')[4]) >= 150) return '75 moves'
+}
+
 export function positionData(position) {
   const match = position.match(/^position (startpos|fen [^\n]+?)(?: moves (.+))?$/)
   assert(match, position)
   const board = match[1] === 'startpos' ? new Chess() : new Chess(match[1].slice(4))
+  // La FEN di chess.js include la casa en passant soltanto con una
+  // cattura legale. Contiamo anche la posizione iniziale della storia.
+  const history = new Map()
+  function record() {
+    const key = board.fen().split(' ').slice(0, 4).join(' ')
+    const count = (history.get(key) ?? 0) + 1
+    history.set(key, count)
+    const moves = board.moves({ verbose: true })
+    return { moves, terminal: terminalReason(board, moves, count) }
+  }
+  let state = record()
   for (const move of match[2]?.split(' ') ?? []) {
+    assert(!state.terminal, 'Mossa dopo il termine automatico')
     assert.match(move, /^[a-h][1-8][a-h][1-8][qrbn]?$/)
     board.move({ from: move.slice(0, 2), to: move.slice(2, 4), promotion: move[4] })
+    state = record()
   }
-  const legal = board.moves({ verbose: true }).map(m => m.lan).sort()
-  return { position, fen: board.fen(), legal }
+  const legal = state.moves.map(m => m.lan).sort()
+  return { position, fen: board.fen(), legal, terminal: state.terminal }
 }
 
 const distinct = (list, label) => assert.equal(new Set(list).size, list.length, 'Duplicato ' + label)
@@ -28,7 +54,14 @@ export function loadPlan(file) {
 }
 
 export function validatePlan(p, sample) {
-  assert.equal(p.version, 1)
+  assert([1, 2].includes(p.version), 'Versione piano sconosciuta')
+  if (p.version === 2 && Object.values(p.phases).some(phases => phases.includes('mate'))) {
+    assert.equal(p.mate?.command, 'go mate 1')
+    assert(Number.isSafeInteger(p.mate.timeoutMs) && p.mate.timeoutMs > 0)
+    assert.deepEqual(Object.keys(p.mate.expect ?? {}).sort(), ['new', 'old'], 'Attese go mate per eseguibile')
+    for (const [engine, value] of Object.entries(p.mate.expect))
+      assert(['timeout', 'refused'].includes(value), 'Attesa go mate per ' + engine)
+  }
   assert.equal(p.count, sample.length)
   assert(p.count && p.threads === 1 && p.ttBytes > 0)
   assert.match(p.identity.go, /^go depth [1-9]\d*$/)

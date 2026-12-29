@@ -36,6 +36,7 @@ Request readGo(std::istream& in, bool white, const Options& options) {
     req.limits.profile = options.profile;
     req.trace = options.trace;
     long long remain = -1, increment = 0, movetime = -1, moves = 30;
+    bool clockFields = false, explicitLimit = false;
     std::string key, arg;
     while (in >> key) {
         if (key == "infinite") {
@@ -49,10 +50,16 @@ Request readGo(std::istream& in, bool white, const Options& options) {
         if (error != std::errc{} || ptr != end)
             throw std::invalid_argument("parametro non valido per " + key);
         const long long n = std::min<std::uint64_t>(number, 0x7fffffff);
-        if (key == "depth") req.limits.depth = static_cast<int>(std::clamp<long long>(n, 1, MaxDepth));
-        else if (key == "nodes") req.limits.nodes = number;
-        else if (key == "movetime") movetime = n;
-        else if (key == "movestogo") moves = std::max(n, 1LL);
+        if (key == "depth" || key == "nodes" || key == "movetime") {
+            // Anche un limite uguale al valore predefinito e' esplicito.
+            explicitLimit = true;
+            if (key == "depth") req.limits.depth = static_cast<int>(std::clamp<long long>(n, 1, MaxDepth));
+            else if (key == "nodes") req.limits.nodes = number;
+            else movetime = n;
+            continue;
+        }
+        clockFields = true;
+        if (key == "movestogo") moves = std::max(n, 1LL);
         else if (key == "wtime" || key == "btime") {
             if (key == (white ? "wtime" : "btime")) remain = n;
         } else if (key == "winc" || key == "binc") {
@@ -63,6 +70,9 @@ Request readGo(std::istream& in, bool white, const Options& options) {
         }
     }
     if (!req.infinite) {
+        // Il tempo del lato al tratto puo' arrivare per ultimo. Zero e' valido.
+        if (clockFields && remain < 0 && !explicitLimit)
+            throw std::invalid_argument("orologio mancante per il lato al tratto");
         if (remain >= 0) {
             const auto reserve = std::min(50LL, 2 + remain / 20);
             const auto available = std::max(0LL, remain - reserve);

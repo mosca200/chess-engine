@@ -11,15 +11,25 @@ import { apri } from './manifesto.mjs'
 import { rileggi } from './grezzi.mjs'
 
 const json = value => JSON.stringify(value, null, 2) + '\n'
+// Due versioni del catalogo Ricerca 0.1. Controllare anche le righe comuni
+// evita che una stessa alterazione su entrambi i lati passi inosservata.
+const base = [
+  'id name Ricerca 0.1',
+  'id author Progetto Ricerca',
+  'option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma',
+  'option name TraceQuestions type check default false',
+  'option name ReuseDefense type check default false'
+]
 const profileOption = 'option name ProfileSearch type combo default Off var Off var Summary var Detail'
+const legacy = [...base, 'uciok']
+const modern = [...base, profileOption, 'uciok']
 
 export function checkGreeting(group, hello, schedule) {
   assert.deepEqual(Object.keys(hello), group === 'profile' ? ['new'] : ['old', 'new'])
-  const retained = hello.new.filter(line => line !== profileOption)
-  assert.equal(hello.new.at(-1), 'uciok')
-  assert(hello.new.length - retained.length <= 1)
-  if (schedule.profile) assert(hello.new.includes(profileOption))
-  if (hello.old) assert.deepEqual(hello.old, retained, 'Identificazione e opzioni storiche')
+  const fromModern = hello.old?.includes(profileOption)
+  if (group !== 'profile') assert.deepEqual(hello.old, fromModern ? modern : legacy, 'Annuncio UCI del riferimento')
+  const requireProfile = group === 'profile' || schedule.profile || fromModern || hello.new.includes(profileOption)
+  assert.deepEqual(hello.new, requireProfile ? modern : legacy, 'Annuncio UCI del candidato')
 }
 
 const counters = ['nodes', 'qnodes', 'tthits', 'evaluations', 'probes', 'researches',
@@ -44,10 +54,14 @@ export async function examiner({ plan, sample, schedule, manifest, digest }) {
     if (phase === 'mate') {
       assert.equal(raw.request.stopAfterMs, plan.mate.timeoutMs)
       assert.equal(raw.request.go, plan.mate.command)
-      const expect = plan.mate.expect[manifest.stage]
+      // In v1 solo il candidato cambia comportamento tra parita e finale.
+      const expected = plan.version === 1
+        ? { old: 'timeout', new: plan.mate.expect[manifest.stage] }
+        : plan.mate.expect
+      const expect = expected[row.engine]
       assert(['refused', 'timeout'].includes(expect))
       const report = result.mate ??= {}
-      report[row.engine] = verifyMate(raw, row.engine === 'new' && expect === 'refused')
+      report[row.engine] = verifyMate(raw, expect === 'refused')
     } else if (phase === 'clocks') {
       result.clocks = verifyClocks(raw, plan.clocks)
     } else if (phase === 'games') {
