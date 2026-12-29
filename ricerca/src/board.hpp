@@ -33,6 +33,19 @@ public:
         return piece(move.to) != '.' || enPassant(move.from, move.to);
     }
 
+    // Prefiltro per mosse legali senza cattura ne' promozione. Le partenze
+    // che liberano un raggio e gli arrocchi richiedono la prova sul figlio.
+    struct QuietChecks {
+        std::uint64_t discovered = 0;
+        std::array<std::uint64_t, 'r' - 'a' + 1> targets{};
+
+        bool possible(char moving, Move m) const {
+            return ((discovered >> m.from) | (targets[position::kind(moving) - 'a'] >> m.to)) & 1;
+        }
+    };
+    QuietChecks quietChecks() const;
+    bool hasKingEscape();
+
     std::vector<Move> legal();
     bool play(const std::string& uci);  // Convalida prima di modificare la posizione.
     void make(Move move);              // Richiede una mossa restituita da legal().

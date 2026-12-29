@@ -1,4 +1,5 @@
 #include "search.hpp"
+#include "engine/local.hpp"
 
 #include <algorithm>
 #include <array>
@@ -129,7 +130,11 @@ int minimax(Board& b, int depth, int ply, Counters& count, Answer* root = nullpt
         // Il giocatore puo' reclamare dichiarando questa mossa, anche se
         // tranquilla alla frontiera. Resta libero di giocare per vincere.
         const bool declared = b.claimable();
-        int value = expand ? minimax(b, std::max(0, depth - 1), ply + 1, count) : -sign * Infinity;
+        // Ogni tranquilla e' gia' sulla scacchiera. Verifica lo scacco
+        // risultante e tutte le risposte senza usare il filtro del motore.
+        const bool quietMate = !expand && b.inCheck() && b.legal().empty();
+        int value = expand || quietMate ? minimax(b, std::max(0, depth - 1), ply + 1, count)
+                                        : -sign * Infinity;
         if (declared) value = better(value, 0);
         if (!expand && declared && !claim) ++count.quietClaims;
         b.undo();
@@ -368,6 +373,24 @@ void compare(const std::string& name, Board b, std::span<Variant> variants, Coun
               && expected[1].optimal.front().uci() == "h7h8", "Reclamo annunciato non isolato");
     if (name == "matto-a-150")
         check(expected[1].score == Mate - 1, "Matto prevale su reclamo e 75 mosse");
+    if (name == "sottopromozione")
+        check(expected[1].best.uci() == "c7c8r" && expected[1].score == 524 &&
+              expected[2].best == expected[1].best && expected[2].score == Mate - 3,
+              "Matto con sottopromozione a d=2");
+    if (name == "finale-uci")
+        for (int d : {3, 4, 5})
+            check(expected[d].score == Mate - 5 && expected[d].best.uci() == "e6f6",
+                  "Matto in tre e precedenza nel finale UCI");
+    if (name == "cambio-q")
+        check(expected[1].best.uci() == "c7c8q" && expected[1].score == 908 &&
+              expected[2].best.uci() == "c6d5" && expected[2].score == 916,
+              "Cambio di decisione a d=2 per i test di stop");
+    if (name == "difesa-q")
+        check(expected[1].best.uci() == "h7h6" && expected[1].optimal.size() == 1,
+              "Il re deve evitare il matto tranquillo a d=1");
+    if (name == "matto-q")
+        check(expected[1].score == -Mate + 2 && expected[1].optimal.size() == 2,
+              "Distanza del matto tranquillo a d=1");
     if (name == "spareggio") {
         check(expected[1].best.uci() == "b3c4" && expected[1].optimal.size() == 1 &&
               expected[2].optimal.size() == 2 && firstOptimal(b, expected[2].optimal).uci() == "a1f6" &&
@@ -635,6 +658,101 @@ void defenseTests(Search& tt, Search& plain) {
               << " risposte=" << answers << " risposteD4=" << d4 << " differenze=0\n";
 }
 
+// Prova la singola foglia anche quando nessuna scelta della radice
+// costringerebbe il risolutore a raggiungerla con finestra aperta.
+void quietMateTests(Search& tt, Search& plain) {
+    Counters count;
+    const std::atomic_bool stop{false};
+    const Search::DefenseObserver observer;
+    int leaves = 0;
+    auto leaf = [&](const std::string& name, const char* fen, const char* move,
+                    Result end = Result::Mate, const std::string& defense = "") {
+        Board b(fen);
+        const auto key = b.key(), history = b.historyKey();
+        const auto legal = b.legal();
+        auto restored = [&] {
+            check(b.fen() == fen && b.key() == key && b.historyKey() == history &&
+                  b.legal() == legal && b.repetitions() == 1, "Ripristino foglia " + name);
+        };
+        check(!b.inCheck() && b.play(move), "Mossa di prova " + name);
+        const auto replies = b.legal();
+        check(b.result(replies) == end, "Esito di prova " + name);
+        if (!defense.empty())
+            check(b.inCheck() && replies.size() == 1 && replies.front().uci() == defense,
+                  "Difesa unica " + name);
+        b.undo();
+        restored();
+        const int expected = (b.white() ? 1 : -1) * minimax(b, 0, 0, count);
+        restored();
+        check((expected == Mate - 1) == (end == Result::Mate), "Matto non isolato " + name);
+        if (name == "reclamo") check(expected == 0, "Patta dichiarabile in quiescenza");
+        for (bool profile : {false, true}) {
+            detail::Table table(4096);
+            table.beginSearch();
+            Limits limits;
+            Report report;
+            detail::Budget budget{limits, stop, report};
+            detail::Meter meter(ProfileMode::Summary);
+            detail::Local local(table, budget, true, false, observer, profile ? &meter : nullptr);
+            Move ignored;
+            const int score = local.full(b, 0, ignored);
+            restored();
+            check(report.halt == Halt::None && score == expected, "Foglia " + name +
+                  " atteso=" + std::to_string(expected) + " ottenuto=" + std::to_string(score));
+            if (profile)
+                check(report.nodes == report.qnodes && meter.level.qWork.generations + report.hits == report.nodes,
+                      "Visite profilate " + name);
+        }
+        ++leaves;
+        std::cout << "Foglia " << name << " mossa=" << move << " minimax=" << expected << '\n';
+    };
+    leaf("donna-150", "7k/8/5KQ1/8/8/8/8/8 w - - 149 76", "g6g7");
+    leaf("torre", "7k/5K2/8/8/8/8/8/R7 w - - 0 1", "a1h1");
+    leaf("alfiere", "k1N5/2K5/8/8/2B5/8/8/8 w - - 0 1", "c4d5");
+    leaf("cavallo", "7k/5K1n/8/8/5N2/8/8/8 w - - 0 1", "f4g6");
+    leaf("pedone", "7k/5K1p/6P1/8/8/8/8/8 w - - 0 1", "g6g7");
+    leaf("spinta-doppia", "8/8/7p/5K1k/7b/8/6P1/8 w - - 0 1", "g2g4");
+    leaf("scoperta", "k7/2K5/N7/8/8/8/8/R7 w - - 0 1", "a6c5");
+    leaf("scoperta-re", "k7/3N4/K7/8/8/8/8/R7 w - - 0 1", "a6b6");
+    leaf("arrocco-corto", "8/8/8/8/8/3P1k1P/3P3P/2N1K2R w K - 0 1", "e1g1");
+    leaf("arrocco-lungo", "r3k1n1/1p3p2/1p1K1p2/8/8/8/8/8 b q - 0 1", "e8c8");
+    leaf("cattura", "7k/5K2/8/8/8/8/8/R6r w - - 0 1", "a1h1");
+    leaf("promozione", "7k/4P3/6K1/8/8/8/8/8 w - - 0 1", "e7e8r");
+    leaf("interposizione", "5n1k/5K2/8/8/8/8/8/R7 w - - 0 1", "a1h1", Result::Ongoing, "f8h7");
+    leaf("difesa-en-passant", "8/8/7p/5K1k/7p/8/6P1/8 w - - 0 1", "g2g4", Result::Ongoing, "h4g3");
+    leaf("stallo", "7k/8/8/5KQ1/8/8/8/8 w - - 0 1", "g5g6", Result::Stalemate);
+    leaf("reclamo", "7k/8/8/8/8/8/8/R3K3 b - - 99 51", "h8h7", Result::Ongoing);
+
+    std::array<Variant, 10> variants{{
+        {SearchMode::AlphaBeta, plain}, {SearchMode::AlphaBeta, tt},
+        {SearchMode::PVS, plain}, {SearchMode::PVS, tt},
+        {SearchMode::Soglia, plain}, {SearchMode::Soglia, tt},
+        {SearchMode::SogliaU3, plain}, {SearchMode::SogliaU3, tt},
+        {SearchMode::SogliaConferma, plain}, {SearchMode::SogliaConferma, tt}
+    }};
+    const Board escape("8/5K1k/8/8/8/8/8/3Q4 b - - 0 1");
+    compare("cambio-q", Board("8/2P5/2K5/k7/8/8/8/8 w - - 0 1"), variants, count, 4);
+    compare("difesa-q", escape, variants, count, 4);
+    compare("matto-q", Board("8/5K1k/8/8/6Q1/8/8/8 b - - 0 1"), variants, count, 4);
+    for (auto& v : variants) {
+        check(v.comparisons == 12, "Confronti incompleti " + v.label());
+        if (usesThreshold(v.mode)) continue;
+        Limits limits{.depth = 1, .mode = v.mode};
+        const auto first = v.engine.run(escape, limits, stop);
+        limits.depth = 2;
+        limits.nodes = first.nodes + 2;
+        const auto partial = v.engine.run(escape, limits, stop);
+        check(partial.halt == Halt::Nodes && partial.nodes == limits.nodes && partial.depth == 1 &&
+              partial.best == first.best && partial.interval == first.interval, "Iterazione parziale " + v.label());
+    }
+    Counters ending;
+    compare("finale-uci", Board("7k/8/4K3/8/8/8/8/1Q6 w - - 0 1"),
+            std::span<Variant>(variants).first(6), ending, 5);
+    std::cout << "Minimax finale UCI d1-d5, confronti=" << 6 * ending.pairs << " differenze=0\n";
+    std::cout << "Minimax P02-08 foglie=" << leaves << " coppie=" << count.pairs
+              << " confronti=" << variants.size() * count.pairs << " differenze=0\n";
+}
+
 void runTests() {
     Search tt, plain(0);
     Counters count;
@@ -711,6 +829,7 @@ void runTests() {
     priorityTests(tt, plain);
     confirmationTests(tt, plain);
     defenseTests(tt, plain);
+    quietMateTests(tt, plain);
 }
 }  // namespace
 

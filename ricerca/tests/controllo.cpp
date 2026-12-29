@@ -578,6 +578,26 @@ void inertOptions(Search& search) {
     std::cout << "Riuso inerte in AlphaBeta, Soglia e SogliaU3 da d1 a d5 tt=" << (search.bytes() != 0) << '\n';
 }
 
+// Col matto tranquillo la sottopromozione resta la migliore anche a d2.
+// Manteniamo il controllo di tutti i budget sulla vecchia radice, inclusi
+// quelli in cui cambia il punteggio ma la mossa rimane identica.
+void promotionCuts(Search& search, const Board& pos) {
+    const std::atomic_bool stop{false};
+    for (auto mode : {SearchMode::PVS, SearchMode::Soglia}) {
+        auto run = [&](int depth, std::uint64_t nodes = Limits{}.nodes) {
+            return search.run(pos, Limits{.depth = depth, .nodes = nodes, .mode = mode}, stop);
+        };
+        const auto first = run(1), full = run(2);
+        check(first.depth == 1 && full.depth == 2 && first.best.uci() == "c7c8r" && first.best == full.best &&
+              first.interval.lower == 524 && full.interval.lower == Mate - 3, "Matto con sottopromozione");
+        for (auto n = first.nodes; n < full.nodes; ++n) {
+            const auto r = run(2, n);
+            check(r.nodes == n && sameDecision(r, first), "Matto pubblicato prima di d2");
+        }
+        check(identical(run(2, full.nodes), full), "Sottopromozione a fine livello");
+    }
+}
+
 void draws(Search& search) {
     const std::atomic_bool stop{false};
     auto go = [&](Board pos) { return search.run(pos, Limits{.depth = 2}, stop); };
@@ -616,9 +636,11 @@ int main() {
             defenseCases(*engine, SearchMode::PVS);
             defenseCases(*engine, SearchMode::SogliaConferma);
             pvsCuts(*engine, skewer, 1);
-            pvsCuts(*engine, promotion, 2);
+            promotionCuts(*engine, promotion);
+            const chess::Board change("8/2P5/2K5/k7/8/8/8/8 w - - 0 1");
+            pvsCuts(*engine, change, 2);
             thresholdCuts(*engine, skewer, 1);
-            thresholdCuts(*engine, promotion, 2);
+            thresholdCuts(*engine, change, 2);
             reorderedCut(*engine, promotion, chess::Board("8/k1P5/2K5/8/8/8/8/8 w - - 99 51"));
             confirmationCut(*engine, chess::Board("7k/8/8/3p4/8/4P3/2K5/8 w - - 0 1"), true);
             confirmationCut(*engine, chess::Board("8/8/5k2/8/8/2P5/3K4/8 w - - 0 1"), true);

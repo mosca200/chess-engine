@@ -80,17 +80,29 @@ void Local::quiescence(Board& pos, std::vector<Move>& moves, int& best, int beta
     }
     best = std::max(best, value);
     if (best >= beta) return;
-    // Anche una tranquilla dichiarata puo' consentire il reclamo.
-    // La prima triplice e' possibile dopo almeno otto semimosse.
+    // La selezione delle tranquille e' parte della generazione del nodo Q.
+    // Una prova di legalita' non e' una visita. Solo i matti passano nel
+    // normale ciclo dei figli, con ordine, budget e distanza invariati.
+    Clock::time_point start;
+    if constexpr (profile) start = Clock::now();
+    const auto checks = pos.quietChecks();
     std::erase_if(moves, [&](Move m) {
         if (m.promotion || pos.isCapture(m)) return false;
-        if (best < 0 && pos.halfmove() >= 7) {
-            pos.make(m);
-            if (pos.claimable()) best = 0;
-            pos.undo();
-        }
-        return true;
+        const bool possible = checks.possible(pos.piece(m.from), m);
+        const bool declaration = best < 0 && pos.halfmove() >= 7;
+        if (!possible && !declaration) return true;
+        pos.make(m);
+        if (declaration && pos.claimable()) best = 0;
+        // Uno scacco di scoperta puo' restare schermato. Se il re non
+        // puo' fuggire, proviamo anche catture, interposizioni ed en passant.
+        const bool mate = possible && best < beta && pos.inCheck() && !pos.hasKingEscape() &&
+                          !budget.cancelled() && pos.legal().empty();
+        pos.undo();
+        return !mate;
     });
+    if constexpr (profile)
+        meter->level.qWork.generationNs +=
+            std::chrono::duration_cast<std::chrono::nanoseconds>(Clock::now() - start).count();
 }
 
 template<bool profile>
@@ -148,7 +160,10 @@ int Local::visit(Board& pos, int depth, int ply, int alpha, int beta, Move& choi
     int best = ply && claim ? 0 : -Infinity;
     const bool check = depth == 0 && pos.inCheck();
     if constexpr (profile) meter->level.checks += check;
-    if (depth == 0 && !check) quiescence<profile>(pos, moves, best, beta);
+    if (depth == 0 && !check) {
+        quiescence<profile>(pos, moves, best, beta);
+        if (aborted()) return 0;
+    }
     alpha = std::max(alpha, best);
     if (alpha >= beta) {
         if (trace) trace->exit = ReplyExit::Claim;

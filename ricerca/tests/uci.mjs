@@ -316,7 +316,10 @@ async function threshold(alphaBeta, pvs) {
   // mosse. Il limite lascia aperta la possibilita' di un matto piu' rapido.
   const win = await search(position('7k/8/4K3/8/8/8/8/1Q6 w - - 0 1'), 'go depth 5', mode)
   const last = win.iterations.at(-1)
-  assert.equal(win.move, 'b1b7')
+  // Il matto e' gia' visibile a d3. La precedenza della scelta completa
+  // a parita' di valore conserva e6f6 fino a d5 (oracolo finale-uci).
+  assert.deepEqual(win.iterations.slice(2).map(r => r.move), ['e6f6', 'e6f6', 'e6f6'])
+  assert.equal(win.move, 'e6f6')
   assert.equal(last.depth, 5)
   assert.deepEqual([last.lower, last.upper, last.score, last.bound], [29995, 29999, 'mate 3', 'lowerbound'])
   for (const [board, reason] of [
@@ -363,7 +366,7 @@ async function searchModes(alphaBeta) {
   // Cambiando ordine o valutatore si devono riconfermare i budget nel suo log.
   for (const [root, depth, move, probe, research] of [
     ['4q3/8/8/4k3/8/8/8/R6K w - - 0 1', 0, 'a1d1', 3, 12],
-    ['8/k1P5/2K5/8/8/8/8/8 w - - 0 1', 1, 'c7c8r', 18, 62]
+    ['8/2P5/2K5/k7/8/8/8/8 w - - 0 1', 1, 'c7c8q', 15, 34]
   ]) {
     for (const [phase, budget] of Object.entries({ probe, research })) {
       const cut = await search(position(root), 'go nodes ' + budget, pvs)
@@ -372,6 +375,16 @@ async function searchModes(alphaBeta) {
       assert.equal(cut.iterations.length, depth)
       assert.equal(cut.move, move)
     }
+  }
+
+  // Vecchi budget della sottopromozione e primo sondaggio interrompibile.
+  // Ora il matto in due viene riconosciuto gia' a d2 (50 visite).
+  for (const [budget, depth] of [[18, 1], [19, 1], [49, 1], [50, 2], [62, 2]]) {
+    const cut = await search(position('8/k1P5/2K5/8/8/8/8/8 w - - 0 1'), 'go nodes ' + budget, pvs)
+    assert.equal(cut.nodes, budget)
+    assert.equal(cut.iterations.length, depth)
+    assert.equal(cut.move, 'c7c8r')
+    if (budget === 19) assert.ok(cut.notices.includes('info string pvs interrupted probe'))
   }
 
   const full = await search(position(), 'go depth 3', pvs)
@@ -409,7 +422,7 @@ async function orderedQuestions() {
   assert.equal(original.move, variant.move)
   const first = result => result.notices.find(line => /^info string question 4 \S+ -?\d+ -?\d+ 1 /.test(line))
   assert.match(first(original), /^info string question 4 c7c8q 29998 0 1 32000 /)
-  assert.match(first(variant), /^info string question 4 c6d7 29998 \d+ 1 900 /)
+  assert.match(first(variant), /^info string question 4 c6d5 29998 916 1 924 /)
   assert.deepEqual({ ...variant, notices: [] }, normal)
   await ready('setoption name TraceQuestions value false')
   assert.deepEqual(await run('SogliaU3'), normal)

@@ -21,6 +21,16 @@ constexpr auto stepTable(Steps dx, Steps dy) {
 constexpr auto step = stepTable({1, -1, 0, 0, -1, 1, -1, 1}, {0, 0, 1, -1, 1, 1, -1, -1});
 constexpr auto knight = stepTable({1, 2, 2, 1, -1, -2, -2, -1}, {2, 1, -1, -2, -2, -1, 1, 2});
 
+constexpr std::uint64_t bit(int sq) { return std::uint64_t{1} << sq; }
+
+constexpr auto knightMask = [] {
+    std::array<std::uint64_t, 64> masks{};
+    for (int sq = 0; sq < 64; ++sq)
+        for (int to : knight[sq])
+            if (to >= 0) masks[sq] |= bit(to);
+    return masks;
+}();
+
 }  // namespace
 
 bool Board::attacked(int sq, bool byWhite) const {
@@ -68,6 +78,49 @@ bool Board::hasLegalEp(int target) {
         const int from = step[target][d];
         if (from >= 0 && piece(from) == colored('p', white()) && safe(from, target)) return true;
     }
+    return false;
+}
+
+Board::QuietChecks Board::quietChecks() const {
+    QuietChecks checks;
+    const bool w = white();
+    const int king = state_.king[!w];
+    auto& targets = checks.targets;
+    targets['n' - 'a'] = knightMask[king];
+    const int pawn = w ? 6 : 4;
+    for (int d : {pawn, pawn + 1})
+        if (step[king][d] >= 0) targets['p' - 'a'] |= bit(step[king][d]);
+    // Un re non puo' dare scacco per contatto. Nell'arrocco muove anche
+    // la torre, quindi lasciamo passare entrambe le destinazioni possibili.
+    if (state_.king[w] == castle(w, true).king)
+        targets['k' - 'a'] = bit(castle(w, true).destination) | bit(castle(w, false).destination);
+
+    // Per ogni raggio, le case vuote fino al primo ostacolo possono
+    // ospitare il pezzo che da' scacco. Oltre, solo la partenza dell'unico
+    // schermo davanti a un nostro pezzo lungo puo' scoprire un attacco.
+    for (int d = 0; d < 8; ++d) {
+        const char slider = d < 4 ? 'r' : 'b';
+        int sq = step[king][d];
+        while (sq >= 0 && piece(sq) == '.') {
+            targets[slider - 'a'] |= bit(sq);
+            sq = step[sq][d];
+        }
+        if (sq < 0 || !mine(piece(sq), w)) continue;
+        const int screen = sq;
+        do { sq = step[sq][d]; } while (sq >= 0 && piece(sq) == '.');
+        if (sq >= 0 && (piece(sq) == colored(slider, w) || piece(sq) == colored('q', w)))
+            checks.discovered |= bit(screen);
+    }
+    targets['q' - 'a'] = targets['r' - 'a'] | targets['b' - 'a'];
+    return checks;
+}
+
+// Scarta presto uno scacco difendibile senza costruire la lista completa.
+// safe rimuove il re dalla casa iniziale e l'eventuale pezzo catturato.
+bool Board::hasKingEscape() {
+    const int king = state_.king[white()];
+    for (int to : step[king])
+        if (to >= 0 && !mine(piece(to), white()) && safe(king, to)) return true;
     return false;
 }
 
