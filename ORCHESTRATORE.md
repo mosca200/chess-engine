@@ -1,69 +1,59 @@
-# Riesame di R01 · Motore e banco di prova
+# R01-REV2 · Arbitro delle partite e controlli del banco
 
-**Incarico attivo `R01-REV1` · Correggere quattro problemi riprodotti nel protocollo UCI e nel banco.**
+**Incarico attivo `R01-REV2`.** Correggi il conteggio delle ripetizioni nelle partite e chiudi tre lacune di verifica riprodotte su [7a8b6e9](https://github.com/mosca200/chess-engine/commit/7a8b6e9a8ec29cc8fa2b461800e1abd5d4c87c16). Intervieni nel banco, nei suoi test e nella documentazione. Lascia invariati il motore C++, i pesi, le opzioni, gli archivi pubblicati e questo file. Consegna su `origin/main` e fermati per il riesame.
 
-Codex in Visual Studio cura sviluppo, test e pubblicazione. Il revisore mantiene questo file. Lavora in italiano su [mosca200/chess-engine](https://github.com/mosca200/chess-engine). Consegna le quattro correzioni e fermati per il riesame.
+## Esito della review R01-REV1
 
-## Esito della review su [469a167](https://github.com/mosca200/chess-engine/commit/469a1678607b6835d2d6080edd58ba1af3806561)
+Ho riesaminato [la modifica](https://github.com/mosca200/chess-engine/commit/b9582db9359201d34bf8e9f68f0969095eeaa80e) e [il rapporto](ricerca/runs/20261229T140529307Z-R01-REV1/RAPPORTO.md). In una copia isolata ho ricostruito senza eseguibili il confronto minimo (1 coppia ordinaria, 16 di confine, 2 prove mate), le due raccolte R01 e la loro continuità. Su build indipendente MSVC x64 C++20 ottimizzata ho ripetuto modulo protocollo, 92/92 risposte UCI, 13 stop, cinque rifiuti con recupero, dieci controlli validi, 21 casi accettati e 12 alterazioni respinte. Superati i sette test su annunci e mate.
 
-Ho ricostruito le raccolte `parita` e `finale` dai dati pubblicati. Coincidono le risposte deterministiche su 2.240 coppie, 28 coppie con traccia e 290 confronti di confine per raccolta. Ho verificato la continuità fra le due raccolte. Su una compilazione temporanea MSVC x64 dei sorgenti invariati passano anche `modulo_protocol` e [il test UCI](ricerca/tests/uci.mjs) con 92 comandi `go` e 92 risposte `bestmove`. Le controprove sotto coprono casi che questi controlli lasciano aperti.
-
-Conservo i risultati del [rapporto R01](ricerca/runs/20261224T104958708Z-R01/RAPPORTO.md). Prima dell’esperimento sulla scelta della prima verifica serve poter usare R01 come riferimento e distinguere una conclusione legittima da una ricerca incompleta. Il [mandato R01](https://github.com/mosca200/chess-engine/blob/faa22eb3b97a89ac903e0595096f327a016baee8/ORCHESTRATORE.md) resta nello storico.
+Accetto gli esiti pubblicati. Resta incompleta la verifica delle opzioni rimosse e ho riprodotto un errore che può trasformare una patta in partita incompleta. Le quattro partite R01 rigiocate terminano correttamente per matto dopo 125, 125, 99 e 99 semimosse. Nessuna correzione retroattiva. Rinvia esperimenti di velocità, forza e addestramento.
 
 ## Avvio
 
-Esegui `git status -sb`, `git fetch origin` e `git show origin/main:ORCHESTRATORE.md`. Se l’incarico attivo è cambiato, segnala il cambio e fermati. Aggiorna la copia preservando il lavoro locale. Leggi [stato](ricerca/STATO.md) e [guida](ricerca/README.md). Se `R01-REV1` è già consegnato, restituisci commit e verifiche. Se è in corso, riprendi dal primo controllo aperto.
+Esegui `git status -sb`, `git fetch origin` e `git show origin/main:ORCHESTRATORE.md`. Verifica l’incarico e preserva il lavoro locale. Leggi [stato](ricerca/STATO.md) e [guida](ricerca/README.md). Se già consegnato, restituisci commit e verifiche. Per ogni rilievo conserva un test che fallisce sulla base e passa dopo la correzione. Altera solo copie in memoria o temporanee.
 
-Prima di correggere il parser conserva un eseguibile separato di `469a167` con configurazione e hash. Per ogni rilievo aggiungi un test che riproduca il problema, registra l’esito iniziale e ripetilo dopo la correzione. Usa copie in memoria o cartelle temporanee per i dati alterati.
+## 1 · Priorità alta · Triplice ripetizione nelle partite
 
-## 1 · Alta priorità · Orologio del lato al tratto assente
+[partite.mjs](ricerca/banco/partite.mjs) usa `board.isThreefoldRepetition()` di chess.js 1.4.0. In presenza di una cattura en passant impedita da un’inchiodatura il conteggio può separare posizioni con le stesse mosse legali. [piano.mjs](ricerca/banco/piano.mjs) ha già risolto questo caso per la quintupla.
 
-In [`readGo`](ricerca/src/uci/parser.cpp#L38-L78) il tempo dell’avversario viene ignorato. Se manca il tempo del giocatore al tratto, anche incremento e mosse al controllo lasciano la scadenza al massimo. Senza altri limiti la [sessione](ricerca/src/uci/session.cpp#L61-L81) avvia comunque la ricerca. Ho dovuto inviare `stop` con un timer esterno da 250 ms in tutti e cinque i casi. Esegui ogni `go` separatamente.
+Riproduci con `games` e `verifyGames`, sessioni UCI simulate con risposte legali da una visita, entrambi gli abbinamenti di colori. Imposta come apertura solo le prime otto semimosse.
 
-| Posizione | Comandi da rifiutare | Controllo valido |
-|---|---|---|
-| `position startpos` | `go btime 1200`, `go winc 30`, `go movestogo 30` | `go wtime 1200` |
-| `position startpos moves e2e4` | `go wtime 1200`, `go binc 30` | `go btime 1200` |
+- A · `e2e4 e7e5 f2f4 e5f4 e4e5 d8e7 g1f3 d7d5`. La presa `e5d6` esporrebbe il re alla donna e7.
+- B · Sostituisci solo `d8e7` con `d8f6`. La presa è legale all’ottava semimossa.
+- Ripeti ciclicamente `b1c3 b8c6 c3b1 c6b8`. Confronta il risultato e la semimossa finale, includendo l’apertura. Il banco reclama appena la posizione raggiunta lo consente.
 
-- Se un comando contiene campi di orologio senza il tempo del lato al tratto, accettalo solo se specifica anche `depth`, `nodes`, `movetime` o `infinite`. Negli altri casi con orologio incompleto emetti una diagnostica chiara e un solo `bestmove 0000` senza avviare la ricerca.
-- Verifica il parser e il processo UCI con timeout esterno. Dopo ogni rifiuto invia `isready`, attendi `readyok` e verifica una risposta legale a `go depth 2` sulla stessa posizione, con opzioni invariate. Preserva il tempo residuo zero come valore valido, `go btime 1200 nodes 1` col Bianco, `go infinite` con `stop` e il comportamento di `go` senza parametri.
+| Caso | maxPlies | Osservato su 7a8b6e9 | Atteso |
+|---|---:|---|---|
+| A | 16 | Incompleta, accettata in rilettura | Patta per triplice alla 16ª (8, 12, 16) |
+| A | 20 | Patta alla 17ª | Patta alla 16ª, nessun altro go |
+| B | 16 | Incompleta | Incompleta |
+| B | 20 | Patta alla 17ª | Patta alla 17ª (9, 13, 17) |
 
-## 2 · Alta priorità · Posizioni terminali nel confronto
+Condividi la chiave di ripetizione fra arbitro e piano. Comprende disposizione, turno, diritti di arrocco ed en passant solo se legalmente disponibile. Conta lo stato iniziale e ogni semimossa effettiva una volta, comprese le mosse di apertura. Non contare simulazioni, controlli ripetuti o annullamenti. Verifica anche perdita dei diritti d’arrocco e una ripetizione dalla posizione iniziale.
 
-In [`factory().verify`](ricerca/banco/confronto.mjs#L38-L52) il banco pretende il consumo esatto di `go nodes N` anche quando la [radice è già terminale](ricerca/src/search.cpp#L18-L27). A profondità fissa basta invece una riga `info string terminal` per saltare il controllo della profondità. Ho riprodotto entrambi gli errori nella fase `edges` usando la stessa risposta nei due lati del comparatore in memoria.
+Applica il controllo ad apertura, acquisizione, rilettura dei grezzi e rigioco del PGN. Rifiuta una continuazione oltre la fine e copie con risultato, causa o arresto errati. Verifica con attese esplicite indipendenti dalla funzione sotto test. Conserva la distinzione fra reclamo dell’arbitro alla terza occorrenza e analisi UCI che continua fino alla quinta. Preserva le altre precedenze documentate.
 
-| Prova | Risultato da accettare |
-|---|---|
-| `7k/6Q1/6K1/8/8/8/8/8 b - - 0 1` | Matto, `bestmove 0000` |
-| `7k/5Q2/6K1/8/8/8/8/8 b - - 0 1` | Stallo, `bestmove 0000` |
-| `7k/8/5KQ1/8/8/8/8/8 w - - 150 76` | Patta automatica per 75 mosse, riserva legale |
+## 2 · Identità delle opzioni per eseguibile
 
-Per ciascuna FEN prova `go nodes 0`, `go nodes 1`, `go nodes 4096` e `go depth 2`. Verifica zero livelli completati, causa corretta e una sola visita, salvo zero visite a budget nullo. Oggi a 4.096 il banco segnala `Budget di visite inatteso` per tutte e tre.
+Su copie dell’[indice REV1](ricerca/runs/20261229T140529307Z-R01-REV1/confronto/grezzi/indice.json), togliendo `ProfileSearch` da `greetings.edges.old` oppure da entrambi i lati di `edges`, [checkGreeting e finish](ricerca/banco/resoconto.mjs) accettano prodotti identici anche se `identity` è moderna. Il test [annunci.mjs](ricerca/banco/test/annunci.mjs) esenta la rimozione dal riferimento.
 
-Come prova negativa prendi la risposta reale a `position startpos` e `go nodes 1`, anteponi `info string terminal stalemate` a entrambe le copie e verificale come `go depth 2`. Oggi passano a profondità zero. Devono fallire. Determina l’esito atteso indipendentemente dalle risposte, usando posizione, storia e regole documentate. Distingui le patte reclamabili da quelle automatiche. Conserva i controlli stretti su profondità e visite per le prove ordinarie.
+- Per i nuovi piani congela il catalogo atteso di ciascun eseguibile prima di acquisire i dati. Rifiuta attese mancanti o ambigue. Mantieni la lettura delle versioni 1 e 2 e i loro prodotti identici. Usa le identità note dei binari storici dove disponibili. Documenta eventuali limiti sui vecchi piani privi di attese.
+- Verifica in acquisizione e rilettura la coerenza di ogni ruolo fra sessioni e la corrispondenza al catalogo previsto. Copri storico/storico, storico/moderno e moderno/moderno. Rifiuta cambi di default, duplicati e rimozioni anche simmetriche, sia in una fase sia in tutte. Dimostra che le varianti alterate falliscono per il motivo previsto, oltre ai controlli degli hash.
 
-## 3 · Annunci UCI con R01 come riferimento
+## 3 · Due controlli negativi mirati
 
-[`checkGreeting`](ricerca/banco/resoconto.mjs#L14-L23) toglie `ProfileSearch` solo da `new`. Dall’[indice finale](ricerca/runs/20261224T104958708Z-R01/finale/grezzi/indice.json) prendi `greetings.identity.new` e usalo sia come `old` sia come `new` in un test della funzione. Due annunci identici falliscono con `Identificazione e opzioni storiche`.
+1. In [verifyMate](ricerca/banco/orologi.mjs) passa il primo record `raw` di `confronto/grezzi/mate.jsonl.gz` con attesa di rifiuto. Prova separatamente a sostituire la diagnostica con `info string errore materiale insufficiente` e ad anteporre `info string terminal stalemate` a `recovery.lines`. Entrambi passano oggi. Verifica esplicitamente il parametro `mate` non supportato e la ripartenza ordinaria coerente da startpos a d2. Conserva le prove storiche con stop.
+2. In [confronto.mjs](ricerca/banco/confronto.mjs) prendi il matto a 4.096 visite dal confronto REV1. Cambia `questions 0` in `questions 900` in entrambe le copie. Oggi passa. Richiedi zero per tutti i contatori di lavoro incompatibili con l’uscita immediata da radice terminale. Prova mutazioni singole, anche a zero visite. Preserva tempo, memoria, riserva legale e regola delle visite.
 
-Accetta due annunci moderni identici e conserva il confronto storico che ammette l’aggiunta di `ProfileSearch`. Verifica che opzioni duplicate, rimosse o con valori predefiniti alterati continuino a causare un errore. Controlla sia l’acquisizione sia la rilettura.
+## Consegna e criterio di accettazione
 
-## 4 · Risposta a `go mate 1` per ciascun eseguibile
-
-In [`examiner`](ricerca/banco/resoconto.mjs#L42-L50) il ruolo `old` impone sempre lo stop esterno. Ho passato a `check('mate', { engine: 'old' }, raw)` il secondo record `raw` dei [dati finali](ricerca/runs/20261224T104958708Z-R01/finale/grezzi/mate.jsonl.gz). R01 rifiuta subito il comando e riparte a d2. Il banco risponde `Comportamento storico inatteso`.
-
-Rendi esplicita nel piano l’attesa per ciascun eseguibile. Per i piani già pubblicati mantieni le attese originali. Copri le tre coppie `timeout/timeout`, `timeout/refused` e `refused/refused`. Una risposta diversa da quella prevista deve fallire. Mantieni i controlli di [diagnostica, stop e ripartenza](ricerca/banco/orologi.mjs#L115-L135).
-
-## Verifica e consegna
-
-1. Mantieni invariati algoritmi, pesi, modalità predefinita, TT e opzioni. Lascia intatti il piano R01, gli archivi, i risultati già pubblicati e questo file. Rinvia nuovi esperimenti e addestramento.
-2. Segui il [README](README.md) per dipendenze, build Release e suite completa. Esegui anche i test del banco interessati. Con un nuovo piano minimo confronta il binario R01 conservato con quello corretto, distinti per file e contenuto. Includi una posizione ordinaria, le tre terminali e il rifiuto di `go mate 1` da entrambi. Congela, acquisisci, genera il rapporto e rileggilo senza eseguibili. Verifica che i casi ordinari coincidano.
-3. Dalla radice verifica che entrambe le raccolte storiche si ricostruiscano byte per byte. Controlla l’esito di ciascun comando.
+Esegui i test interessati, i nuovi casi negativi e una sola acquisizione minima col nuovo piano, usando i due eseguibili distinti R01 e REV1. Verifica i rispettivi hash pubblicati, congela, acquisisci, genera il rapporto e rileggilo senza eseguibili. Se servono build o suite per la provenienza segui la [guida](ricerca/README.md). Non ripetere le campagne cronometrate. Riesegui dalla radice i controlli seguenti, verificando ogni codice di uscita.
 
 ```powershell
+node .\ricerca\banco\prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto
 node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/parita
 node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/finale
 node .\ricerca\banco\test\continuita.mjs 20261224T104958708Z-R01/parita 20261224T104958708Z-R01/finale
 ```
 
-Aggiorna `ricerca/STATO.md` e la guida con i comportamenti verificati. In `ricerca/runs/<id>/` conserva comandi, hash, risultati prima e dopo e log essenziali. Pubblica solo i file pertinenti con commit `R01-REV1` su `origin/main`, senza forzare. Verifica l’hash remoto e restituisci il link ai commit, l’esito dei quattro punti e gli eventuali controlli aperti. **Fermati per la review.**
+Conserva in `ricerca/runs/<id>/` comandi, ambiente, hash e risultati prima/dopo, inclusi gli otto esiti della tabella a colori invertiti e il controllo sui quattro PGN storici. Aggiorna stato e guida. Pubblica solo i file pertinenti con commit `R01-REV2`, senza forzare. Verifica l’hash remoto, comunica link, evidenze ed eventuali limiti. **Fermati per la review.**
