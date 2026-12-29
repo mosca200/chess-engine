@@ -1,0 +1,38 @@
+> node .\ricerca\banco\prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto
+20261229T140529307Z-R01-REV1/confronto ricostruzione verificata { identity: 1, edges: 16, mate: 2 }
+
+uscita 0
+
+> node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/parita
+20261224T104958708Z-R01/parita ricostruzione verificata { identity: 2240, trace: 28, edges: 290, mate: 2 }
+
+uscita 0
+
+> node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/finale
+20261224T104958708Z-R01/finale ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  clocks: 1,
+  games: 1,
+  profile: 640,
+  warmup: 8,
+  time: 5120
+}
+PVS -7.1700761607570955 [ -8.054107668429603, -6.270407166732947 ] superato
+SogliaConferma -7.278173452460227 [ -8.035123987205862, -6.567274759471311 ] superato
+
+uscita 0
+
+> node .\ricerca\banco\test\continuita.mjs 20261224T104958708Z-R01/parita 20261224T104958708Z-R01/finale
+20261224T104958708Z-R01/finale posizioni con tutti i posti bilanciati 320 precedenze interne 3840
+Semimosse giocate 432 risposte identiche a colori invertiti 216
+Esempi diagnostici rigiocati con chess.js 32
+Stesse richieste e risposte deterministiche prima e dopo le correzioni {
+  identity: '3218f9410bc7a9f00e9113dc280283b69209b231c17a57f8101ae012cc540dd7',
+  trace: '91d71a5037e65ed4a24fcafab58d82e770d62416f248f5d342ad954b25c25894',
+  edges: '03c2c80ba7e907d5f2374a5c0fae46c501628d21b3ce2648042793f6e5ae4d78'
+}
+
+uscita 0

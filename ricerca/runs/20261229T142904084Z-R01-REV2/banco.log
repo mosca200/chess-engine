@@ -1,0 +1,82 @@
+> node ricerca/banco/test/grezzi.mjs
+OK · dati a flusso, membri gzip, ripetizioni, sigilli, copie alterate o troncate e interruzioni
+
+uscita 0
+
+> node ricerca/banco/test/statistiche.mjs
+OK · tempi appaiati, repliche unite, bootstrap comune, margine, memoria e controlli negativi
+
+uscita 0
+
+> node ricerca/banco/test/profilo.mjs
+Profilo sintetico verificato per livello, metodo, distribuzione, esempi e controlli negativi.
+
+uscita 0
+
+> node ricerca/banco/test/trasporto.mjs
+OK · sessione UCI, barriere, riavvio, timeout, chiusura, duplicati e guasti del processo
+OK · partita, storia, matto, reclamo, limite, colori invertiti, PGN e copie alterate
+OK · go mate 1, arresto esterno, diagnostica, recupero, latenza e sforamenti simulati
+
+uscita 0
+
+> node ricerca/banco/test/manifesto.mjs ricerca/banco/piani/r01-rev2.json verifica R01-REV2-suite ricerca/.tools/rev1/r01.exe
+OK · binari distinti, provenienza, immutabilità, calendario, suite e riapertura senza eseguibili
+
+uscita 0
+
+> node ricerca/banco/test/terminali.mjs ricerca/.tools/rev1/r01.exe
+SHA-256 d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d
+matto go nodes 0 checkmate 0000 visite 0 livelli 0
+matto go nodes 1 checkmate 0000 visite 1 livelli 0
+matto go nodes 4096 checkmate 0000 visite 1 livelli 0
+matto go depth 2 checkmate 0000 visite 1 livelli 0
+stallo go nodes 0 stalemate 0000 visite 0 livelli 0
+stallo go nodes 1 stalemate 0000 visite 1 livelli 0
+stallo go nodes 4096 stalemate 0000 visite 1 livelli 0
+stallo go depth 2 stalemate 0000 visite 1 livelli 0
+settantacinque go nodes 0 75 moves g6e4 visite 0 livelli 0
+settantacinque go nodes 1 75 moves g6e4 visite 1 livelli 0
+settantacinque go nodes 4096 75 moves g6e4 visite 1 livelli 0
+settantacinque go depth 2 75 moves g6e4 visite 1 livelli 0
+Risposte valide accettate 21 coppie alterate respinte 12 scostamenti 0
+
+uscita 0
+
+> node ricerca/banco/test/terminali.mjs ricerca/build/motore.exe
+SHA-256 583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3
+matto go nodes 0 checkmate 0000 visite 0 livelli 0
+matto go nodes 1 checkmate 0000 visite 1 livelli 0
+matto go nodes 4096 checkmate 0000 visite 1 livelli 0
+matto go depth 2 checkmate 0000 visite 1 livelli 0
+stallo go nodes 0 stalemate 0000 visite 0 livelli 0
+stallo go nodes 1 stalemate 0000 visite 1 livelli 0
+stallo go nodes 4096 stalemate 0000 visite 1 livelli 0
+stallo go depth 2 stalemate 0000 visite 1 livelli 0
+settantacinque go nodes 0 75 moves g6e4 visite 0 livelli 0
+settantacinque go nodes 1 75 moves g6e4 visite 1 livelli 0
+settantacinque go nodes 4096 75 moves g6e4 visite 1 livelli 0
+settantacinque go depth 2 75 moves g6e4 visite 1 livelli 0
+Risposte valide accettate 21 coppie alterate respinte 12 scostamenti 0
+
+uscita 0
+
+> node ricerca/banco/test/orologi-uci.mjs ricerca/build/motore.exe
+position startpos go btime 1200 stop esterno false 0.135 ms bestmove 0000 readyok, recupero PVS Summary d2 b1c3
+position startpos go winc 30 stop esterno false 0.068 ms bestmove 0000 readyok, recupero PVS Summary d2 b1c3
+position startpos go movestogo 30 stop esterno false 0.053 ms bestmove 0000 readyok, recupero PVS Summary d2 b1c3
+position startpos go wtime 1200 bestmove b1c3 visite 31922
+position startpos go wtime 0 bestmove b1c3 visite 0
+position startpos moves e2e4 go wtime 1200 stop esterno false 0.128 ms bestmove 0000 readyok, recupero PVS Summary d2 b8c6
+position startpos moves e2e4 go binc 30 stop esterno false 0.049 ms bestmove 0000 readyok, recupero PVS Summary d2 b8c6
+position startpos moves e2e4 go btime 1200 bestmove b8c6 visite 28240
+position startpos moves e2e4 go btime 0 bestmove b8c6 visite 0
+go btime 1200 nodes 1 stop esterno false bestmove b1c3
+go winc 30 depth 2 stop esterno false bestmove b1c3
+go movestogo 30 movetime 25 stop esterno false bestmove b1c3
+go stop esterno true bestmove b1c3
+go infinite stop esterno true bestmove b1c3
+go btime 1200 infinite stop esterno true bestmove b1c3
+OK · cinque rifiuti singoli senza ricerca, cinque recuperi e dieci controlli validi
+
+uscita 0

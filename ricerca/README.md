@@ -39,33 +39,39 @@ Per cambiare la scelta della domanda intervenire nel selettore e nella configura
 
 ## Banco di ricerca
 
-[banco/prova.mjs](banco/prova.mjs) è l'ingresso comune per confronto fra eseguibili, tempi, profilo, orologi e partite. Il [piano R01](banco/piani/r01.json) referenzia un [campione autonomo](banco/campioni/sviluppo.jsonl). Ogni riga del campione ha `id`, `fen` e, se serve, `group`. Per una nuova prova preparare un altro piano con le attese esplicite della versione 2. Scegliere profondità, metodi, posizioni, regole di confronto, semi e fasi prima del congelamento. I casi speciali possono includere un comando `position ... moves ...` con storia.
+[banco/prova.mjs](banco/prova.mjs) è l'ingresso comune per confronto fra eseguibili, tempi, profilo, orologi e partite. Il [piano R01](banco/piani/r01.json) referenzia un [campione autonomo](banco/campioni/sviluppo.jsonl). Ogni riga del campione ha `id`, `fen` e, se serve, `group`. Per le nuove acquisizioni usare la [versione 3](banco/piani/r01-rev2.json). Scegliere cataloghi UCI, attese per `go mate 1`, profondità, metodi, posizioni, regole di confronto, semi e fasi prima del congelamento. I casi speciali possono includere un comando `position ... moves ...` con storia.
 
-Per verificare le due raccolte pubblicate eseguire dalla radice i comandi seguenti. Servono Node e le dipendenze del lockfile. La lettura non richiede build, eseguibili UCI o campagne precedenti.
+Per verificare le raccolte pubblicate eseguire dalla radice i comandi seguenti. Servono Node e le dipendenze del lockfile. La lettura non richiede build o eseguibili UCI.
 
 ```powershell
+node .\ricerca\banco\prova.mjs verifica 20261229T142904084Z-R01-REV2/confronto
+if ($LASTEXITCODE) { throw 'Confronto REV2' }
+node .\ricerca\banco\prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto
+if ($LASTEXITCODE) { throw 'Confronto REV1' }
 node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/parita
+if ($LASTEXITCODE) { throw 'Parità R01' }
 node .\ricerca\banco\prova.mjs verifica 20261224T104958708Z-R01/finale
+if ($LASTEXITCODE) { throw 'Finale R01' }
 node .\ricerca\banco\test\continuita.mjs 20261224T104958708Z-R01/parita 20261224T104958708Z-R01/finale
+if ($LASTEXITCODE) { throw 'Continuità R01' }
 ```
 
-Per una nuova esecuzione del piano finale, scegliere ID inediti. L'esempio presuppone che la build corrente sia già pronta. Non avviare altre prove durante la raccolta.
+Per ripetere il confronto minimo REV2 scegliere ID inediti. Servono la build Release di REV1 e una copia separata di R01. Il [rapporto](runs/20261229T142904084Z-R01-REV2/RAPPORTO.md) indica come ottenere e verificare i due file. Non avviare altre prove durante la raccolta.
 
 ```powershell
 $suite = 'mia-suite'
 $id = 'mia-prova'
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\ricerca\verifica.ps1 -Id $suite
 if ($LASTEXITCODE) { throw 'Suite fallita' }
-node .\ricerca\archivio\ripristina.mjs
-if ($LASTEXITCODE) { throw 'Riferimento non ripristinato' }
-$old = '.\ricerca\.tools\ripristino\d5894d7\motore.exe'
-node .\ricerca\banco\prova.mjs congela $id .\ricerca\banco\piani\r01.json finale $suite $old
+$old = '.\ricerca\.tools\rev1\r01.exe'
+node .\ricerca\banco\prova.mjs congela $id .\ricerca\banco\piani\r01-rev2.json verifica $suite $old
 if ($LASTEXITCODE) { throw 'Congelamento fallito' }
 node .\ricerca\banco\prova.mjs esegui $id
 if ($LASTEXITCODE) { throw 'Acquisizione fallita' }
 node .\ricerca\banco\prova.mjs rapporto $id
 if ($LASTEXITCODE) { throw 'Ricostruzione fallita' }
 node .\ricerca\banco\prova.mjs verifica $id
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
 ```
 
 - [Congelamento](banco/manifesto.mjs) con SHA-256 dei file necessari e degli eseguibili distinti, commit, modifiche locali, ambiente, suite, [piano e calendario](banco/piano.mjs). L'ultimo argomento facoltativo di `congela` è il nuovo binario, altrimenti `ricerca/build/motore.exe`. Deve coincidere con quello della suite. La fase `parita` richiede il binario intermedio con il comportamento storico di `go mate 1`. La fase `finale` prevede il rifiuto esplicito nel nuovo motore.
@@ -73,11 +79,32 @@ node .\ricerca\banco\prova.mjs verifica $id
 - [Controllo](banco/confronto.mjs) delle righe, dei livelli, dei contatori e della legalità. [Orologi](banco/orologi.mjs) e [arbitro](banco/partite.mjs) usano lo stesso trasporto. Le partite mantengono la storia completa e il PGN viene riletto.
 - [Ricostruzione](banco/resoconto.mjs) a flusso con [analisi appaiata](banco/statistiche.mjs) e [profilo](banco/profilo.mjs). `rapporto` crea `derivati` se manca. Su prodotti già presenti, sia `rapporto` sia `verifica` esigono identità byte per byte dopo il ricalcolo in memoria. `verifica` richiede tutti i prodotti e i sigilli. Gli ID sono sempre espliciti.
 
+### R01-REV2 · Verificare annunci, risposte e partite
+
+Il [piano minimo v3](banco/piani/r01-rev2.json) fissa `"catalogs": { "old": "modern", "new": "modern" }`. Ogni ruolo deve comparire una volta. Il piano e il manifesto rifiutano anche chiavi JSON duplicate. I [cataloghi](banco/cataloghi.mjs) stabiliscono le righe UCI complete e ordinate. `legacy` comprende `SearchMode`, `TraceQuestions` e `ReuseDefense`. `modern` aggiunge `ProfileSearch`. Si possono confrontare due cataloghi uguali o passare da `legacy` a `modern`. Per `profile` il candidato deve essere moderno.
+
+Il congelamento associa il catalogo di ciascun ruolo allo SHA-256 del binario e controlla le identità note. Ogni nuova sessione deve annunciare il catalogo previsto prima del primo `go`. La rilettura verifica gli stessi dati nell’indice, anche per `mate`. `warmup` usa le sessioni di `time`. Non si apre `old` per `profile`.
+
+I piani v1 e v2 restano leggibili. Per i quattro binari delle tre raccolte storiche il catalogo deriva dallo SHA-256. Se un vecchio manifesto contiene un binario sconosciuto, il primo annuncio disponibile per quel ruolo vincola le altre sessioni. In quel caso non è sempre rilevabile la rimozione uniforme di `ProfileSearch`. Gli indici precedenti alla v3 non registravano gli annunci di `mate`. Per ripetere le acquisizioni originali con i vecchi schemi usare la revisione indicata nel rispettivo manifesto.
+
+- L’[arbitro](banco/partite.mjs) e l’[analisi UCI](banco/piano.mjs) condividono la [chiave di ripetizione](banco/ripetizioni.mjs). Contano disposizione, turno, diritti d’arrocco ed en passant solo se esiste una presa legale. La posizione iniziale e ciascuna semimossa effettiva, apertura compresa, contano una volta. Le simulazioni non modificano il conteggio. L’arbitro reclama alla terza occorrenza raggiunta, l’analisi prosegue fino alla quinta. Rilettura dei grezzi e rigioco PGN controllano il primo arresto, la causa e il risultato.
+- La [verifica di mate](banco/orologi.mjs) distingue lo stop storico dal rifiuto con `info string errore parametro go non supportato mate` e `bestmove 0000`. Da `startpos` deve seguire un normale recupero AlphaBeta a d2, con due livelli esatti in centipedoni, totale coerente e mossa legale.
+- In una radice già terminale [il confronto](banco/confronto.mjs) esige zero per `qnodes`, `tthits`, `probes`, `researches`, `evaluations`, `decisions`, `open`, `questions` e `interrupted`. Restano i vincoli sulla causa, sulla TT, sulle visite e sulla riserva descritti sotto. Tempo e picco di memoria possono variare.
+
+I seguenti controlli usano copie in memoria o temporanee. Il [test degli indici](banco/test/indici.mjs) ricalcola il sigillo di ogni copia alterata e verifica il motivo del rifiuto.
+
+```powershell
+node --test --test-reporter=spec .\ricerca\banco\test\partite.mjs .\ricerca\banco\test\annunci.mjs
+if ($LASTEXITCODE) { throw 'Partite o annunci' }
+node .\ricerca\banco\test\negativi.mjs
+if ($LASTEXITCODE) { throw 'Mate o contatori' }
+node .\ricerca\banco\test\indici.mjs 20261229T142904084Z-R01-REV2/confronto
+if ($LASTEXITCODE) { throw 'Indici alterati' }
+```
+
 ### R01-REV1 · Orologi, terminali e due eseguibili recenti
 
 Il [piano minimo](banco/piani/r01-rev1.json) usa `version: 2`. Se una fase contiene `mate`, il campo `mate.expect` deve avere esattamente due chiavi, `old` e `new`. Ciascuna ammette `timeout` per un motore che richiede lo stop esterno o `refused` per il rifiuto immediato con diagnostica e un solo `bestmove 0000`. In entrambi i casi si verifica la ripartenza a d2. In v1 il riferimento storico richiede lo stop e il candidato segue `mate.expect[fase]`. I piani pubblicati conservano lo schema originale.
-
-[Acquisizione e rilettura](banco/resoconto.mjs) verificano entrambi i cataloghi di Ricerca 0.1. Sono ammessi due annunci identici, storici o moderni, e il passaggio dal catalogo storico a quello con `ProfileSearch`. La fase di profilo richiede il catalogo moderno del candidato. Altre differenze, opzioni duplicate, rimozioni dal candidato e cambi dei valori predefiniti sono errori.
 
 Nei confronti deterministici il [banco](banco/confronto.mjs) ricava il termine dalla [posizione e dalla storia](banco/piano.mjs), con chiave normalizzata anche per la presa en passant. Per le radici terminali richiede la causa corretta, zero livelli, una visita (zero con `go nodes 0`) e una riserva legale quando disponibile. Le patte reclamabili non esentano dai controlli ordinari. Una radice ordinaria deve completare la profondità o consumare le visite richieste. Inserire le posizioni terminali in `edges` e riservare la fase di profilo a radici con livelli effettivamente completati.
 

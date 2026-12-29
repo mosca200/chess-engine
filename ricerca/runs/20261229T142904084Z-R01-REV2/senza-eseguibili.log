@@ -1,0 +1,25 @@
+> node -e "const fs=require('node:fs');const exes=fs.readdirSync('.',{recursive:true}).filter(x=>x.toLowerCase().endsWith('.exe')); console.log('Eseguibili nella copia',exes.length);require('node:assert/strict').equal(exes.length,0)"
+Eseguibili nella copia 0
+
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T142904084Z-R01-REV2/confronto
+20261229T142904084Z-R01-REV2/confronto ricostruzione verificata { identity: 1, edges: 16, mate: 2 }
+
+uscita 0
+
+> node ricerca/banco/test/indici.mjs 20261229T142904084Z-R01-REV2/confronto
+identity old senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+identity new senza ProfileSearch, sigillo valido · Annuncio UCI identity/new atteso modern
+identity old+new senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+edges old senza ProfileSearch, sigillo valido · Annuncio UCI edges/old atteso modern
+edges new senza ProfileSearch, sigillo valido · Annuncio UCI edges/new atteso modern
+edges old+new senza ProfileSearch, sigillo valido · Annuncio UCI edges/old atteso modern
+mate old senza ProfileSearch, sigillo valido · Annuncio UCI mate/old atteso modern
+mate new senza ProfileSearch, sigillo valido · Annuncio UCI mate/new atteso modern
+mate old+new senza ProfileSearch, sigillo valido · Annuncio UCI mate/old atteso modern
+identity+edges+mate old senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+identity+edges+mate new senza ProfileSearch, sigillo valido · Annuncio UCI identity/new atteso modern
+identity+edges+mate old+new senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+
+uscita 0

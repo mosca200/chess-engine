@@ -1,0 +1,358 @@
+> node --test --test-reporter=spec ricerca/banco/test/partite.mjs
+A limite 16 old/new go 8 semimosse 16 * incompleta al limite di semimosse grezzi e PGN riletti
+A limite 16 new/old go 8 semimosse 16 * incompleta al limite di semimosse grezzi e PGN riletti
+A limite 20 old/new go 9 semimosse 17 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+A limite 20 new/old go 9 semimosse 17 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+B limite 16 old/new go 8 semimosse 16 * incompleta al limite di semimosse grezzi e PGN riletti
+B limite 16 new/old go 8 semimosse 16 * incompleta al limite di semimosse grezzi e PGN riletti
+B limite 20 old/new go 9 semimosse 17 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+B limite 20 new/old go 9 semimosse 17 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Iniziale limite 12 old/new go 8 semimosse 8 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Iniziale limite 12 new/old go 8 semimosse 8 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Arrocco limite 16 old/new go 10 semimosse 12 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Arrocco limite 16 new/old go 10 semimosse 12 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+R01 PGN 1 old/new 1-0 matto semimosse 125
+R01 PGN 2 new/old 1-0 matto semimosse 125
+R01 PGN 3 old/new 1-0 matto semimosse 99
+R01 PGN 4 new/old 1-0 matto semimosse 99
+✖ A con limite 16 a colori invertiti (111.6425ms)
+✖ A con limite 20 a colori invertiti (91.4168ms)
+✔ B con limite 16 a colori invertiti (89.9837ms)
+✔ B con limite 20 a colori invertiti (99.2873ms)
+✔ Iniziale con limite 12 a colori invertiti (29.6225ms)
+✔ Arrocco con limite 16 a colori invertiti (34.0518ms)
+✔ Analisi UCI oltre la terza occorrenza, fine alla quinta (232.5206ms)
+✖ Apertura conclusa alla 16ª o proseguita oltre la patta (21.4318ms)
+✖ A, rifiuto della falsa incompleta alla 16ª nei grezzi (79.0866ms)
+✖ A, rifiuto della patta tardiva alla 17ª con una risposta legale in più (91.2199ms)
+✔ B, rifiuto di risultato, causa e arresto anticipato errati (178.7959ms)
+✖ PGN, rifiuto di intestazioni, marcatore e arresto alterati in memoria (103.9621ms)
+✔ R01 finale, quattro matti e PGN identici ai byte pubblicati (954.8701ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 7
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2205.8614
+
+✖ failing tests:
+
+test at ricerca\banco\test\partite.mjs:46:4
+✖ A con limite 16 a colori invertiti (111.6425ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    [
+      'old',
+      'new',
+      16,
+  +   '*',
+  +   'incompleta al limite di semimosse'
+  -   '1/2-1/2',
+  -   'reclamo per triplice ripetizione'
+    ]
+
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/partite.mjs:56:12)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'old', 'new', 16, '*', 'incompleta al limite di semimosse' ],
+    expected: [ 'old', 'new', 16, '1/2-1/2', 'reclamo per triplice ripetizione' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\partite.mjs:46:4
+✖ A con limite 20 a colori invertiti (91.4168ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    [
+      'old',
+      'new',
+  +   17,
+  -   16,
+      '1/2-1/2',
+      'reclamo per triplice ripetizione'
+    ]
+
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/partite.mjs:56:12)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ 'old', 'new', 17, '1/2-1/2', 'reclamo per triplice ripetizione' ],
+    expected: [ 'old', 'new', 16, '1/2-1/2', 'reclamo per triplice ripetizione' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\partite.mjs:78:1
+✖ Apertura conclusa alla 16ª o proseguita oltre la patta (21.4318ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at async TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/partite.mjs:80:3)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /Apertura/,
+    operator: 'rejects',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\partite.mjs:84:1
+✖ A, rifiuto della falsa incompleta alla 16ª nei grezzi (79.0866ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception (AssertionError).
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/partite.mjs:88:10)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\partite.mjs:91:1
+✖ A, rifiuto della patta tardiva alla 17ª con una risposta legale in più (91.2199ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/partite.mjs:101:10)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /Mossa successiva al termine/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\partite.mjs:117:1
+✖ PGN, rifiuto di intestazioni, marcatore e arresto alterati in memoria (103.9621ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/partite.mjs:132:12)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /Intestazione PGN Result/,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+uscita 1
+
+> node --test --test-reporter=spec --test-name-pattern=REV1 ricerca/banco/test/annunci.mjs
+✖ REV1 senza ProfileSearch in edges per old (1.8083ms)
+✖ REV1 senza ProfileSearch in edges per old+new (0.3386ms)
+✖ REV1 senza ProfileSearch in identity+edges per old (0.3009ms)
+✖ REV1 senza ProfileSearch in identity+edges per old+new (0.2495ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 132.8232
+
+✖ failing tests:
+
+test at ricerca\banco\test\annunci.mjs:29:3
+✖ REV1 senza ProfileSearch in edges per old (1.8083ms)
+  AssertionError [ERR_ASSERTION]: Rimozione accettata in acquisizione e rilettura
+  + actual - expected
+
+  + [
+  +   'acquisizione',
+  +   'rilettura'
+  + ]
+  - []
+
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/annunci.mjs:48:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.start (node:internal/test_runner/test:1242:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'acquisizione', 'rilettura' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\annunci.mjs:29:3
+✖ REV1 senza ProfileSearch in edges per old+new (0.3386ms)
+  AssertionError [ERR_ASSERTION]: Rimozione accettata in acquisizione e rilettura
+  + actual - expected
+
+  + [
+  +   'acquisizione',
+  +   'rilettura'
+  + ]
+  - []
+
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/annunci.mjs:48:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'acquisizione', 'rilettura' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\annunci.mjs:29:3
+✖ REV1 senza ProfileSearch in identity+edges per old (0.3009ms)
+  AssertionError [ERR_ASSERTION]: Rimozione accettata in acquisizione e rilettura
+  + actual - expected
+
+  + [
+  +   'acquisizione',
+  +   'rilettura'
+  + ]
+  - []
+
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/annunci.mjs:48:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'acquisizione', 'rilettura' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at ricerca\banco\test\annunci.mjs:29:3
+✖ REV1 senza ProfileSearch in identity+edges per old+new (0.2495ms)
+  AssertionError [ERR_ASSERTION]: Rimozione accettata in acquisizione e rilettura
+  + actual - expected
+
+  + [
+  +   'acquisizione',
+  +   'rilettura'
+  + ]
+  - []
+
+      at TestContext.<anonymous> (file:///<repo>/ricerca/banco/test/annunci.mjs:48:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ 'acquisizione', 'rilettura' ],
+    expected: [],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+uscita 1
+
+> node ricerca/banco/test/negativi.mjs
+go mate 1 con recupero d2 verificato per 3 stop storici e 3 rifiuti
+ERRORE, accettato materiale insufficiente
+ERRORE, accettato parametro go non supportato matelimit
+ERRORE, accettato parametro non valido per mate
+ERRORE, accettato ripartenza con falso stallo
+ERRORE, accettato ripartenza con falso reclamo
+ERRORE, accettato ripartenza con stop
+ERRORE, accettato ripartenza con matto fittizio
+ERRORE, accettato ripartenza con punteggio fuori scala
+ERRORE, accettato ripartenza con tempi invertiti
+ERRORE, accettato ripartenza con valutazioni in eccesso
+ERRORE, accettato ripartenza con visite in eccesso
+ERRORE, accettato ripartenza con domanda interrotta
+go mate 1, alterazioni respinte 0 scostamenti 12
+ERRORE, accettato matto · go nodes 0 · probes 1
+ERRORE, accettato matto · go nodes 0 · researches 1
+ERRORE, accettato matto · go nodes 0 · evaluations 1
+ERRORE, accettato matto · go nodes 0 · questions 900
+ERRORE, accettato matto · go nodes 1 · qnodes 1
+ERRORE, accettato matto · go nodes 1 · tthits 1
+ERRORE, accettato matto · go nodes 1 · probes 1
+ERRORE, accettato matto · go nodes 1 · researches 1
+ERRORE, accettato matto · go nodes 1 · evaluations 1
+ERRORE, accettato matto · go nodes 1 · questions 900
+ERRORE, accettato matto · go nodes 4096 · qnodes 1
+ERRORE, accettato matto · go nodes 4096 · tthits 1
+ERRORE, accettato matto · go nodes 4096 · probes 1
+ERRORE, accettato matto · go nodes 4096 · researches 1
+ERRORE, accettato matto · go nodes 4096 · evaluations 1
+ERRORE, accettato matto · go nodes 4096 · questions 900
+ERRORE, accettato matto · go depth 2 · qnodes 1
+ERRORE, accettato matto · go depth 2 · tthits 1
+ERRORE, accettato matto · go depth 2 · probes 1
+ERRORE, accettato matto · go depth 2 · researches 1
+ERRORE, accettato matto · go depth 2 · evaluations 1
+ERRORE, accettato matto · go depth 2 · questions 900
+ERRORE, accettato stallo · go nodes 0 · probes 1
+ERRORE, accettato stallo · go nodes 0 · researches 1
+ERRORE, accettato stallo · go nodes 0 · evaluations 1
+ERRORE, accettato stallo · go nodes 0 · questions 900
+ERRORE, accettato stallo · go nodes 1 · qnodes 1
+ERRORE, accettato stallo · go nodes 1 · tthits 1
+ERRORE, accettato stallo · go nodes 1 · probes 1
+ERRORE, accettato stallo · go nodes 1 · researches 1
+ERRORE, accettato stallo · go nodes 1 · evaluations 1
+ERRORE, accettato stallo · go nodes 1 · questions 900
+ERRORE, accettato stallo · go nodes 4096 · qnodes 1
+ERRORE, accettato stallo · go nodes 4096 · tthits 1
+ERRORE, accettato stallo · go nodes 4096 · probes 1
+ERRORE, accettato stallo · go nodes 4096 · researches 1
+ERRORE, accettato stallo · go nodes 4096 · evaluations 1
+ERRORE, accettato stallo · go nodes 4096 · questions 900
+ERRORE, accettato stallo · go depth 2 · qnodes 1
+ERRORE, accettato stallo · go depth 2 · tthits 1
+ERRORE, accettato stallo · go depth 2 · probes 1
+ERRORE, accettato stallo · go depth 2 · researches 1
+ERRORE, accettato stallo · go depth 2 · evaluations 1
+ERRORE, accettato stallo · go depth 2 · questions 900
+ERRORE, accettato settantacinque · go nodes 0 · probes 1
+ERRORE, accettato settantacinque · go nodes 0 · researches 1
+ERRORE, accettato settantacinque · go nodes 0 · evaluations 1
+ERRORE, accettato settantacinque · go nodes 0 · questions 900
+ERRORE, accettato settantacinque · go nodes 1 · qnodes 1
+ERRORE, accettato settantacinque · go nodes 1 · tthits 1
+ERRORE, accettato settantacinque · go nodes 1 · probes 1
+ERRORE, accettato settantacinque · go nodes 1 · researches 1
+ERRORE, accettato settantacinque · go nodes 1 · evaluations 1
+ERRORE, accettato settantacinque · go nodes 1 · questions 900
+ERRORE, accettato settantacinque · go nodes 4096 · qnodes 1
+ERRORE, accettato settantacinque · go nodes 4096 · tthits 1
+ERRORE, accettato settantacinque · go nodes 4096 · probes 1
+ERRORE, accettato settantacinque · go nodes 4096 · researches 1
+ERRORE, accettato settantacinque · go nodes 4096 · evaluations 1
+ERRORE, accettato settantacinque · go nodes 4096 · questions 900
+ERRORE, accettato settantacinque · go depth 2 · qnodes 1
+ERRORE, accettato settantacinque · go depth 2 · tthits 1
+ERRORE, accettato settantacinque · go depth 2 · probes 1
+ERRORE, accettato settantacinque · go depth 2 · researches 1
+ERRORE, accettato settantacinque · go depth 2 · evaluations 1
+ERRORE, accettato settantacinque · go depth 2 · questions 900
+Terminali REV1, 12 originali e 12 varianti di tempo e memoria accettate
+Totale alterazioni respinte 70 scostamenti 78
+
+uscita 1

@@ -1,3 +1,22 @@
+# R01-REV2 · Banco pronto per il riesame
+
+**29 dicembre 2026.** Il banco ora reclama la patta alla 16ª semimossa quando una presa en passant è impedita dall’inchiodatura. Le quattro partite R01 conservano risultato, durata e PGN originali. Il motore C++, le opzioni, i pesi e le modalità di ricerca sono invariati. Nessuna nuova campagna di velocità, forza o addestramento.
+
+[Codice d9770aa](https://github.com/mosca200/chess-engine/commit/d9770aa4a353fa08ed7acd165bfb16a97e197e15) · [Rapporto e comandi](runs/20261229T142904084Z-R01-REV2/RAPPORTO.md) · [Prima](runs/20261229T142904084Z-R01-REV2/prima.log) · [Dopo](runs/20261229T142904084Z-R01-REV2/dopo.log) · [Piano v3](banco/piani/r01-rev2.json) · [Manifesto](runs/20261229T142904084Z-R01-REV2/confronto/manifesto.json) · [Risultati](runs/20261229T142904084Z-R01-REV2/confronto/derivati/risultati.md)
+
+| Controllo | Esito |
+|---|---|
+| [Partite](banco/test/partite.mjs) | 13/13 test. Otto esiti a colori invertiti conformi. Con la presa legale, partita incompleta a 16 e patta alla 17ª se il limite è 20. Quattro matti storici a 125, 125, 99 e 99 semimosse. |
+| [Cataloghi UCI](banco/test/annunci.mjs) | 14/14 test su annunci e attese. Respinte 372 alterazioni dei cataloghi sia nel controllo di acquisizione sia in rilettura. Altre 12 copie dell’indice con sigillo valido respinte per fase e ruolo. |
+| [Ripartenze e terminali](banco/test/negativi.mjs) | Respinte 148 alterazioni, di cui 78 accettate sulla base. Conservati tre stop storici, tre rifiuti e i recuperi a d2. |
+| [Suite](runs/R01-REV2-suite/verifica.json) e [confronto unico](runs/20261229T142904084Z-R01-REV2/esecuzione.log) | 11 gruppi superati, 92/92 risposte UCI e 13 arresti. Tra R01 e REV1 coincidono una coppia ordinaria e 16 confronti di confine. Entrambi rifiutano `go mate 1` e ripartono con `b1c3`. |
+
+[Rilettura senza eseguibili](runs/20261229T142904084Z-R01-REV2/senza-eseguibili.log) e [ricostruzioni storiche](runs/20261229T142904084Z-R01-REV2/storico.log) riuscite, continuità R01 confermata. I vecchi piani non salvavano gli annunci della sessione `mate`. Per binari storici sconosciuti rimane il [limite della prima identificazione](README.md#r01-rev2--verificare-annunci-risposte-e-partite). I quattro binari pubblicati hanno identità note.
+
+Consegna ferma per il riesame. Seguono le schede precedenti.
+
+---
+
 # R01-REV1 · Quattro correzioni pronte per il riesame
 
 **29 dicembre 2026.** [Intervento b9582db](https://github.com/mosca200/chess-engine/commit/b9582db9359201d34bf8e9f68f0969095eeaa80e) sul [mandato 03446f6](https://github.com/mosca200/chess-engine/blob/03446f640cefe77992c1149dc31e642f1f2dbfe5/ORCHESTRATORE.md). Il riferimento è `469a167`, ricompilato e conservato prima di cambiare il parser. Nel motore cambia soltanto [readGo](src/uci/parser.cpp). Algoritmi, pesi, TT, opzioni e valori predefiniti restano quelli di R01.

@@ -1,0 +1,52 @@
+> node ricerca/banco/prova.mjs congela 20261229T142904084Z-R01-REV2/confronto ricerca/banco/piani/r01-rev2.json verifica R01-REV2-suite ricerca/.tools/rev1/r01.exe ricerca/build/motore.exe
+20261229T142904084Z-R01-REV2/confronto 263c12ff1bafb0ff535af1c53d439bb79d56bc8281603bd0e2dfb4a6a4e3421a d9770aa4a353fa08ed7acd165bfb16a97e197e15 [ { status: ' M', file: 'ORCHESTRATORE.md' } ]
+{
+  old: {
+    path: 'ricerca/.tools/rev1/r01.exe',
+    sha256: 'd75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d'
+  },
+  new: {
+    path: 'ricerca/build/motore.exe',
+    sha256: '583fd8a377d4491811530c959c944e2f9d0c175ea8fc99f68b6b360c903a71d3'
+  }
+} {
+  sha256: 'adb42f6648551813040ed81cad3295e33ccc5c20915a9f846ea1f11b55bac19b',
+  programHash: 'e084decdc543ecb21938cd43066da3ddb656336b65b76ea146ea9cad38a58daf',
+  counts: { identity: 1, edges: 16, mate: 2 }
+}
+
+uscita 0
+
+> node ricerca/banco/prova.mjs esegui 20261229T142904084Z-R01-REV2/confronto
+2026-12-29T14:36:17.724Z identity 1
+2026-12-29T14:36:17.819Z edges 16
+2026-12-29T14:36:17.922Z mate 2
+20261229T142904084Z-R01-REV2/confronto raccolta completata 2026-12-29T14:36:18.092Z {
+  identity: {
+    rows: 1,
+    bytes: 365,
+    sha256: '66a1d1712f687f68e363f19ea5b8d99dff0432866ce04bb6f5fb1f786eb83cc0'
+  },
+  edges: {
+    rows: 16,
+    bytes: 877,
+    sha256: 'f78a36c5b4eed21b4ad196b174f4e46ac07ad7dec0be1a3a0c8d806569fd35e4'
+  },
+  mate: {
+    rows: 2,
+    bytes: 469,
+    sha256: '561a95eb352361df18c4aec43d5c8b1e9446f6d4a29b97f67bc08c478705fd51'
+  }
+}
+
+uscita 0
+
+> node ricerca/banco/prova.mjs rapporto 20261229T142904084Z-R01-REV2/confronto
+20261229T142904084Z-R01-REV2/confronto ricostruzione verificata { identity: 1, edges: 16, mate: 2 }
+
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T142904084Z-R01-REV2/confronto
+20261229T142904084Z-R01-REV2/confronto ricostruzione verificata { identity: 1, edges: 16, mate: 2 }
+
+uscita 0
