@@ -1,0 +1,129 @@
+Frammento dopo la correzione, uscita 1 attesa sulla seconda chiamata
+> node --input-type=module  [frammento del mandato su stdin]
+{
+  go: 'go mate 1',
+  timeoutMs: 250,
+  forcedStop: false,
+  elapsedMs: 0.1588,
+  depth: 0,
+  rejected: true,
+  recoveryMove: 'b1c3'
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Ripartenza con visite incoerenti a d1
+
+1 !== 21
+
+    [stack omesso]
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 21,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0
+uscita 1
+
+Clone isolato del commit di codice prima dei test
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ($LASTEXITCODE -or (git rev-parse HEAD) -ne '9c7aa6218476a0d600242aaf12c680b95445adfe') {throw 'Commit diverso'}
+git status -sb
+if ($LASTEXITCODE -or (git status --porcelain)) {throw 'Copia modificata'}
+if ((Test-Path -LiteralPath 'ricerca/.tools') -or (Test-Path -LiteralPath 'ricerca/build')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -File -Recurse -Filter *.exe) {throw 'Eseguibili presenti'}
+Write-Output 'Zero file .exe, assenti ricerca/build e ricerca/.tools'
+node -p "process.version+' '+process.platform+' '+process.arch+' '+require('node:os').release()+' chess.js '+require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+9c7aa6218476a0d600242aaf12c680b95445adfe
+## main...origin/main
+Zero file .exe, assenti ricerca/build e ricerca/.tools
+v24.19.0 win32 x64 10.0.26300 chess.js 1.4.0
+uscita 0
+
+> node --test --test-reporter=spec ricerca/banco/test/rilettura-rev3.mjs
+✔ Dati validi, copia ricompressa e otto recuperi storici (86.5717ms)
+✔ Un totale diverso e una diversa mossa legale non sono errori strutturali (1.538ms)
+✔ Recupero diretto · nodes 1 (2.3505ms)
+✔ Recupero risigillato · nodes 1 (30.4785ms)
+✔ Recupero diretto · qnodes 81 (1.4614ms)
+✔ Recupero risigillato · qnodes 81 (32.0676ms)
+✔ Recupero diretto · evaluations 0 (1.4146ms)
+✔ Recupero risigillato · evaluations 0 (25.9468ms)
+✔ Recupero diretto · tthits 22 (1.2691ms)
+✔ Recupero risigillato · tthits 22 (25.7531ms)
+✔ Recupero diretto · evaluations 58 (1.1663ms)
+✔ Recupero risigillato · evaluations 58 (28.4283ms)
+✔ Recupero diretto · tthits 1 (1.1346ms)
+✔ Recupero risigillato · tthits 1 (26.2591ms)
+✔ Indice · greetings letterale prima (18.8872ms)
+✔ Indice · greetings.mate letterale prima (17.8273ms)
+✔ Indice · greetings.mate.old letterale prima (18.3758ms)
+✔ JSONL · recovery.lines riga 1 letterale prima (24.7323ms)
+✔ JSONL · recovery.lines riga 2 letterale prima (25.9756ms)
+✔ Indice · greetings letterale dopo (18.5587ms)
+✔ Indice · greetings.mate letterale dopo (18.2517ms)
+✔ Indice · greetings.mate.old letterale dopo (17.9767ms)
+✔ JSONL · recovery.lines riga 1 letterale dopo (25.7138ms)
+✔ JSONL · recovery.lines riga 2 letterale dopo (25.9529ms)
+✔ Indice · greetings escape prima (18.7093ms)
+✔ Indice · greetings.mate escape prima (18.669ms)
+✔ Indice · greetings.mate.old escape prima (18.469ms)
+✔ JSONL · recovery.lines riga 1 escape prima (24.5297ms)
+✔ JSONL · recovery.lines riga 2 escape prima (25.5575ms)
+✔ Indice · greetings escape dopo (18.3816ms)
+✔ Indice · greetings.mate escape dopo (18.6441ms)
+✔ Indice · greetings.mate.old escape dopo (17.8804ms)
+✔ JSONL · recovery.lines riga 1 escape dopo (24.5632ms)
+✔ JSONL · recovery.lines riga 2 escape dopo (25.2549ms)
+✔ Oggetti in un array, virgolette e due punti nei valori, stessa chiave ripetuta (60.9868ms)
+✔ Campione JSONL, una chiave id in escape non può nascondere la precedente (4.2094ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 847.7535
+uscita 0
+
+> node --test --test-reporter=spec ricerca/banco/test/arbitro-rev3.mjs
+✔ Finale R01, semimossa 5 · info string terminal stalemate (22.6308ms)
+✔ B20, rifiuto prima del secondo go · info string terminal stalemate (11.0439ms)
+✔ Finale R01, semimossa 5 · info string draw claim available now (8.0341ms)
+✔ B20, rifiuto prima del secondo go · info string draw claim available now (9.1338ms)
+✔ Finale R01, semimossa 5 · info string draw claim available with b1c3 (9.1508ms)
+✔ B20, rifiuto prima del secondo go · info string draw claim available with b1c3 (7.5747ms)
+✔ B20, reclamo facoltativo solo con la mossa che produce la terza occorrenza (226.5615ms)
+✔ B20, semimossa 17 · info string draw claim available with e2e4 (92.7271ms)
+✔ B20, semimossa 17 · info string draw claim available now (92.2914ms)
+✔ B20, semimossa 17 · info string draw claim available with b1c3, info string draw claim available with b1c3 (92.9844ms)
+✔ Reclamo alla 16ª con d8e7 (86.9322ms)
+✔ Reclamo alla 16ª con d8f6 (21.264ms)
+✔ Un tratto tranquillo consente il reclamo a 100 semimosse, non a 99 (44.5917ms)
+✔ Orologi, falso stallo nella prima ricerca a tempo in rilettura (1.517ms)
+✔ Orologi, nessuna richiesta dopo il falso stallo (0.3232ms)
+✔ Mate, falso stallo nella risposta storica sotto stop in rilettura (0.3577ms)
+✔ Mate, nessuna ripartenza dopo lo stop con falso stallo (0.2198ms)
+✔ Orologi, una triplice già raggiunta consente la ricerca e il reclamo now (14.2896ms)
+✔ PGN B20 · FEN con reclamo iniziale (73.6777ms)
+✔ PGN B20 · causa preceduta da spazio (67.8497ms)
+✔ PGN B20 · risultato con tab (67.3977ms)
+✔ PGN B20 · risultato duplicato dopo riga vuota (66.6996ms)
+✔ PGN B20 · risultato solo nel commento (66.9825ms)
+✔ PGN B20 · risultato falso nascosto dal commento (66.3775ms)
+✔ PGN B20 · commento legittimo nel testo delle mosse (102.8221ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1344.3426
+uscita 0

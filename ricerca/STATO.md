@@ -1,3 +1,20 @@
+# R01-REV3 · Controlli del banco pronti per il riesame
+
+**29 dicembre 2026.** [Mandato f6e45a6](https://github.com/mosca200/chess-engine/blob/f6e45a655c58bacc26643df5dcb6dc10fea769ac/ORCHESTRATORE.md) · [Codice 9c7aa62](https://github.com/mosca200/chess-engine/commit/9c7aa6218476a0d600242aaf12c680b95445adfe) · [Rapporto e comandi](runs/20261229T150505303Z-R01-REV3/RAPPORTO.md) · [Guida](README.md#r01-rev3--verificare-la-ripartenza-e-i-dati-riletti)
+
+| Controllo | Sulla base | Su REV3 |
+|---|---|---|
+| Ripartenza AlphaBeta | 2/14 test | 14/14. Sei alterazioni respinte direttamente e con sigilli aggiornati. Validi gli otto recuperi storici. |
+| Partite, orologi e mate | 3/18 | 18/18. Falsi terminali respinti prima del prossimo comando. Nelle partite i reclami sono verificati rispetto a storia e mossa. |
+| PGN | 0/7 | 7/7. Origine e tag verificati. Il commento legittimo passa e i quattro PGN di R01 restano identici. |
+| Indice e JSONL | 0/22 | 22/22. Chiavi duplicate riconosciute in entrambi gli ordini, anche annidate o con escape. |
+
+[Prima](runs/20261229T150505303Z-R01-REV3/prima.log) 5/61, [dopo](runs/20261229T150505303Z-R01-REV3/dopo.log) 61/61. [Nove comandi REV2](runs/20261229T150505303Z-R01-REV3/storico.log) con uscita 0. I confronti REV2 e REV1 e le raccolte R01 `parita` e `finale` si ricostruiscono senza eseguibili. Confermata la continuità. Superati anche trasporto simulato, dati a flusso, statistiche e profilo.
+
+Motore, opzioni, piani, risultati precedenti e mandato invariati. Nessuna nuova acquisizione, misura di prestazioni o sessione di addestramento. Nessun controllo richiesto rimane aperto. Consegna ferma per il riesame. Seguono le schede precedenti.
+
+---
+
 # R01-REV2 · Banco pronto per il riesame
 
 **29 dicembre 2026.** Il banco ora reclama la patta alla 16ª semimossa quando una presa en passant è impedita dall’inchiodatura. Le quattro partite R01 conservano risultato, durata e PGN originali. Il motore C++, le opzioni, i pesi e le modalità di ricerca sono invariati. Nessuna nuova campagna di velocità, forza o addestramento.

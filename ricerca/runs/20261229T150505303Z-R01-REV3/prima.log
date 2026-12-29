@@ -1,0 +1,115 @@
+Frammento su 9dd1c23330b28aea833fc83b9f55c052700845fe
+> node --input-type=module  [frammento del mandato su stdin]
+{
+  go: 'go mate 1',
+  timeoutMs: 250,
+  forcedStop: false,
+  elapsedMs: 0.1588,
+  depth: 0,
+  rejected: true,
+  recoveryMove: 'b1c3'
+}
+{
+  go: 'go mate 1',
+  timeoutMs: 250,
+  forcedStop: false,
+  elapsedMs: 0.1588,
+  depth: 0,
+  rejected: true,
+  recoveryMove: 'b1c3'
+}
+uscita 0
+
+Test REV3 sulla base f6e45a655c58bacc26643df5dcb6dc10fea769ac con le sole due suite aggiunte
+> node --test --test-reporter=spec ricerca/banco/test/rilettura-rev3.mjs
+✔ Dati validi, copia ricompressa e otto recuperi storici (83.7291ms)
+✔ Un totale diverso e una diversa mossa legale non sono errori strutturali (1.29ms)
+✖ Recupero diretto · nodes 1 (1.8158ms)
+✖ Recupero risigillato · nodes 1 (31.0367ms)
+✖ Recupero diretto · qnodes 81 (1.1312ms)
+✖ Recupero risigillato · qnodes 81 (30.0242ms)
+✖ Recupero diretto · evaluations 0 (1.0606ms)
+✖ Recupero risigillato · evaluations 0 (28.7444ms)
+✖ Recupero diretto · tthits 22 (1.0353ms)
+✖ Recupero risigillato · tthits 22 (28.9511ms)
+✖ Recupero diretto · evaluations 58 (1.0125ms)
+✖ Recupero risigillato · evaluations 58 (29.4914ms)
+✖ Recupero diretto · tthits 1 (1.006ms)
+✖ Recupero risigillato · tthits 1 (33.4774ms)
+✖ Indice · greetings letterale prima (29.2086ms)
+✖ Indice · greetings.mate letterale prima (26.8918ms)
+✖ Indice · greetings.mate.old letterale prima (27.7266ms)
+✖ JSONL · recovery.lines riga 1 letterale prima (28.1972ms)
+✖ JSONL · recovery.lines riga 2 letterale prima (27.8387ms)
+✖ Indice · greetings letterale dopo (26.7572ms)
+✖ Indice · greetings.mate letterale dopo (25.5894ms)
+✖ Indice · greetings.mate.old letterale dopo (25.6798ms)
+✖ JSONL · recovery.lines riga 1 letterale dopo (26.8676ms)
+✖ JSONL · recovery.lines riga 2 letterale dopo (27.0486ms)
+✖ Indice · greetings escape prima (26.6767ms)
+✖ Indice · greetings.mate escape prima (26.6205ms)
+✖ Indice · greetings.mate.old escape prima (27.5882ms)
+✖ JSONL · recovery.lines riga 1 escape prima (27.7543ms)
+✖ JSONL · recovery.lines riga 2 escape prima (27.3434ms)
+✖ Indice · greetings escape dopo (25.7161ms)
+✖ Indice · greetings.mate escape dopo (26.1656ms)
+✖ Indice · greetings.mate.old escape dopo (25.991ms)
+✖ JSONL · recovery.lines riga 1 escape dopo (26.2208ms)
+✖ JSONL · recovery.lines riga 2 escape dopo (26.7045ms)
+✖ Oggetti in un array, virgolette e due punti nei valori, stessa chiave ripetuta (67.5912ms)
+✖ Campione JSONL, una chiave id in escape non può nascondere la precedente (4.2617ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 2
+ℹ fail 34
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 974.3824
+
+Errori raggruppati dal registro Node
+7 × AssertionError [ERR_ASSERTION]: Missing expected exception.
+17 × AssertionError [ERR_ASSERTION]: Missing expected rejection.
+10 × AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Chiavi duplicate/. Input:
+uscita 1
+
+> node --test --test-reporter=spec ricerca/banco/test/arbitro-rev3.mjs
+✖ Finale R01, semimossa 5 · info string terminal stalemate (1239.4362ms)
+✖ B20, rifiuto prima del secondo go · info string terminal stalemate (78.0013ms)
+✖ Finale R01, semimossa 5 · info string draw claim available now (1224.5133ms)
+✖ B20, rifiuto prima del secondo go · info string draw claim available now (65.1557ms)
+✖ Finale R01, semimossa 5 · info string draw claim available with b1c3 (1193.1033ms)
+✖ B20, rifiuto prima del secondo go · info string draw claim available with b1c3 (64.6934ms)
+✔ B20, reclamo facoltativo solo con la mossa che produce la terza occorrenza (298.7851ms)
+✖ B20, semimossa 17 · info string draw claim available with e2e4 (151.5612ms)
+✖ B20, semimossa 17 · info string draw claim available now (163.9458ms)
+✖ B20, semimossa 17 · info string draw claim available with b1c3, info string draw claim available with b1c3 (149.4617ms)
+✔ Reclamo alla 16ª con d8e7 (124.0346ms)
+✖ Reclamo alla 16ª con d8f6 (63.4032ms)
+✖ Un tratto tranquillo consente il reclamo a 100 semimosse, non a 99 (65.2336ms)
+✖ Orologi, falso stallo nella prima ricerca a tempo in rilettura (47.5427ms)
+✖ Orologi, nessuna richiesta dopo il falso stallo (0.7838ms)
+✖ Mate, falso stallo nella risposta storica sotto stop in rilettura (2.616ms)
+✖ Mate, nessuna ripartenza dopo lo stop con falso stallo (0.2749ms)
+✔ Orologi, una triplice già raggiunta consente la ricerca e il reclamo now (23.186ms)
+✖ PGN B20 · FEN con reclamo iniziale (168.9609ms)
+✖ PGN B20 · causa preceduta da spazio (153.5763ms)
+✖ PGN B20 · risultato con tab (148.96ms)
+✖ PGN B20 · risultato duplicato dopo riga vuota (147.7706ms)
+✖ PGN B20 · risultato solo nel commento (147.3309ms)
+✖ PGN B20 · risultato falso nascosto dal commento (147.4641ms)
+✖ PGN B20 · commento legittimo nel testo delle mosse (107.0185ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 3
+ℹ fail 22
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6070.8465
+
+Errori raggruppati dal registro Node
+15 × AssertionError [ERR_ASSERTION]: Missing expected exception.
+6 × AssertionError [ERR_ASSERTION]: Missing expected rejection.
+1 × AssertionError [ERR_ASSERTION]: Intestazione PGN Result
+uscita 1

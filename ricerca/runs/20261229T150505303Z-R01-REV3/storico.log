@@ -1,0 +1,168 @@
+Clone senza eseguibili di 9c7aa6218476a0d600242aaf12c680b95445adfe
+Nove comandi REV2. Le misure di R01 derivano dagli archivi originali.
+
+> node --test --test-reporter=spec ricerca/banco/test/partite.mjs
+A limite 16 old/new go 8 semimosse 16 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+A limite 16 new/old go 8 semimosse 16 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+A limite 20 old/new go 8 semimosse 16 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+A limite 20 new/old go 8 semimosse 16 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+B limite 16 old/new go 8 semimosse 16 * incompleta al limite di semimosse grezzi e PGN riletti
+B limite 16 new/old go 8 semimosse 16 * incompleta al limite di semimosse grezzi e PGN riletti
+B limite 20 old/new go 9 semimosse 17 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+B limite 20 new/old go 9 semimosse 17 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Iniziale limite 12 old/new go 8 semimosse 8 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Iniziale limite 12 new/old go 8 semimosse 8 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Arrocco limite 16 old/new go 10 semimosse 12 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+Arrocco limite 16 new/old go 10 semimosse 12 1/2-1/2 reclamo per triplice ripetizione grezzi e PGN riletti
+R01 PGN 1 old/new 1-0 matto semimosse 125
+R01 PGN 2 new/old 1-0 matto semimosse 125
+R01 PGN 3 old/new 1-0 matto semimosse 99
+R01 PGN 4 new/old 1-0 matto semimosse 99
+✔ A con limite 16 a colori invertiti (122.7177ms)
+✔ A con limite 20 a colori invertiti (94.416ms)
+✔ B con limite 16 a colori invertiti (101.3426ms)
+✔ B con limite 20 a colori invertiti (107.8862ms)
+✔ Iniziale con limite 12 a colori invertiti (32.8463ms)
+✔ Arrocco con limite 16 a colori invertiti (38.772ms)
+✔ Analisi UCI oltre la terza occorrenza, fine alla quinta (225.0285ms)
+✔ Apertura conclusa alla 16ª o proseguita oltre la patta (11.9021ms)
+✔ A, rifiuto della falsa incompleta alla 16ª nei grezzi (58.2217ms)
+✔ A, rifiuto della patta tardiva alla 17ª con una risposta legale in più (60.9181ms)
+✔ B, rifiuto di risultato, causa e arresto anticipato errati (172.6245ms)
+✔ PGN, rifiuto di intestazioni, marcatore e arresto alterati in memoria (215.9663ms)
+✔ R01 finale, quattro matti e PGN identici ai byte pubblicati (1200.6769ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2531.8319
+uscita 0
+
+> node --test --test-reporter=spec ricerca/banco/test/annunci.mjs
+✔ REV1 senza ProfileSearch in edges per old (1.9079ms)
+✔ REV1 senza ProfileSearch in edges per old+new (0.4107ms)
+✔ REV1 senza ProfileSearch in identity+edges per old (0.383ms)
+✔ REV1 senza ProfileSearch in identity+edges per old+new (0.3204ms)
+✔ Piano v3, attese esplicite e compatibili con binari, profilo e go mate (1.7376ms)
+✔ Piani v1 e v2, identità storiche e coerenza anche con un binario sconosciuto (30.0869ms)
+legacy/legacy 108 alterazioni respinte sia in acquisizione sia in rilettura
+✔ Piano v3, acquisizione e rilettura legacy/legacy (33.2822ms)
+legacy/modern 120 alterazioni respinte sia in acquisizione sia in rilettura
+✔ Piano v3, acquisizione e rilettura legacy/modern (32.8601ms)
+modern/modern 144 alterazioni respinte sia in acquisizione sia in rilettura
+V1, secondo record di finale/grezzi/mate.jsonl.gz come old · Comportamento storico inatteso
+✔ Piano v3, acquisizione e rilettura modern/modern (33.6397ms)
+✔ go mate 1 in v1 conserva timeout/timeout in parita e timeout/refused in finale (80.7192ms)
+✔ go mate 1 in v2 esige timeout/timeout, inclusi stop, diagnostica e ripartenza (36.4871ms)
+✔ go mate 1 in v2 esige timeout/refused, inclusi stop, diagnostica e ripartenza (34.3288ms)
+✔ go mate 1 in v2 esige refused/refused, inclusi stop, diagnostica e ripartenza (31.9403ms)
+✔ Il piano v2 rifiuta attese mancanti, ambigue o sconosciute (0.4043ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 445.8284
+uscita 0
+
+> node ricerca/banco/test/negativi.mjs
+go mate 1 con recupero d2 verificato per 3 stop storici e 3 rifiuti
+go mate 1, alterazioni respinte 12 scostamenti 0
+Terminali REV1, 12 originali e 12 varianti di tempo e memoria accettate
+Totale alterazioni respinte 148 scostamenti 0
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T142904084Z-R01-REV2/confronto
+20261229T142904084Z-R01-REV2/confronto ricostruzione verificata { identity: 1, edges: 16, mate: 2 }
+uscita 0
+
+> node ricerca/banco/test/indici.mjs 20261229T142904084Z-R01-REV2/confronto
+identity old senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+identity new senza ProfileSearch, sigillo valido · Annuncio UCI identity/new atteso modern
+identity old+new senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+edges old senza ProfileSearch, sigillo valido · Annuncio UCI edges/old atteso modern
+edges new senza ProfileSearch, sigillo valido · Annuncio UCI edges/new atteso modern
+edges old+new senza ProfileSearch, sigillo valido · Annuncio UCI edges/old atteso modern
+mate old senza ProfileSearch, sigillo valido · Annuncio UCI mate/old atteso modern
+mate new senza ProfileSearch, sigillo valido · Annuncio UCI mate/new atteso modern
+mate old+new senza ProfileSearch, sigillo valido · Annuncio UCI mate/old atteso modern
+identity+edges+mate old senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+identity+edges+mate new senza ProfileSearch, sigillo valido · Annuncio UCI identity/new atteso modern
+identity+edges+mate old+new senza ProfileSearch, sigillo valido · Annuncio UCI identity/old atteso modern
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261229T140529307Z-R01-REV1/confronto
+20261229T140529307Z-R01-REV1/confronto ricostruzione verificata { identity: 1, edges: 16, mate: 2 }
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261224T104958708Z-R01/parita
+20261224T104958708Z-R01/parita ricostruzione verificata { identity: 2240, trace: 28, edges: 290, mate: 2 }
+uscita 0
+
+> node ricerca/banco/prova.mjs verifica 20261224T104958708Z-R01/finale
+20261224T104958708Z-R01/finale ricostruzione verificata {
+  identity: 2240,
+  trace: 28,
+  edges: 290,
+  mate: 2,
+  clocks: 1,
+  games: 1,
+  profile: 640,
+  warmup: 8,
+  time: 5120
+}
+PVS -7.1700761607570955 [ -8.054107668429603, -6.270407166732947 ] superato
+SogliaConferma -7.278173452460227 [ -8.035123987205862, -6.567274759471311 ] superato
+uscita 0
+
+> node ricerca/banco/test/continuita.mjs 20261224T104958708Z-R01/parita 20261224T104958708Z-R01/finale
+20261224T104958708Z-R01/finale posizioni con tutti i posti bilanciati 320 precedenze interne 3840
+Semimosse giocate 432 risposte identiche a colori invertiti 216
+Esempi diagnostici rigiocati con chess.js 32
+Stesse richieste e risposte deterministiche prima e dopo le correzioni {
+  identity: '3218f9410bc7a9f00e9113dc280283b69209b231c17a57f8101ae012cc540dd7',
+  trace: '91d71a5037e65ed4a24fcafab58d82e770d62416f248f5d342ad954b25c25894',
+  edges: '03c2c80ba7e907d5f2374a5c0fae46c501628d21b3ce2648042793f6e5ae4d78'
+}
+uscita 0
+
+Ulteriori controlli del banco senza motore
+
+> node ricerca/banco/test/trasporto.mjs
+OK · sessione UCI, barriere, riavvio, timeout, chiusura, duplicati e guasti del processo
+OK · partita, storia, matto, reclamo, limite, colori invertiti, PGN e copie alterate
+OK · go mate 1, arresto esterno, diagnostica, recupero, latenza e sforamenti simulati
+uscita 0
+
+> node ricerca/banco/test/grezzi.mjs
+OK · dati a flusso, membri gzip, ripetizioni, sigilli, copie alterate o troncate e interruzioni
+uscita 0
+
+> node ricerca/banco/test/statistiche.mjs
+OK · tempi appaiati, repliche unite, bootstrap comune, margine, memoria e controlli negativi
+uscita 0
+
+> node ricerca/banco/test/profilo.mjs
+Profilo sintetico verificato per livello, metodo, distribuzione, esempi e controlli negativi.
+uscita 0
+
+Controllo finale
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ($LASTEXITCODE -or (git rev-parse HEAD) -ne '9c7aa6218476a0d600242aaf12c680b95445adfe') {throw 'Commit diverso'}
+git status -sb
+if ($LASTEXITCODE -or (git status --porcelain)) {throw 'Copia modificata'}
+if ((Test-Path -LiteralPath 'ricerca/.tools') -or (Test-Path -LiteralPath 'ricerca/build')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -File -Recurse -Filter *.exe) {throw 'Eseguibili presenti'}
+Write-Output 'Zero file .exe, assenti ricerca/build e ricerca/.tools'
+node -p "process.version+' '+process.platform+' '+process.arch+' '+require('node:os').release()+' chess.js '+require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+9c7aa6218476a0d600242aaf12c680b95445adfe
+## main...origin/main
+Zero file .exe, assenti ricerca/build e ricerca/.tools
+v24.19.0 win32 x64 10.0.26300 chess.js 1.4.0
+uscita 0

@@ -79,6 +79,25 @@ if ($LASTEXITCODE) { throw 'Verifica fallita' }
 - [Controllo](banco/confronto.mjs) delle righe, dei livelli, dei contatori e della legalità. [Orologi](banco/orologi.mjs) e [arbitro](banco/partite.mjs) usano lo stesso trasporto. Le partite mantengono la storia completa e il PGN viene riletto.
 - [Ricostruzione](banco/resoconto.mjs) a flusso con [analisi appaiata](banco/statistiche.mjs) e [profilo](banco/profilo.mjs). `rapporto` crea `derivati` se manca. Su prodotti già presenti, sia `rapporto` sia `verifica` esigono identità byte per byte dopo il ricalcolo in memoria. `verifica` richiede tutti i prodotti e i sigilli. Gli ID sono sempre espliciti.
 
+### R01-REV3 · Verificare la ripartenza e i dati riletti
+
+La [ripartenza](banco/orologi.mjs) dopo `go mate 1` usa AlphaBeta da `startpos` con TT fredda. Al primo livello sono necessarie 21 visite. Al secondo si contano 22 visite ordinarie cumulative e almeno 59 valutazioni in quiescenza. Un'uscita TT risolutiva salta la valutazione. Il banco verifica questi vincoli anche dopo lo stop storico. Il totale dei nodi può variare con l'ordine delle mosse.
+
+Nelle [partite](banco/partite.mjs) una dichiarazione terminale inattesa interrompe la sessione prima della richiesta successiva. Lo stesso controllo vale per orologi e prova mate. L'arbitro ha già controllato la posizione corrente. Un eventuale avviso di patta deve indicare la mossa effettiva e produrre la terza occorrenza oppure raggiungere 100 semimosse. La verifica consulta la FEN successiva e lo storico senza registrare la mossa due volte. In analisi una patta reclamabile permette ancora la ricerca.
+
+Il rigioco PGN riguarda il formato generato dal banco da `startpos`. Si verificano prima le otto intestazioni univoche, poi la FEN iniziale, la storia e l'esito. I commenti nel testo delle mosse non forniscono tag. Una diversa origine `SetUp` o `FEN` è incompatibile con queste partite.
+
+Il [lettore JSON](banco/json.mjs) esige nomi univoci per ciascun oggetto nel piano, nel campione, nel manifesto, nell'indice e nei singoli record dei grezzi. Vale anche per nomi con escape. In caso di errore sui grezzi controllare fase e numero di riga indicati nella diagnostica. I dati compressi continuano a essere riletti a flusso.
+
+Per le regressioni servono solo Node 24, le dipendenze del lockfile e le quattro raccolte pubblicate. I test ricomprimono e risigillano copie temporanee. Il [rapporto REV3](runs/20261229T150505303Z-R01-REV3/RAPPORTO.md) include la riproduzione dei fallimenti sulla base, i nove controlli di REV2 e gli esiti completi.
+
+```powershell
+node --test --test-reporter=spec ricerca/banco/test/rilettura-rev3.mjs
+if ($LASTEXITCODE) { throw 'Ripartenze o documenti JSON' }
+node --test --test-reporter=spec ricerca/banco/test/arbitro-rev3.mjs
+if ($LASTEXITCODE) { throw 'Diagnostiche UCI o PGN' }
+```
+
 ### R01-REV2 · Verificare annunci, risposte e partite
 
 Il [piano minimo v3](banco/piani/r01-rev2.json) fissa `"catalogs": { "old": "modern", "new": "modern" }`. Ogni ruolo deve comparire una volta. Il piano e il manifesto rifiutano anche chiavi JSON duplicate. I [cataloghi](banco/cataloghi.mjs) stabiliscono le righe UCI complete e ordinate. `legacy` comprende `SearchMode`, `TraceQuestions` e `ReuseDefense`. `modern` aggiunge `ProfileSearch`. Si possono confrontare due cataloghi uguali o passare da `legacy` a `modern`. Per `profile` il candidato deve essere moderno.
