@@ -8,7 +8,7 @@ import { congela } from '../manifesto.mjs'
 import { collect } from '../raccolta.mjs'
 import { render } from '../resoconto.mjs'
 
-const [suiteId, ref] = process.argv.slice(2)
+const [suiteId, ref, old = 'legacy'] = process.argv.slice(2)
 assert(suiteId && ref, 'Specificare suite e riferimento')
 const tools = realpathSync(join(root, '.tools'))
 const scratch = mkdtempSync(join(tools, 'banco di prova '))
@@ -16,7 +16,8 @@ try {
   const dir = join(scratch, 'output')
   const planFile = join(scratch, 'piano.json')
   const plan = {
-    version: 1, title: 'Collaudo', sample: 'input.jsonl', count: 1, threads: 1, ttBytes: 120 * 2 ** 20,
+    version: 3, catalogs: { old, new: 'modern' },
+    title: 'Collaudo', sample: 'input.jsonl', count: 1, threads: 1, ttBytes: 120 * 2 ** 20,
     phases: { mini: ['identity', 'edges'] }, timeoutMs: 2000, trace: [],
     identity: { go: 'go depth 2', ignore: ['time', 'peakbytes', 'ns'] },
     configurations: { prova: { mode: 'PVS', reuse: false } },

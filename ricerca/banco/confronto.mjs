@@ -3,6 +3,9 @@ import { command } from './piano.mjs'
 import { compare, isProfile, isTrace, parse } from './risposta.mjs'
 
 const engines = ['old', 'new']
+const terminalWork = ['qnodes', 'tthits', 'probes', 'researches', 'evaluations',
+  'decisions', 'open', 'questions', 'interrupted']
+
 export function factory(plan, inputs) {
   const prior = new Map()
   const key = row => row.id + '/' + row.code
@@ -44,8 +47,8 @@ export function factory(plan, inputs) {
       if (terminal) {
         // Prima del totale e di bestmove deve esserci solo la causa prevista.
         assert.deepEqual(lines.slice(0, -2), ['info string terminal ' + terminal], 'Terminale discordante')
-        assert.equal(parsed.decisions, 0)
-        assert.equal(parsed.interrupted, 0)
+        for (const field of terminalWork)
+          assert.equal(parsed[field], 0, 'Lavoro alla radice terminale, contatore ' + field)
         assert.equal(parsed.nodes, budget === 'nodes' && +number === 0 ? 0 : 1, 'Visite alla radice terminale')
       } else {
         assert(!lines.some(l => l.startsWith('info string terminal ')), 'Terminale inatteso')

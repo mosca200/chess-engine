@@ -9,28 +9,10 @@ import { verifyGames } from './partite.mjs'
 import { costs } from './statistiche.mjs'
 import { apri } from './manifesto.mjs'
 import { rileggi } from './grezzi.mjs'
+import { checkGreeting, historicalCatalogs } from './cataloghi.mjs'
 
 const json = value => JSON.stringify(value, null, 2) + '\n'
-// Due versioni del catalogo Ricerca 0.1. Controllare anche le righe comuni
-// evita che una stessa alterazione su entrambi i lati passi inosservata.
-const base = [
-  'id name Ricerca 0.1',
-  'id author Progetto Ricerca',
-  'option name SearchMode type combo default AlphaBeta var AlphaBeta var PVS var Soglia var SogliaU3 var SogliaConferma',
-  'option name TraceQuestions type check default false',
-  'option name ReuseDefense type check default false'
-]
-const profileOption = 'option name ProfileSearch type combo default Off var Off var Summary var Detail'
-const legacy = [...base, 'uciok']
-const modern = [...base, profileOption, 'uciok']
-
-export function checkGreeting(group, hello, schedule) {
-  assert.deepEqual(Object.keys(hello), group === 'profile' ? ['new'] : ['old', 'new'])
-  const fromModern = hello.old?.includes(profileOption)
-  if (group !== 'profile') assert.deepEqual(hello.old, fromModern ? modern : legacy, 'Annuncio UCI del riferimento')
-  const requireProfile = group === 'profile' || schedule.profile || fromModern || hello.new.includes(profileOption)
-  assert.deepEqual(hello.new, requireProfile ? modern : legacy, 'Annuncio UCI del candidato')
-}
+export { checkGreeting }
 
 const counters = ['nodes', 'qnodes', 'tthits', 'evaluations', 'probes', 'researches',
   'decisions', 'open', 'questions', 'interrupted']
@@ -92,9 +74,11 @@ export async function examiner({ plan, sample, schedule, manifest, digest }) {
   function finish(index) {
     assert.deepEqual(result.rows, manifest.calendar.counts)
     assert.deepEqual(Object.keys(index.phases), Object.keys(schedule))
-    const groups = Object.keys(schedule).filter(p => !['mate', 'warmup'].includes(p))
-    assert.deepEqual(Object.keys(index.greetings), groups)
-    for (const group of groups) checkGreeting(group, index.greetings[group], schedule)
+    // warmup condivide la sessione time. I vecchi indici non salvavano mate.
+    const groups = Object.keys(schedule).filter(p => p !== 'warmup' && (p !== 'mate' || plan.version >= 3))
+    assert.deepEqual(Object.keys(index.greetings), groups, 'Sessioni UCI discordanti')
+    const expected = plan.version === 3 ? plan.catalogs : historicalCatalogs(manifest.executables, index.greetings)
+    for (const group of groups) checkGreeting(group, index.greetings[group], expected)
     for (const phase of Object.keys(schedule)) assert.equal(index.phases[phase].rows, result.rows[phase])
     const parts = ['# ' + plan.title + ' · ' + manifest.stage, '',
       'Manifesto SHA-256 `' + digest + '`. Dati dal ' + index.start + ' al ' + index.end + '.', '',

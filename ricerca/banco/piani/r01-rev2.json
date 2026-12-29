@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "catalogs": { "old": "modern", "new": "modern" },
+  "title": "R01-REV2 · Controllo del banco con R01 e REV1",
+  "reference": {
+    "commit": "469a1678607b6835d2d6080edd58ba1af3806561",
+    "sha256": "d75122f0a0da2a394628cf382b557b07f8ae89b99f645a0f0df36b7c972bc30d"
+  },
+  "sample": "../campioni/r01-rev1.jsonl",
+  "count": 1,
+  "threads": 1,
+  "ttBytes": 125829120,
+  "timeoutMs": 3000,
+  "phases": { "verifica": ["identity", "edges", "mate"] },
+  "configurations": { "PVS": { "mode": "PVS", "reuse": false } },
+  "identity": { "go": "go depth 2", "ignore": ["time", "peakbytes", "ns"] },
+  "edges": {
+    "positions": [
+      { "id": "inizio", "position": "position startpos" },
+      { "id": "matto", "position": "position fen 7k/6Q1/6K1/8/8/8/8/8 b - - 0 1" },
+      { "id": "stallo", "position": "position fen 7k/5Q2/6K1/8/8/8/8/8 b - - 0 1" },
+      { "id": "settantacinque", "position": "position fen 7k/8/5KQ1/8/8/8/8/8 w - - 150 76" }
+    ],
+    "commands": ["go nodes 0", "go nodes 1", "go nodes 4096", "go depth 2"],
+    "targeted": []
+  },
+  "mate": {
+    "command": "go mate 1",
+    "timeoutMs": 250,
+    "expect": { "old": "refused", "new": "refused" }
+  }
+}

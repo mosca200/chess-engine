@@ -29,7 +29,7 @@ function fixture() {
       if (duplicate) console.log('bestmove e2e4')
       console.log('readyok')
     } else if (line === 'go mate 1') {
-      if (process.argv[3] === 'new') console.log('info string errore go mate non supportato\nbestmove 0000')
+      if (process.argv[3] === 'new') console.log('info string errore parametro go non supportato mate\nbestmove 0000')
     } else if (process.argv[3] && (line === 'stop' || line === 'go depth 2'))
       console.log(answer('AlphaBeta', 'e2e4').lines.join('\n'))
     else if (line === 'go exit') process.exit(1)
@@ -136,9 +136,12 @@ async function gamesTests() {
 
 async function clockTests() {
   for (const version of ['old', 'new']) {
-    const raw = await mate(process.execPath, 50, { args: [...fixtureArgs, version] })
-    assert.equal(verifyMate(raw, version === 'new').forcedStop, version === 'old')
-    assert.throws(() => verifyMate(raw, version !== 'new'))
+    const session = await open(process.execPath, { args: [...fixtureArgs, version] })
+    try {
+      const raw = await mate(session, 50)
+      assert.equal(verifyMate(raw, version === 'new').forcedStop, version === 'old')
+      assert.throws(() => verifyMate(raw, version !== 'new'))
+    } finally { await session.close() }
   }
   let mode, move
   const session = { async search({ options, position, go }) {

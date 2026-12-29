@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict'
-import { open } from './sessione.mjs'
 import { compare } from './risposta.mjs'
 import { legalAnswer, position, settings, startBoard } from './partite.mjs'
 
@@ -101,15 +100,12 @@ export function verifyClocks(raw, config = clockPlan) {
 
 // Processo dedicato. Alla scadenza esterna mandiamo stop. Se il motore
 // resta muto, il timeout rigido della sessione lo termina due secondi dopo.
-export async function mate(exe, timeoutMs = 250, options = {}) {
-  const session = await open(exe, options)
-  try {
-    const request = { position: 'position startpos', go: 'go mate 1',
-      stopAfterMs: timeoutMs, timeoutMs: timeoutMs + 2000 }
-    const response = await session.search(request)
-    const recovery = await session.search({ go: 'go depth 2', timeoutMs: 2000 })
-    return { request, response, recovery }
-  } finally { await session.close() }
+export async function mate(session, timeoutMs = 250) {
+  const request = { position: 'position startpos', go: 'go mate 1',
+    stopAfterMs: timeoutMs, timeoutMs: timeoutMs + 2000 }
+  const response = await session.search(request)
+  const recovery = await session.search({ go: 'go depth 2', timeoutMs: 2000 })
+  return { request, response, recovery }
 }
 
 export function verifyMate({ request, response, recovery }, fixed = false) {
@@ -125,12 +121,24 @@ export function verifyMate({ request, response, recovery }, fixed = false) {
   let depth = 0
   if (fixed) {
     assert(rejected && !forcedStop && lines.length === 2, 'go mate 1 non rifiutato immediatamente')
-    assert.match(lines[0], /^info string errore .*mate/i)
+    assert.equal(lines[0], 'info string errore parametro go non supportato mate', 'Diagnostica go mate inattesa')
   } else {
     assert(!rejected && Number.isSafeInteger(stopNs) && stopNs > 0 && stopNs < ns, 'Comportamento storico inatteso')
     depth = legalAnswer(board, response, 'AlphaBeta').decisions
   }
   const restart = legalAnswer(board, recovery, 'AlphaBeta')
-  assert.equal(restart.decisions, 2)
+  // Da startpos a d2 AlphaBeta pubblica due punteggi esatti in cp,
+  // il totale e bestmove. Nessun reclamo, terminale o stop è previsto.
+  assert(recovery.stopNs == null && recovery.lines.length === 4 && restart.decisions === 2 &&
+    recovery.lines.slice(0, 2).every(line => line.includes(' score cp ')), 'Ripartenza ordinaria a d2 attesa')
+  assert.equal(restart.nodes, restart.levels.at(-1).nodes, 'Ripartenza con visite incoerenti')
+  const [first, second] = restart.levels
+  assert(first.ms <= second.ms && second.ms <= restart.time, 'Ripartenza con tempi incoerenti')
+  assert(restart.levels.every(level => Math.abs(level.lower) <= 28000), 'Ripartenza con punteggio fuori scala')
+  // AlphaBeta valuta solo in quiescenza, dopo le uscite risolutive dalla TT.
+  assert(restart.evaluations <= restart.qnodes && restart.evaluations + restart.tthits <= restart.nodes,
+    'Ripartenza con valutazioni incoerenti')
+  for (const field of ['probes', 'researches', 'open', 'questions', 'interrupted'])
+    assert.equal(restart[field], 0, 'Ripartenza AlphaBeta, contatore inatteso ' + field)
   return { go: request.go, timeoutMs, forcedStop, elapsedMs: ms(ns), depth, rejected, recoveryMove: restart.move }
 }

@@ -2,6 +2,8 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { dirname, resolve } from 'node:path'
+import { validateCatalogs } from './cataloghi.mjs'
+import { recordPosition } from './ripetizioni.mjs'
 
 const require = createRequire(new URL('../../laboratorio/tattica/package.json', import.meta.url))
 const { Chess } = require('chess.js')
@@ -23,13 +25,9 @@ export function positionData(position) {
   const match = position.match(/^position (startpos|fen [^\n]+?)(?: moves (.+))?$/)
   assert(match, position)
   const board = match[1] === 'startpos' ? new Chess() : new Chess(match[1].slice(4))
-  // La FEN di chess.js include la casa en passant soltanto con una
-  // cattura legale. Contiamo anche la posizione iniziale della storia.
   const history = new Map()
   function record() {
-    const key = board.fen().split(' ').slice(0, 4).join(' ')
-    const count = (history.get(key) ?? 0) + 1
-    history.set(key, count)
+    const count = recordPosition(history, board)
     const moves = board.moves({ verbose: true })
     return { moves, terminal: terminalReason(board, moves, count) }
   }
@@ -46,16 +44,28 @@ export function positionData(position) {
 
 const distinct = (list, label) => assert.equal(new Set(list).size, list.length, 'Duplicato ' + label)
 
-export function loadPlan(file) {
-  const plan = JSON.parse(readFileSync(file, 'utf8'))
+// JSON.parse conserva solo l'ultimo valore delle chiavi ripetute. In JSON
+// valido ogni ':' fuori dalle stringhe corrisponde a un campo. Se il conteggio
+// diminuisce, è andata persa almeno una dichiarazione, anche con nomi in escape.
+export function readDocument(file) {
+  const text = readFileSync(file, 'utf8')
+  const data = JSON.parse(text)
+  const fields = json => json.replace(/"(?:\\.|[^"\\])*"/g, '').split(':').length - 1
+  assert.equal(fields(text), fields(JSON.stringify(data)), 'Chiavi duplicate nel documento JSON')
+  return data
+}
+
+export function loadPlan(file, executables) {
+  const plan = readDocument(file)
   const sample = readFileSync(resolve(dirname(file), plan.sample), 'utf8').trimEnd().split('\n').map(l => JSON.parse(l))
-  validatePlan(plan, sample)
+  validatePlan(plan, sample, executables)
   return { plan, sample }
 }
 
-export function validatePlan(p, sample) {
-  assert([1, 2].includes(p.version), 'Versione piano sconosciuta')
-  if (p.version === 2 && Object.values(p.phases).some(phases => phases.includes('mate'))) {
+export function validatePlan(p, sample, executables) {
+  assert([1, 2, 3].includes(p.version), 'Versione piano sconosciuta')
+  if (p.version === 3) validateCatalogs(p, executables)
+  if (p.version >= 2 && Object.values(p.phases).some(phases => phases.includes('mate'))) {
     assert.equal(p.mate?.command, 'go mate 1')
     assert(Number.isSafeInteger(p.mate.timeoutMs) && p.mate.timeoutMs > 0)
     assert.deepEqual(Object.keys(p.mate.expect ?? {}).sort(), ['new', 'old'], 'Attese go mate per eseguibile')

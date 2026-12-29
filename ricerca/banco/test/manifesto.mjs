@@ -19,11 +19,23 @@ try {
   const other = join(scratch, 'copia.exe')
   const plan = JSON.parse(readFileSync(input))
   copyFileSync(resolve(dirname(input), plan.sample), sampleFile)
-  writeFileSync(planFile, JSON.stringify({ ...plan, sample: basename(sampleFile) }))
+  writeFileSync(planFile, JSON.stringify({ ...plan, title: 'Prova con ": e \\', sample: basename(sampleFile) }))
   copyFileSync(oldInput, oldExe)
   copyFileSync(newInput, newExe)
   const options = { planFile, stage, suiteId, oldExe, newExe }
   const trial = values => congela(dir, { ...options, ...values })
+  const savedPlan = readFileSync(planFile)
+  const ambiguous = savedPlan.toString().replace('"catalogs":{', '"catalogs":{"o\\u006cd":"legacy",')
+  assert.deepEqual(JSON.parse(ambiguous), JSON.parse(savedPlan))
+  writeFileSync(planFile, ambiguous)
+  assert.throws(() => trial(), /Chiavi duplicate/)
+  const previous = JSON.parse(savedPlan)
+  delete previous.catalogs
+  for (const version of [1, 2]) {
+    writeFileSync(planFile, JSON.stringify({ ...previous, version }))
+    assert.throws(() => trial(), /serve un piano v3/)
+  }
+  writeFileSync(planFile, savedPlan)
   assert.throws(() => trial({ newExe: oldExe }), /Stesso percorso/)
   linkSync(oldExe, other)
   assert.throws(() => trial({ newExe: other }), /Stesso file/)
@@ -56,7 +68,7 @@ try {
   assert.throws(() => apri(dir), /Hash del manifesto/)
   for (const alter of [
     m => { m.calendar.sha256 = 'errato' }, m => { m.suite.reportHash = 'errato' },
-    m => { m.sample[0].fen = m.sample[1].fen }, m => { m.plan.timeoutMs++ },
+    m => { m.sample[0].fen = m.sample[1]?.fen ?? '8/8/8/8/4k3/8/8/K7 w - - 0 1' }, m => { m.plan.timeoutMs++ },
     m => { m.executables.new.sha256 = m.executables.old.sha256 }
   ]) {
     const copy = structuredClone(run.manifest)

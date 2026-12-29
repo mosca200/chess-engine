@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { createRequire } from 'node:module'
+import { recordPosition } from './ripetizioni.mjs'
 import { isProfile, isTrace, parse } from './risposta.mjs'
 
 const require = createRequire(new URL('../../laboratorio/tattica/package.json', import.meta.url))
@@ -13,14 +14,30 @@ export const settings = mode => ['ucinewgame', 'setoption name SearchMode value 
 export const position = moves => 'position startpos' + (moves.length ? ' moves ' + moves.join(' ') : '')
 
 export function startBoard(moves = []) {
+  return gameFromStart(moves).board
+}
+
+// Solo la posizione iniziale e le mosse giocate alimentano lo storico.
+// Consultare end(), anche con le simulazioni di outcome, non lo modifica.
+function gameFromStart(line, maxPlies = Infinity, source = 'Apertura') {
   const { Chess } = require('chess.js')
   assert.equal(require('chess.js/package.json').version, '1.4.0')
   const board = new Chess()
-  for (const move of moves) {
-    assert(!outcome(board), 'Apertura oltre il termine della partita')
-    assert.equal(board.move(move).lan, move, 'Mossa di apertura non UCI')
+  const history = new Map()
+  const moves = []
+  let repetitions = recordPosition(history, board)
+  const end = () => outcome(board, repetitions) ?? (moves.length === maxPlies ?
+    { result: '*', reason: 'incompleta al limite di semimosse' } : undefined)
+  function play(move) {
+    assert.equal(board.move(move).lan, move, 'Mossa non UCI')
+    moves.push(move)
+    repetitions = recordPosition(history, board)
   }
-  return board
+  for (const move of line) {
+    assert(!end(), source + ' oltre il termine della partita')
+    play(move)
+  }
+  return { board, moves, play, end }
 }
 
 export function legalAnswer(board, raw, mode) {
@@ -35,7 +52,7 @@ export function legalAnswer(board, raw, mode) {
 
 // Come nel collaudo UCI storico, l'arbitro reclama appena la posizione
 // raggiunta lo consente. Il matto ha sempre precedenza.
-function outcome(board) {
+function outcome(board, repetitions) {
   if (board.isCheckmate()) return { result: board.turn() === 'b' ? '1-0' : '0-1', reason: 'matto' }
   const draw = reason => ({ result: '1/2-1/2', reason })
   if (board.isStalemate()) return draw('stallo')
@@ -47,7 +64,7 @@ function outcome(board) {
     board.undo()
     return dead
   })) return draw('materiale insufficiente dopo ogni mossa')
-  if (board.isThreefoldRepetition()) return draw('reclamo per triplice ripetizione')
+  if (repetitions >= 3) return draw('reclamo per triplice ripetizione')
   if (board.isDrawByFiftyMoves()) return draw('reclamo per 50 mosse')
 }
 
@@ -57,7 +74,7 @@ function schedule({ openings, white, mode, nodes, maxPlies, timeoutMs }) {
   assert([nodes, maxPlies, timeoutMs].every(n => Number.isSafeInteger(n) && n > 0))
   let round = 0
   return openings.flatMap(opening => {
-    assert(opening.length < maxPlies && !outcome(startBoard(opening)))
+    assert(opening.length < maxPlies && !gameFromStart(opening).end(), 'Apertura già conclusa')
     return white.map(w => ({ round: ++round, white: w, black: w === 'old' ? 'new' : 'old',
       opening, maxPlies, options: settings(mode), go: 'go nodes ' + nodes, timeoutMs }))
   })
@@ -66,11 +83,8 @@ function schedule({ openings, white, mode, nodes, maxPlies, timeoutMs }) {
 // Lo stesso arbitro guida la raccolta e il rigioco. I comandi conservano
 // l'intera storia, compresa l'apertura, anche a seguito di una cattura.
 function referee(plan, config) {
-  const board = startBoard(plan.opening)
-  const moves = [...plan.opening]
+  const { board, moves, play, end } = gameFromStart(plan.opening, plan.maxPlies)
   const spent = []
-  const end = () => outcome(board) ?? (moves.length === plan.maxPlies ?
-    { result: '*', reason: 'incompleta al limite di semimosse' } : undefined)
   function request() {
     return { engine: board.turn() === 'w' ? plan.white : plan.black, ply: moves.length + 1,
       position: position(moves), go: plan.go, timeoutMs: plan.timeoutMs }
@@ -78,8 +92,7 @@ function referee(plan, config) {
   function apply(raw) {
     const { move, nodes } = legalAnswer(board, raw, config.mode)
     assert(nodes > 0 && nodes <= config.nodes, 'Budget di partita')
-    board.move(move)
-    moves.push(move)
+    play(move)
     spent.push(nodes)
     return move
   }
@@ -121,10 +134,17 @@ function renderPGN(ref, plan, end) {
   const text = ref.board.pgn({ maxWidth: 80 })
   const check = startBoard()
   check.loadPgn(text, { strict: true })
+  const moves = check.history({ verbose: true }).map(m => m.lan)
+  const replay = gameFromStart(moves, plan.maxPlies, 'PGN')
+  assert.deepEqual(replay.end(), end, 'Esito del PGN incoerente')
+  assert.deepEqual(moves, ref.moves)
   assert.equal(check.fen(), ref.board.fen())
-  assert.deepEqual(check.history({ verbose: true }).map(m => m.lan), ref.moves)
-  for (const [key, value] of Object.entries(headers)) assert.equal(check.getHeaders()[key], value)
-  assert.deepEqual(outcome(check)?.result ?? '*', end.result)
+  // loadPgn può sovrascrivere un tag duplicato o Result col marcatore finale.
+  assert.deepEqual(text.match(/^\[Result .+$/gm), ['[Result "' + end.result + '"]'], 'Intestazione PGN Result')
+  assert.deepEqual(text.match(/^\[Termination .+$/gm), ['[Termination "' + end.reason + '"]'], 'Intestazione PGN Termination')
+  assert.equal(text.trimEnd().split(/\s+/).at(-1), end.result, 'Risultato finale del PGN')
+  for (const [key, value] of Object.entries(headers))
+    assert.equal(check.getHeaders()[key], value, 'Intestazione PGN ' + key)
   return text
 }
 

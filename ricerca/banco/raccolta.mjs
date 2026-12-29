@@ -6,7 +6,8 @@ import { games } from './partite.mjs'
 import { crea } from './grezzi.mjs'
 import { apri } from './manifesto.mjs'
 import { open } from './sessione.mjs'
-import { examiner, checkGreeting } from './resoconto.mjs'
+import { examiner } from './resoconto.mjs'
+import { checkGreeting } from './cataloghi.mjs'
 
 const now = () => new Date().toISOString()
 
@@ -16,14 +17,12 @@ async function withEngines(trial, group, greetings, callback) {
   const sessions = {}
   let failed
   try {
-    const engines = group === 'mate' ? [] : group === 'profile' ? ['new'] : ['old', 'new']
+    const engines = group === 'profile' ? ['new'] : ['old', 'new']
     for (const key of engines)
       sessions[key] = await open(trial.executables[key], { timeoutMs: trial.plan.timeoutMs })
-    if (engines.length) {
-      const hello = Object.fromEntries(engines.map(key => [key, sessions[key].greeting]))
-      checkGreeting(group, hello, trial.schedule)
-      greetings[group] = hello
-    }
+    const hello = Object.fromEntries(engines.map(key => [key, sessions[key].greeting]))
+    checkGreeting(group, hello, trial.plan.catalogs)
+    greetings[group] = hello
     await callback(sessions)
   } catch (error) {
     failed = error
@@ -37,7 +36,7 @@ async function withEngines(trial, group, greetings, callback) {
 
 export async function collect(dir) {
   const trial = apri(dir, true)
-  const { schedule, digest, plan, executables } = trial
+  const { schedule, digest, plan } = trial
   const verify = await examiner(trial)
   const sink = await crea(dir, digest, schedule)
   const meta = { start: now(), greetings: {}, phases: {} }
@@ -49,7 +48,7 @@ export async function collect(dir) {
     for (const [i, row] of list.entries()) {
       pending = { phase, index: i + 1, row }
       let raw
-      if (phase === 'mate') raw = await mate(executables[row.engine], plan.mate.timeoutMs)
+      if (phase === 'mate') raw = await mate(sessions[row.engine], plan.mate.timeoutMs)
       else if (phase === 'clocks') raw = await clocks(sessions, plan.clocks)
       else if (phase === 'games') raw = await games(sessions, plan.games)
       else {

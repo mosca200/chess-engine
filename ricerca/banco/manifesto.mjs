@@ -7,7 +7,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, realpathSync, statSyn
 import { cpus, release, totalmem } from 'node:os'
 import { dirname, isAbsolute, join, relative, resolve } from 'node:path'
 import { buildFile, hash, hashes, moduleTests, root, verifyBuild } from '../build-tools/provenienza.mjs'
-import { calendar, loadPlan, validatePlan } from './piano.mjs'
+import { calendar, loadPlan, readDocument, validatePlan } from './piano.mjs'
 
 const repo = resolve(root, '..')
 const runs = join(root, 'runs')
@@ -101,7 +101,8 @@ export function congela(dir, { planFile, stage, suiteId, oldExe, newExe = join(r
   assert([dir, planFile, oldExe, newExe].every(isAbsolute))
   assert(!existsSync(dir), 'Cartella di prova già presente')
   const executables = binaries(oldExe, newExe)
-  const { plan, sample } = loadPlan(planFile)
+  const { plan, sample } = loadPlan(planFile, executables)
+  assert.equal(plan.version, 3, 'Per nuove acquisizioni serve un piano v3 con i cataloghi UCI')
   if (plan.reference?.sha256) assert.equal(executables.old.sha256, plan.reference.sha256, 'Riferimento inatteso')
   assert(Object.hasOwn(plan.phases, stage) && plan.phases[stage].length, 'Fase sconosciuta')
   const schedule = calendar(plan, sample, plan.phases[stage])
@@ -127,12 +128,13 @@ export function apri(dir, live = false) {
   const digest = hash(file)
   assert.equal(readFileSync(join(dir, 'manifesto.sha256'), 'utf8'), digest + '  manifesto.json\n',
     'Hash del manifesto errato')
-  const manifest = read(file)
+  const manifest = readDocument(file)
   assert.equal(manifest.version, 1)
   const { plan, sample, stage, files, executables: saved } = manifest
   assert.match(manifest.git.commit, /^[a-f0-9]{40,64}$/)
   assert(Object.hasOwn(plan.phases, stage) && plan.phases[stage].length)
-  validatePlan(plan, sample)
+  if (live) assert.equal(plan.version, 3, 'Per nuove acquisizioni serve un piano v3 con i cataloghi UCI')
+  validatePlan(plan, sample, saved)
   const schedule = calendar(plan, sample, plan.phases[stage])
   assert.deepEqual(calendarInfo(plan, sample, schedule), manifest.calendar, 'Calendario non conforme')
   for (const f of [files.plan, files.sample, saved.old.path, saved.new.path]) assert(!isAbsolute(f))
