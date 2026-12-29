@@ -1,0 +1,57 @@
+{
+  "head": "5f3fe58a4e51d1745d274877fd470454cb7e6069",
+  "time": "2026-12-29T22:27:11.798Z",
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "bin": {
+    "stabile": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "scudo": "6a089d4ef7c6d4b01d3f18f05d0a634ed7529196161da2786788ee55a7cb8993",
+    "stockfish": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+  },
+  "fastchess": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "scripts": {
+    "duello/base.mjs": "1f6d868ff0574d5b9517e017dc5567d71026348f47ef5490c6af22a349cd56f9",
+    "duello/carico.mjs": "64766ad516578903ce84c9d1ba79dc32b043646285bf06795dcfc71fd41e01f8",
+    "duello/carico.ps1": "9ba680c2069414ec76c9d7badbc7fbb500654b0b0ebcef1bb18dca6815d2322c",
+    "duello/congela.mjs": "692b7fb6102405c332dcf28ca49a00b4d37bd07c21d6ff40e27606442cc4ff93",
+    "duello/congela.test.mjs": "f45f703df66fd8758a7a3b32dc57efb2997338d399c393f896394dac0ef2fa7d",
+    "duello/flussi-partite.mjs": "c1a321c18cdff0ea2b3ddd11619179915b85611419272f9452d082c2f664250e",
+    "duello/flussi-uci.mjs": "f04986f7d4705586dbccc4949f0ba54862f4503a8c216c2bf67ad182b4dc9951",
+    "duello/flussi-uci.test.mjs": "eaa7c97aa524a02dc207a80cf8656d0bc7a5c609eab0fa300f330e6a422d0e26",
+    "duello/flussi.mjs": "117812209ddef8538f36845ec9ef77f6fa77c5731fbb6b93a1676e8fc5e79aca",
+    "duello/gioca.mjs": "6a3ea56f02bb6926490c6961155c409d8da5f47409a1698acad9ad31ec0068ca",
+    "duello/impronte.mjs": "3f008336cace505ab9c1aa3f92d79347e7367b1b99f76b7809dbcb5feb86ab26",
+    "duello/riesame.mjs": "53bca6433311b9e8b58dedcd83e020e972fd08cdafa828ae5d7c20014cf989f0",
+    "duello/statistiche.mjs": "5deb2d890d8580094a45da2c7510a7f7cbc02f81b5bf9fb0cad18ecf0870cc8d",
+    "duello/statistiche.test.mjs": "01ed351d5d456deef693b3e0ea935cb8a4020ad0f57218c402283196ac88b5cb",
+    "duello/tempi.mjs": "258a6137c34e83aed378bddd73e6bdf40083681f2d3cc977434ed13ef519b004",
+    "duello/tempi.test.mjs": "cbb3ad0883dedeb885d1ebcf20b2f51f2d5be13d046137023b14796cb48dfddf"
+  },
+  "files": {
+    "aperture.json": "3d3f7606784b42ad64d184ae71860103668d37e2ee7f0491e43b83dbbf79866c",
+    "aperture.pgn": "20d0cdf0fffa8094f930ea2e7aea60724e0089ff7ba0046f7d324c808fab98cb",
+    "build-scudo.json": "760f2e763e63afa6cbf2e3e08ddd2c9a2bf354c95a33b604b41ccc8ab5b90289",
+    "calendario.json": "8898d308ed9df967d9a7e5a06014b2f91e47abe025dbb5af566ef57364c0c88b",
+    "comandi.md": "7008bde8fc4b6565c23b2c93a323111699f95a6d07d326456ddcb557ad0d4f46",
+    "compilazione.log": "590b64b8b437c5a287b73abc9c634049291641ccc94caaccd4c524a75ad55d7d",
+    "istanza-1/aperture.pgn": "54ea27ec1b49666dce57b9413128c2756185a016ca0b166e699dbf6b6c4957ec",
+    "istanza-2/aperture.pgn": "54ea27ec1b49666dce57b9413128c2756185a016ca0b166e699dbf6b6c4957ec",
+    "istanza-3/aperture.pgn": "08c1187b89d751a505d69817aaf4bfe7759318b94859e493e6de5a5e11b5c2f8",
+    "istanza-4/aperture.pgn": "08c1187b89d751a505d69817aaf4bfe7759318b94859e493e6de5a5e11b5c2f8",
+    "istanza-5/aperture.pgn": "0654f89897c7ffa0e8a187097245a844c80c3c7f325da7030621c3eca4b5f489",
+    "istanza-6/aperture.pgn": "0654f89897c7ffa0e8a187097245a844c80c3c7f325da7030621c3eca4b5f489",
+    "istanza-7/aperture.pgn": "38617b57cadf284719d6eb432ef3630e1282e72817bcfcb23f40ed1b96e7713a",
+    "istanza-8/aperture.pgn": "38617b57cadf284719d6eb432ef3630e1282e72817bcfcb23f40ed1b96e7713a",
+    "piano.json": "26e5f979c342243f6d4b2fcc079aae01c2f8c8ac89498798a741aaca38d8da30",
+    "test.log": "970e45f2f0db9a7ccb91b6bc95654872ec486cda1b3591c922ef4a7588257376"
+  }
+}
