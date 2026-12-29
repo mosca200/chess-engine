@@ -9,8 +9,6 @@ import { openings, sealed } from './aperture.mjs'
 import { analyze } from './statistiche.mjs'
 import { chart, overview } from './tabelle.mjs'
 
-const { dir, plan, path, read } = settings
-
 // I riepiloghi di fastchess sono un controllo dopo la fine della serie.
 // Ogni 2 coppie si confrontano i conteggi cumulativi e le cinque celle.
 function checkReports(output, games) {
@@ -33,11 +31,11 @@ function checkReports(output, games) {
   return reports.length / 2
 }
 
-function checked(book) {
+function checked(book, settings, seal) {
   const { games, audit, output } = verifySeries(book, settings)
-  assert.equal(audit.head, 'e9b1f835ed9098a53875f85622b5c476874d8564')
+  assert.equal(audit.head, seal)
   assert.equal(audit.stop, 'completed')
-  assert.equal(games.length, plan.rounds * 2)
+  assert.equal(games.length, settings.plan.rounds * 2)
   assert.equal(audit.stderr, '')
   assert.deepEqual(audit.warnings, [])
   assert(audit.minMs > 0 && audit.wallMs > 0)
@@ -50,42 +48,49 @@ function checked(book) {
   return { games, audit }
 }
 
-const action = process.argv[2]
-assert(process.argv.length === 3 && ['crea', 'verifica'].includes(action))
-const book = openings()
-const { games, audit } = checked(book)
-const report = { audit, ...analyze(games, book), games }
-const { bootstrap: b } = report
+// Entrambe le prove usano la stessa verifica di integrità e lo stesso formato.
+export function recalculate({ settings, seal, openings, sealed, analyze, label }) {
+  const { dir, plan, path, read } = settings
+  const action = process.argv[2]
+  assert(process.argv.length === 3 && ['crea', 'verifica'].includes(action))
+  const book = openings()
+  const { games, audit } = checked(book, settings, seal)
+  const report = { audit, ...analyze(games, book), games }
+  const { bootstrap: b } = report
 
-const samples = ['campione,mezzi_punti,punti,percentuale']
-for (const [i, n] of b.halfPoints.entries())
-  samples.push([i + 1, n, n / 2, 100 * (n / 2) / report.n].join(','))
-const pairs = ['coppia,blocco,famiglia,bianco,nero,punti']
-for (const p of report.pairs)
-  pairs.push([p.opening, book[p.opening - 1].block, p.family, p.white, p.black, p.points].join(','))
-const files = {
-  'risultati.json': json(report), 'risultati.md': overview(report),
-  'famiglie.svg': chart(report), 'coppie.csv': pairs.join('\n') + '\n',
-  'bootstrap.csv': samples.join('\n') + '\n'
+  const samples = ['campione,mezzi_punti,punti,percentuale']
+  for (const [i, n] of b.halfPoints.entries())
+    samples.push([i + 1, n, n / 2, 100 * (n / 2) / report.n].join(','))
+  const pairs = ['coppia,blocco,famiglia,bianco,nero,punti']
+  for (const p of report.pairs)
+    pairs.push([p.opening, book[p.opening - 1].block, p.family, p.white, p.black, p.points].join(','))
+  const files = {
+    'risultati.json': json(report), 'risultati.md': overview(report, plan, label),
+    'famiglie.svg': chart(report, plan, label), 'coppie.csv': pairs.join('\n') + '\n',
+    'bootstrap.csv': samples.join('\n') + '\n'
+  }
+
+  const manifest = hashes(dir, [...sealed, 'congelamento.json', 'preparazione.log', 'serie.json',
+    'acquisizione.log', ...Object.keys(read('serie.json').files)])
+  for (const [name, content] of Object.entries(files))
+    manifest[name] = createHash('sha256').update(content).digest('hex')
+  files.SHA256SUMS = Object.keys(manifest).sort().map(name => manifest[name] + '  ' + name + '\n').join('')
+
+  if (action === 'crea') {
+    for (const name of Object.keys(files)) assert(!existsSync(path(name)), name)
+    for (const [name, text] of Object.entries(files)) writeFileSync(path(name), text, { flag: 'wx' })
+  }
+  for (const [name, text] of Object.entries(files))
+    assert(readFileSync(path(name)).equals(Buffer.from(text)), 'Contenuto discordante ' + name)
+
+  console.log(action, 'offline, impronte verificate', Object.keys(manifest).length)
+  console.log('PGN', report.n, 'V/P/S', report.wins, report.draws, report.losses, 'punti', report.points)
+  console.log('Risultato %', report.percent, 'IC 95%', report.ci, label.toLowerCase(), report.verdict)
+  console.log('Ranghi', b.ranks, 'mezzi punti', b.boundsHalfPoints, 'campioni', b.samples)
+  console.log('Coppie per punteggio', report.distribution, 'riepiloghi', audit.summaries)
+  console.log('Finali', audit.reasons, 'mosse PVS', audit.moves, 'avvisi', audit.warnings.length)
+  console.log('Durata ms', audit.wallMs, 'residuo minimo ms', audit.minMs, 'fine', audit.stop)
 }
 
-const manifest = hashes(dir, [...sealed, 'congelamento.json', 'preparazione.log', 'serie.json',
-  'acquisizione.log', ...Object.keys(read('serie.json').files)])
-for (const [name, content] of Object.entries(files))
-  manifest[name] = createHash('sha256').update(content).digest('hex')
-files.SHA256SUMS = Object.keys(manifest).sort().map(name => manifest[name] + '  ' + name + '\n').join('')
-
-if (action === 'crea') {
-  for (const name of Object.keys(files)) assert(!existsSync(path(name)), name)
-  for (const [name, text] of Object.entries(files)) writeFileSync(path(name), text, { flag: 'wx' })
-}
-for (const [name, text] of Object.entries(files))
-  assert(readFileSync(path(name)).equals(Buffer.from(text)), 'Contenuto discordante ' + name)
-
-console.log(action, 'offline, impronte verificate', Object.keys(manifest).length)
-console.log('PGN', report.n, 'V/P/S', report.wins, report.draws, report.losses, 'punti', report.points)
-console.log('Risultato %', report.percent, 'IC 95%', report.ci, 'conferma', report.verdict)
-console.log('Ranghi', b.ranks, 'mezzi punti', b.boundsHalfPoints, 'campioni', b.samples)
-console.log('Coppie per punteggio', report.distribution, 'riepiloghi', audit.summaries)
-console.log('Finali', audit.reasons, 'mosse PVS', audit.moves, 'avvisi', audit.warnings.length)
-console.log('Durata ms', audit.wallMs, 'residuo minimo ms', audit.minMs, 'fine', audit.stop)
+if (import.meta.main) recalculate({ settings, openings, sealed, analyze,
+  seal: 'e9b1f835ed9098a53875f85622b5c476874d8564', label: 'Conferma' })

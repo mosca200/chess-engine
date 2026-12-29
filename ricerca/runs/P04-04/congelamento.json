@@ -1,0 +1,56 @@
+{
+  "bin": {
+    "candidato": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "riferimento": "2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c"
+  },
+  "fastchess": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "archive": "e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033",
+  "time": "2026-12-29T19:56:22.265Z",
+  "head": "1356338fce36c35589918d07d6fc3285770bf954",
+  "environment": {
+    "node": "v24.19.0",
+    "os": "win32",
+    "version": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logical": 16,
+    "ram": 34265096192,
+    "chess": "ccf63ba6a6023ccebc8c110361361b8e14f85d40b556eff387baa8ede4fdd21f",
+    "lock": "e42e92a5985cffbfa211343be1517383ea9b9183d7f9ae505274de639cbce273"
+  },
+  "files": {
+    "aperture.json": "e92f8b2489ae790f8e64a2b9067bc45edd0b067c62d71c8bc91bb7382fe8716e",
+    "aperture.pgn": "3a2380299f1de163cb328ecc7ffecabf1f466178fb18b43cbb1e7e6de59d0ce5",
+    "comandi.md": "33d5abdcb7a305b972d6b5be694f21471498e71252d9205c23f34a6c6b87213f",
+    "piano.json": "b0820a0afb2067ed8621a975e0f3894e0f72b847e093227e80938357c9e87d16",
+    "separazione.json": "602b93d5333939f247cda184ab7ab7a0ffdadc2fca5b97accb9894f90ebe868b"
+  },
+  "scripts": {
+    "banco/piano.mjs": "5415db9108c72a866f4f644c85af5b8b5b245ba456c99774a31cde31be9408dd",
+    "conferma/aperture.mjs": "b821d8960f676b6360924667170db642ed44e99e0fbd3048eae720954ae95694",
+    "conferma/aperture.test.mjs": "1a192d8eda4be9d9235312035a59310196cdcaab773008abb5d0131b9586ceda",
+    "conferma/base.mjs": "0f97cacc502e3a753489618940745ce4e481cff6ed08c50003dc7a9910a8bd7a",
+    "conferma/gioca.mjs": "404bf50c4ab89e6b45e025d05f26d05f7332eae384353dd68b7166ec6ee0edb8",
+    "conferma/linee.mjs": "e0e15e1b039264c2d9dcf8bb9f93eaacc37337e5671bd4ca7c33e860f43a5fd8",
+    "conferma/rapporto.mjs": "e0d90af15599f50f1b90119a8f39da33137811fa83ca90e26c25df0ee1bd95f3",
+    "conferma/replica/aperture.mjs": "fb1c39efc854dd69c732f5c7c55efe5712e0db089e4191c398a24d8bd187e147",
+    "conferma/replica/aperture.test.mjs": "97f2a661f5868bfbbf0ef1af4e5d7dd24512928d30757d3852cb4736873f43bb",
+    "conferma/replica/base.mjs": "84c1dbda8f7d5d4ac65a984a7221a8be23bb77539be8893eaa58362e6d6bc926",
+    "conferma/replica/gioca.mjs": "a54f73bd7fbbd17bfc08a86c98affefaf3e0481418e14a6c1c8641cdf2a6aa25",
+    "conferma/replica/linee.mjs": "076767a172d12a20e847ec14ff0b4bc7bc332f60a51a9a9e104302bf4a1d38e3",
+    "conferma/replica/statistiche.mjs": "12dc214e63b2070770131ff93748afb6dd123d6bab65f141c120772a00f2b535",
+    "conferma/replica/statistiche.test.mjs": "c40b0cf1de34cc0c7567df3abfb231b05567dc104d0b9b07ea454918ff2375f3",
+    "conferma/replica/storico.mjs": "3669ea1f74bb0657cdbdb5f5b2d41791c9b3454c7e188b5ae6a71cc457c9d771",
+    "conferma/statistiche.mjs": "e2fcf6686bd53ba6aa54c9daf533895e45397f86ae1dc681c915dcbcf0f1a898",
+    "conferma/statistiche.test.mjs": "4f99a9b4bed5e70cdefb65acfd3b3e63f0afa4dbf823a8cbdd6b7dfd18f75f66",
+    "conferma/storico.mjs": "107b171dfe5d827a43be13733a6a8fd5dc62b0b67dc2636d5deac46e055cfbc4",
+    "conferma/tabelle.mjs": "a6741e4a25e7af659718acb2e2ef2332522b03986b037f21a780b3320db521b9",
+    "passati/partite.mjs": "4cfcf54508b90037cad17f14a7ce84090eed7ef05afc8d4a8d8c030330965b6d",
+    "passati/statistiche.mjs": "801b6ea8aa2b53ade89817a14a592be6dbc3df191a045d43ffdcfc8eb6f6e370",
+    "qualita/base.mjs": "eedfca3ac6c29c566ffbcfa24221ae88e86fe90546250bec41a3b4ed75880541",
+    "replica/simmetrie.mjs": "f954557c80a39b1710cdbc126d7a6df4e83438b8d16477670605ff96f1d79098",
+    "selezione/famiglie.mjs": "d1c8879a49e7ba7b9ee69f2039970be21ff5d2ce72bb1833aa850496c5522202",
+    "selezione/gioca.mjs": "c76d258a017b911e511727365c392be34632853adcaf415fc7b4abc32bc05483",
+    "selezione/partite.mjs": "1821b4b78841d3136e02e98006e9dcb0acd6ca089841caf804445da4a8d8a7ee"
+  }
+}
