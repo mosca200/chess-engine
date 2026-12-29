@@ -1,0 +1,251 @@
+{
+  "cost": 2.4224660190038882,
+  "within": true,
+  "blocks": [
+    {
+      "go": "go nodes 65536",
+      "n": 800,
+      "changed": 72,
+      "changedRoots": 36,
+      "tactics": 400,
+      "both": 352,
+      "riferimento": {
+        "ns": 37278042000,
+        "nodes": 52428800,
+        "minNodes": 65536,
+        "maxNodes": 65536,
+        "depth": 5.1825,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 61.4047,
+        "meanMs": 46.5975525,
+        "agreements": 352
+      },
+      "candidato": {
+        "ns": 38181089900,
+        "nodes": 52428800,
+        "minNodes": 65536,
+        "maxNodes": 65536,
+        "depth": 5.1975,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 64.8864,
+        "meanMs": 47.726362375,
+        "agreements": 352
+      },
+      "lost": 0,
+      "gained": 0,
+      "details": [],
+      "rounds": [
+        {
+          "n": 400,
+          "changed": 36,
+          "changedRoots": 36,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18657993500,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.1825,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 61.1938,
+            "meanMs": 46.64498375,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 19105881000,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.1975,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 64.8864,
+            "meanMs": 47.7647025,
+            "agreements": 176
+          },
+          "lost": 0,
+          "gained": 0,
+          "details": []
+        },
+        {
+          "n": 400,
+          "changed": 36,
+          "changedRoots": 36,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18620048500,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.1825,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 61.4047,
+            "meanMs": 46.55012125,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 19075208900,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.1975,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 62.3524,
+            "meanMs": 47.68802225,
+            "agreements": 176
+          },
+          "lost": 0,
+          "gained": 0,
+          "details": []
+        }
+      ]
+    },
+    {
+      "go": "go movetime 50",
+      "n": 800,
+      "changed": 75,
+      "changedRoots": 38,
+      "tactics": 400,
+      "both": 352,
+      "riferimento": {
+        "ns": 37641272300,
+        "nodes": 52254552,
+        "minNodes": 49408,
+        "maxNodes": 101260,
+        "depth": 5.18625,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 47.1309,
+        "meanMs": 47.051590375,
+        "agreements": 352
+      },
+      "candidato": {
+        "ns": 37639615300,
+        "nodes": 50950666,
+        "minNodes": 49049,
+        "maxNodes": 98503,
+        "depth": 5.165,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 47.1248,
+        "meanMs": 47.049519125,
+        "agreements": 354
+      },
+      "lost": 0,
+      "gained": 2,
+      "details": [
+        {
+          "id": "0UwNJ",
+          "rep": 1,
+          "solution": "c1a3",
+          "riferimento": "h5f3",
+          "candidato": "c1a3",
+          "change": "recuperata"
+        },
+        {
+          "id": "0UwNJ",
+          "rep": 2,
+          "solution": "c1a3",
+          "riferimento": "h5f3",
+          "candidato": "c1a3",
+          "change": "recuperata"
+        }
+      ],
+      "rounds": [
+        {
+          "n": 400,
+          "changed": 37,
+          "changedRoots": 37,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18820786500,
+            "nodes": 26132569,
+            "minNodes": 49408,
+            "maxNodes": 101260,
+            "depth": 5.19,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.1309,
+            "meanMs": 47.05196625,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 18819916000,
+            "nodes": 25473398,
+            "minNodes": 49060,
+            "maxNodes": 97722,
+            "depth": 5.165,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.1151,
+            "meanMs": 47.04979,
+            "agreements": 177
+          },
+          "lost": 0,
+          "gained": 1,
+          "details": [
+            {
+              "id": "0UwNJ",
+              "rep": 1,
+              "solution": "c1a3",
+              "riferimento": "h5f3",
+              "candidato": "c1a3",
+              "change": "recuperata"
+            }
+          ]
+        },
+        {
+          "n": 400,
+          "changed": 38,
+          "changedRoots": 38,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18820485800,
+            "nodes": 26121983,
+            "minNodes": 49539,
+            "maxNodes": 100925,
+            "depth": 5.1825,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.1227,
+            "meanMs": 47.0512145,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 18819699300,
+            "nodes": 25477268,
+            "minNodes": 49049,
+            "maxNodes": 98503,
+            "depth": 5.165,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.1248,
+            "meanMs": 47.04924825,
+            "agreements": 177
+          },
+          "lost": 0,
+          "gained": 1,
+          "details": [
+            {
+              "id": "0UwNJ",
+              "rep": 2,
+              "solution": "c1a3",
+              "riferimento": "h5f3",
+              "candidato": "c1a3",
+              "change": "recuperata"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

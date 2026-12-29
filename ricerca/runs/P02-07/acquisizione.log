@@ -1,0 +1,99 @@
+> node ricerca/scudo/congela.mjs congela
+Sorgenti e506d6cdf8c1cea4100940147f62bb7d5e567753 ricerche 3200 radici 64 ECO esclusi 288 storico 194404 incroci [ { root: 752, other: 753, ply: 20 } ]
+uscita 0
+
+> node ricerca/scudo/carico.mjs
+Carico prima della serie {
+  from: '2026-12-29T22:02:19.511Z',
+  to: '2026-12-29T22:02:24.537Z',
+  total: 2.2673,
+  max: 0.0249,
+  chess: 0,
+  engines: 0,
+  gui: 0,
+  unknown: 0,
+  ours: [],
+  flags: []
+}
+Carico prima della serie {
+  from: '2026-12-29T22:02:24.537Z',
+  to: '2026-12-29T22:02:29.562Z',
+  total: 1.917,
+  max: 0.0187,
+  chess: 0,
+  engines: 0,
+  gui: 0,
+  unknown: 0,
+  ours: [],
+  flags: []
+}
+uscita 0
+
+> node ricerca/scudo/misure.mjs acquisisci
+2026-12-29T22:02:41.548Z go nodes 65536 200 / 3200
+2026-12-29T22:02:50.820Z go nodes 65536 400 / 3200
+2026-12-29T22:03:00.315Z go nodes 65536 600 / 3200
+2026-12-29T22:03:09.999Z go nodes 65536 800 / 3200
+2026-12-29T22:03:19.531Z go nodes 65536 1000 / 3200
+2026-12-29T22:03:28.781Z go nodes 65536 1200 / 3200
+2026-12-29T22:03:38.274Z go nodes 65536 1400 / 3200
+2026-12-29T22:03:47.938Z go nodes 65536 1600 / 3200
+2026-12-29T22:03:57.406Z go movetime 50 1800 / 3200
+2026-12-29T22:04:06.875Z go movetime 50 2000 / 3200
+2026-12-29T22:04:16.346Z go movetime 50 2200 / 3200
+2026-12-29T22:04:25.810Z go movetime 50 2400 / 3200
+2026-12-29T22:04:35.280Z go movetime 50 2600 / 3200
+2026-12-29T22:04:44.747Z go movetime 50 2800 / 3200
+2026-12-29T22:04:54.212Z go movetime 50 3000 / 3200
+2026-12-29T22:05:03.676Z go movetime 50 3200 / 3200
+uscita 0
+
+> node ricerca/scudo/costo.mjs salva
+Misure 8188bb17cdb652f6176dfd486ec242f3f18e2ca1 3204 2026-12-29T22:02:31.488Z 2026-12-29T22:05:03.780Z costo % 2.4224660190038882 entro soglia true
+go nodes 65536 {
+  ns: 37278042000,
+  nodes: 52428800,
+  minNodes: 65536,
+  maxNodes: 65536,
+  depth: 5.1825,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 61.4047,
+  meanMs: 46.5975525,
+  agreements: 352
+} {
+  ns: 38181089900,
+  nodes: 52428800,
+  minNodes: 65536,
+  maxNodes: 65536,
+  depth: 5.1975,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 64.8864,
+  meanMs: 47.726362375,
+  agreements: 352
+} perse 0 recuperate 0
+go movetime 50 {
+  ns: 37641272300,
+  nodes: 52254552,
+  minNodes: 49408,
+  maxNodes: 101260,
+  depth: 5.18625,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 47.1309,
+  meanMs: 47.051590375,
+  agreements: 352
+} {
+  ns: 37639615300,
+  nodes: 50950666,
+  minNodes: 49049,
+  maxNodes: 98503,
+  depth: 5.165,
+  reserves: 0,
+  overruns: 0,
+  maxMs: 47.1248,
+  meanMs: 47.049519125,
+  agreements: 354
+} perse 0 recuperate 2
+uscita 0
