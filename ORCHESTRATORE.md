@@ -1,38 +1,44 @@
-# P02-07 · Valutare i pedoni che proteggono il re
+# P04-06 · Andrea contro Stockfish 19 a 1800, con e senza scudo del re
 
-**Sei lo sviluppatore.** Realizza un solo candidato con un bonus per lo scudo pedonale del re. Misura il costo e, se supera i controlli tecnici, esegui un pilota interno di **128 partite, quattro in parallelo**. Pubblica la consegna e fermati per il riesame.
+**Sei lo sviluppatore. Esegui e pubblica il confronto.** Gioca 192 nuove partite di Andrea Stabile contro Stockfish 19 e 192 di Andrea Scudo contro lo stesso avversario. In totale **384 partite, quattro in parallelo**. Misura quanto cambia il punteggio di Andrea a parità di aperture, colori, cadenza e carico. Fermati alla consegna.
 
-Ho chiuso [P02-08](https://github.com/mosca200/chess-engine/blob/cb3bbad46cc688c22521e97bce7330f0808919d1/ricerca/runs/P02-08/RAPPORTO.md). Evita i tre matti noti ma costa +11,5028% a visite fisse, oltre il limite del 10%. La prova resta archiviata sul ramo sperimentale. Parti dalla stabile senza incorporare P02-08.
+Ho riesaminato [P02-07](https://github.com/mosca200/chess-engine/blob/2d134d3262be499ddd082eb3dfc47c2103963f42/ricerca/runs/P02-07/RAPPORTO.md). Lo scudo costa il 2,42% in più a nodi fissi e ha ottenuto 78,5/128 contro la stabile nel pilota interno. È ammesso a questa prova esterna. La stabile resta invariata. Il precedente [55/192 contro Stockfish](ricerca/runs/P04-05/RAPPORTO.md) era a una partita alla volta. Tienilo separato da tutti i calcoli di questa serie.
 
-## Un solo cambiamento
+## Versioni congelate
 
-Il [valutatore](ricerca/src/engine/evaluation.cpp) considera la centralità del re e la fase della partita. Verifica se riconoscere una copertura di pedoni davanti al re, quando c’è ancora materiale per attaccarlo, aiuta a scegliere posizioni meno esposte.
+Aggiornati da GitHub. In una copia pulita crea `esperimenti/p04-06` da `origin/main` al commit di questo mandato. **Solo sul nuovo ramo sperimentale** incorpora la consegna P02-07 con `git merge --no-ff --no-edit 2d134d3262be499ddd082eb3dfc47c2103963f42`. Conserva questo mandato. Lascia intatti il codice dei motori, i parametri, le campagne precedenti, le partite private e i profili Cute Chess. Adatta solo gli strumenti di misura, i relativi controlli e la documentazione.
 
-Aggiornati da GitHub. Crea `esperimenti/p02-07` da `origin/main` al commit di questo mandato, in una copia pulita. Lascia intatti il mandato, le partite private, Cute Chess e gli archivi precedenti. Riferimento [5fc9244](https://github.com/mosca200/chess-engine/commit/5fc9244b7bf9d40b176607ae7f0535885868d572), SHA-256 Release `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e`. Copia e verifica il binario stabile o ricompilalo separatamente.
+| Motore | Commit del codice | SHA-256 Release |
+|---|---|---|
+| Andrea Stabile | `5fc9244b7bf9d40b176607ae7f0535885868d572` | `b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e` |
+| Andrea Scudo | `e506d6cdf8c1cea4100940147f62bb7d5e567753` | `6a089d4ef7c6d4b01d3f18f05d0a634ed7529196161da2786788ee55a7cb8993` |
 
-Nel codice di produzione modifica soltanto la valutazione statica. Riusa la scansione dei pezzi e le maschere dei pedoni. Nessun cambio a ricerca, quiescenza, bonus per i passati, ordinamento, UCI o gestione del tempo. Congela la seguente ipotesi senza tarare i pesi sui risultati.
+Riusa copie verificate o ricompila separatamente i commit. Entrambe le versioni si presentano come `Ricerca 0.1`. Controlla l’impronta dell’eseguibile effettivo in ciascuna istanza. Per Stockfish 19 Windows x86-64 universal con rete incorporata e per l’arbitro fastchess v1.8.3-alpha verifica le impronte del [piano P04-05](ricerca/runs/P04-05/piano.json). Se un’impronta diverge, risolvi prima di giocare.
 
-- Usa le traverse relative al colore, da 1 a 8 a partire dalla propria prima traversa. Per un re sulla prima o seconda traversa considera tre colonne consecutive centrate sulla sua colonna, spostando il centro su b o g ai bordi. Per un re più avanzato lo scudo vale zero.
-- Per ogni colonna conta solo il pedone amico più vicino fra quelli **strettamente davanti** al re sulla seconda o terza traversa relativa. Assegna 12 centipedoni sulla seconda e 6 sulla terza. Zero se manca. Esempio con re bianco in g1 e pedoni f2, g3 e h2, scudo di 30 prima della scalatura.
-- Calcola `fase = clamp(nonPawn - 1800, 0, 3200)` usando il totale già presente. Aggiungi al punteggio del Bianco `(scudoBianco - scudoNero) * fase / 3200` con divisione intera verso zero prima della prospettiva del tratto e della saturazione esistenti. A materiale ridotto il termine si annulla.
+## Un solo calendario
 
-## Ammissione al pilota
+Riusa esattamente le [96 aperture di P04-05](ricerca/runs/P04-05/aperture.pgn) con [ID globale `n`, blocco e famiglia](ricerca/runs/P04-05/aperture.json). Per ogni apertura ciascuna versione di Andrea gioca una volta col Bianco e una col Nero contro Stockfish. Conserva l’ordine originale nei blocchi assegnati.
 
-1. Compila in Release. Verifica il contributo contro un calcolo indipendente e includi colori invertiti, bordi, pedoni doppiati, re sulla seconda traversa, arrocco, fase intermedia e finali. Esegui la suite, mantieni i controlli di minimax e motiva gli attesi eventualmente cambiati. Mantieni intatti i test delle regole.
-2. Congela in Git codice, piano, eseguibili identificati dalle impronte, campione, calendario e metodo di analisi prima delle misure comparative. Riusa le [400 posizioni di sviluppo](ricerca/runs/20261229T164709580Z-P02-02/campione.json) e la [procedura appaiata](ricerca/runs/P02-06/RAPPORTO.md) con due giri in ordine inverso a 65.536 nodi e 50 ms. Un solo motore in ricerca per volta per queste misure isolate. PVS, un thread, TT da 120 MiB per motore, profilo e diagnostica spenti. Riporta tempi esterni, profondità, riserve, sforamenti e soluzioni tattiche perse o recuperate.
-3. Procedi alle partite solo con suite superata, nessuna regressione grave e costo massimo del **10%** a nodi fissi, calcolato prima degli arrotondamenti come `100 × (tempo totale candidato / tempo totale riferimento − 1)` da go a bestmove. Altrimenti conserva il risultato negativo e chiudi la consegna.
+| Istanza | Andrea | Blocchi | Aperture | Partite |
+|---|---|---|---:|---:|
+| 1 | Stabile | 1, 3, 5 | 48 | 96 |
+| 2 | Scudo | 1, 3, 5 | 48 | 96 |
+| 3 | Scudo | 2, 4, 6 | 48 | 96 |
+| 4 | Stabile | 2, 4, 6 | 48 | 96 |
 
-## Pilota a quattro partite simultanee
+- Stessa macchina, priorità normale, un thread e 120 MiB di tabella per motore. Andrea usa `SearchMode=PVS`, `ProfileSearch=Off`, `TraceQuestions=false` e `ReuseDefense=false`. Solo su Stockfish imposta `Threads=1`, `Hash=120`, `UCI_LimitStrength=true` e `UCI_Elo=1800`. Niente ponder, tablebase, SPRT o aggiudicazioni anticipate.
+- Congela in Git prima della prima partita il piano, le impronte, il calendario con le corrispondenze locali e globali, i comandi e il metodo di analisi. Parti a macchina libera. Avvia insieme quattro fastchess indipendenti, ciascuno con `-each tc=2+0.02 -rounds 48 -games 2 -concurrency 1`, aperture sequenziali e `-srand 52602`. Cartelle, copie degli eseguibili, PGN e log distinti. Riusa il lancio e il monitor di `ricerca/scudo/` e i controlli di [P04-05](ricerca/esterno/).
+- Verifica ogni flusso separatamente, inclusi processi, identità, opzioni UCI, aperture, mosse legali, orologi e risultati. Controlla che ogni terna (versione, ID originale, colore di Andrea) compaia esattamente una volta. Documenta dalle marche temporali la sovrapposizione reale, la durata, le partite al minuto e il carico esterno.
+- Nessuna estensione, sostituzione o ripetizione selettiva. In caso di crash, illegalità, perdita per tempo, partita mancante, doppione o altro difetto grave conserva i dati e dichiara il confronto tecnicamente non valido.
 
-Confronta **scudo contro stabile**, a parità di hardware e opzioni. Entrambi in PVS a priorità normale con un thread, TT da 120 MiB ciascuno, 2 secondi + 20 ms per mossa. Niente ponder, tablebase, SPRT, aggiudicazioni anticipate o motori esterni.
+## Risultato da consegnare
 
-- Congela prima delle partite 64 aperture con colori invertiti, otto per famiglia. Usa `benonidefense`, `englishopening`, `grunfelddefense`, `kingsindiandefense`, `nimzoindiandefense`, `queensgambit`, `ruylopez`, `siciliandefense`. Riprendi il [catalogo e i filtri di P04-05](ricerca/esterno/aperture.mjs) con seme 52007, righe complete da 8 a 22 semimosse e rotazione fra ECO. Aggiungi alle esclusioni i codici riconoscibili e le posizioni del calendario e delle partite P04-05. Niente radici duplicate, trasposte o equivalenti per simmetria. Forma otto blocchi mescolati da otto famiglie.
-- Avvia insieme **quattro istanze indipendenti di fastchess v1.8.3-alpha** con l’impronta di [P04-05](ricerca/runs/P04-05/serie.json), ciascuna con `-concurrency 1 -rounds 16 -games 2`. Distribuisci i blocchi a rotazione, due per istanza. Ogni istanza gioca 32 partite e conserva le due partite della stessa apertura con colori scambiati. Totale 64 coppie. Assegna prima del via un identificativo globale a ciascuna coppia.
-- Usa cartelle, copie degli eseguibili, processi, PGN e log distinti per istanza. Riusa le verifiche di [partita](ricerca/selezione/partite.mjs) separatamente per ogni flusso. Verifica identità, opzioni, mosse, orologi, risultati, copertura e assenza di doppioni prima di aggregare. Documenta dalle marche temporali la sovrapposizione effettiva delle quattro istanze, la durata complessiva dal primo avvio all’ultima chiusura, partite al minuto e carico esterno. Distingui i processi previsti da eventuali altri carichi.
-- Nessuna estensione, sostituzione o ripetizione. Per crash, illegalità, perdita per tempo, coppia mancante o altra anomalia grave conserva i dati e dichiara il pilota tecnicamente non valido.
+A serie valida riporta dal lato di Andrea vittorie, patte, sconfitte, punti su 192 e percentuale per ciascuna versione. Una patta vale mezzo punto. Mostra il dettaglio per colore, famiglia e istanza. La misura primaria è la **differenza in punti percentuali** `100 × (punti Scudo − punti Stabile) / 192`.
 
-A pilota valido riporta dal lato candidato vittorie, patte, sconfitte, punti su 128, risultati per colore, famiglia e istanza. Intervallo descrittivo al 95% con Mulberry32 seme 52077, 10.000 campioni, otto famiglie con reinserimento in ordine ASCII, includendo tutte le coppie della famiglia a ogni estrazione. Usa i ranghi 250 e 9.750 contando da uno. Il pilota orienta il riesame. Nessuna promozione o stima di Elo assoluto.
+Calcola intervalli descrittivi al 95% per le due percentuali e per la differenza appaiata. Usa Mulberry32 con seme 54066 e 10.000 campioni. Per ciascun campione estrai con reinserimento 16 famiglie dall’elenco in ordine ASCII. Per ogni estrazione includi insieme tutte le sei aperture della famiglia con entrambe le versioni ed entrambi i colori, contando le ripetizioni. Calcola la differenza nello stesso campione. Prendi i ranghi 250 e 9.750 di ciascuna serie ordinata, contando da uno.
 
-## Consegna
+Per la differenza, prima di arrotondare, un intervallo interamente sopra zero è favorevole allo scudo, uno interamente sotto zero è sfavorevole. Se include zero, l’esito è inconcludente. Segnala un eventuale intervallo degenere come inconcludente. Le aperture sono già note e Stockfish limitato può variare le scelte. Questa prova esplorativa non assegna un Elo ad Andrea e non autorizza promozioni.
 
-In `ricerca/runs/P02-07/` conserva piano, ambiente, comandi, commit, impronte, dati grezzi compressi, controlli mirati, ricalcolo offline e un rapporto breve con costo, decisioni e limiti. Aggiorna guida e stato. Pubblica solo su **`origin/esperimenti/p02-07`** senza forzare. Verifica il commit remoto e restituisci il link al rapporto con il verdetto.
+Dai soli log UCI di Andrea riporta per versione anche la quota di nodi visitati dopo l’ultima profondità completata. Sulle ricerche con profondità completata usa la somma delle differenze fra nodi totali e nodi cumulativi all’ultima profondità, divisa per la somma dei nodi totali delle stesse ricerche. Conta a parte i casi senza profondità completata. È una misura del lavoro svolto a fine ricerca, senza deduzioni automatiche sulla sua utilità.
+
+In `ricerca/runs/P04-06/` conserva piano, ambiente, comandi, commit, impronte, PGN, log compressi, controlli, ricalcolo offline e un breve `RAPPORTO.md`. Aggiorna guida e stato. Escludi binari, reti e dati privati. Pubblica solo su **`origin/esperimenti/p04-06`** senza forzare. Verifica il commit remoto e restituisci il link al rapporto con i due punteggi, la differenza e il verdetto.
