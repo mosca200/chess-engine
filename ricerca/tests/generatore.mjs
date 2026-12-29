@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
+import { verifySequence } from './sequenza/verifica.mjs';
 
 const [, , program, run] = process.argv;
 assert(program, 'Uso: node generatore.mjs regole.exe [cartella-run]');
@@ -99,3 +100,6 @@ for (const [i, test] of cases.entries()) {
 if (run) writeFileSync(join(run, 'generatore.jsonl'), cases.map(c => JSON.stringify(c) + '\n').join(''));
 console.log(`chess.js ${version} seed=${seed} posizioni=${cases.length} bianche=${counts.w} nere=${counts.b} ` +
             `mirate=${targeted} pilota=${pilot} casuali=${cases.length - targeted - pilot} mosse=${total} differenze=0`);
+
+// Nello stesso gruppo della suite, senza cambiare il controllo degli insiemi.
+verifySequence(program);

@@ -1,4 +1,5 @@
 #include "board.hpp"
+#include "sequenza/osserva.hpp"
 
 #include <algorithm>
 #include <chrono>
@@ -312,6 +313,7 @@ int main(int argc, char** argv) {
             enPassantClock();
             return 0;
         }
+        if (argc == 2 && std::string(argv[1]) == "--sequenza") return sequenza::run();
         if (argc == 2 && std::string(argv[1]) == "--legal") {
             std::string fen;
             while (std::getline(std::cin, fen)) {
@@ -323,7 +325,7 @@ int main(int argc, char** argv) {
             }
             return 0;
         }
-        check(argc == 1, "Uso: regole [--legal | --forced-dead | --ep-clock]");
+        check(argc == 1, "Uso: regole [--legal | --sequenza | --forced-dead | --ep-clock]");
         checkPerft("startpos", Board(), {20, 400, 8902, 197281});
         checkPerft("Kiwipete", Board("r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1"),
                    {48, 2039, 97862});

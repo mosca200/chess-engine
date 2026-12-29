@@ -40,6 +40,7 @@ const exe = name => join(root, 'build', name + '.exe')
 console.log('Run ' + run)
 try {
   const files = [
+    'runs/P01-01-suite/generatore.jsonl', '../laboratorio/tattica/node_modules/chess.js/package.json',
     '../laboratorio/tattica/package-lock.json', '../laboratorio/tattica/node_modules/chess.js/dist/cjs/chess.js',
     ...['breve', 'lunga'].map(group => '../laboratorio/risultati/sfida-' + group + '-4096.jsonl.gz')]
   const data = hashes(root, files)
