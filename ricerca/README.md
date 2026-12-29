@@ -22,6 +22,23 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P04-03 · Conferma del bonus per i pedoni passati
+
+Il [rapporto](runs/P04-03/RAPPORTO.md) documenta la serie fissa da 288 coppie. Il [calendario](runs/P04-03/aperture.json) distingue i prefissi di catalogo dalle continuazioni aggiunte. Il [piano](runs/P04-03/piano.json) fissa l’unico criterio di conferma. Le [tabelle per colore e famiglia](runs/P04-03/risultati.md) e i [campioni bootstrap](runs/P04-03/bootstrap.csv) consentono il riscontro dei risultati.
+
+Per ripetere la verifica sul ramo `esperimenti/p04-03`, dalla radice con Node.js 24.19.0, chess.js 1.4.0 già installato e terminazioni di riga originali, usare i seguenti comandi in lettura. Non servono rete, toolchain, arbitro o motori.
+
+```powershell
+node --test ricerca/conferma/aperture.test.mjs ricerca/conferma/statistiche.test.mjs
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node ricerca/conferma/aperture.mjs verifica
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+node ricerca/conferma/rapporto.mjs verifica
+if ($LASTEXITCODE) { throw 'Verifica fallita' }
+```
+
+Il [ricalcolo offline](runs/P04-03/offline.log) ricostruisce le aperture, controlla la [separazione](runs/P04-03/separazione.json), riproduce le mosse registrate, confronta log UCI e orologi e verifica il bootstrap delle 12 famiglie. La serie è conclusa. L’integrazione resta all’orchestratore.
+
 ### P04-02 · Selezione del bonus per i pedoni passati
 
 Il [rapporto della selezione](runs/P04-02/RAPPORTO.md) documenta l’unica serie, con le [320 aperture preregistrate](runs/P04-02/aperture.json) e il [piano](runs/P04-02/piano.json). Il [grafico](runs/P04-02/llr.svg) e il [CSV per coppia](runs/P04-02/andamento.csv) mostrano il primo superamento della soglia positiva alla 89ª coppia. La decisione sull’integrazione spetta all’orchestratore.
