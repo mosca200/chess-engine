@@ -1,0 +1,71 @@
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\offline') {throw 'Destinazione occupata'}
+git clone --quiet --no-hardlinks --single-branch --branch esperimenti/p02-08 . ..\offline
+if ($LASTEXITCODE) {throw 'Clone'}
+Copy-Item -Recurse -LiteralPath 'laboratorio/tattica/node_modules' -Destination '..\offline\laboratorio\tattica\node_modules'
+Write-Output 'Copia separata con sole dipendenze Node locali'
+Copia separata con sole dipendenze Node locali
+uscita 0
+
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ((git rev-parse HEAD) -ne '8f70e1814afce54c6711772218c24113da23fcbd') {throw 'Commit diverso'}
+git status -sb
+if (git status --porcelain) {throw 'Clone modificato'}
+if ((Test-Path -LiteralPath 'ricerca/build') -or (Test-Path -LiteralPath 'ricerca/.tools')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -Force -File) {throw 'Eseguibile presente'}
+Write-Output 'Nessun eseguibile o build'
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+8f70e1814afce54c6711772218c24113da23fcbd
+## esperimenti/p02-08...origin/esperimenti/p02-08
+Nessun eseguibile o build
+v24.19.0
+1.4.0
+uscita 0
+
+> node --test ricerca/matto/piano.test.mjs
+✔ storie complete e budget del confronto esterno (61.4036ms)
+✔ ordine appaiato e invertito su tutte le radici di sviluppo (48.0375ms)
+✔ il costo del 10% esatto passa, un nanosecondo in più no (0.1568ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 221.6761
+uscita 0
+
+> node ricerca/matto/base.mjs verifica
+verifica c0dea3d00285f7b4999b9bde23cf768794d80028 {
+  riferimento: 'b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e',
+  candidato: '32183f00df23206217ea40054d20efb231e096cd24cb7bc7c25675b0e9d253f3'
+}
+Campione 400 casi 3 richieste 3234 impronte 41 14
+uscita 0
+
+> node ricerca/matto/rapporto.mjs verifica
+verifica offline, impronte 50 ricerche 3234
+Difese contro matto entro due mosse avversarie {
+  riferimento: { depth: 0, nodes: 0, clock: 0 },
+  candidato: { depth: 3, nodes: 3, clock: 9 }
+}
+Costo % 11.502817330405213 entro il limite false
+go nodes 65536 coppie 800 perse 0 recuperate 2
+riferimento ns 37310107400 visite 52428800 profondita 5.1825 accordi 352 riserve 0 sforamenti 0
+candidato ns 41601820900 visite 52428800 profondita 5.195 accordi 354 riserve 0 sforamenti 0
+go movetime 50 coppie 800 perse 0 recuperate 2
+riferimento ns 37640480500 visite 52126800 profondita 5.18375 accordi 352 riserve 0 sforamenti 0
+candidato ns 37641261500 visite 47063163 profondita 5.1125 accordi 354 riserve 0 sforamenti 0
+uscita 0
+
+> git status -sb
+if (git status --porcelain) {throw 'File modificati'}
+git diff --exit-code HEAD
+if ($LASTEXITCODE) {throw 'Differenze'}
+Write-Output 'Ricalcolo senza modifiche'
+## esperimenti/p02-08...origin/esperimenti/p02-08
+Ricalcolo senza modifiche
+uscita 0

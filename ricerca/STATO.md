@@ -1,3 +1,14 @@
+# P02-08 · Matto immediato in quiescenza
+
+**29 dicembre 2026. Candidato non ammesso per costo. In attesa di riesame.** [Mandato dd0ae4a](https://github.com/mosca200/chess-engine/blob/dd0ae4a4819b99644360700aa4da5cf3bfc4a04b/ORCHESTRATORE.md) · [Candidato c0dea3d](https://github.com/mosca200/chess-engine/commit/c0dea3d00285f7b4999b9bde23cf768794d80028) · [Congelamento 5012c54](https://github.com/mosca200/chess-engine/commit/5012c542e68ae93ee76ee64e1d82e20abc9bdbaf) · [Rapporto](runs/P02-08/RAPPORTO.md)
+
+Il mandato approva P04-05. Sul solo ramo `esperimenti/p02-08`, il candidato estende la quiescenza fuori scacco alle tranquille che danno matto. Mantenuti valutazione, ordine, TT, gestione dell’orologio e scelta dell’ultima iterazione completa.
+
+- [Suite Release](runs/P02-08/suite.log) superata con 14 controlli. [Oracolo aggiornato](tests/minimax.cpp) con prove indipendenti del filtro, anche su scoperte e arrocchi. Le modifiche agli attesi di stop e precedenza sono spiegate nel rapporto.
+- [Regressioni](runs/P02-08/regressioni.md) con storia integrale. Difese del candidato 3/3 a profondità 3, 3/3 ai budget originali e 9/9 a orologio. Il riferimento riproduce le scelte delle partite 4, 122 e 129.
+- [Costo](runs/P02-08/costo.md) **+11,5028%** a nodi fissi contro il limite del 10%. A 50 ms il candidato recupera la sola `0Swc1` in entrambi i giri. Nessuna soluzione persa, riserva o sforamento. Nessuna deduzione di forza da dati di sviluppo.
+- [Ricalcolo offline](runs/P02-08/offline.log) su clone separato senza motori, 3.234 ricerche, 50 impronte e tre test del banco verificati. [Riscontro](runs/P02-08/riscontro.log) delle storie, dei budget e della soglia. Nessuna seconda variante, torneo o promozione.
+
 # P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 **29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)

@@ -22,6 +22,20 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P02-08 · Matto immediato in quiescenza
+
+Su `esperimenti/p02-08` il candidato evita il matto entro due mosse avversarie nei tre casi di P04-05 a d3, ai nodi originali e nei tre giri a orologio. **Non ammesso per costo**. A 65.536 nodi l’aumento del tempo totale è dell’11,5028%, oltre il massimo del 10%. La versione stabile resta invariata.
+
+[Rapporto](runs/P02-08/RAPPORTO.md) · [Decisioni e visite per iterazione](runs/P02-08/regressioni.md) · [Costo e accordi a tempo breve](runs/P02-08/costo.md) · [Suite Release](runs/P02-08/suite/verifica.json) · [Procedura](runs/P02-08/comandi.md)
+
+Per [ricalcolare i risultati](runs/P02-08/offline.log) dal commit dei dati o di consegna, usare Node.js 24.19.0 con chess.js 1.4.0 già installato in `laboratorio/tattica`. Dalla radice del repository, senza rete o eseguibili dei motori, eseguire questi comandi.
+
+```powershell
+node --test ricerca/matto/piano.test.mjs
+node ricerca/matto/base.mjs verifica
+node ricerca/matto/rapporto.mjs verifica
+```
+
 ### P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 Il [rapporto](runs/P04-05/RAPPORTO.md) presenta l’unica serie da 96 coppie a 2 s + 20 ms per mossa. Andrea ottiene **55/192 (28,646%)** contro Stockfish 19 con `UCI_Elo=1800`. L’intervallo al 95% dal 21,875% al 35,417% indica un vantaggio di Stockfish a questa impostazione. Il campione è esplorativo e non stima l’Elo assoluto.
@@ -395,7 +409,7 @@ I limiti valgono per la posizione, la storia e la profondità esaminate, con le 
 
 ### Nucleo comune, contatori e limiti
 
-Alla frontiera si esaminano catture e promozioni. In scacco si cercano tutte le evasioni legali con i normali tagli alpha-beta, senza valutazione statica come alternativa. Si controllano anche le mosse tranquille che permettono di reclamare. Il punteggio di matto è ±30.000 corretto per la distanza in semimosse.
+Alla frontiera si esaminano catture e promozioni. Sul ramo sperimentale P02-08, fuori scacco e dopo i tagli, si cercano anche le tranquille che danno matto immediato. Il tempo del filtro e della verifica delle risposte rientra in `qWork.generationNs`. La prova di legalità fa parte del nodo corrente e ogni figlio terminale visitato consuma il normale budget. In scacco si cercano tutte le evasioni legali con i normali tagli alpha-beta, senza valutazione statica come alternativa. Si controllano anche le mosse tranquille che permettono di reclamare. Il punteggio di matto è ±30.000 corretto per la distanza in semimosse.
 
 La tabella delle trasposizioni (TT) è a indirizzamento diretto, 120 MiB. Una nuova generazione logica a ogni `go` isola le ricerche. Riutilizza un valore esatto o un limite sufficiente al taglio solo a parità di chiave, impronta storica e profondità residua. Il matto è memorizzato rispetto al nodo. Una mossa suggerita cambia solo l'ordine della lista legale. Un’interruzione impedisce il salvataggio dei nodi ancora aperti. Le risposte già calcolate nella stessa generazione possono restare in tabella. Il contatore comprende la radice a ogni iterazione, quiescenza e letture risolutive dalla TT. Il passaggio alla quiescenza conta una volta. La preparazione della riserva è inclusa nel tempo, fuori dal conto delle visite.
 
