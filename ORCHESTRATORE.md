@@ -1,50 +1,41 @@
-# P01-03 · Evitare controlli di legalità ridondanti
+# P02-02 · Qualità delle mosse a tempo uguale
 
-**Incarico attivo `P01-03` · Sei lo sviluppatore.** Implementa in C++20 una sola ottimizzazione di [Board::legal()](ricerca/src/position/legal.cpp), dimostrane la correttezza e misura il tempo di ricerca. Pubblica la consegna e fermati per il riesame. Lascia all’orchestratore questo file, l’integrazione in `main` e la decisione finale.
+**Sei lo sviluppatore.** Implementa ed esegui il confronto fra `SogliaConferma` e `PVS`. Misura quando una scelta diversa aiuta, quando danneggia e quali errori sono comuni. Pubblica la consegna e fermati per il riesame.
 
-## Obiettivo e riferimento
+Ho approvato e integrato [P01-03](ricerca/runs/20261229T162304625Z-P01-03/RAPPORTO.md). Usa per tutti i ruoli lo stesso `motore.exe` Release di [bd21237](https://github.com/mosca200/chess-engine/commit/bd21237932581b11d9f78e8bf897590e561b46ab), SHA-256 `2eea8d40151e3bdd59ab0d609e693c88ba8acc69e2e7a6f2f967577af374803c`.
 
-Per ogni mossa candidata ordinaria, `safe(from, to)` modifica temporaneamente la scacchiera, controlla gli attacchi al re e ripristina le case. Evita questa operazione nei soli casi in cui puoi dimostrare che il re rimane al sicuro. Conserva l’intera sequenza di mosse, comprese le precedenze a pari merito.
+## Campione di sviluppo
 
-L’orchestratore ha approvato [P01-02](ricerca/runs/20261229T155812764Z-P01-02/RAPPORTO.md). Congela come `old` il commit [4af6f52](https://github.com/mosca200/chess-engine/commit/4af6f52a152958d07d2e0c7d685eb5a3f60ad9b0) e ricompilalo in una copia separata. Il suo `motore.exe` Release deve avere SHA-256 `fe6acb956923868ed1b8f8cdda9bd40b9e1bd0d70acb4d81310ee8548a6da7a8`. Conserva gli eseguibili separati.
+Aggiornati da GitHub, preserva il lavoro locale e crea `esperimenti/p02-02` da `origin/main` al commit del mandato. Aggiungi solo gli strumenti necessari alla prova. Riusa [sessione UCI](ricerca/banco/sessione.mjs), [lettura delle risposte](ricerca/banco/risposta.mjs) e [simmetrie](ricerca/replica/simmetrie.mjs). Mantieni invariati motore, banco storico, archivi e questo file.
 
-## Prima della modifica
+Prima dell’estrazione registra in Git il piano con semi, aperture, esclusioni, rimpiazzi e ordine delle prove. Congela campione e calendario prima del confronto. In ciascun gruppo usa 100 radici col Bianco al tratto e 100 col Nero, almeno due scelte legali, una radice per partita.
 
-1. Controlla `git status -sb`, aggiorna i riferimenti da GitHub e leggi `git show origin/main:ORCHESTRATORE.md`, [stato](ricerca/STATO.md) e [guida](ricerca/README.md). Preserva il lavoro locale. Crea `esperimenti/p01-03` dal commit del mandato su `origin/main`.
-2. Registra prima del codice il nuovo piano `ricerca/banco/piani/p01-03.json`. Copia [p01-01.json](ricerca/banco/piani/p01-01.json) cambiando solo `title` in `P01-03`, `reference.commit` in `4af6f52a152958d07d2e0c7d685eb5a3f60ad9b0`, `reference.sha256` nell’impronta indicata sopra e `time.seed` in `51003`. Conserva ordine delle chiavi e margine zero. Ho verificato il calendario in memoria. Il valore atteso di `calendar.sha256` è `5a78a19c4b1eef0bad3abf5f87fa686258582a565aa0c879c5a346ff20e3b1bf`.
-3. Aggiungi test attivi in Release ed eseguili sulla base prima di intervenire sul motore. Confronta le liste complete in ordine originale contro `regole --sequenza` del riferimento e, su copie, gli insiemi delle mosse e le catture contro chess.js 1.4.0. Usa le posizioni sotto e le corrispondenti posizioni a colori scambiati, riflettendo i ranghi e adattando tratto, diritti e casa en passant. Ho verificato tutti i 14 insiemi sui due generatori.
+- **200 mediogiochi ordinari.** Prepara aperture variate di almeno 20 famiglie, massimo 10 radici per famiglia. Prosegui con `AlphaBeta` a 4.096 nodi per mossa. Preleva tra la 24ª e la 40ª semimossa, fuori scacco e con almeno 16 pezzi. Conserva la storia completa. Evita selezioni basate su valutazione o disaccordo.
+- **200 tattiche nuove.** Campiona dalle righe dati 32.769–82.731 del [prefisso Lichess locale](ricerca/replica/dati/fonte.json). Come in [campione.mjs](ricerca/replica/campione.mjs), applica la prima mossa alla FEN per ottenere la radice. Conserva il prefisso disponibile e nascondi la soluzione durante la ricerca.
 
-| FEN | Controllo mirato |
-|---|---|
-| `k3r3/8/3p4/4P3/8/8/8/4K3 w - - 0 1` | Il pedone inchiodato può avanzare con `e5e6`. La cattura `e5d6` è illegale. |
-| `3b1r1k/4P3/8/8/7K/8/8/8 w - - 0 1` | Il pedone promuove solo catturando in d8, con tutte e quattro le scelte. |
-| `k7/8/8/r4pPK/8/8/8/8 w - f6 0 2` | `g5f6` scoprirebbe la torre lungo la quinta traversa. |
-| `k7/8/8/r3PpPK/8/8/8/8 w - f6 0 2` | Con il pedone in e5, `g5f6` è legale. |
-| `k3r3/8/8/8/7b/8/4RN2/4K3 w - - 0 1` | Due inchiodature. Nessuna mossa del cavallo, la torre può restare sulla colonna e catturare in e8. |
-| `k7/8/8/8/1b6/8/8/4K2R w K - 0 1` | Re in scacco, niente arrocco o mosse della torre. |
-| `k7/8/8/4PpP1/8/8/8/4K3 w - f6 0 2` | Entrambe le catture en passant in f6 sono legali. |
+Registra partita e famiglia se nota. Escludi terminali, duplicati, trasposizioni e simmetrie ammesse fra le 400 radici e rispetto ai campioni del laboratorio, di sviluppo e di T03-03. Segnala i limiti della storia disponibile.
 
-## Intervento e controlli
+## Una sola acquisizione
 
-- Limita il cambiamento di produzione a `Board::legal()` e agli ausili locali in `ricerca/src/position/legal.cpp`. Fuori scacco, per una mossa ordinaria di un pezzo diverso dal re, la destinazione resta occupata dal pezzo mosso. Dimostra quando liberare la casa di partenza non può aprire una linea d’attacco al re. Riusa la conclusione nella singola generazione. Nessuno stato persistente o condiviso.
-- Mantieni il percorso completo per le evasioni, il re, l’arrocco, l’en passant, le possibili inchiodature e i casi incerti. Un pezzo inchiodato può avere mosse legali. Conserva `safe`, `attacked`, `hasLegalEp`, storia, valutazione, ricerca, quiescenza, ordinamento e opzioni UCI. Isola il cambiamento di produzione in un commit.
-- Ripeti i test mirati e la suite con `ricerca/compila.ps1` e `ricerca/verifica.ps1 -Id <suite>`. Esigi uscita zero, 17 perft, 3.072 ripristini, 92/92 risposte UCI e zero divergenze sui 1.622 casi e 51.636 coppie make/undo di P01-02. Mantieni intatti [attesi congelati](ricerca/tests/sequenza/attesi.jsonl.gz), controlli esistenti, banco, vecchi piani e archivi. Prima di misurare risolvi ogni scarto o documenta il caso minimo e fermati.
+Stessa macchina, un thread, TT da 120 MiB, una ricerca alla volta. Alterna `SearchMode` con riuso difese, tracce e profilo spenti. Riscalda su posizioni esterne.
 
-## Misura e decisione
+| Comando | Coppie per radice | Scopo |
+|---|---:|---|
+| `go nodes 65536` | 1 | Diagnosi iniziale a visite uguali |
+| `go movetime 50` | 2 | Misura primaria |
+| `go movetime 200` | 2 | Verifica del segno |
 
-Usa un nuovo ID e sorgenti puliti. Congela i due binari distinti con la suite del candidato e controlla il calendario. Esegui una sola acquisizione completa dalla radice.
+Bilancia l’ordine iniziale e invertilo nel secondo giro. Conserva tutte le 4.000 ricerche misurate, incluse riserve e sforamenti. Registra `bestmove` effettiva, ultima profondità completa, visite e tempo esterno da `go` a `bestmove`. Per blocchi, mosse illegali o errori di protocollo ferma la prova e conserva il caso.
 
-```text
-node ricerca/banco/prova.mjs congela <id>/confronto ricerca/banco/piani/p01-03.json confronto <suite> <old> <new>
-node ricerca/banco/prova.mjs esegui <id>/confronto
-node ricerca/banco/prova.mjs rapporto <id>/confronto
-node ricerca/banco/prova.mjs verifica <id>/confronto
-```
+## Giudizio sulle scelte
 
-- **Equivalenza obbligatoria.** 320 FEN a profondità 4, sette configurazioni, 2.240 coppie, 8.960 livelli per binario, 28 tracce, 290 confronti di confine e due rifiuti di `go mate 1` con ripartenza valida. Escludi dal confronto solo `time`, `peakbytes` e `ns`. Alla prima divergenza conserva il caso e interrompi. Conserva ogni tentativo. Riparti soltanto per un guasto tecnico documentato con un nuovo ID.
-- **Tempi appaiati.** Stessa macchina, un thread per motore, TT da 120 MiB, una ricerca attiva alla volta. PVS e SogliaConferma senza riuso, tracce o profilo. Otto riscaldamenti esclusi, poi 5.120 misure su quattro giri bilanciati. Includi ogni replica, senza tarature dopo la misura.
-- **Soglia di ammissione.** Per ciascun metodo richiedo `Δ = 100 × (Σ ns_new − Σ ns_old) / Σ ns_old ≤ −3%` e limite superiore dell’IC 95% strettamente sotto zero, prima degli arrotondamenti. Usa 10.000 ricampionamenti appaiati per ID, giri uniti, seme `123456789`, estrazioni comuni. Riporta anche mediane, p95, differenze per giro, segni per FEN, nodi, qnodes e picco di memoria. Questo esperimento misura il costo della ricerca. Nessuna stima Elo.
+Usa `AlphaBeta` a `go nodes 1048576`. Per ogni radice trova una mossa di riferimento con una ricerca libera. Poi forza ogni mossa distinta proposta dai due metodi e dal riferimento, aggiungendola alla stessa storia con `position … moves`. Una ricerca pulita allo stesso budget per figlio, riutilizzabile solo per la stessa radice e mossa. Al massimo 12 ricerche del giudice per radice, inclusa quella libera.
 
-## Consegna
+Confronta le mosse alla massima profondità completa comune dei figli interessati. Riporta i valori dalla prospettiva del giocatore alla radice, invertendo il segno. Per le stime richiedi che la profondità, inclusa la mossa forzata, superi quella di entrambi i metodi, altrimenti marca il caso incerto. Rispetta terminali e reclami. Separa esiti certi, giudizi fallibili e accordo con la soluzione tattica. Il giudice condivide il valutatore. Nessuna conversione in punti attesi o Elo.
 
-Aggiorna guida e stato. In `ricerca/runs/` conserva suite, registri di build, manifesto, grezzi, sigilli, derivati e un rapporto con dimostrazione di correttezza, comandi, ambiente, hash, risultati e limiti. Verifica la ricostruzione senza eseguibili. Pubblica anche gli esiti negativi o inconcludenti su **`origin/esperimenti/p01-03`**, senza forzare. Verifica l’hash remoto, restituisci all’utente il link al commit e i risultati per entrambi i metodi. **Fermati per il riesame.**
+## Criterio fissato e consegna
+
+- A 50 ms calcola per SogliaConferma il saldo `100 × (favorevoli − sfavorevoli) / 800`. Conta scarti di almeno 50 centipedoni. Un matto favorevole prevale sui punteggi ordinari, che prevalgono su un matto contrario. Valuta la patta a 0 centipedoni. Mosse uguali, stesso esito di matto e scarti minori danno contributo nullo. Conta a parte i confronti incerti, con contributo nullo nel saldo, e mostra gli estremi assegnandoli tutti all’uno o all’altro metodo.
+- Calcola l’IC 95% con 10.000 ricampionamenti per famiglia, per partita se ignota, mantenendo unite coppie e repliche. Riporta anche i gruppi separati e i saldi a 200 ms e visite fisse coi rispettivi denominatori. Considera promettente un metodo solo se a 50 ms guadagna almeno una scelta netta ogni 100 coppie, l’IC esclude zero e il saldo resta a suo favore attribuendogli tutti gli incerti come perdite. Richiedi inoltre lo stesso segno a 200 ms. Altrimenti esito inconcludente.
+- Conta i casi in cui **entrambi** perdono almeno 100 centipedoni rispetto al riferimento o mancano un matto favorevole. Mostra esempi riproducibili di errori comuni e divergenze, con storia, mosse e giudizi. Distingui osservazioni e ipotesi sulle cause.
+- Verifica con test mirati prospettiva, profondità, terminali, duplicati e denominatori. Salva in `ricerca/runs/<id>/` piano, campione, hash, ambiente, comandi, grezzi, rapporto e ricalcolo senza motore. Aggiorna guida e stato. Pubblica anche gli esiti negativi su **`origin/esperimenti/p02-02`** senza forzare. Verifica l’hash remoto e restituisci il link al commit e i risultati essenziali. **Fermati.** Lascia all’orchestratore il riesame e l’integrazione in `main`.
