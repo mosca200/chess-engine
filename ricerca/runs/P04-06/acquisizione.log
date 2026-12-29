@@ -1,0 +1,155 @@
+> node ricerca/duello/congela.mjs congela
+Sorgenti 5f3fe58a4e51d1745d274877fd470454cb7e6069 aperture originali 96 istanze 8 terne 384
+uscita 0
+
+> node ricerca/duello/congela.mjs verifica
+Sorgenti 5f3fe58a4e51d1745d274877fd470454cb7e6069 aperture originali 96 istanze 8 terne 384
+uscita 0
+
+> node ricerca/duello/gioca.mjs acquisisci
+Sorgenti 5f3fe58a4e51d1745d274877fd470454cb7e6069 aperture originali 96 istanze 8 terne 384
+Carico prima della serie {
+  from: '2026-12-29T22:27:24.486Z',
+  to: '2026-12-29T22:27:29.506Z',
+  total: 2.7055,
+  max: 0.0529,
+  chess: 0,
+  engines: 0,
+  gui: 0,
+  unknown: 0,
+  ours: [],
+  flags: []
+}
+Carico prima della serie {
+  from: '2026-12-29T22:27:29.506Z',
+  to: '2026-12-29T22:27:34.531Z',
+  total: 4.474,
+  max: 0.0622,
+  chess: 0,
+  engines: 0,
+  gui: 0,
+  unknown: 0,
+  ours: [],
+  flags: []
+}
+2026-12-29T22:27:36.394Z PID arbitri [
+  26540, 19852,
+   8840, 26280,
+   8764, 25040,
+   2496, 18812
+]
+2026-12-29T22:27:41.519Z Istanza 1 [
+  [ 'andrea', 10664, 'Normal' ],
+  [ 'stockfish', 23528, 'Normal' ],
+  [ 'fastchess', 26540, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 2 [
+  [ 'stockfish', 8752, 'Normal' ],
+  [ 'andrea', 19096, 'Normal' ],
+  [ 'fastchess', 19852, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 3 [
+  [ 'stockfish', 5100, 'Normal' ],
+  [ 'fastchess', 8840, 'Normal' ],
+  [ 'andrea', 24808, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 4 [
+  [ 'andrea', 13552, 'Normal' ],
+  [ 'stockfish', 22152, 'Normal' ],
+  [ 'fastchess', 26280, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 5 [
+  [ 'fastchess', 8764, 'Normal' ],
+  [ 'stockfish', 17356, 'Normal' ],
+  [ 'andrea', 22944, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 6 [
+  [ 'andrea', 24016, 'Normal' ],
+  [ 'fastchess', 25040, 'Normal' ],
+  [ 'stockfish', 26056, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 7 [
+  [ 'fastchess', 2496, 'Normal' ],
+  [ 'andrea', 22540, 'Normal' ],
+  [ 'stockfish', 24968, 'Normal' ]
+]
+2026-12-29T22:27:41.519Z Istanza 8 [
+  [ 'stockfish', 3800, 'Normal' ],
+  [ 'fastchess', 18812, 'Normal' ],
+  [ 'andrea', 26548, 'Normal' ]
+]
+2026-12-29T22:28:06.405Z Partite per istanza [
+  5, 6, 6, 8,
+  4, 4, 3, 5
+]
+2026-12-29T22:28:36.415Z Partite per istanza [
+  10, 12, 11, 13,
+  11, 11,  9, 10
+]
+2026-12-29T22:29:06.429Z Partite per istanza [
+  15, 18, 17, 19,
+  17, 17, 15, 16
+]
+2026-12-29T22:29:36.436Z Partite per istanza [
+  19, 24, 24, 24,
+  23, 20, 20, 24
+]
+2026-12-29T22:30:06.441Z Partite per istanza [
+  24, 30, 30, 30,
+  27, 27, 26, 31
+]
+2026-12-29T22:30:36.441Z Partite per istanza [
+  31, 36, 36, 36,
+  33, 33, 33, 36
+]
+2026-12-29T22:31:06.442Z Partite per istanza [
+  37, 43, 41, 42,
+  38, 37, 39, 41
+]
+2026-12-29T22:31:36.457Z Partite per istanza [
+  44, 48, 46, 48,
+  45, 42, 45, 48
+]
+2026-12-29T22:31:54.165Z Istanza 1 { code: 0, signal: null } durata ms 259628.98839999997
+2026-12-29T22:31:28.328Z Istanza 2 { code: 0, signal: null } durata ms 233585.0654
+2026-12-29T22:31:43.582Z Istanza 3 { code: 0, signal: null } durata ms 248628.3931
+2026-12-29T22:31:35.727Z Istanza 4 { code: 0, signal: null } durata ms 240560.6641
+2026-12-29T22:31:51.055Z Istanza 5 { code: 0, signal: null } durata ms 255672.4439
+2026-12-29T22:32:03.408Z Istanza 6 { code: 0, signal: null } durata ms 267794.1169
+2026-12-29T22:31:55.531Z Istanza 7 { code: 0, signal: null } durata ms 259673.1275
+2026-12-29T22:31:34.769Z Istanza 8 { code: 0, signal: null } durata ms 238672.771
+uscita 0
+
+> node ricerca/duello/riesame.mjs salva
+Sorgenti 5f3fe58a4e51d1745d274877fd470454cb7e6069 aperture originali 96 istanze 8 terne 384
+file:///./ricerca/duello/flussi.mjs:76
+    catch (error) { throw new Error('Istanza ' + item.instance + ', controlli falliti', { cause: error }) }
+                          ^
+
+Error: Istanza 6, controlli falliti
+    at file:///./ricerca/duello/flussi.mjs:76:27
+    at Array.map (<anonymous>)
+    ... 4 lines matching cause stack trace ...
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  [cause]: AssertionError [ERR_ASSERTION]: [WARN  ] [23:27:49.351624] <  2> fastchess --- Engine Andrea loses on time by 865ms
+      at engineTrace (file:///./ricerca/duello/flussi-uci.mjs:35:7)
+      at replay (file:///./ricerca/duello/flussi-partite.mjs:145:22)
+      at flow (file:///./ricerca/duello/flussi.mjs:51:38)
+      at file:///./ricerca/duello/flussi.mjs:75:18
+      at Array.map (<anonymous>)
+      at verifyFlows (file:///./ricerca/duello/flussi.mjs:74:32)
+      at file:///./ricerca/duello/riesame.mjs:12:59
+      at ModuleJob.run (node:internal/modules/esm/module_job:439:25)
+      at async node:internal/modules/esm/loader:643:26
+      at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+}
+
+Node.js v24.19.0
+uscita 1

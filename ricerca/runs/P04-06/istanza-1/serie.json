@@ -1,0 +1,121 @@
+{
+  "head": "86e17d915d43a9aa586da2488f8bf6306dee5be8",
+  "instance": 1,
+  "version": "stabile",
+  "group": 0,
+  "bin": {
+    "andrea": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+    "stockfish": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+  },
+  "arbiter": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "args": [
+    "-engine",
+    "cmd=andrea.exe",
+    "name=Andrea",
+    "option.SearchMode=PVS",
+    "option.ProfileSearch=Off",
+    "option.TraceQuestions=false",
+    "option.ReuseDefense=false",
+    "-engine",
+    "cmd=stockfish.exe",
+    "name=Stockfish",
+    "option.Threads=1",
+    "option.Hash=120",
+    "option.UCI_LimitStrength=true",
+    "option.UCI_Elo=1800",
+    "-each",
+    "tc=2+0.02",
+    "-rounds",
+    "24",
+    "-games",
+    "2",
+    "-concurrency",
+    "1",
+    "-openings",
+    "file=aperture.pgn",
+    "format=pgn",
+    "order=sequential",
+    "-srand",
+    "52602",
+    "-pgnout",
+    "file=partite.pgn",
+    "append=false",
+    "timeleft=true",
+    "-log",
+    "file=arbitro.log",
+    "level=trace",
+    "append=false",
+    "engine=true",
+    "-events",
+    "file=eventi.jsonl",
+    "-site",
+    "Locale",
+    "-event",
+    "P04-06-1",
+    "-report",
+    "penta=true",
+    "-ratinginterval",
+    "2",
+    "-autosaveinterval",
+    "0"
+  ],
+  "book": "54ea27ec1b49666dce57b9413128c2756185a016ca0b166e699dbf6b6c4957ec",
+  "processes": [
+    {
+      "priority": "Normal",
+      "instance": 1,
+      "pid": 10664,
+      "role": "andrea",
+      "hash": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e"
+    },
+    {
+      "priority": "Normal",
+      "instance": 1,
+      "pid": 23528,
+      "role": "stockfish",
+      "hash": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0"
+    },
+    {
+      "priority": "Normal",
+      "instance": 1,
+      "pid": 26540,
+      "role": "fastchess",
+      "hash": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b"
+    }
+  ],
+  "monitorErrors": [],
+  "files": {
+    "arbitro.log.gz": {
+      "original": "ab690a5f780098adf52d5a4aada495e519c7c2cece1cbd22d756e1d331599404",
+      "stored": "d02650e7a0e4ec3438cf1ecb0868130c05127d9b2426710dbcd4480a3322717f"
+    },
+    "eventi.jsonl.gz": {
+      "original": "78a08005a0f2ae2502130b1623ccb37549a56ddf063e88d73ebf6f4b76942572",
+      "stored": "bc1a6eb85c2069bbab236fdd97b80c353bcd43146447b0d6539062989ac61390"
+    },
+    "stdout.log.gz": {
+      "original": "71fe335ba862e752b95f123635e3caf784858cbab4b5b9a8fbae3a9fb6eb2c89",
+      "stored": "51844591af9e2f5536b36cbfd609dcfe54839efb7f7258907de67abad9496e98"
+    },
+    "stderr.log.gz": {
+      "original": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored": "9e72928e7a01615b4cf090daa617b4ca9d68531748f887f323f695eb4ca3ef63"
+    },
+    "partite.pgn": {
+      "original": "261db25ef6fb92fa421a05647904b40f3a99942e1e810554c435d9bbfb4e4570",
+      "stored": "261db25ef6fb92fa421a05647904b40f3a99942e1e810554c435d9bbfb4e4570"
+    }
+  },
+  "start": "2026-12-29T22:27:34.535Z",
+  "startMs": 0.1118,
+  "pid": 26540,
+  "observed": "2026-12-29T22:27:41.519Z",
+  "endMs": 259629.1002,
+  "end": "2026-12-29T22:31:54.165Z",
+  "durationMs": 259628.98839999997,
+  "status": {
+    "code": 0,
+    "signal": null
+  },
+  "load": "c224160090eda61ecad307fdd253518edff73a2af170bc7ce661e134ba956ef6"
+}

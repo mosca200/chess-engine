@@ -1,0 +1,7819 @@
+[
+  {
+    "from": "2026-12-29T22:27:24.486Z",
+    "to": "2026-12-29T22:27:29.506Z",
+    "total": 2.7055,
+    "max": 0.0529,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:27:29.506Z",
+    "to": "2026-12-29T22:27:34.531Z",
+    "total": 4.474,
+    "max": 0.0622,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:27:34.531Z",
+    "to": "2026-12-29T22:27:41.519Z",
+    "total": 55.9446,
+    "max": 0.1274,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:27:41.519Z",
+    "to": "2026-12-29T22:27:46.494Z",
+    "total": 60.6819,
+    "max": 0.2387,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:27:46.494Z",
+    "to": "2026-12-29T22:27:51.510Z",
+    "total": 48.2535,
+    "max": 0.081,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:27:51.510Z",
+    "to": "2026-12-29T22:27:56.498Z",
+    "total": 48.8024,
+    "max": 0.0877,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:27:56.498Z",
+    "to": "2026-12-29T22:28:01.503Z",
+    "total": 52.2593,
+    "max": 0.0812,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:01.503Z",
+    "to": "2026-12-29T22:28:06.486Z",
+    "total": 54.2291,
+    "max": 0.0721,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:06.486Z",
+    "to": "2026-12-29T22:28:11.498Z",
+    "total": 55.6723,
+    "max": 0.0811,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:11.498Z",
+    "to": "2026-12-29T22:28:16.502Z",
+    "total": 52.7286,
+    "max": 0.0718,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:16.502Z",
+    "to": "2026-12-29T22:28:21.506Z",
+    "total": 54.9777,
+    "max": 0.0843,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:21.506Z",
+    "to": "2026-12-29T22:28:26.518Z",
+    "total": 54.2531,
+    "max": 0.081,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:26.518Z",
+    "to": "2026-12-29T22:28:31.526Z",
+    "total": 54.5295,
+    "max": 0.0842,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:31.526Z",
+    "to": "2026-12-29T22:28:36.524Z",
+    "total": 53.7887,
+    "max": 0.0782,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:36.524Z",
+    "to": "2026-12-29T22:28:41.537Z",
+    "total": 57.3062,
+    "max": 0.0966,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:41.537Z",
+    "to": "2026-12-29T22:28:46.546Z",
+    "total": 56.2554,
+    "max": 0.1435,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:46.546Z",
+    "to": "2026-12-29T22:28:51.542Z",
+    "total": 57.913,
+    "max": 0.0813,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:51.542Z",
+    "to": "2026-12-29T22:28:56.546Z",
+    "total": 52.6265,
+    "max": 0.0718,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:28:56.546Z",
+    "to": "2026-12-29T22:29:01.556Z",
+    "total": 53.489,
+    "max": 0.078,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:01.556Z",
+    "to": "2026-12-29T22:29:06.562Z",
+    "total": 53.6073,
+    "max": 0.0843,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:06.562Z",
+    "to": "2026-12-29T22:29:11.579Z",
+    "total": 57.4454,
+    "max": 0.0841,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:11.579Z",
+    "to": "2026-12-29T22:29:16.588Z",
+    "total": 54.0034,
+    "max": 0.0717,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:16.588Z",
+    "to": "2026-12-29T22:29:21.608Z",
+    "total": 53.4137,
+    "max": 0.0778,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:21.608Z",
+    "to": "2026-12-29T22:29:26.604Z",
+    "total": 53.3455,
+    "max": 0.0782,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:26.604Z",
+    "to": "2026-12-29T22:29:31.636Z",
+    "total": 54.9887,
+    "max": 0.0807,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:31.636Z",
+    "to": "2026-12-29T22:29:36.624Z",
+    "total": 53.4094,
+    "max": 0.0752,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:36.624Z",
+    "to": "2026-12-29T22:29:41.636Z",
+    "total": 58.1533,
+    "max": 0.0904,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:41.636Z",
+    "to": "2026-12-29T22:29:46.645Z",
+    "total": 55.0295,
+    "max": 0.0655,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:46.645Z",
+    "to": "2026-12-29T22:29:51.640Z",
+    "total": 55.4708,
+    "max": 0.0845,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:51.640Z",
+    "to": "2026-12-29T22:29:56.645Z",
+    "total": 54.1766,
+    "max": 0.0812,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:29:56.645Z",
+    "to": "2026-12-29T22:30:01.653Z",
+    "total": 55.2028,
+    "max": 0.0842,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:01.653Z",
+    "to": "2026-12-29T22:30:06.655Z",
+    "total": 57.5392,
+    "max": 0.1062,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:06.655Z",
+    "to": "2026-12-29T22:30:11.655Z",
+    "total": 55.6006,
+    "max": 0.1,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:11.655Z",
+    "to": "2026-12-29T22:30:16.663Z",
+    "total": 54.2516,
+    "max": 0.078,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:16.663Z",
+    "to": "2026-12-29T22:30:21.672Z",
+    "total": 54.275,
+    "max": 0.0749,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:21.672Z",
+    "to": "2026-12-29T22:30:26.674Z",
+    "total": 54.761,
+    "max": 0.0843,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:26.674Z",
+    "to": "2026-12-29T22:30:31.680Z",
+    "total": 52.7102,
+    "max": 0.0749,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:31.680Z",
+    "to": "2026-12-29T22:30:36.697Z",
+    "total": 53.1416,
+    "max": 0.081,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:36.697Z",
+    "to": "2026-12-29T22:30:41.694Z",
+    "total": 59.8986,
+    "max": 0.0813,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:41.694Z",
+    "to": "2026-12-29T22:30:46.704Z",
+    "total": 54.6933,
+    "max": 0.0904,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:46.704Z",
+    "to": "2026-12-29T22:30:51.707Z",
+    "total": 54.7781,
+    "max": 0.0781,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:51.707Z",
+    "to": "2026-12-29T22:30:56.706Z",
+    "total": 54.5788,
+    "max": 0.0844,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:30:56.706Z",
+    "to": "2026-12-29T22:31:01.718Z",
+    "total": 54.1534,
+    "max": 0.0717,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:01.718Z",
+    "to": "2026-12-29T22:31:06.728Z",
+    "total": 55.5813,
+    "max": 0.0873,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:06.728Z",
+    "to": "2026-12-29T22:31:11.730Z",
+    "total": 57.0027,
+    "max": 0.0937,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:11.730Z",
+    "to": "2026-12-29T22:31:16.726Z",
+    "total": 54.9008,
+    "max": 0.0719,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:16.726Z",
+    "to": "2026-12-29T22:31:21.738Z",
+    "total": 52.7646,
+    "max": 0.081,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:21.738Z",
+    "to": "2026-12-29T22:31:26.740Z",
+    "total": 55.6516,
+    "max": 0.0906,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 8752,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19096,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 2,
+        "pid": 19852,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:26.740Z",
+    "to": "2026-12-29T22:31:31.739Z",
+    "total": 48.6273,
+    "max": 0.0688,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 3800,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 13552,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 18812,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 22152,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 4,
+        "pid": 26280,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 8,
+        "pid": 26548,
+        "role": "andrea"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:31.739Z",
+    "to": "2026-12-29T22:31:36.735Z",
+    "total": 41.8436,
+    "max": 0.097,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:36.735Z",
+    "to": "2026-12-29T22:31:41.735Z",
+    "total": 38.1672,
+    "max": 0.0812,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 5100,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 8840,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 3,
+        "pid": 24808,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:41.735Z",
+    "to": "2026-12-29T22:31:46.723Z",
+    "total": 30.6395,
+    "max": 0.072,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 8764,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 17356,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 5,
+        "pid": 22944,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:46.723Z",
+    "to": "2026-12-29T22:31:51.731Z",
+    "total": 26.5126,
+    "max": 0.0749,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 2496,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 10664,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 22540,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 23528,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 7,
+        "pid": 24968,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      },
+      {
+        "priority": "Normal",
+        "instance": 1,
+        "pid": 26540,
+        "role": "fastchess"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:51.731Z",
+    "to": "2026-12-29T22:31:56.718Z",
+    "total": 15.937,
+    "max": 0.0721,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:31:56.718Z",
+    "to": "2026-12-29T22:32:01.726Z",
+    "total": 8.577,
+    "max": 0.0655,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 24016,
+        "role": "andrea"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 25040,
+        "role": "fastchess"
+      },
+      {
+        "priority": "Normal",
+        "instance": 6,
+        "pid": 26056,
+        "role": "stockfish"
+      }
+    ],
+    "flags": []
+  },
+  {
+    "from": "2026-12-29T22:32:01.726Z",
+    "to": "2026-12-29T22:32:03.423Z",
+    "total": 5.6187,
+    "max": 0.0368,
+    "chess": 0,
+    "engines": 0,
+    "gui": 0,
+    "unknown": 0,
+    "ours": [],
+    "flags": []
+  }
+]
