@@ -1,0 +1,14 @@
+> node ricerca/matto/rapporto.mjs crea
+crea offline, impronte 50 ricerche 3234
+Difese contro matto entro due mosse avversarie {
+  riferimento: { depth: 0, nodes: 0, clock: 0 },
+  candidato: { depth: 3, nodes: 3, clock: 9 }
+}
+Costo % 11.502817330405213 entro il limite false
+go nodes 65536 coppie 800 perse 0 recuperate 2
+riferimento ns 37310107400 visite 52428800 profondita 5.1825 accordi 352 riserve 0 sforamenti 0
+candidato ns 41601820900 visite 52428800 profondita 5.195 accordi 354 riserve 0 sforamenti 0
+go movetime 50 coppie 800 perse 0 recuperate 2
+riferimento ns 37640480500 visite 52126800 profondita 5.18375 accordi 352 riserve 0 sforamenti 0
+candidato ns 37641261500 visite 47063163 profondita 5.1125 accordi 354 riserve 0 sforamenti 0
+uscita 0

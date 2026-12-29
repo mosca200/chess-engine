@@ -1,0 +1,1180 @@
+{
+  "seal": "5012c542e68ae93ee76ee64e1d82e20abc9bdbaf",
+  "candidate": "c0dea3d00285f7b4999b9bde23cf768794d80028",
+  "defenses": {
+    "riferimento": {
+      "depth": 0,
+      "nodes": 0,
+      "clock": 0
+    },
+    "candidato": {
+      "depth": 3,
+      "nodes": 3,
+      "clock": 9
+    }
+  },
+  "rows": [
+    {
+      "id": "P04-05-4",
+      "go": "go depth 3",
+      "rep": 1,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 4,
+      "kind": "depth",
+      "bestmove": "e6f6",
+      "depth": 3,
+      "nodes": 7873,
+      "ns": 7519400,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 171",
+      "completeNodes": 7873,
+      "extraNodes": 0,
+      "completeMs": 7,
+      "ms": 7,
+      "san": "Kf6",
+      "threat": {
+        "first": "Bc7+",
+        "defenses": [
+          [
+            "Bf5",
+            "Qxf5#"
+          ],
+          [
+            "Ke6",
+            "Qf5#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go depth 3",
+      "rep": 1,
+      "slot": 2,
+      "role": "candidato",
+      "game": 4,
+      "kind": "depth",
+      "bestmove": "d8a5",
+      "depth": 3,
+      "nodes": 12128,
+      "ns": 15178600,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -147",
+      "completeNodes": 12128,
+      "extraNodes": 0,
+      "completeMs": 15,
+      "ms": 15,
+      "san": "Qa5",
+      "threat": null
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go depth 3",
+      "rep": 1,
+      "slot": 1,
+      "role": "candidato",
+      "game": 122,
+      "kind": "depth",
+      "bestmove": "e6f4",
+      "depth": 3,
+      "nodes": 5852,
+      "ns": 5816900,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -141",
+      "completeNodes": 5852,
+      "extraNodes": 0,
+      "completeMs": 5,
+      "ms": 5,
+      "san": "Nf4",
+      "threat": null
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go depth 3",
+      "rep": 1,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 122,
+      "kind": "depth",
+      "bestmove": "e7e8",
+      "depth": 3,
+      "nodes": 11083,
+      "ns": 8752700,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 216",
+      "completeNodes": 11083,
+      "extraNodes": 0,
+      "completeMs": 8,
+      "ms": 8,
+      "san": "Qe8",
+      "threat": {
+        "first": "Rh8+",
+        "defenses": [
+          [
+            "Kg7",
+            "Qh6#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go depth 3",
+      "rep": 1,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 129,
+      "kind": "depth",
+      "bestmove": "b6b7",
+      "depth": 3,
+      "nodes": 4447,
+      "ns": 3255900,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 386",
+      "completeNodes": 4447,
+      "extraNodes": 0,
+      "completeMs": 3,
+      "ms": 3,
+      "san": "b7",
+      "threat": {
+        "first": "Rh1+",
+        "defenses": [
+          [
+            "Kg2",
+            "Qh3#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go depth 3",
+      "rep": 1,
+      "slot": 2,
+      "role": "candidato",
+      "game": 129,
+      "kind": "depth",
+      "bestmove": "d1f3",
+      "depth": 3,
+      "nodes": 8739,
+      "ns": 7717000,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 208",
+      "completeNodes": 8739,
+      "extraNodes": 0,
+      "completeMs": 7,
+      "ms": 7,
+      "san": "Qf3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go nodes 64233",
+      "rep": 1,
+      "slot": 1,
+      "role": "candidato",
+      "game": 4,
+      "kind": "nodes",
+      "bestmove": "d8d3",
+      "depth": 5,
+      "nodes": 64233,
+      "ns": 71294600,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -291",
+      "completeNodes": 55908,
+      "extraNodes": 8325,
+      "completeMs": 62,
+      "ms": 71,
+      "san": "Qd3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go nodes 64233",
+      "rep": 1,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 4,
+      "kind": "nodes",
+      "bestmove": "e6f6",
+      "depth": 3,
+      "nodes": 64233,
+      "ns": 60049600,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 171",
+      "completeNodes": 7873,
+      "extraNodes": 56360,
+      "completeMs": 7,
+      "ms": 59,
+      "san": "Kf6",
+      "threat": {
+        "first": "Bc7+",
+        "defenses": [
+          [
+            "Bf5",
+            "Qxf5#"
+          ],
+          [
+            "Ke6",
+            "Qf5#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go nodes 61220",
+      "rep": 1,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 122,
+      "kind": "nodes",
+      "bestmove": "e7e8",
+      "depth": 3,
+      "nodes": 61220,
+      "ns": 47314700,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 216",
+      "completeNodes": 11083,
+      "extraNodes": 50137,
+      "completeMs": 8,
+      "ms": 47,
+      "san": "Qe8",
+      "threat": {
+        "first": "Rh8+",
+        "defenses": [
+          [
+            "Kg7",
+            "Qh6#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go nodes 61220",
+      "rep": 1,
+      "slot": 2,
+      "role": "candidato",
+      "game": 122,
+      "kind": "nodes",
+      "bestmove": "e5f3",
+      "depth": 5,
+      "nodes": 61220,
+      "ns": 53226800,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -509",
+      "completeNodes": 38889,
+      "extraNodes": 22331,
+      "completeMs": 34,
+      "ms": 53,
+      "san": "Nf3+",
+      "threat": null
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go nodes 70471",
+      "rep": 1,
+      "slot": 1,
+      "role": "candidato",
+      "game": 129,
+      "kind": "nodes",
+      "bestmove": "d1f3",
+      "depth": 3,
+      "nodes": 70471,
+      "ns": 63717500,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 208",
+      "completeNodes": 8739,
+      "extraNodes": 61732,
+      "completeMs": 7,
+      "ms": 63,
+      "san": "Qf3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go nodes 70471",
+      "rep": 1,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 129,
+      "kind": "nodes",
+      "bestmove": "b6b7",
+      "depth": 3,
+      "nodes": 70471,
+      "ns": 52515900,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 386",
+      "completeNodes": 4447,
+      "extraNodes": 66024,
+      "completeMs": 3,
+      "ms": 52,
+      "san": "b7",
+      "threat": {
+        "first": "Rh1+",
+        "defenses": [
+          [
+            "Kg2",
+            "Qh3#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go wtime 1267 btime 1527 winc 20 binc 20",
+      "rep": 1,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 4,
+      "kind": "clock",
+      "bestmove": "e6f6",
+      "depth": 3,
+      "nodes": 64115,
+      "ns": 61136000,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 171",
+      "completeNodes": 7873,
+      "extraNodes": 56242,
+      "completeMs": 7,
+      "ms": 61,
+      "san": "Kf6",
+      "threat": {
+        "first": "Bc7+",
+        "defenses": [
+          [
+            "Bf5",
+            "Qxf5#"
+          ],
+          [
+            "Ke6",
+            "Qf5#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go wtime 1267 btime 1527 winc 20 binc 20",
+      "rep": 1,
+      "slot": 2,
+      "role": "candidato",
+      "game": 4,
+      "kind": "clock",
+      "bestmove": "d8d3",
+      "depth": 4,
+      "nodes": 52399,
+      "ns": 61104300,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -228",
+      "completeNodes": 42786,
+      "extraNodes": 9613,
+      "completeMs": 51,
+      "ms": 61,
+      "san": "Qd3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go wtime 454 btime 1176 winc 20 binc 20",
+      "rep": 1,
+      "slot": 1,
+      "role": "candidato",
+      "game": 122,
+      "kind": "clock",
+      "bestmove": "e5f3",
+      "depth": 5,
+      "nodes": 56221,
+      "ns": 49081800,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -509",
+      "completeNodes": 38889,
+      "extraNodes": 17332,
+      "completeMs": 34,
+      "ms": 49,
+      "san": "Nf3+",
+      "threat": null
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go wtime 454 btime 1176 winc 20 binc 20",
+      "rep": 1,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 122,
+      "kind": "clock",
+      "bestmove": "e7e8",
+      "depth": 3,
+      "nodes": 61670,
+      "ns": 49077900,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 216",
+      "completeNodes": 11083,
+      "extraNodes": 50587,
+      "completeMs": 8,
+      "ms": 49,
+      "san": "Qe8",
+      "threat": {
+        "first": "Rh8+",
+        "defenses": [
+          [
+            "Kg7",
+            "Qh6#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go wtime 1336 btime 810 winc 20 binc 20",
+      "rep": 1,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 129,
+      "kind": "clock",
+      "bestmove": "b6b7",
+      "depth": 3,
+      "nodes": 70944,
+      "ns": 54085700,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 386",
+      "completeNodes": 4447,
+      "extraNodes": 66497,
+      "completeMs": 3,
+      "ms": 54,
+      "san": "b7",
+      "threat": {
+        "first": "Rh1+",
+        "defenses": [
+          [
+            "Kg2",
+            "Qh3#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go wtime 1336 btime 810 winc 20 binc 20",
+      "rep": 1,
+      "slot": 2,
+      "role": "candidato",
+      "game": 129,
+      "kind": "clock",
+      "bestmove": "d1f3",
+      "depth": 3,
+      "nodes": 58080,
+      "ns": 54084100,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 208",
+      "completeNodes": 8739,
+      "extraNodes": 49341,
+      "completeMs": 8,
+      "ms": 54,
+      "san": "Qf3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go wtime 1267 btime 1527 winc 20 binc 20",
+      "rep": 2,
+      "slot": 1,
+      "role": "candidato",
+      "game": 4,
+      "kind": "clock",
+      "bestmove": "d8d3",
+      "depth": 4,
+      "nodes": 52053,
+      "ns": 61171000,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -228",
+      "completeNodes": 42786,
+      "extraNodes": 9267,
+      "completeMs": 51,
+      "ms": 61,
+      "san": "Qd3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go wtime 1267 btime 1527 winc 20 binc 20",
+      "rep": 2,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 4,
+      "kind": "clock",
+      "bestmove": "e6f6",
+      "depth": 3,
+      "nodes": 62854,
+      "ns": 61096900,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 171",
+      "completeNodes": 7873,
+      "extraNodes": 54981,
+      "completeMs": 7,
+      "ms": 61,
+      "san": "Kf6",
+      "threat": {
+        "first": "Bc7+",
+        "defenses": [
+          [
+            "Bf5",
+            "Qxf5#"
+          ],
+          [
+            "Ke6",
+            "Qf5#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go wtime 454 btime 1176 winc 20 binc 20",
+      "rep": 2,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 122,
+      "kind": "clock",
+      "bestmove": "e7e8",
+      "depth": 3,
+      "nodes": 62229,
+      "ns": 49058800,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 216",
+      "completeNodes": 11083,
+      "extraNodes": 51146,
+      "completeMs": 8,
+      "ms": 49,
+      "san": "Qe8",
+      "threat": {
+        "first": "Rh8+",
+        "defenses": [
+          [
+            "Kg7",
+            "Qh6#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go wtime 454 btime 1176 winc 20 binc 20",
+      "rep": 2,
+      "slot": 2,
+      "role": "candidato",
+      "game": 122,
+      "kind": "clock",
+      "bestmove": "e5f3",
+      "depth": 5,
+      "nodes": 55112,
+      "ns": 49073900,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -509",
+      "completeNodes": 38889,
+      "extraNodes": 16223,
+      "completeMs": 35,
+      "ms": 49,
+      "san": "Nf3+",
+      "threat": null
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go wtime 1336 btime 810 winc 20 binc 20",
+      "rep": 2,
+      "slot": 1,
+      "role": "candidato",
+      "game": 129,
+      "kind": "clock",
+      "bestmove": "d1f3",
+      "depth": 3,
+      "nodes": 58526,
+      "ns": 54096400,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 208",
+      "completeNodes": 8739,
+      "extraNodes": 49787,
+      "completeMs": 7,
+      "ms": 54,
+      "san": "Qf3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go wtime 1336 btime 810 winc 20 binc 20",
+      "rep": 2,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 129,
+      "kind": "clock",
+      "bestmove": "b6b7",
+      "depth": 3,
+      "nodes": 71276,
+      "ns": 54088000,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 386",
+      "completeNodes": 4447,
+      "extraNodes": 66829,
+      "completeMs": 3,
+      "ms": 54,
+      "san": "b7",
+      "threat": {
+        "first": "Rh1+",
+        "defenses": [
+          [
+            "Kg2",
+            "Qh3#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go wtime 1267 btime 1527 winc 20 binc 20",
+      "rep": 3,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 4,
+      "kind": "clock",
+      "bestmove": "e6f6",
+      "depth": 3,
+      "nodes": 63068,
+      "ns": 61119000,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 171",
+      "completeNodes": 7873,
+      "extraNodes": 55195,
+      "completeMs": 7,
+      "ms": 61,
+      "san": "Kf6",
+      "threat": {
+        "first": "Bc7+",
+        "defenses": [
+          [
+            "Bf5",
+            "Qxf5#"
+          ],
+          [
+            "Ke6",
+            "Qf5#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-4",
+      "go": "go wtime 1267 btime 1527 winc 20 binc 20",
+      "rep": 3,
+      "slot": 2,
+      "role": "candidato",
+      "game": 4,
+      "kind": "clock",
+      "bestmove": "d8d3",
+      "depth": 4,
+      "nodes": 51914,
+      "ns": 61076700,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -228",
+      "completeNodes": 42786,
+      "extraNodes": 9128,
+      "completeMs": 51,
+      "ms": 61,
+      "san": "Qd3",
+      "threat": null
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go wtime 454 btime 1176 winc 20 binc 20",
+      "rep": 3,
+      "slot": 1,
+      "role": "candidato",
+      "game": 122,
+      "kind": "clock",
+      "bestmove": "e5f3",
+      "depth": 5,
+      "nodes": 55370,
+      "ns": 49073600,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp -509",
+      "completeNodes": 38889,
+      "extraNodes": 16481,
+      "completeMs": 35,
+      "ms": 49,
+      "san": "Nf3+",
+      "threat": null
+    },
+    {
+      "id": "P04-05-122",
+      "go": "go wtime 454 btime 1176 winc 20 binc 20",
+      "rep": 3,
+      "slot": 2,
+      "role": "riferimento",
+      "game": 122,
+      "kind": "clock",
+      "bestmove": "e7e8",
+      "depth": 3,
+      "nodes": 61272,
+      "ns": 49089300,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 216",
+      "completeNodes": 11083,
+      "extraNodes": 50189,
+      "completeMs": 8,
+      "ms": 49,
+      "san": "Qe8",
+      "threat": {
+        "first": "Rh8+",
+        "defenses": [
+          [
+            "Kg7",
+            "Qh6#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go wtime 1336 btime 810 winc 20 binc 20",
+      "rep": 3,
+      "slot": 1,
+      "role": "riferimento",
+      "game": 129,
+      "kind": "clock",
+      "bestmove": "b6b7",
+      "depth": 3,
+      "nodes": 71252,
+      "ns": 54103200,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 386",
+      "completeNodes": 4447,
+      "extraNodes": 66805,
+      "completeMs": 3,
+      "ms": 54,
+      "san": "b7",
+      "threat": {
+        "first": "Rh1+",
+        "defenses": [
+          [
+            "Kg2",
+            "Qh3#"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "P04-05-129",
+      "go": "go wtime 1336 btime 810 winc 20 binc 20",
+      "rep": 3,
+      "slot": 2,
+      "role": "candidato",
+      "game": 129,
+      "kind": "clock",
+      "bestmove": "d1f3",
+      "depth": 3,
+      "nodes": 58047,
+      "ns": 54065800,
+      "reserve": false,
+      "overrun": false,
+      "score": "cp 208",
+      "completeNodes": 8739,
+      "extraNodes": 49308,
+      "completeMs": 8,
+      "ms": 54,
+      "san": "Qf3",
+      "threat": null
+    }
+  ],
+  "cost": 11.502817330405213,
+  "within": false,
+  "blocks": [
+    {
+      "go": "go nodes 65536",
+      "n": 800,
+      "changed": 10,
+      "changedRoots": 5,
+      "tactics": 400,
+      "both": 352,
+      "riferimento": {
+        "ns": 37310107400,
+        "nodes": 52428800,
+        "minNodes": 65536,
+        "maxNodes": 65536,
+        "depth": 5.1825,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 61.9427,
+        "meanMs": 46.63763425,
+        "agreements": 352
+      },
+      "candidato": {
+        "ns": 41601820900,
+        "nodes": 52428800,
+        "minNodes": 65536,
+        "maxNodes": 65536,
+        "depth": 5.195,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 71.435,
+        "meanMs": 52.002276125,
+        "agreements": 354
+      },
+      "rounds": [
+        {
+          "n": 400,
+          "changed": 5,
+          "changedRoots": 5,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18670889300,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.1825,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 61.9427,
+            "meanMs": 46.67722325,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 20830358600,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.195,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 71.435,
+            "meanMs": 52.0758965,
+            "agreements": 177
+          }
+        },
+        {
+          "n": 400,
+          "changed": 5,
+          "changedRoots": 5,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18639218100,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.1825,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 61.0792,
+            "meanMs": 46.59804525,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 20771462300,
+            "nodes": 26214400,
+            "minNodes": 65536,
+            "maxNodes": 65536,
+            "depth": 5.195,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 71.0581,
+            "meanMs": 51.92865575,
+            "agreements": 177
+          }
+        }
+      ],
+      "ordinary": {
+        "n": 400,
+        "changed": 8,
+        "changedRoots": 4,
+        "tactics": 0,
+        "both": 0,
+        "riferimento": {
+          "ns": 19352937400,
+          "nodes": 26214400,
+          "minNodes": 65536,
+          "maxNodes": 65536,
+          "depth": 4.51,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 61.9427,
+          "meanMs": 48.3823435,
+          "agreements": 0
+        },
+        "candidato": {
+          "ns": 21816534800,
+          "nodes": 26214400,
+          "minNodes": 65536,
+          "maxNodes": 65536,
+          "depth": 4.52,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 71.435,
+          "meanMs": 54.541337,
+          "agreements": 0
+        }
+      },
+      "tactical": {
+        "n": 400,
+        "changed": 2,
+        "changedRoots": 1,
+        "tactics": 400,
+        "both": 352,
+        "riferimento": {
+          "ns": 17957170000,
+          "nodes": 26214400,
+          "minNodes": 65536,
+          "maxNodes": 65536,
+          "depth": 5.855,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 57.3923,
+          "meanMs": 44.892925,
+          "agreements": 352
+        },
+        "candidato": {
+          "ns": 19785286100,
+          "nodes": 26214400,
+          "minNodes": 65536,
+          "maxNodes": 65536,
+          "depth": 5.87,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 69.2741,
+          "meanMs": 49.46321525,
+          "agreements": 354
+        }
+      },
+      "lost": [],
+      "gained": [
+        {
+          "id": "0Swc1",
+          "rep": 1,
+          "solution": "h5h4",
+          "riferimento": "e5f6",
+          "candidato": "h5h4"
+        },
+        {
+          "id": "0Swc1",
+          "rep": 2,
+          "solution": "h5h4",
+          "riferimento": "e5f6",
+          "candidato": "h5h4"
+        }
+      ],
+      "lossesBoth": [],
+      "gainsBoth": [
+        "0Swc1"
+      ]
+    },
+    {
+      "go": "go movetime 50",
+      "n": 800,
+      "changed": 19,
+      "changedRoots": 10,
+      "tactics": 400,
+      "both": 352,
+      "riferimento": {
+        "ns": 37640480500,
+        "nodes": 52126800,
+        "minNodes": 49282,
+        "maxNodes": 100873,
+        "depth": 5.18375,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 47.2863,
+        "meanMs": 47.050600625,
+        "agreements": 352
+      },
+      "candidato": {
+        "ns": 37641261500,
+        "nodes": 47063163,
+        "minNodes": 43083,
+        "maxNodes": 92635,
+        "depth": 5.1125,
+        "reserves": 0,
+        "overruns": 0,
+        "maxMs": 47.1204,
+        "meanMs": 47.051576875,
+        "agreements": 354
+      },
+      "rounds": [
+        {
+          "n": 400,
+          "changed": 10,
+          "changedRoots": 10,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18820308600,
+            "nodes": 26046469,
+            "minNodes": 49469,
+            "maxNodes": 99257,
+            "depth": 5.185,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.2133,
+            "meanMs": 47.0507715,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 18820712600,
+            "nodes": 23511887,
+            "minNodes": 43083,
+            "maxNodes": 89010,
+            "depth": 5.1125,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.1204,
+            "meanMs": 47.0517815,
+            "agreements": 177
+          }
+        },
+        {
+          "n": 400,
+          "changed": 9,
+          "changedRoots": 9,
+          "tactics": 200,
+          "both": 176,
+          "riferimento": {
+            "ns": 18820171900,
+            "nodes": 26080331,
+            "minNodes": 49282,
+            "maxNodes": 100873,
+            "depth": 5.1825,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.2863,
+            "meanMs": 47.05042975,
+            "agreements": 176
+          },
+          "candidato": {
+            "ns": 18820548900,
+            "nodes": 23551276,
+            "minNodes": 43190,
+            "maxNodes": 92635,
+            "depth": 5.1125,
+            "reserves": 0,
+            "overruns": 0,
+            "maxMs": 47.0966,
+            "meanMs": 47.05137225,
+            "agreements": 177
+          }
+        }
+      ],
+      "ordinary": {
+        "n": 400,
+        "changed": 15,
+        "changedRoots": 8,
+        "tactics": 0,
+        "both": 0,
+        "riferimento": {
+          "ns": 18821360000,
+          "nodes": 24996175,
+          "minNodes": 49282,
+          "maxNodes": 78130,
+          "depth": 4.495,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 47.2863,
+          "meanMs": 47.0534,
+          "agreements": 0
+        },
+        "candidato": {
+          "ns": 18822038400,
+          "nodes": 22281366,
+          "minNodes": 43083,
+          "maxNodes": 71876,
+          "depth": 4.4,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 47.1112,
+          "meanMs": 47.055096,
+          "agreements": 0
+        }
+      },
+      "tactical": {
+        "n": 400,
+        "changed": 4,
+        "changedRoots": 2,
+        "tactics": 400,
+        "both": 352,
+        "riferimento": {
+          "ns": 18819120500,
+          "nodes": 27130625,
+          "minNodes": 52181,
+          "maxNodes": 100873,
+          "depth": 5.8725,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 47.1253,
+          "meanMs": 47.04780125,
+          "agreements": 352
+        },
+        "candidato": {
+          "ns": 18819223100,
+          "nodes": 24781797,
+          "minNodes": 43873,
+          "maxNodes": 92635,
+          "depth": 5.825,
+          "reserves": 0,
+          "overruns": 0,
+          "maxMs": 47.1204,
+          "meanMs": 47.04805775,
+          "agreements": 354
+        }
+      },
+      "lost": [],
+      "gained": [
+        {
+          "id": "0Swc1",
+          "rep": 1,
+          "solution": "h5h4",
+          "riferimento": "e5f6",
+          "candidato": "h5h4"
+        },
+        {
+          "id": "0Swc1",
+          "rep": 2,
+          "solution": "h5h4",
+          "riferimento": "e5f6",
+          "candidato": "h5h4"
+        }
+      ],
+      "lossesBoth": [],
+      "gainsBoth": [
+        "0Swc1"
+      ]
+    }
+  ]
+}

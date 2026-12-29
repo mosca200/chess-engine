@@ -1,0 +1,87 @@
+> @'
+import assert from 'node:assert/strict'
+import {gunzipSync} from 'node:zlib'
+import {readFileSync as file} from 'node:fs'
+const root='ricerca/runs/'
+const here=root+'P02-08/'
+const read=f=>JSON.parse(file(here+f))
+const raw=f=>gunzipSync(file(f)).toString().trim().split('\n').map(s=>JSON.parse(s))
+const rows=raw(here+'misure.jsonl.gz'), stats=read('risultati.json')
+assert.equal(rows.length,3234)
+const games=[4,122,129]
+const plies=[30,56,45]
+const original=raw(root+'P04-05/eventi.jsonl.gz')
+for(const [i,id] of games.entries()){
+ const ev=original.filter(e=>e.game===id)
+ let moves=[...ev[0].opening],prev=ev[0]
+ for(const e of ev.slice(1)){
+  if(e.ply===plies[i])break
+  moves.push(e.move)
+  prev=e
+ }
+ const list=rows.filter(r=>r.key.id==='P04-05-'+id)
+ assert.equal(list.length,10)
+ for(const r of list){
+  assert.equal(r.req.position,'position startpos moves '+moves.join(' '))
+  if(r.req.go.startsWith('go wtime'))assert.equal(r.req.go,'go wtime '+prev.wtime+' btime '+prev.btime+' winc 20 binc 20')
+ }
+}
+const data=rows.slice(34)
+const names=['riferimento','candidato']
+const history=JSON.parse(file(root+'P02-06/calendario.json'))
+assert.deepEqual(data.map(r=>r.key),history.slice(0,3200))
+const totals=[]
+for(const [j,go] of ['go nodes 65536','go movetime 50'].entries()){
+ for(const role of names){
+  const block=data.filter(r=>r.key.role===role&&r.req.go===go)
+  assert.equal(block.length,800)
+  let ns=0n,depth=0,over=0,reserve=0
+  for(const {raw} of block){
+   const last=raw.lines.filter(s=>s.startsWith('info depth ')).at(-1)
+   const d=last?+last.split(' ')[2]:0
+   if(!d)reserve++
+   if(last)assert.equal(last.split(' ').at(-1),raw.lines.at(-1).split(' ')[1])
+   if(!j)assert(raw.lines.at(-2).startsWith('info string total nodes 65536 '))
+   ns+=BigInt(raw.ns)
+   depth+=d
+   if(j&&raw.ns>50000000)over++
+  }
+  const m=stats.blocks[j][role]
+  assert.deepEqual([ns,depth/800,over,reserve],[BigInt(m.ns),m.depth,m.overruns,m.reserves])
+  if(!j)totals.push(ns)
+ }
+}
+assert.equal(stats.within,10n*totals[1]<=11n*totals[0])
+console.log('Storie e orologi dagli eventi, calendario, tempi, profondita, riserve e sforamenti verificati')
+console.log('Nanosecondi',totals,'entro soglia',stats.within)
+'@ | node --input-type=module
+Storie e orologi dagli eventi, calendario, tempi, profondita, riserve e sforamenti verificati
+Nanosecondi [ 37310107400n, 41601820900n ] entro soglia false
+uscita 0
+
+> @'
+import assert from 'node:assert/strict'
+import {readFileSync as file} from 'node:fs'
+import {gunzipSync} from 'node:zlib'
+import {Chess} from './ricerca/qualita/base.mjs'
+const dir='ricerca/runs/P02-08/'
+const cases=JSON.parse(file(dir+'casi.json'))
+for(const c of cases){
+ const b=new Chess()
+ for(const move of c.moves)b.move(move)
+ const {tail}=c.original
+ for(const m of tail.slice(0,3))b.move(m,{strict:true})
+ const win=b.moves({verbose:true}).find(m=>m.san===tail[3])
+ assert(!b.inCheck()&&!b.isGameOver()&&win&&!win.captured&&!win.promotion)
+ console.log('Partita',c.game,tail.join(' '),'prima del matto',b.fen())
+ b.move(win)
+ assert(b.isCheckmate()&&!b.moves().length)
+}
+const raw=gunzipSync(file(dir+'misure.jsonl.gz')).toString()
+console.log('Grezzi, righe',raw.trimEnd().split('\n').length)
+'@ | node --input-type=module
+Partita 4 Kf6 Bc7+ Ke6 Qf5# prima del matto rnbq1b1r/ppB1p1p1/2p1k1Bp/7Q/8/2p5/PPP2RpP/R5K1 w - - 8 17
+Partita 122 Qe8 Rh8+ Kg7 Qh6# prima del matto 4qr1R/5pk1/4n1p1/rpp1n3/p7/B1P4Q/P1B3PP/5RK1 w - - 8 30
+Partita 129 b7 Rh1+ Kg2 Qh3# prima del matto r1bk4/1P5q/p2p4/2pPbPp1/4PP2/2NB4/1P3RK1/R2Q3r b - - 2 24
+Grezzi, righe 3234
+uscita 0
