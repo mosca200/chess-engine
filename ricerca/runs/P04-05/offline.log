@@ -1,0 +1,194 @@
+> $ErrorActionPreference='Stop'
+if (Test-Path -LiteralPath '..\offline') {throw 'Destinazione occupata'}
+git clone --quiet --no-hardlinks --single-branch --branch esperimenti/p04-05 . ..\offline
+if ($LASTEXITCODE) {throw 'Clone'}
+Copy-Item -Recurse -LiteralPath 'laboratorio/tattica/node_modules' -Destination '..\offline\laboratorio\tattica\node_modules'
+Write-Output 'Copia separata con sole dipendenze Node locali'
+Copia separata con sole dipendenze Node locali
+uscita 0
+
+> $ErrorActionPreference='Stop'
+git rev-parse HEAD
+if ((git rev-parse HEAD) -ne '39ad6887e85f1fe45e691b49c4657d3d183c63ee') {throw 'Commit diverso'}
+git status -sb
+if (git status --porcelain) {throw 'Clone modificato'}
+if ((Test-Path -LiteralPath 'ricerca/build') -or (Test-Path -LiteralPath 'ricerca/.tools')) {throw 'Build presente'}
+if (Get-ChildItem -LiteralPath . -Filter '*.exe' -Recurse -Force -File) {throw 'Eseguibile presente'}
+Write-Output 'Nessun eseguibile o build'
+node --version
+node -p "require('./laboratorio/tattica/node_modules/chess.js/package.json').version"
+39ad6887e85f1fe45e691b49c4657d3d183c63ee
+## esperimenti/p04-05...origin/esperimenti/p04-05
+Nessun eseguibile o build
+v24.19.0
+1.4.0
+uscita 0
+
+> node --test ricerca/esterno/aperture.test.mjs ricerca/esterno/eco.test.mjs ricerca/esterno/statistiche.test.mjs
+✔ rotazione in ordine di comparsa, salto degli scarti e code esaurite (0.7871ms)
+✔ ordine motori, opzioni separate e confronto fisso (0.9467ms)
+✔ sei blocchi completi, righe esatte, radici non terminali e disgiunte dai prefissi (9294.7039ms)
+✔ ogni prefisso ECO dalla prima mossa, anche oltre una lacuna del catalogo (21.0772ms)
+✔ ECO storici, comprese le riserve, le linee mai giocate e le continuazioni reali (2231.2852ms)
+✔ sei blocchi da 16 famiglie, schede dal lato di Andrea e coppie (7.4278ms)
+✔ bootstrap con reinserimento, seme e ranghi da uno senza interpolazione (11.4414ms)
+✔ vantaggio solo per intervalli non degeneri strettamente da un lato del 50% (10.5325ms)
+✔ rifiuto di coppie e serie incomplete, estese, mescolate o incoerenti (6.0957ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9444.5851
+uscita 0
+
+> node ricerca/esterno/aperture.mjs verifica
+verifica 96 linee, blocchi 6 famiglie 16
+Orbite storiche 176523 continuazioni di addestramento 16000
+Radici distinte 96 collisioni 0 consecutive 0
+Codici esclusi 174 selezionati 85
+Codici per famiglia [
+  [ 'benonidefense', 'A71', 'A63', 'A65', 'A72', 'A61', 'A67' ],
+  [ 'carokanndefense', 'B18', 'B17', 'B18', 'B17', 'B18', 'B17' ],
+  [ 'catalanopening', 'E08', 'E05', 'E03', 'E09', 'E07', 'E08' ],
+  [ 'dutchdefense', 'A83', 'A95', 'A86', 'A89', 'A99', 'A97' ],
+  [ 'englishopening', 'A14', 'A26', 'A36', 'A28', 'A38', 'A16' ],
+  [ 'frenchdefense', 'C12', 'C13', 'C19', 'C08', 'C14', 'C04' ],
+  [ 'grunfelddefense', 'D91', 'D79', 'D74', 'D92', 'D96', 'D83' ],
+  [ 'italiangame', 'C57', 'C51', 'C52', 'C58', 'C56', 'C57' ],
+  [ 'kingsgambit', 'C37', 'C38', 'C37', 'C38', 'C37', 'C38' ],
+  [ 'kingsindiandefense', 'E83', 'E93', 'E81', 'E96', 'E63', 'E62' ],
+  [ 'nimzoindiandefense', 'E33', 'E41', 'E39', 'E43', 'E23', 'E25' ],
+  [ 'queensgambit', 'D09', 'D64', 'D52', 'D07', 'D56', 'D24' ],
+  [ 'queensindiandefense', 'E17', 'E16', 'E18', 'E19', 'E13', 'E17' ],
+  [ 'ruylopez', 'C84', 'C67', 'C80', 'C78', 'C74', 'C88' ],
+  [ 'siciliandefense', 'B62', 'B74', 'B56', 'B64', 'B31', 'B42' ],
+  [ 'slavdefense', 'D45', 'D16', 'D19', 'D48', 'D49', 'D43' ]
+]
+Impronte {
+  'aperture.json': '3d3f7606784b42ad64d184ae71860103668d37e2ee7f0491e43b83dbbf79866c',
+  'aperture.pgn': '20d0cdf0fffa8094f930ea2e7aea60724e0089ff7ba0046f7d324c808fab98cb',
+  'comandi.md': 'bd52f071c7d53a8e3e58a59ee59fa58fd0649b5add65b9410b73f3c26cbe89d9',
+  'esclusioni.json': '316df7fe3f125769a61afe370a381d015128cfe17ab5a448a9d988fc4a425ae3',
+  'identita.log': '7db3ec7df9e2db85f06536d61d9f995741340e3ca9a6ea6255f2ca615d897068',
+  'piano.json': 'c7025233976a6d2c76b57638abb6e3749bee9002b3a816aefc8fa8b9c2bd3abc',
+  'separazione.json': 'b67a20caa9cf6f1da9a199581389781dbf72f39a31fe83f7ddf51e0ef6534bc2'
+}
+uscita 0
+
+> node ricerca/esterno/rapporto.mjs verifica
+verifica offline, impronte verificate 22
+PGN 192 V/P/S 51 8 133 punti 55
+Risultato % 28.645833333333332 IC 95% [ 21.875, 35.416666666666664 ] confronto vantaggio di Stockfish
+Ranghi [ 250, 9750 ] mezzi punti [ 84, 136 ] campioni 10000
+Coppie per punteggio [ 50, 2, 31, 6, 7 ] riepiloghi 48
+Finali {
+  '50 mosse': 3,
+  matto: 184,
+  'triplice ripetizione': 4,
+  'materiale insufficiente': 1
+} mosse 18016 avvisi PV 4315
+Durata ms 934684.9417 residuo minimo ms 107 fine completed
+uscita 0
+
+> node --test ricerca/esterno/uci.test.mjs
+✔ tracce UCI distinte e avvisi riscontrati sulle varianti di Stockfish (408.308ms)
+✔ rifiuta impostazioni UCI sbagliate o assegnate al motore sbagliato (114.8202ms)
+✔ rifiuta comandi di ponder e avvisi di altra natura (95.9422ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 933.4048
+uscita 0
+
+> node ricerca/esterno/diagnosi.mjs
+Sconfitte con matto inevitabile all’ultima decisione 133 con mossa unica 80
+Decisione precedente, difese contro matto entro due mosse [
+  {
+    "id": 4,
+    "fen": "rnbq1b1r/pp2p1p1/2p1k1Bp/7Q/5B2/2p5/PPP2RpP/R5K1 b - - 5 15",
+    "tail": [
+      "Kf6",
+      "Bc7+",
+      "Ke6",
+      "Qf5#"
+    ],
+    "replies": [
+      "Bf5",
+      "Ke6"
+    ],
+    "alternatives": 23,
+    "escapes": [
+      "Qd5",
+      "Qd3",
+      "Qd1+",
+      "Qa5"
+    ]
+  },
+  {
+    "id": 122,
+    "fen": "5rk1/4qp1R/4n1p1/rpp1n3/p7/B1P4Q/P1B3PP/5RK1 b - - 5 28",
+    "tail": [
+      "Qe8",
+      "Rh8+",
+      "Kg7",
+      "Qh6#"
+    ],
+    "replies": [
+      "Kg7"
+    ],
+    "alternatives": 34,
+    "escapes": [
+      "Qf6",
+      "Qh4",
+      "f6",
+      "f5",
+      "Nf4",
+      "Nf3+"
+    ]
+  },
+  {
+    "id": 129,
+    "fen": "r1bk4/7q/pP1p4/2pPbPpr/4PP2/2NB4/1P3R2/R2Q2K1 w - - 1 23",
+    "tail": [
+      "b7",
+      "Rh1+",
+      "Kg2",
+      "Qh3#"
+    ],
+    "replies": [
+      "Kg2"
+    ],
+    "alternatives": 45,
+    "escapes": [
+      "Rf3",
+      "Rg2",
+      "Rh2",
+      "Rf1",
+      "Re2",
+      "Rd2",
+      "Rc2",
+      "Qf3",
+      "Qg4",
+      "Qxh5",
+      "Kg2",
+      "Kf1"
+    ]
+  }
+]
+uscita 0
+
+> git status -sb
+if (git status --porcelain) {throw 'File modificati'}
+git diff --exit-code HEAD
+if ($LASTEXITCODE) {throw 'Differenze'}
+Write-Output 'Ricalcolo senza modifiche'
+## esperimenti/p04-05...origin/esperimenti/p04-05
+Ricalcolo senza modifiche
+uscita 0

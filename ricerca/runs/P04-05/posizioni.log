@@ -1,0 +1,37 @@
+> @'
+import assert from 'node:assert/strict'
+import {gunzipSync} from 'node:zlib'
+import {readFileSync as file} from 'node:fs'
+import {parsePgn} from './ricerca/passati/partite.mjs'
+const dir='ricerca/runs/P04-05/'
+const pgn=file(dir+'partite.pgn','utf8').trim().split(/\n\n(?=\[Event ")/)
+const report=JSON.parse(file(dir+'risultati.json'))
+let game=0,ply,last,go,info,n=0,depth3=0,seen=[]
+for(const line of gunzipSync(file(dir+'arbitro.log.gz')).toString().replaceAll('\r','').split('\n')){
+ if(line.endsWith('Andrea <--- ucinewgame')) game++
+ if(!line.includes(' Andrea '))continue
+ if(line.includes('Andrea <--- position startpos moves ')){
+   ply=line.split(' startpos moves ')[1].split(' ').length+1
+   last=go=info=null
+ }
+ if(line.includes('Andrea <--- go '))go=line.split('<--- ')[1]
+ if(line.includes('Andrea ---> info depth '))last=line.split('---> ')[1]
+ if(line.includes('Andrea ---> info string total '))info=line.split('---> ')[1]
+ if(!line.includes('Andrea ---> bestmove '))continue
+ n++
+ if(last?.startsWith('info depth 3 '))depth3++
+ if(![4,122,129].includes(game)||ply!==report.games[game-1].plies-3)continue
+ const move=line.split(' bestmove ')[1]
+ assert.equal(last.split(' pv ')[1].split(' ')[0],move)
+ seen.push(game)
+ console.log(game,ply,parsePgn(pgn[game-1]).moves.at(-4),go,last,info)
+}
+assert.deepEqual(seen,[4,122,129])
+assert.equal(n,report.audit.uci.Andrea.moves)
+console.log('Ricerche Andrea',n,'ultima profondita dichiarata 3',depth3)
+'@ | node --input-type=module
+4 30 { san: 'Kf6', note: '+1.71/3 0.061s, tl=1.486s' } go wtime 1267 btime 1527 winc 20 binc 20 info depth 3 score cp 171 nodes 7873 time 7 pv e6f6 info string total nodes 64233 qnodes 63576 time 61 tthits 1652 ttbytes 125829120 peakbytes 131702784 mode PVS probes 883 researches 28 evaluations 52109 decisions 3 open 0 questions 0 interrupted 0
+122 56 { san: 'Qe8', note: '+2.16/3 0.049s, tl=1.147s' } go wtime 454 btime 1176 winc 20 binc 20 info depth 3 score cp 216 nodes 11083 time 9 pv e7e8 info string total nodes 61220 qnodes 59620 time 49 tthits 2525 ttbytes 125829120 peakbytes 132071424 mode PVS probes 1319 researches 37 evaluations 49984 decisions 3 open 0 questions 0 interrupted 0
+129 45 { san: 'b7', note: '+3.86/3 0.054s, tl=1.302s' } go wtime 1336 btime 810 winc 20 binc 20 info depth 3 score cp 386 nodes 4447 time 3 pv b6b7 info string total nodes 70471 qnodes 68367 time 54 tthits 2962 ttbytes 125829120 peakbytes 132071424 mode PVS probes 1091 researches 32 evaluations 63200 decisions 3 open 0 questions 0 interrupted 0
+Ricerche Andrea 8988 ultima profondita dichiarata 3 94
+uscita 0

@@ -1,3 +1,16 @@
+# P04-05 · Andrea contro Stockfish 19 a forza limitata
+
+**29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)
+
+Ramo `esperimenti/p04-05` dalla base approvata con il bonus per i pedoni passati. Invariati mandato, motori, pesi, test e archivi precedenti. Il nuovo codice di campionamento, acquisizione, verifica e analisi è in [esterno](esterno). Nessuna integrazione in `main`.
+
+- [Calendario](runs/P04-05/aperture.json) da 96 radici distinte, 85 codici ECO e 16 famiglie. Esclusi 174 codici incontrati in prefissi di catalogo riconoscibili e controllate 176.523 classi di posizioni storiche.
+- [Unica serie](runs/P04-05/serie.json) con Andrea `725989f` contro Stockfish 19 a `UCI_Elo=1800`, 2 s + 20 ms, 934,685 s. Andrea ottiene **51 vittorie, 8 patte e 133 sconfitte, 55 punti su 192 (28,646%)**. Bianco 37/96, Nero 18/96. [Intervallo al 95%](runs/P04-05/risultati.md) da 21,875% a 35,417% su 10.000 ricampionamenti per famiglia.
+- Nessun carico concorrente rilevato, errore grave o esclusione. Verificati 4.315 avvisi di divergenza fra variante e mossa scelta da Stockfish e sei tag ECO diversi dal calendario. Tutte le mosse di libro coincidono. PGN, eventi, log UCI e orologi concordano.
+- [Ricalcolo offline](runs/P04-05/offline.log) su clone separato senza motori, 12 test superati e 22 impronte verificate. [Riscontro indipendente](runs/P04-05/riscontro.log) dei 10.000 totali e tre casi in cui Andrea poteva evitare un matto entro due mosse avversarie. L’esito oltre quell’orizzonte resta aperto.
+
+Confronto esplorativo escluso dalla prova finale di superiorità. Nessuna stima di Elo assoluto. Nessuna seconda serie avviata.
+
 # P04-04 · Replica indipendente del bonus per i pedoni passati
 
 **29 dicembre 2026. Replica positiva, in attesa di riesame.** [Mandato c8bc839](https://github.com/mosca200/chess-engine/blob/c8bc8396048f2eb82204abf9e059c3f67a2fb06d/ORCHESTRATORE.md) · [Preregistrazione 55b182a](https://github.com/mosca200/chess-engine/commit/55b182a096427d404e6caac25d06c4679be7a2d4) · [Rapporto](runs/P04-04/RAPPORTO.md) · [Guida](README.md#p04-04--replica-indipendente-del-bonus-per-i-pedoni-passati)

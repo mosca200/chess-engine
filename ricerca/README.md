@@ -22,6 +22,24 @@ Il [registro di build](build-tools/provenienza.mjs) in `ricerca/build/provenienz
 
 La suite esegue in serie regole, confronto indipendente con chess.js, minimax, interruzioni, protocollo, PGN e [test dei moduli](tests/modules). Anche con `NDEBUG` i controlli restano attivi. Al primo errore l'uscita è diversa da zero. Ogni esecuzione crea una nuova cartella in `ricerca/runs`, con ID UTC o `-Id` esplicito, copia del registro, `verifica.json`, misure e log. Il banco associa un ID preciso alla prova.
 
+### P04-05 · Andrea contro Stockfish 19 a forza limitata
+
+Il [rapporto](runs/P04-05/RAPPORTO.md) presenta l’unica serie da 96 coppie a 2 s + 20 ms per mossa. Andrea ottiene **55/192 (28,646%)** contro Stockfish 19 con `UCI_Elo=1800`. L’intervallo al 95% dal 21,875% al 35,417% indica un vantaggio di Stockfish a questa impostazione. Il campione è esplorativo e non stima l’Elo assoluto.
+
+[Calendario](runs/P04-05/aperture.pgn) · [174 codici ECO esclusi](runs/P04-05/esclusioni.json) · [Punteggi per colore e famiglia](runs/P04-05/risultati.md) · [Partite](runs/P04-05/partite.pgn) · [Controlli sui grezzi](runs/P04-05/riscontro.log)
+
+Per [riprodurre i risultati](runs/P04-05/offline.log) dal ramo `esperimenti/p04-05` usare Node.js 24.19.0 con chess.js 1.4.0 già installato in `laboratorio/tattica`. Dalla radice del repository eseguire i comandi seguenti. Funzionano senza motori, NNUE o collegamento di rete.
+
+```powershell
+node --test ricerca/esterno/aperture.test.mjs ricerca/esterno/eco.test.mjs ricerca/esterno/statistiche.test.mjs
+node ricerca/esterno/aperture.mjs verifica
+node ricerca/esterno/rapporto.mjs verifica
+node --test ricerca/esterno/uci.test.mjs
+node ricerca/esterno/diagnosi.mjs
+```
+
+La verifica rilegge l’archivio e confronta i 10.000 campioni. L’ultimo comando verifica le difese contro i matti brevi descritti nel rapporto. Il [piano](runs/P04-05/piano.json) e la [procedura di acquisizione](runs/P04-05/comandi.md) documentano una serie già conclusa.
+
 ### P04-04 · Replica indipendente del bonus per i pedoni passati
 
 Il [rapporto della replica](runs/P04-04/RAPPORTO.md) descrive l’unica serie di 288 coppie su nove famiglie nuove. Il [calendario](runs/P04-04/aperture.json) distingue i prefissi di catalogo dalle continuazioni aggiunte. Il [piano](runs/P04-04/piano.json) fissa l’ordine delle famiglie e l’unico criterio di decisione. Sono disponibili [tabelle per colore e famiglia](runs/P04-04/risultati.md) e [10.000 campioni bootstrap](runs/P04-04/bootstrap.csv).
