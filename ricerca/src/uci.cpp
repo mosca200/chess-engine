@@ -1,6 +1,7 @@
 #include "engine/evaluation.hpp"
 #include "uci/session.hpp"
 #include "engine/selector.hpp"
+#include "engine/allocation.hpp"
 
 #include <iostream>
 #include <stdexcept>
@@ -36,6 +37,15 @@ int main(int argc, char** argv) {
             }
         }
         if (next == argc) chess::uci::serve(std::cin, std::cout);
+        else if (argc == next + 2 && std::string_view(argv[next]) == "--forecast")
+            chess::AllocationModel(argv[next+1]).batch(std::cin,std::cout);
+        else if (next == 3 && argc == 4 && std::string_view(argv[3]) == "--heuristic")
+            chess::uci::allocate(std::cin,std::cout,nullptr,false);
+        else if (next == 3 && argc == 5 && (std::string_view(argv[3]) == "--allocate" ||
+                                           std::string_view(argv[3]) == "--advise")) {
+            const chess::AllocationModel model(argv[4]);
+            chess::uci::allocate(std::cin,std::cout,&model,std::string_view(argv[3])=="--advise");
+        }
         else if (argc == next + 2 && std::string_view(argv[next]) == "--predict")
             chess::Advisor(argv[next+1]).batch(std::cin, std::cout);
         else if (next == 3 && argc == 5 && std::string_view(argv[next]) == "--priority") {

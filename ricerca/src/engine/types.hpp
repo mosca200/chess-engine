@@ -60,6 +60,7 @@ enum class ProfileMode { Off, Summary, Detail };
 enum class Halt { None, Nodes, Deadline, Stop, Safety };
 
 struct Priority;
+struct Allocation;
 struct Limits {
     int depth = MaxDepth;
     std::uint64_t nodes = std::numeric_limits<std::uint64_t>::max();
@@ -70,6 +71,7 @@ struct Limits {
     ProfileMode profile = ProfileMode::Off;
     Clock::time_point (*clock)(std::uint64_t nodes) = nullptr;  // Per le prove di scadenza.
     Priority* priority = nullptr;
+    Allocation* allocation = nullptr;
 };
 
 struct Report {
