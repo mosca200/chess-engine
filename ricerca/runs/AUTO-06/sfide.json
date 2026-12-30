@@ -1,0 +1,3845 @@
+[
+  {
+    "i": 1,
+    "genitore": "C",
+    "scelta": "D13",
+    "sfida": {
+      "n": 32,
+      "vinte": 8,
+      "patte": 7,
+      "perse": 17,
+      "punti": 11.5,
+      "percentuale": 35.9375,
+      "identiche": 0,
+      "divergenti": 16,
+      "comuni": 37,
+      "mediana": 2,
+      "minimo": 0,
+      "massimo": 10,
+      "puntiIdentiche": 0,
+      "puntiDivergenti": 11.5,
+      "coppie": [
+        {
+          "apertura": 1,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            1,
+            2
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "d2d4",
+              "d8h4",
+              "e1e2",
+              "d7d6",
+              "g1f3",
+              "g8f6",
+              "f3h4",
+              "g7g5",
+              "h4f3"
+            ],
+            "genitore": "h7h6",
+            "variante": "h8g8"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 2,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            3,
+            4
+          ],
+          "comuni": 5,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "f1c4",
+              "d5f6",
+              "b1c3",
+              "d6e5",
+              "d4e5",
+              "d8d1",
+              "c3d1",
+              "f6g4"
+            ],
+            "genitore": "f2f4",
+            "variante": "c1f4"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 3,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            5,
+            6
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "e7e6",
+              "b1c3",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "e2e3",
+              "b8d7",
+              "f3e5",
+              "d8e7",
+              "e5f3",
+              "d5c4",
+              "f1c4"
+            ],
+            "genitore": "b7b5",
+            "variante": "e7b4"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 4,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            7,
+            8
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "e2e3",
+              "e7e6",
+              "b2b3",
+              "c7c5",
+              "c1b2",
+              "b8c6",
+              "b1d2",
+              "b7b6",
+              "g2g3"
+            ],
+            "genitore": "f8d6",
+            "variante": "h8g8"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 5,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            9,
+            10
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "c2c4",
+              "d5b6",
+              "c4c5",
+              "b6d5",
+              "d2d4",
+              "d7d6"
+            ],
+            "genitore": "b1c3",
+            "variante": "a2a3"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 6,
+          "famiglia": "viennagame",
+          "libro": 13,
+          "id": [
+            11,
+            12
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "g7g5",
+              "h2h4",
+              "g5g4",
+              "f3g5",
+              "d7d5",
+              "e4d5",
+              "c6d4"
+            ],
+            "genitore": "a2a4",
+            "variante": "d2d3"
+          },
+          "punti": 1,
+          "esiti": [
+            "1/2-1/2",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 7,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            13,
+            14
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "g8f6",
+              "g1f3",
+              "g7g6",
+              "c1g5",
+              "f8g7",
+              "b1d2",
+              "d7d5",
+              "e2e3",
+              "e8g8",
+              "f1e2",
+              "e7e5",
+              "d4e5"
+            ],
+            "genitore": "b8c6",
+            "variante": "c7c5"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "1/2-1/2",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 8,
+          "famiglia": "slavdefense",
+          "libro": 12,
+          "id": [
+            15,
+            16
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "a7a6",
+              "e2e3",
+              "c8f5",
+              "f3e5",
+              "e7e6",
+              "g2g4",
+              "f5g6"
+            ],
+            "genitore": "g4g5",
+            "variante": "a2a3"
+          },
+          "punti": 1,
+          "esiti": [
+            "1/2-1/2",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 9,
+          "famiglia": "alekhinedefense",
+          "libro": 10,
+          "id": [
+            17,
+            18
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "b8c6",
+              "f1b5",
+              "a7a6"
+            ],
+            "genitore": "c2c4",
+            "variante": "b5c6"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 10,
+          "famiglia": "viennagame",
+          "libro": 14,
+          "id": [
+            19,
+            20
+          ],
+          "comuni": 10,
+          "identica": false,
+          "prima": {
+            "ply": 25,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "g7g5",
+              "f1c4",
+              "g5g4",
+              "e1g1",
+              "g4f3",
+              "d1f3",
+              "d8f6",
+              "c3b5",
+              "f8d6",
+              "d2d3",
+              "c6d4",
+              "b5d6",
+              "c7d6",
+              "f3d1",
+              "f4f3",
+              "g2f3",
+              "g8e7"
+            ],
+            "genitore": "a2a4",
+            "variante": "c2c3"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 11,
+          "famiglia": "queenspawngame",
+          "libro": 14,
+          "id": [
+            21,
+            22
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "b8d7",
+              "b1d2",
+              "f8d6",
+              "f1d3",
+              "a7a6"
+            ],
+            "genitore": "e3e4",
+            "variante": "a2a3"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 12,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            23,
+            24
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "e2e3",
+              "c8f5",
+              "c4d5",
+              "c6d5",
+              "b1c3",
+              "b8c6",
+              "f1b5",
+              "a7a6",
+              "b5c6",
+              "b7c6",
+              "f3e5"
+            ],
+            "genitore": "d8c8",
+            "variante": "f5d7"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 13,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            25,
+            26
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "b8c6",
+              "f1b5",
+              "a7a6",
+              "b5c6",
+              "b7c6"
+            ],
+            "genitore": "f3e5",
+            "variante": "d1a4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 14,
+          "famiglia": "viennagame",
+          "libro": 11,
+          "id": [
+            27,
+            28
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f1c4",
+              "f8c5",
+              "d1g4",
+              "d8f6",
+              "c3d5",
+              "d7d6",
+              "d2d4",
+              "c5b4",
+              "c2c3",
+              "c8g4",
+              "d5f6"
+            ],
+            "genitore": "g8f6",
+            "variante": "g7f6"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 15,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            29,
+            30
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 10,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "b1c3",
+              "d7d5",
+              "e4e5",
+              "f6d7",
+              "e5e6",
+              "f7e6",
+              "g2g4"
+            ],
+            "genitore": "c7c5",
+            "variante": "h8g8"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 16,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            31,
+            32
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "b1c3",
+              "g8f6",
+              "e2e3",
+              "e7e6",
+              "g1f3",
+              "b8d7",
+              "f1d3",
+              "f8d6",
+              "e1g1",
+              "e8g8",
+              "c4c5",
+              "d6e7"
+            ],
+            "genitore": "e3e4",
+            "variante": "a2a3"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "i": 2,
+    "genitore": "C",
+    "scelta": "D23",
+    "sfida": {
+      "n": 32,
+      "vinte": 10,
+      "patte": 3,
+      "perse": 19,
+      "punti": 11.5,
+      "percentuale": 35.9375,
+      "identiche": 0,
+      "divergenti": 16,
+      "comuni": 29,
+      "mediana": 1,
+      "minimo": 0,
+      "massimo": 6,
+      "puntiIdentiche": 0,
+      "puntiDivergenti": 11.5,
+      "coppie": [
+        {
+          "apertura": 1,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            1,
+            2
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "c4d5",
+              "c6d5",
+              "b1c3",
+              "g8f6",
+              "g1f3",
+              "b8c6",
+              "c1f4",
+              "c8f5",
+              "f3e5",
+              "e7e6"
+            ],
+            "genitore": "e2e3",
+            "variante": "d1a4"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1/2-1/2",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 2,
+          "famiglia": "alekhinedefense",
+          "libro": 10,
+          "id": [
+            3,
+            4
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "d6e5",
+              "b1c3",
+              "d5f6",
+              "d4e5",
+              "d8d1",
+              "c3d1"
+            ],
+            "genitore": "f6d7",
+            "variante": "f6e4"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 3,
+          "famiglia": "viennagame",
+          "libro": 10,
+          "id": [
+            5,
+            6
+          ],
+          "comuni": 5,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "f8e7",
+              "e4e5",
+              "h7h6",
+              "d2d4",
+              "g7g5",
+              "d4d5",
+              "c6a5",
+              "a2a3"
+            ],
+            "genitore": "g5g4",
+            "variante": "c7c5"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 4,
+          "famiglia": "queenspawngame",
+          "libro": 11,
+          "id": [
+            7,
+            8
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 12,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1f4",
+              "c7c5",
+              "e2e3",
+              "b8c6",
+              "b1d2",
+              "b7b6",
+              "g2g3"
+            ],
+            "genitore": "a7a5",
+            "variante": "c5d4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 5,
+          "famiglia": "slavdefense",
+          "libro": 12,
+          "id": [
+            9,
+            10
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 13,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "g2g3",
+              "d5c4",
+              "f1g2",
+              "g7g6",
+              "b1c3",
+              "f8g7"
+            ],
+            "genitore": "b2b3",
+            "variante": "f3h4"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 6,
+          "famiglia": "queenspawngame",
+          "libro": 11,
+          "id": [
+            11,
+            12
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 13,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "g8f6",
+              "g1f3",
+              "g7g6",
+              "b1c3",
+              "d7d5",
+              "c1f4",
+              "f8g7",
+              "d1d2",
+              "b8c6",
+              "g2g3",
+              "f6e4"
+            ],
+            "genitore": "d2d3",
+            "variante": "d2e3"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 7,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            13,
+            14
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f2f4",
+              "d7d5",
+              "f4e5",
+              "f6e4",
+              "d1f3",
+              "f7f5",
+              "f1c4",
+              "f8c5",
+              "c4d5",
+              "e4f2",
+              "c3a4",
+              "c5d4"
+            ],
+            "genitore": "c2c3",
+            "variante": "d5b7"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 8,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            15,
+            16
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "c2c4",
+              "d5b6",
+              "a2a4",
+              "a7a6",
+              "b1c3",
+              "d7d6"
+            ],
+            "genitore": "g1f3",
+            "variante": "d2d4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 9,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            17,
+            18
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "g8f6",
+              "g1f3",
+              "g7g6",
+              "b1c3",
+              "d7d5",
+              "c1f4",
+              "f8g7",
+              "e2e3",
+              "e8g8",
+              "f1e2",
+              "e7e5",
+              "d4e5"
+            ],
+            "genitore": "f6d7",
+            "variante": "f6h5"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "1/2-1/2",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 10,
+          "famiglia": "viennagame",
+          "libro": 10,
+          "id": [
+            19,
+            20
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "g2g3",
+              "d7d5",
+              "e4d5",
+              "c7c6",
+              "g1f3",
+              "g7g5",
+              "d5c6",
+              "b8c6",
+              "f3g5"
+            ],
+            "genitore": "h7h6",
+            "variante": "f8c5"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "0-1",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 11,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            21,
+            22
+          ],
+          "comuni": 6,
+          "identica": false,
+          "prima": {
+            "ply": 20,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "e2e4",
+              "b7b5",
+              "e4e5",
+              "c6c5",
+              "d4d5",
+              "b5b4",
+              "e5f6",
+              "b4c3",
+              "b2c3",
+              "g7f6",
+              "f1c4"
+            ],
+            "genitore": "c8f5",
+            "variante": "d8c7"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 12,
+          "famiglia": "alekhinedefense",
+          "libro": 11,
+          "id": [
+            23,
+            24
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "c8g4",
+              "h2h3",
+              "g4f3",
+              "d1f3",
+              "d6e5",
+              "d4e5"
+            ],
+            "genitore": "b8c6",
+            "variante": "d5b4"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 13,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            25,
+            26
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "g2g3",
+              "f8c5",
+              "f1g2",
+              "h7h5",
+              "g1f3",
+              "h5h4",
+              "d2d4",
+              "g8f6",
+              "d4c5",
+              "h4h3",
+              "g2f1"
+            ],
+            "genitore": "b7b6",
+            "variante": "d7d6"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 14,
+          "famiglia": "queenspawngame",
+          "libro": 11,
+          "id": [
+            27,
+            28
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 12,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "b8d7",
+              "f1d3",
+              "c7c5",
+              "b1c3"
+            ],
+            "genitore": "c5c4",
+            "variante": "h7h6"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 15,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            29,
+            30
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c2c4",
+              "c7c6",
+              "b1c3",
+              "e7e6",
+              "e2e3",
+              "f6e4",
+              "f1d3",
+              "f7f5",
+              "g2g3",
+              "e4f6"
+            ],
+            "genitore": "a2a4",
+            "variante": "c4d5"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 16,
+          "famiglia": "alekhinedefense",
+          "libro": 12,
+          "id": [
+            31,
+            32
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "c2c4",
+              "d5b6",
+              "f2f4",
+              "c8f5",
+              "b1c3",
+              "d6d5",
+              "c4c5"
+            ],
+            "genitore": "b6d7",
+            "variante": "b6c4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "i": 3,
+    "genitore": "C",
+    "scelta": "D33",
+    "sfida": {
+      "n": 32,
+      "vinte": 13,
+      "patte": 6,
+      "perse": 13,
+      "punti": 16,
+      "percentuale": 50,
+      "identiche": 0,
+      "divergenti": 16,
+      "comuni": 29,
+      "mediana": 1,
+      "minimo": 0,
+      "massimo": 5,
+      "puntiIdentiche": 0,
+      "puntiDivergenti": 16,
+      "coppie": [
+        {
+          "apertura": 1,
+          "famiglia": "alekhinedefense",
+          "libro": 8,
+          "id": [
+            1,
+            2
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 10,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "c2c4",
+              "d5f4",
+              "d2d4",
+              "d7d5",
+              "c1f4"
+            ],
+            "genitore": "c8e6",
+            "variante": "d5c4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 2,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            3,
+            4
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "e7e6",
+              "c1g5",
+              "h7h6",
+              "g5h4",
+              "g7g5",
+              "f3g5",
+              "h6g5",
+              "h4g5",
+              "d5c4",
+              "e2e4"
+            ],
+            "genitore": "h8g8",
+            "variante": "f8e7"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 3,
+          "famiglia": "viennagame",
+          "libro": 13,
+          "id": [
+            5,
+            6
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f1c4",
+              "f6e4",
+              "d1h5",
+              "e4d6",
+              "c4b3",
+              "b8c6",
+              "d2d4",
+              "e5d4",
+              "b3c4",
+              "d6c4"
+            ],
+            "genitore": "c3d5",
+            "variante": "c3b5"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 4,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            7,
+            8
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "b8d7",
+              "d1c2",
+              "b7b6",
+              "h2h4"
+            ],
+            "genitore": "a7a5",
+            "variante": "f8e7"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 5,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            9,
+            10
+          ],
+          "comuni": 5,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "d2d4",
+              "d8h4",
+              "e1e2",
+              "g7g5",
+              "g2g3",
+              "d7d5",
+              "g3h4",
+              "d5e4",
+              "c3e4",
+              "c8f5",
+              "f1g2"
+            ],
+            "genitore": "e8c8",
+            "variante": "f5e4"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "1/2-1/2",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 6,
+          "famiglia": "alekhinedefense",
+          "libro": 11,
+          "id": [
+            11,
+            12
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 13,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "f1c4",
+              "d5b6",
+              "c4b3",
+              "c7c5",
+              "d2d3",
+              "d7d6",
+              "d3d4",
+              "c5c4"
+            ],
+            "genitore": "g1f3",
+            "variante": "c1f4"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "0-1",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 7,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            13,
+            14
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "b1d2",
+              "b8c6",
+              "c2c3",
+              "f8e7",
+              "d1e2",
+              "h7h6",
+              "g5f6",
+              "g7f6"
+            ],
+            "genitore": "d4c5",
+            "variante": "e1c1"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 8,
+          "famiglia": "slavdefense",
+          "libro": 12,
+          "id": [
+            15,
+            16
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "a2a4",
+              "b8a6",
+              "e2e4",
+              "e7e5",
+              "f3e5"
+            ],
+            "genitore": "f8b4",
+            "variante": "c8e6"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "0-1",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 9,
+          "famiglia": "viennagame",
+          "libro": 14,
+          "id": [
+            17,
+            18
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "g7g5",
+              "h2h4",
+              "g5g4",
+              "f3g5",
+              "d7d6",
+              "d2d4",
+              "g8f6",
+              "f1c4",
+              "d6d5"
+            ],
+            "genitore": "e4d5",
+            "variante": "c4d5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 10,
+          "famiglia": "queenspawngame",
+          "libro": 11,
+          "id": [
+            19,
+            20
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 12,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "c7c5",
+              "e2e3",
+              "g8f6",
+              "b1d2",
+              "e7e6",
+              "b2b3",
+              "b7b6",
+              "g2g3"
+            ],
+            "genitore": "b8d7",
+            "variante": "f8d6"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 11,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            21,
+            22
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "b1c3",
+              "d7d5",
+              "d2d3",
+              "d5e4",
+              "c1g5",
+              "e7e6",
+              "g1f3",
+              "e4f3"
+            ],
+            "genitore": "g2f3",
+            "variante": "d1f3"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 12,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            23,
+            24
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "e7e6",
+              "b1c3",
+              "c7c6",
+              "e2e4",
+              "d5e4",
+              "c3e4",
+              "f8b4",
+              "e4c3",
+              "g8f6",
+              "g1f3",
+              "f6e4",
+              "d1c2"
+            ],
+            "genitore": "d8a5",
+            "variante": "f7f5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 13,
+          "famiglia": "alekhinedefense",
+          "libro": 11,
+          "id": [
+            25,
+            26
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 13,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "c2c4",
+              "d5b6",
+              "f2f4",
+              "d6d5",
+              "b1c3",
+              "d5c4"
+            ],
+            "genitore": "g1f3",
+            "variante": "b2b3"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 14,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            27,
+            28
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "g2g3",
+              "c7c6",
+              "f1g2",
+              "c8g4",
+              "e1g1",
+              "b8d7",
+              "c2c4",
+              "e7e6",
+              "b1c3",
+              "d5c4",
+              "h2h3",
+              "g4f3"
+            ],
+            "genitore": "g2f3",
+            "variante": "e2f3"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 15,
+          "famiglia": "viennagame",
+          "libro": 11,
+          "id": [
+            29,
+            30
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 12,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "g7g5",
+              "d2d4",
+              "g8f6",
+              "e4e5"
+            ],
+            "genitore": "g5g4",
+            "variante": "f6g4"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 16,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            31,
+            32
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1f4",
+              "c7c5",
+              "e2e3",
+              "b8c6",
+              "b1d2",
+              "e7e6",
+              "c2c3",
+              "f8e7",
+              "f4g5",
+              "h7h6",
+              "g5f6",
+              "g7f6"
+            ],
+            "genitore": "d4c5",
+            "variante": "h2h4"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "1/2-1/2",
+            "1-0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "i": 4,
+    "genitore": "C",
+    "scelta": "D41",
+    "sfida": {
+      "n": 32,
+      "vinte": 13,
+      "patte": 3,
+      "perse": 16,
+      "punti": 14.5,
+      "percentuale": 45.3125,
+      "identiche": 0,
+      "divergenti": 16,
+      "comuni": 71,
+      "mediana": 3,
+      "minimo": 0,
+      "massimo": 25,
+      "puntiIdentiche": 0,
+      "puntiDivergenti": 14.5,
+      "coppie": [
+        {
+          "apertura": 1,
+          "famiglia": "queenspawngame",
+          "libro": 11,
+          "id": [
+            1,
+            2
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 13,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "g8f6",
+              "g1f3",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "f1d3",
+              "d7d5",
+              "c2c3",
+              "b8c6",
+              "d3b5",
+              "a7a6"
+            ],
+            "genitore": "b5e2",
+            "variante": "b5c6"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 2,
+          "famiglia": "viennagame",
+          "libro": 11,
+          "id": [
+            3,
+            4
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f1c4",
+              "g8f6",
+              "f2f4",
+              "f6e4",
+              "g1f3",
+              "e4f6",
+              "e1g1",
+              "e5f4",
+              "d2d4",
+              "d7d5",
+              "c4b3"
+            ],
+            "genitore": "f8d6",
+            "variante": "g7g5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 3,
+          "famiglia": "alekhinedefense",
+          "libro": 10,
+          "id": [
+            5,
+            6
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "d5b6",
+              "e5d6",
+              "c7d6"
+            ],
+            "genitore": "b1c3",
+            "variante": "c1e3"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 4,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            7,
+            8
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "b1c3",
+              "g8f6",
+              "e2e3",
+              "e7e6",
+              "g1f3",
+              "b8d7",
+              "f1d3",
+              "f8b4",
+              "d1c2",
+              "c6c5",
+              "a2a3"
+            ],
+            "genitore": "d8a5",
+            "variante": "b4c3"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 5,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            9,
+            10
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f2f4",
+              "d7d5",
+              "f4e5",
+              "f6e4",
+              "g1f3",
+              "f8e7",
+              "d2d4",
+              "e4f6",
+              "e5f6",
+              "g7f6"
+            ],
+            "genitore": "c1e3",
+            "variante": "f1d3"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 6,
+          "famiglia": "queenspawngame",
+          "libro": 10,
+          "id": [
+            11,
+            12
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "c7c6",
+              "c1g5",
+              "h7h6",
+              "g5h4",
+              "d8b6",
+              "b1c3",
+              "g8f6",
+              "c3a4",
+              "b6d8",
+              "h4f6"
+            ],
+            "genitore": "e7f6",
+            "variante": "g7f6"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 7,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            13,
+            14
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "a2a4",
+              "c8f5",
+              "f3h4",
+              "e7e5",
+              "h4f3",
+              "e5d4"
+            ],
+            "genitore": "f3d4",
+            "variante": "d1d4"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 8,
+          "famiglia": "alekhinedefense",
+          "libro": 12,
+          "id": [
+            15,
+            16
+          ],
+          "comuni": 5,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "c8g4",
+              "f1e2",
+              "c7c6",
+              "b1c3",
+              "d5f6",
+              "e5f6",
+              "g7f6",
+              "h2h3",
+              "g4e6",
+              "c1e3"
+            ],
+            "genitore": "b8d7",
+            "variante": "a7a5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 9,
+          "famiglia": "alekhinedefense",
+          "libro": 14,
+          "id": [
+            17,
+            18
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "c2c4",
+              "d5b6",
+              "c4c5",
+              "b6d5",
+              "f1c4",
+              "e7e6",
+              "b1c3",
+              "d7d6",
+              "d2d4",
+              "d5f6",
+              "e5f6",
+              "g7f6",
+              "c1e3"
+            ],
+            "genitore": "b8d7",
+            "variante": "d6c5"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 10,
+          "famiglia": "viennagame",
+          "libro": 13,
+          "id": [
+            19,
+            20
+          ],
+          "comuni": 25,
+          "identica": false,
+          "prima": {
+            "ply": 39,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f2f4",
+              "d7d5",
+              "f4e5",
+              "f6e4",
+              "d1f3",
+              "f7f5",
+              "d2d4",
+              "e4f6",
+              "c1g5",
+              "h7h6",
+              "g5h4",
+              "g7g5",
+              "e5f6",
+              "g5h4",
+              "f3h5",
+              "e8d7",
+              "h5f7",
+              "d7c6",
+              "f1b5",
+              "c6b6",
+              "c3d5",
+              "b6a5",
+              "f7c7",
+              "d8c7",
+              "d5c7",
+              "a7a6",
+              "c7a8",
+              "a6b5",
+              "c2c3",
+              "b8d7",
+              "b2b4",
+              "a5a4",
+              "g1f3",
+              "a4a3"
+            ],
+            "genitore": "f6f7",
+            "variante": "a8c7"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 11,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            21,
+            22
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "e2e3",
+              "e7e6",
+              "b2b3",
+              "c7c5",
+              "c1b2",
+              "b8c6",
+              "f1b5",
+              "a7a6",
+              "b5d3"
+            ],
+            "genitore": "h7h5",
+            "variante": "f8d6"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "0-1",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 12,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            23,
+            24
+          ],
+          "comuni": 10,
+          "identica": false,
+          "prima": {
+            "ply": 24,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "g2g3",
+              "c8g4",
+              "f1g2",
+              "e7e6",
+              "e1g1",
+              "f8e7",
+              "f1e1",
+              "g4f3",
+              "g2f3",
+              "d5c4",
+              "c1e3",
+              "f6d5",
+              "b1c3",
+              "b8d7",
+              "c3d5",
+              "c6d5",
+              "h2h4"
+            ],
+            "genitore": "h7h5",
+            "variante": "a7a5"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 13,
+          "famiglia": "viennagame",
+          "libro": 10,
+          "id": [
+            25,
+            26
+          ],
+          "comuni": 5,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f1c4",
+              "f8c5",
+              "g1e2",
+              "b7b5",
+              "c4b3",
+              "d7d6",
+              "d2d4",
+              "e5d4",
+              "e2d4",
+              "c5d4",
+              "d1d4"
+            ],
+            "genitore": "c7c5",
+            "variante": "b8c6"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 14,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            27,
+            28
+          ],
+          "comuni": 7,
+          "identica": false,
+          "prima": {
+            "ply": 21,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "e7e6",
+              "c1g5",
+              "d5c4",
+              "e2e4",
+              "e6e5",
+              "d4e5",
+              "d8d1",
+              "a1d1",
+              "f6d7",
+              "f1c4",
+              "f7f6",
+              "e5f6",
+              "g7f6"
+            ],
+            "genitore": "g5e3",
+            "variante": "g5f4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 15,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            29,
+            30
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "b8c6",
+              "f1d3",
+              "f8d6",
+              "e1g1",
+              "c5c4",
+              "d3e2",
+              "h7h6"
+            ],
+            "genitore": "g5f4",
+            "variante": "g5f6"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 16,
+          "famiglia": "alekhinedefense",
+          "libro": 13,
+          "id": [
+            31,
+            32
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "c2c4",
+              "d5b6",
+              "g1f3",
+              "c8g4",
+              "f1e2",
+              "b8c6",
+              "b1c3"
+            ],
+            "genitore": "g4f3",
+            "variante": "d6e5"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "i": 5,
+    "genitore": "C",
+    "scelta": "D51",
+    "sfida": {
+      "n": 32,
+      "vinte": 18,
+      "patte": 3,
+      "perse": 11,
+      "punti": 19.5,
+      "percentuale": 60.9375,
+      "identiche": 0,
+      "divergenti": 16,
+      "comuni": 40,
+      "mediana": 2,
+      "minimo": 0,
+      "massimo": 8,
+      "puntiIdentiche": 0,
+      "puntiDivergenti": 19.5,
+      "coppie": [
+        {
+          "apertura": 1,
+          "famiglia": "alekhinedefense",
+          "libro": 10,
+          "id": [
+            1,
+            2
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "g7g6",
+              "b1c3",
+              "d5f6",
+              "e5f6",
+              "e7f6",
+              "c1e3"
+            ],
+            "genitore": "b8c6",
+            "variante": "c8f5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 2,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            3,
+            4
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "d2d4",
+              "d8h4",
+              "e1e2",
+              "b7b6",
+              "g2g3",
+              "d7d5",
+              "g3h4",
+              "d5e4",
+              "c3e4",
+              "f7f5"
+            ],
+            "genitore": "e4c3",
+            "variante": "e4f2"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 3,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            5,
+            6
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "b1c3",
+              "g8f6",
+              "e2e3",
+              "e7e6",
+              "g1f3",
+              "b8d7",
+              "f1d3",
+              "f8e7",
+              "e1g1",
+              "e8g8",
+              "a2a4",
+              "a7a5"
+            ],
+            "genitore": "e3e4",
+            "variante": "h2h4"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 4,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            7,
+            8
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "b1d2",
+              "f8e7",
+              "c2c3",
+              "b8d7",
+              "e2e3",
+              "e8g8",
+              "f1e2",
+              "h7h6",
+              "g5f6",
+              "g7f6"
+            ],
+            "genitore": "a2a4",
+            "variante": "a2a3"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 5,
+          "famiglia": "viennagame",
+          "libro": 12,
+          "id": [
+            9,
+            10
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "d2d4",
+              "d8h4",
+              "e1e2",
+              "d7d5",
+              "e4d5",
+              "g8f6",
+              "g1f3"
+            ],
+            "genitore": "h4h6",
+            "variante": "h4g4"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 6,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            11,
+            12
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "a2a4",
+              "c8f5",
+              "f3e5",
+              "e7e6",
+              "e5f3",
+              "g7g5",
+              "c1g5",
+              "f8b4"
+            ],
+            "genitore": "f3e5",
+            "variante": "e2e4"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 7,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            13,
+            14
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 10,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "c2c4",
+              "d5b6",
+              "b2b3",
+              "d7d5",
+              "b1c3"
+            ],
+            "genitore": "c8e6",
+            "variante": "d5c4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 8,
+          "famiglia": "queenspawngame",
+          "libro": 10,
+          "id": [
+            15,
+            16
+          ],
+          "comuni": 7,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "g8f6",
+              "g1f3",
+              "g7g6",
+              "b1c3",
+              "d7d5",
+              "c1f4",
+              "f8g7",
+              "e2e4",
+              "e7e5",
+              "d4e5",
+              "f6e4",
+              "d1d5",
+              "e4c3",
+              "d5d8",
+              "e8d8",
+              "b2c3"
+            ],
+            "genitore": "c8e6",
+            "variante": "b8c6"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 9,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            17,
+            18
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "g8f6",
+              "g1f3",
+              "e7e6",
+              "c1g5",
+              "d7d5",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "d8b6",
+              "f1d3",
+              "b8c6",
+              "b2b3",
+              "h7h6"
+            ],
+            "genitore": "g5f6",
+            "variante": "g5f4"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 10,
+          "famiglia": "alekhinedefense",
+          "libro": 12,
+          "id": [
+            19,
+            20
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "c2c4",
+              "d5b6",
+              "f2f4",
+              "g7g6",
+              "b1c3",
+              "d6d5",
+              "c4c5",
+              "b6c4"
+            ],
+            "genitore": "g1f3",
+            "variante": "f1c4"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 11,
+          "famiglia": "viennagame",
+          "libro": 9,
+          "id": [
+            21,
+            22
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "g8f6",
+              "d2d4",
+              "f8b4"
+            ],
+            "genitore": "e4e5",
+            "variante": "d1e2"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 12,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            23,
+            24
+          ],
+          "comuni": 8,
+          "identica": false,
+          "prima": {
+            "ply": 22,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "a2a4",
+              "c8f5",
+              "e2e3",
+              "e7e6",
+              "g2g3",
+              "b7b5",
+              "a4b5",
+              "c6b5",
+              "c3b5",
+              "f8b4",
+              "c1d2",
+              "b4d2",
+              "f3d2"
+            ],
+            "genitore": "b8c6",
+            "variante": "a7a6"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 13,
+          "famiglia": "viennagame",
+          "libro": 10,
+          "id": [
+            25,
+            26
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 11,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "f8c5",
+              "f4e5",
+              "d7d6",
+              "d2d4",
+              "g8f6"
+            ],
+            "genitore": "d4c5",
+            "variante": "e5f6"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 14,
+          "famiglia": "alekhinedefense",
+          "libro": 12,
+          "id": [
+            27,
+            28
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 13,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "c2c4",
+              "d5b6",
+              "f2f4",
+              "g7g5",
+              "h2h4",
+              "g5g4"
+            ],
+            "genitore": "c1e3",
+            "variante": "a2a4"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 15,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            29,
+            30
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 16,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "e7e6",
+              "b1c3",
+              "c7c6",
+              "e2e4",
+              "d5e4",
+              "c3e4",
+              "f8b4",
+              "c1d2",
+              "b4e7",
+              "g1f3",
+              "f7f5",
+              "e4c5"
+            ],
+            "genitore": "b7b6",
+            "variante": "e7c5"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 16,
+          "famiglia": "queenspawngame",
+          "libro": 13,
+          "id": [
+            31,
+            32
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "b8d7",
+              "b1d2",
+              "b7b6",
+              "g2g3",
+              "h7h6",
+              "g5f6",
+              "g7f6"
+            ],
+            "genitore": "a2a4",
+            "variante": "a2a3"
+          },
+          "punti": 1.5,
+          "esiti": [
+            "1-0",
+            "1/2-1/2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "i": 6,
+    "genitore": "D51",
+    "scelta": "D61",
+    "sfida": {
+      "n": 32,
+      "vinte": 10,
+      "patte": 7,
+      "perse": 15,
+      "punti": 13.5,
+      "percentuale": 42.1875,
+      "identiche": 0,
+      "divergenti": 16,
+      "comuni": 53,
+      "mediana": 3,
+      "minimo": 0,
+      "massimo": 15,
+      "puntiIdentiche": 0,
+      "puntiDivergenti": 13.5,
+      "coppie": [
+        {
+          "apertura": 1,
+          "famiglia": "alekhinedefense",
+          "libro": 13,
+          "id": [
+            1,
+            2
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "c2c4",
+              "d5b6",
+              "c4c5",
+              "b6d5",
+              "f1c4",
+              "e7e6",
+              "b1c3",
+              "d5f6",
+              "g1f3"
+            ],
+            "genitore": "f6d5",
+            "variante": "f6g4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 2,
+          "famiglia": "viennagame",
+          "libro": 13,
+          "id": [
+            3,
+            4
+          ],
+          "comuni": 6,
+          "identica": false,
+          "prima": {
+            "ply": 20,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "g2g3",
+              "f8c5",
+              "f1g2",
+              "b8c6",
+              "g1e2",
+              "d7d5",
+              "e4d5",
+              "d8d5",
+              "d2d4",
+              "d5g2",
+              "h1g1",
+              "g2h2",
+              "d4c5",
+              "c6d4",
+              "e1d2"
+            ],
+            "genitore": "c8g4",
+            "variante": "d4f3"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 3,
+          "famiglia": "slavdefense",
+          "libro": 12,
+          "id": [
+            5,
+            6
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "a2a4",
+              "e7e6",
+              "g2g3",
+              "g7g6",
+              "e2e3"
+            ],
+            "genitore": "b7b5",
+            "variante": "d8a5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 4,
+          "famiglia": "queenspawngame",
+          "libro": 11,
+          "id": [
+            7,
+            8
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 12,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "b1d2",
+              "b7b6",
+              "g2g3"
+            ],
+            "genitore": "h7h6",
+            "variante": "c8d7"
+          },
+          "punti": 1,
+          "esiti": [
+            "1/2-1/2",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 5,
+          "famiglia": "alekhinedefense",
+          "libro": 13,
+          "id": [
+            9,
+            10
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "c8g4",
+              "c2c4",
+              "d5b6",
+              "d4d5",
+              "e7e6",
+              "b1c3",
+              "e6d5",
+              "c4d5",
+              "d6e5"
+            ],
+            "genitore": "f1e2",
+            "variante": "f1b5"
+          },
+          "punti": 2,
+          "esiti": [
+            "1-0",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 6,
+          "famiglia": "slavdefense",
+          "libro": 14,
+          "id": [
+            11,
+            12
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 18,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "b1c3",
+              "d5c4",
+              "a2a4",
+              "c8f5",
+              "e2e3",
+              "b8a6",
+              "e3e4",
+              "e7e5",
+              "e4f5",
+              "e5d4",
+              "f3d4"
+            ],
+            "genitore": "d8e7",
+            "variante": "f8c5"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 7,
+          "famiglia": "viennagame",
+          "libro": 13,
+          "id": [
+            13,
+            14
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "b8c6",
+              "f2f4",
+              "e5f4",
+              "g1f3",
+              "g7g5",
+              "f1c4",
+              "g5g4",
+              "e1g1",
+              "f8e7",
+              "f1e1",
+              "g4f3",
+              "g2f3",
+              "c6e5"
+            ],
+            "genitore": "d2d3",
+            "variante": "c4e2"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 8,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            15,
+            16
+          ],
+          "comuni": 6,
+          "identica": false,
+          "prima": {
+            "ply": 19,
+            "tratto": "w",
+            "storia": [
+              "g1f3",
+              "d7d5",
+              "g2g3",
+              "c7c6",
+              "f1g2",
+              "g8f6",
+              "e1g1",
+              "c8g4",
+              "d2d4",
+              "e7e6",
+              "b1c3",
+              "f8b4",
+              "a2a3",
+              "b4d6",
+              "h2h3",
+              "g4f3",
+              "e2f3",
+              "b8d7"
+            ],
+            "genitore": "c1e3",
+            "variante": "a1b1"
+          },
+          "punti": 1,
+          "esiti": [
+            "0-1",
+            "0-1"
+          ]
+        },
+        {
+          "apertura": 9,
+          "famiglia": "alekhinedefense",
+          "libro": 11,
+          "id": [
+            17,
+            18
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "g1f3",
+              "c8g4",
+              "c2c4",
+              "e7e6",
+              "b1c3",
+              "d5c3",
+              "b2c3"
+            ],
+            "genitore": "b8c6",
+            "variante": "d6e5"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 10,
+          "famiglia": "viennagame",
+          "libro": 13,
+          "id": [
+            19,
+            20
+          ],
+          "comuni": 0,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f2f4",
+              "d7d5",
+              "f4e5",
+              "f6e4",
+              "g1f3",
+              "c8g4",
+              "d1e2",
+              "b7b5",
+              "a2a4"
+            ],
+            "genitore": "g4f3",
+            "variante": "b5a4"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 11,
+          "famiglia": "queenspawngame",
+          "libro": 12,
+          "id": [
+            21,
+            22
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 17,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "g7g6",
+              "g1f3",
+              "f8g7",
+              "c1f4",
+              "c7c5",
+              "c2c3",
+              "c5d4",
+              "c3d4",
+              "d8a5",
+              "b1c3",
+              "g8f6",
+              "a2a3",
+              "b8c6",
+              "b2b4",
+              "a5f5"
+            ],
+            "genitore": "e2e3",
+            "variante": "f4c7"
+          },
+          "punti": 1,
+          "esiti": [
+            "1-0",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 12,
+          "famiglia": "slavdefense",
+          "libro": 12,
+          "id": [
+            23,
+            24
+          ],
+          "comuni": 2,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "g1f3",
+              "g8f6",
+              "e2e3",
+              "c8f5",
+              "b1c3",
+              "e7e6",
+              "g2g3",
+              "g7g6",
+              "a2a3",
+              "d8c7"
+            ],
+            "genitore": "c4d5",
+            "variante": "c1d2"
+          },
+          "punti": 1,
+          "esiti": [
+            "1/2-1/2",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 13,
+          "famiglia": "queenspawngame",
+          "libro": 14,
+          "id": [
+            25,
+            26
+          ],
+          "comuni": 15,
+          "identica": false,
+          "prima": {
+            "ply": 30,
+            "tratto": "b",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "g1f3",
+              "g8f6",
+              "c1g5",
+              "e7e6",
+              "e2e3",
+              "c7c5",
+              "c2c3",
+              "b8d7",
+              "b1d2",
+              "f8e7",
+              "d1e2",
+              "b7b5",
+              "d4c5",
+              "e7c5",
+              "b2b4",
+              "c5b6",
+              "e2b5",
+              "d8c7",
+              "c3c4",
+              "a7a6",
+              "b5a4",
+              "h7h6",
+              "g5f6",
+              "g7f6",
+              "c4c5",
+              "b6a7",
+              "c5c6"
+            ],
+            "genitore": "d7e5",
+            "variante": "d7b6"
+          },
+          "punti": 1,
+          "esiti": [
+            "1/2-1/2",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 14,
+          "famiglia": "slavdefense",
+          "libro": 13,
+          "id": [
+            27,
+            28
+          ],
+          "comuni": 1,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "d2d4",
+              "d7d5",
+              "c2c4",
+              "c7c6",
+              "b1c3",
+              "g8f6",
+              "e2e3",
+              "e7e6",
+              "g1f3",
+              "b8d7",
+              "d1c2",
+              "c6c5",
+              "c4d5",
+              "e6d5"
+            ],
+            "genitore": "f1b5",
+            "variante": "a2a3"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        },
+        {
+          "apertura": 15,
+          "famiglia": "alekhinedefense",
+          "libro": 9,
+          "id": [
+            29,
+            30
+          ],
+          "comuni": 4,
+          "identica": false,
+          "prima": {
+            "ply": 14,
+            "tratto": "b",
+            "storia": [
+              "e2e4",
+              "g8f6",
+              "e4e5",
+              "f6d5",
+              "d2d4",
+              "d7d6",
+              "c2c4",
+              "e7e6",
+              "b1c3",
+              "d5c3",
+              "b2c3",
+              "d6e5",
+              "d4e5"
+            ],
+            "genitore": "d8d1",
+            "variante": "b8c6"
+          },
+          "punti": 0.5,
+          "esiti": [
+            "0-1",
+            "1/2-1/2"
+          ]
+        },
+        {
+          "apertura": 16,
+          "famiglia": "viennagame",
+          "libro": 11,
+          "id": [
+            31,
+            32
+          ],
+          "comuni": 3,
+          "identica": false,
+          "prima": {
+            "ply": 15,
+            "tratto": "w",
+            "storia": [
+              "e2e4",
+              "e7e5",
+              "b1c3",
+              "g8f6",
+              "f2f4",
+              "d7d5",
+              "f4e5",
+              "f6e4",
+              "d2d3",
+              "e4f6",
+              "g1f3",
+              "d5d4",
+              "e5f6",
+              "d4c3"
+            ],
+            "genitore": "f6g7",
+            "variante": "b2c3"
+          },
+          "punti": 0,
+          "esiti": [
+            "0-1",
+            "1-0"
+          ]
+        }
+      ]
+    }
+  }
+]
