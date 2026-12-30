@@ -1,6 +1,6 @@
 # AUTO-07 · Imparare a confrontare due mosse
 
-**Sei lo sviluppatore. Esegui una sola prova breve e riprendibile.** Andrea può migliorare in partita se dalle proprie rianalisi impara quanto una mossa sia preferibile all’altra? Il programma deve costruire le coppie, addestrare due varianti e applicare da solo la regola di candidatura.
+**Sei lo sviluppatore. Esegui un unico AUTO-07 riprendibile, con un limite complessivo di due ore di calcolo.** Questa revisione sostituisce `ee1804f`. Andrea può migliorare in partita se dalle proprie rianalisi impara quanto una mossa sia preferibile all’altra? Il programma deve costruire le coppie, addestrare due varianti e applicare da solo la regola di candidatura.
 
 ## Decisione su AUTO-06
 
@@ -20,8 +20,14 @@ Congela in Git protocollo, codice, semi, partizioni, calendario con riserve e re
 
 - **Preferenza statica.** Usa come diagnosi retrospettiva le coppie di AUTO-06 in D1–D6 e R6 con esattamente due figli e gli stessi filtri. Confronta C, P e V sull’errore del divario e sull’ordine per scarti profondi di almeno 40 cp. Conta separatamente correzioni, regressioni e parità. Questi dati sono già stati osservati. Tienili fuori dallo studio.
 - **Mossa dopo la ricerca.** Sulle 1.760 storie di verifica di AUTO-03 escluse dallo studio di AUTO-06 confronta C, P e V in PVS a quota uguale, storia completa e TT indipendente. Nelle divergenze giudica ogni figlio distinto una volta con C-PVS e il protocollo profondo di AUTO-06. Riporta i tre confronti diretti, cambi, guadagni, regressioni, neutri e incerti per famiglia. Il giudice condivide i limiti di C. Le due diagnosi non scelgono le reti né decidono se giocare.
-- **Prova primaria.** Gioca P contro C e P contro V sulle stesse 48 aperture, colori invertiti, 96 partite per confronto, 192 totali. Usa il calendario pilota qui sotto.
-- **Decisione automatica.** Riporta vittorie, patte, sconfitte, punti e minimo dei due punteggi percentuali di P. Intervalli descrittivi al 95% da 10.000 ricampionamenti comuni per famiglia con coppie intatte, ricalcolando anche il minimo. Solo con entrambi i punteggi sopra il 50% e nessuna anomalia conserva P come candidato da confermare. Segnala se gli intervalli includono il pareggio. Un solo seme limita la conclusione. Nessuna promozione, stima Elo o affermazione a tempo uguale.
+- **Prova primaria.** Gioca P contro C e P contro V sulle stesse 48 aperture, colori invertiti, 96 partite per confronto, 192 per la prova primaria. Usa il calendario pilota qui sotto.
+- **Decisione automatica.** Riporta vittorie, patte, sconfitte, punti e minimo dei due punteggi percentuali di P. Intervalli descrittivi al 95% da 10.000 ricampionamenti comuni per famiglia con coppie intatte, ricalcolando anche il minimo. Solo con entrambi i punteggi primari sopra il 50% e nessuna anomalia conserva P del primo seme come candidato da confermare. Segnala se gli intervalli includono il pareggio. Nessuna promozione, stima Elo o affermazione a tempo uguale.
+
+## Quanto dipende dall’inizializzazione?
+
+Fissa in anticipo tre semi distinti di addestramento e il loro ordine. Completa prima la prova primaria. Poi, entro il tempo residuo e indipendentemente dal risultato, ripeti lo stesso protocollo per il secondo e il terzo seme. Ogni volta riparti da C, inizializza P e V allo stesso modo tra loro e cambia solo il seme. Mantieni identici dati, passi, controlli, aperture e colori. Congela ogni coppia di reti prima delle sue misure. Riusa le risposte identiche di C solo dopo verifica di storia, binario, pesi, opzioni e quota.
+
+Al massimo **576 partite** sulle stesse 48 aperture. Riporta i risultati separati per seme e indica se il vantaggio su entrambi gli avversari si ripete. Conserva la decisione primaria senza scegliere a posteriori il seme migliore. Le repliche misurano la sensibilità all’inizializzazione. Non contare le stesse aperture come osservazioni indipendenti né trarre conclusioni da una replica interrotta.
 
 ## Calendario pilota
 
@@ -29,7 +35,7 @@ Restano solo nove famiglie inedite nel catalogo corto. Riservale a una conferma.
 
 ## Limiti e consegna
 
-Un comando, **40 minuti reali cumulati** inclusi dati, addestramento, misure e partite. Escludi sviluppo, compilazione, pause e redazione. Ripresa verificata senza duplicati. Al limite salva il parziale e il comando di ripresa, senza riavvio automatico né verdetto sulle fasi incomplete.
+Un comando, **120 minuti reali cumulati (7.200 secondi)** per l’intero AUTO-07, inclusi dati, addestramento, misure, partite e repliche. Escludi sviluppo, compilazione, pause e redazione. Conta il tempo già consumato anche dopo una ripresa. Verifica la ripresa senza duplicati. Termina appena completato il piano. Al limite salva risultati completi, parziale e comando di ripresa, senza riavvio automatico né verdetto sulle fasi incomplete.
 
 Un thread e TT da 120 MiB per motore, ponder spento, 262.144 nodi a turno fuori libro, nessun orologio scacchistico o profondità fissa bassa. Dodici partite simultanee con riassegnazione immediata finché resta coda. Verifica dai registri e nessuna vittoria tecnica.
 
