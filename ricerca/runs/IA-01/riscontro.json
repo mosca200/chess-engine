@@ -1,0 +1,90 @@
+{
+  "decisioni": 55160,
+  "astensioni": {
+    "budget insufficiente": 106,
+    "livello assente": 482,
+    "matto già segnalato": 2009,
+    "mossa unica": 777
+  },
+  "F": {
+    "allarmi": 26,
+    "abbandonaA": 6,
+    "mantieneMatto": 6,
+    "mantieneCp": 14,
+    "nodi": 2423818,
+    "cambi": 1,
+    "livelliPersi": 6,
+    "decisioniConLivelliPersi": 6,
+    "limiti": 0,
+    "decisioniConDifesa": 13,
+    "confermate": [
+      39,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "partiteConfermate": 13,
+    "nodiMedi": 43.94158810732415,
+    "percentuale": 0.016762385600022946
+  },
+  "P": {
+    "allarmi": 32,
+    "abbandonaA": 6,
+    "mantieneMatto": 7,
+    "mantieneCp": 19,
+    "nodi": 11425799,
+    "cambi": 4,
+    "livelliPersi": 26,
+    "decisioniConLivelliPersi": 26,
+    "limiti": 0,
+    "decisioniConDifesa": 16,
+    "confermate": [
+      39,
+      113,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      312,
+      338,
+      353,
+      363,
+      412,
+      432
+    ],
+    "partiteConfermate": 16,
+    "nodiMedi": 207.13921319796955,
+    "percentuale": 0.07901733901900083
+  },
+  "giudizi": 19,
+  "costoGiudice": 52612,
+  "guadagni": [
+    113,
+    312,
+    338
+  ],
+  "perdite": [],
+  "richiedonoTranquilla": [
+    113,
+    312,
+    338
+  ],
+  "oltreRegressioni": [
+    113
+  ],
+  "entroCosto": true,
+  "meritaSeguito": true
+}

@@ -1,5 +1,20 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## IA-01 · Minacce di matto dopo la mossa provvisoria
+
+[Rapporto](runs/IA-01/RAPPORTO.md) · [Piano e comandi](runs/IA-01/PIANO.md) · [Verifiche e formato dati](runs/IA-01/VERIFICHE.md) · [Laboratorio C++20 e Node](ia01)
+
+Esperimento chiuso su `esperimenti/ia-01`. Confronta le sole forzanti con una possibile preparazione tranquilla entro tre mosse dell'attaccante. Usa i primi dodici lotti di sviluppo di P03-01, senza lanciare il motore. I risultati riguardano il matto entro l'orizzonte e il costo simulato a nodi fissi.
+
+Per controllare la consegna da radice servono Node 24, chess.js 1.4.0 e l'oggetto Git `591137377cafbe327f837578e6be278737a27a27`. Se manca, eseguire `git fetch --no-tags origin refs/heads/esperimenti/p03-01` senza merge. Il ricalcolo offline usa solo gli archivi registrati.
+
+```powershell
+node ricerca/ia01/avvia.mjs offline
+node ricerca/ia01/riscontro.mjs
+```
+
+## Uso del motore
+
 [Stato](STATO.md) · [Rapporto architetturale R01](runs/20261224T104958708Z-R01/RAPPORTO.md) · [Risultati](runs/20261224T104958708Z-R01/finale/derivati/risultati.md) · [Quiescenza](runs/20261224T104958708Z-R01/finale/derivati/profilo.md)
 
 Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Operano un solo thread di calcolo e una tabella delle trasposizioni (TT) da 120 MiB. AlphaBeta è la modalità iniziale, PVS il riferimento e SogliaConferma senza riuso il controllo sperimentale.

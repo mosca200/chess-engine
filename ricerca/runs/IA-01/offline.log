@@ -1,0 +1,16 @@
+Commit f3cc4abc8bdbe21d61f5e052776ea9b64febfe3a
+Ramo esperimenti/ia-01
+git cat-file -t 591137377cafbe327f837578e6be278737a27a27
+commit
+Test-Path ricerca/build
+False
+2026-12-30T12:06:39.8159621+01:00
+node ricerca/ia01/avvia.mjs offline
+Prove convalidate 58 richieste del giudice 19
+Decisioni 55160 regressioni 248 seguito true
+Ricalcolo offline conforme
+2026-12-30T12:08:24.3376660+01:00
+node ricerca/ia01/riscontro.mjs
+Output in riscontro.json
+git status -sb
+## esperimenti/ia-01...origin/esperimenti/ia-01

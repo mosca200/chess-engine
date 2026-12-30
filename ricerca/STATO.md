@@ -1,3 +1,14 @@
+# IA-01 · Minacce di matto dopo la mossa provvisoria
+
+**30 dicembre 2026. Seguito esplorativo giustificato secondo i criteri del mandato. In attesa di riesame.** [Mandato daa56a3](https://github.com/mosca200/chess-engine/blob/daa56a398f1b953a8542d4f58c1b0293f00f7864/ORCHESTRATORE.md) · [Preregistrazione 4c482ff](https://github.com/mosca200/chess-engine/commit/4c482ff44012622197f61446b847ae8a6bee7cb3) · [Rapporto](runs/IA-01/RAPPORTO.md) · [Verifiche](runs/IA-01/VERIFICHE.md)
+
+Ramo `esperimenti/ia-01` in copia pulita, senza incorporare i rami dei pesi. Nuovo [laboratorio](ia01) e [archivi di consegna](runs/IA-01). Stabile, protocollo, valutazione, pesi, mandato e rami precedenti intatti. Nessuna partita nuova, nessun addestramento o promozione.
+
+- 480 partite di sviluppo S contro S, 55.160 decisioni convalidate, 51.786 controlli appaiati e 3.374 astensioni. 58 certificati di matto convalidati con chess.js, 19 giudizi condivisi, zero esaurimenti del budget.
+- 13 partite con matto evitabile per Forzanti e 16 per Preparazione. Tre guadagni che richiedono una tranquilla (113, 312 e 338), zero perdite. Solo la 113 è fuori dalle cinque regressioni e S vi valuta già −1.757 cp.
+- Costo medio di Preparazione 207,14 nodi su 262.144 (0,0790%). Nella simulazione quattro scelte cambiano e si perdono 26 livelli. La difesa è stata cercata offline. Resta aperto l'esito oltre le tre mosse.
+- [Comandi](runs/IA-01/PIANO.md) e [riscontro](runs/IA-01/riscontro.json). Due suite sintetiche C++ e 14 test Node superati. Ricalcolo offline conforme in un clone senza build sui [dati f3cc4ab](https://github.com/mosca200/chess-engine/commit/f3cc4abc8bdbe21d61f5e052776ea9b64febfe3a). Nessuna seconda misura.
+
 # P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 **29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)
