@@ -1,3 +1,15 @@
+# AUTO-05 · Esperienza cumulativa e scelta del genitore
+
+**30 dicembre 2026. Si conserva C. D supera R in questa prova.** [Rapporto](runs/AUTO-05/RAPPORTO.md) · [Esito](runs/AUTO-05/esito.json) · [Verifiche](runs/AUTO-05/riscontro.json) · [Comandi](runs/AUTO-05/comandi.md)
+
+[Mandato 33bd1c8](https://github.com/mosca200/chess-engine/blob/33bd1c8e05c1c9f0c5f7c6bdaad2fb4ec5856061/ORCHESTRATORE.md) · [Codice a8bf8b2](https://github.com/mosca200/chess-engine/commit/a8bf8b2c8ac7fbd2c4e8549a5febd5a15344ab98) · [Piano d297685](https://github.com/mosca200/chess-engine/commit/d297685ec508dc8038b1652b881d660549bc0dc4) · [Genitori e88ec76](https://github.com/mosca200/chess-engine/commit/e88ec76955118d6081a8d02bebffceffdca800fb) · [Archivio f3b716c](https://github.com/mosca200/chess-engine/commit/f3b716c5021af5b9bdf0d6dab71bfaebae06811d)
+
+- Il ramo `esperimenti/auto-05` incorpora AUTO-04 nella sola copia sperimentale. [Programma](auto05/avvia.mjs), [strategia](runs/AUTO-05/STRATEGIA.md), [piano](runs/AUTO-05/PIANO.md) e [archivio](runs/AUTO-05). Motori, politiche spente, mandato e archivi precedenti invariati.
+- Sei cicli completi per percorso, 48 reti sulla RTX 3090, 246.988 verifiche di parità. D ha individuato 60 rivali stimate migliori in 768 richieste, R ne ha individuate 25. D ha ridotto l'errore nel controllo con 21 proposte su 24, R con 12. Il riscontro precedente ha cambiato 15 combinazioni su 20 per D nei cicli dal secondo al sesto. Il [dettaglio](runs/AUTO-05/DETTAGLIO.md) include scelte senza riscontro e varianti scartate.
+- Un aggiornamento accettato per percorso, D51 al quinto ciclo e R24 al secondo. Nelle 300 partite finali D51–C 49% (39,5–58,5%), D51–R24 61,5% (51,5–71,5%) e R24–C 44% (34,5–53,5%). Il predecessore di D51 coincide con C. Intervalli descrittivi al 95% da 10.000 ricampionamenti comuni per famiglia. Costo isolato D51/C pari a 0,9074. Un solo percorso per metodo. Nessuna promozione o conclusione sulla forza a parità di tempo.
+- 1.204 partite effettive su 1.308 addebitate, 12 simultanee e 4.335,811 secondi cumulati. [Ripresa](runs/AUTO-05/ripresa/riscontro.json) dopo un blocco di Windows nel salvataggio della partita finale 182, con lo stesso comando, stessi ID e nessuna risposta confermata persa. Nessuna vittoria tecnica.
+- [31 test](runs/AUTO-05/test.log) superati. [Ricalcolo da copia pulita](runs/AUTO-05/offline.log) e [verifica indipendente](runs/AUTO-05/riscontro.mjs) di partite, rianalisi, decisioni, pesi e intervalli.
+
 # AUTO-04 · Due generazioni autonome e controlli casuali
 
 **30 dicembre 2026. Linea fermata, si conserva C. Vantaggio sul caso da dimostrare.** [Rapporto](runs/AUTO-04/RAPPORTO.md) · [Esito](runs/AUTO-04/esito.json) · [Verifiche](runs/AUTO-04/riscontro.json) · [Comandi](runs/AUTO-04/comandi.md)

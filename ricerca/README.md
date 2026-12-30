@@ -1,5 +1,18 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-05 · Sei cicli con memoria cumulativa
+
+[Rapporto](runs/AUTO-05/RAPPORTO.md) · [Piano](runs/AUTO-05/PIANO.md) · [Genealogia](runs/AUTO-05/genealogia.json) · [48 proposte](runs/AUTO-05/DETTAGLIO.md) · [Finale in PGN](runs/AUTO-05/finale/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-05/comandi.md) · [Codice](auto05)
+
+Sul ramo `esperimenti/auto-05` Andrea ha accettato un aggiornamento per percorso. D51 ha ottenuto 49/100 contro C e 61,5/100 contro R24. È soddisfatto il criterio separato per il vantaggio su R in questa prova. D non raggiunge le soglie per la candidatura. Si conserva C con PVS e `--weights ricerca/runs/P03-01/C.pesi`.
+
+Per ricalcolare i risultati dalla radice con Node 24 e chess.js del progetto eseguire i comandi seguenti. Il secondo controlla i registri e i pesi con i soli moduli standard Node.
+
+```powershell
+node ricerca/auto05/avvia.mjs verifica
+node ricerca/runs/AUTO-05/riscontro.mjs
+```
+
 ## AUTO-04 · Due generazioni autonome a quota fissa
 
 [Rapporto](runs/AUTO-04/RAPPORTO.md) · [Piano](runs/AUTO-04/PIANO.md) · [Genealogia](runs/AUTO-04/genealogia.json) · [Finale in PGN](runs/AUTO-04/finale/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-04/comandi.md) · [Codice](auto04)
