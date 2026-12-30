@@ -1,5 +1,6 @@
 #include "engine/evaluation.hpp"
 #include "uci/session.hpp"
+#include "engine/selector.hpp"
 
 #include <iostream>
 #include <stdexcept>
@@ -35,6 +36,17 @@ int main(int argc, char** argv) {
             }
         }
         if (next == argc) chess::uci::serve(std::cin, std::cout);
+        else if (argc == next + 2 && std::string_view(argv[next]) == "--predict")
+            chess::Advisor(argv[next+1]).batch(std::cin, std::cout);
+        else if (next == 3 && argc == 5 && std::string_view(argv[next]) == "--priority") {
+            std::string_view a = argv[next+1];
+            if (a.size() != 1 || a.front() < '0' || a.front() > '3') throw std::invalid_argument("azione");
+            chess::uci::serve(std::cin, std::cout, a.front() - '0');
+        } else if (next == 3 && argc == 5 &&
+                   (std::string_view(argv[next]) == "--selector" || std::string_view(argv[next]) == "--ignore")) {
+            const chess::Advisor model(argv[next+1]);
+            chess::uci::serve(std::cin, std::cout, -1, &model, std::string_view(argv[next]) == "--ignore");
+        }
         else if (next + 1 == argc && std::string_view(argv[next]) == "--features") features();
         else throw std::invalid_argument("uso previsto motore [--weights file [--net file]] [--features]");
     } catch (const std::exception& e) {

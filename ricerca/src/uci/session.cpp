@@ -2,6 +2,7 @@
 
 #include "output.hpp"
 #include "parser.hpp"
+#include "engine/selector.hpp"
 
 #include <optional>
 #include <stdexcept>
@@ -14,7 +15,8 @@ using namespace std::chrono_literals;
 
 class Session {
 public:
-    explicit Session(std::ostream& responses) : out_(responses) {}
+    Session(std::ostream& responses, int fixed, const Advisor* advisor, bool ignore)
+        : out_(responses), fixed_(fixed), advisor_(advisor), ignore_(ignore) {}
     ~Session() { finish(); }
 
     void loop(std::istream& commands) {
@@ -47,6 +49,9 @@ public:
 
 private:
     Output out_;
+    int fixed_;
+    const Advisor* advisor_;
+    bool ignore_;
     std::optional<Board> board_{std::in_place};
     Search search_;
     Options options_;
@@ -63,6 +68,8 @@ private:
         if (!board_) throw std::invalid_argument("go rifiutato: inviare un comando position valido");
         // Solo il thread UCI legge options_. Ogni go ne riceve una copia.
         const auto req = readGo(in, board_->white(), options_);
+        if ((fixed_ >= 0 || advisor_) && req.limits.mode != SearchMode::PVS)
+            throw std::invalid_argument("selettore disponibile solo in PVS");
         stop_.store(false, std::memory_order_relaxed);
         // Con budget nullo si puo' scegliere la riserva senza creare un thread.
         if (!req.infinite && (req.limits.nodes == 0 || req.limits.deadline <= Clock::now()))
@@ -72,20 +79,23 @@ private:
     }
 
     void think(Request req) {
+        Priority priority(fixed_, advisor_, ignore_);
+        if (fixed_ >= 0 || advisor_) req.limits.priority = &priority;
         auto observe = out_.observers(req.limits.mode, req.trace, req.limits.profile);
         const auto result = search_.run(*board_, req.limits, stop_, std::move(observe.level),
                                         std::move(observe.question), std::move(observe.initial),
                                         std::move(observe.defense), Inspection{}, std::move(observe.profile));
         if (req.infinite)
             while (!stop_.load(std::memory_order_relaxed)) std::this_thread::sleep_for(1ms);
+        if (req.limits.priority) out_.send("info string auto02 ", priority.trace());
         out_.result(result, *board_, req.limits.mode, search_.bytes());
     }
 };
 
 }  // namespace
 
-void serve(std::istream& commands, std::ostream& responses) {
-    Session(responses).loop(commands);
+void serve(std::istream& commands, std::ostream& responses, int fixed, const Advisor* advisor, bool ignore) {
+    Session(responses, fixed, advisor, ignore).loop(commands);
 }
 
 }  // namespace chess::uci

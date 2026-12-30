@@ -1,6 +1,8 @@
 #include "search.hpp"
 #include "engine/decision.hpp"
 #include "engine/order.hpp"
+#include "engine/selector.hpp"
+#include <stdexcept>
 
 namespace chess {
 
@@ -9,6 +11,8 @@ Search::Search(std::size_t bytes) : table_(bytes) {}
 Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
                    Listener listener, Observer observer, RootObserver rootObserver,
                    DefenseObserver defenseObserver, Inspection inspection, ProfileObserver profiler) {
+    if (limits.priority && limits.mode != SearchMode::PVS)
+        throw std::invalid_argument("AUTO-02 richiede PVS");
     table_.beginSearch();
     Report report;
     detail::Budget budget{limits, stop, report};
@@ -49,6 +53,7 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
         report.best = decision.move;
         if (!report.interval.exact()) ++report.openDecisions;
         budget.timestamp();
+        if (limits.priority) limits.priority->complete(pos, report, limits);
         if (listener) listener(report);
         if (meter) {
             profiler(meter->level);
@@ -57,6 +62,7 @@ Report Search::run(Board pos, Limits limits, const std::atomic_bool& stop,
         }
         if (d == limits.depth || d == MaxDepth || budget.expired()) break;
     }
+    if (limits.priority) limits.priority->finish(report);
     budget.timestamp();
     return report;
 }
