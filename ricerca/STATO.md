@@ -1,3 +1,15 @@
+# P03-01 · Primo ciclo automatico di Andrea
+
+**30 dicembre 2026. Ciclo completato, segnale promettente in attesa di riesame.** [Mandato 8f9ffc4](https://github.com/mosca200/chess-engine/commit/8f9ffc4656f35a6d5c407089ca6cca68fcf8ab1a) · [Piano congelato 7f0a59d](https://github.com/mosca200/chess-engine/commit/7f0a59d4d07a82ab4b0f72fd729bbea778c87ed3) · [Rapporto](runs/P03-01/RAPPORTO.md) · [Comandi](runs/P03-01/comandi.md)
+
+Ramo isolato `esperimenti/p03-01`. Da radice `node ricerca/pilota/avvia.mjs` avvia o riprende la sessione e, dopo il completamento, mostra il rapporto. Una generazione e 1.000 ID unici chiusi in 55 minuti e 6 secondi, incluso il controllo di fine fase. Nessuna interruzione, sostituzione di apertura o partita supplementare.
+
+- Tutte le 480 partite iniziali hanno contribuito al [campione di addestramento](runs/P03-01/campione-1.json.gz) di 5.760 esempi. Rispetto a [S](runs/P03-01/S.pesi), [C](runs/P03-01/C.pesi) cambia avanzamento del pedone da 7 a 5, centralità del cavallo da 4 a 3 e dell’alfiere da 2 a 3, torre in settima da 14 a 17 e bonus dei passati dal 100% al 200%, il massimo ammesso. Invariati i coefficienti del re, −2 e 4.
+- Su 1.440 esempi delle 120 partite di [validazione](runs/P03-01/validazione.json), perdita logaritmica media per partita da 0,852712 a 0,843139. C era già congelato. Nessuna seconda ottimizzazione.
+- Nella [sfida indipendente](runs/P03-01/sfida.json), C ottiene 204 vittorie, 57 patte e 139 sconfitte, **232,5/400 (58,125%)**. Intervallo descrittivo al 95% da 54,75% a 61,75%, con 10.000 campioni di famiglie intere. C supera il 50% in 16 famiglie su 20. In 76 coppie su 200 ottiene più di un punto, in 88 esattamente uno e in 36 meno di uno.
+- [Registri e controlli](runs/P03-01/controlli.json) confermano otto partite in parallelo nelle tre fasi e 116.487 richieste di soli 262.144 nodi. Su 49 turni in 25 partite il motore ha completato il livello massimo interno 128 prima del budget, senza avvisi di sicurezza. Visite totali 30.525.114.825. Oltre le 200 semimosse sono proseguite 94 partite.
+- [Prove Release](runs/P03-01/prove.log), [caricamento dei pesi e parità](runs/P03-01/test-engine.log), [ricalcolo offline](runs/P03-01/offline.log) e [impronte](runs/P03-01/SHA256SUMS). Il risultato riguarda le aperture e il budget di questa prova. Nessuna promozione, stima Elo o modifica ai profili.
+
 # P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 **29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)

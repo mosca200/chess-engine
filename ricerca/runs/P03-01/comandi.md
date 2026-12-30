@@ -44,3 +44,7 @@ node ricerca/pilota/avvia.mjs verifica
 ```
 
 La modalità di verifica rilegge [25 registri compressi](uci) con 40 ID consecutivi per file, identifica le radici dopo le eventuali sostituzioni e ricostruisce comandi, movimenti, finali, PGN e campioni. Ricalcola i pesi dai soli dati di addestramento e confronta i byte dei risultati, compreso il rapporto. Le misure di tempo, spazio e carico sono osservazioni della sessione originale. Ogni campione compresso conserva storie, motivi di esclusione, esempi selezionati, termini, punteggi e probabilità. I file dei pesi sono [S.pesi](S.pesi) e [C.pesi](C.pesi).
+
+## Riscontro supplementare sui dati pubblicati
+
+Con Node 24.19.0 usare `node ricerca/runs/P03-01/riscontro.mjs`. Questo controllo separato dal pilota ricompone le 1.000 copie compresse originali per confrontarne impronte e dimensioni con la sessione, somma le visite e verifica gli arresti anticipati. Ricalcola la perdita a partire dalle tre probabilità salvate per posizione e verifica l’istogramma dei 10.000 ricampionamenti con aritmetica intera BigInt. I risultati sono in [offline.log](offline.log). Le [impronte](SHA256SUMS) coprono l’intero archivio P03-01 tranne il manifesto stesso.
