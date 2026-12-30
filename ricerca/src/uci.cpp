@@ -29,10 +29,14 @@ int main(int argc, char** argv) {
         if (next + 1 < argc && std::string_view(argv[next]) == "--weights") {
             chess::loadWeights(argv[next + 1]);
             next += 2;
+            if (next + 1 < argc && std::string_view(argv[next]) == "--net") {
+                chess::loadNetwork(argv[next + 1]);
+                next += 2;
+            }
         }
         if (next == argc) chess::uci::serve(std::cin, std::cout);
         else if (next + 1 == argc && std::string_view(argv[next]) == "--features") features();
-        else throw std::invalid_argument("uso previsto motore [--weights file] [--features]");
+        else throw std::invalid_argument("uso previsto motore [--weights file [--net file]] [--features]");
     } catch (const std::exception& e) {
         std::cerr << "Errore " << e.what() << '\n';
         return 2;

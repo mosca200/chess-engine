@@ -1,10 +1,12 @@
 #include "evaluation.hpp"
+#include "network.hpp"
 
 #include <algorithm>
 #include <bit>
 #include <charconv>
 #include <cstdint>
 #include <fstream>
+#include <memory>
 #include <stdexcept>
 #include <string_view>
 
@@ -75,13 +77,58 @@ int passedBonus(std::uint64_t own, std::uint64_t enemy) {
     }
     return total;
 }
+
+bool loaded = false;
+std::unique_ptr<const detail::Network> net;
+
+// Stessa formula per le caratteristiche esportate e le righe della
+// tabella incrementale. Il saldo dei passati non e' separabile per casa.
+void addPiece(WhiteFeatures& f, int& nonPawn, int& kingCenter, int sq, char p) {
+    const int sign = p <= 'Z' ? 1 : -1;
+    const int rank = sign > 0 ? sq / 8 : 7 - sq / 8;
+    const int points = value(p);
+    f.fixed += sign * points;
+    if (kind(p) != 'p') nonPawn += points;
+    switch (kind(p)) {
+        case 'p':
+            f.fixed += sign * center(sq);
+            f.terms[F::PawnRank] += sign * rank;
+            break;
+        case 'n': f.terms[F::KnightCenter] += sign * center(sq); break;
+        case 'b': f.terms[F::BishopCenter] += sign * center(sq); break;
+        case 'r': if (rank == 6) f.terms[F::RookSeventh] += sign; break;
+        case 'k': kingCenter += sign * center(sq); break;
+    }
+}
+
+int balance(const WhiteFeatures& f) {
+    int score = f.fixed;
+    for (int i = 0; i < F::Passed; ++i) score += f.terms[i] * weights[i];
+    return score;
+}
+
+int passed(const std::uint64_t* pawns) {
+    return passedBonus<true>(pawns[1], pawns[0]) - passedBonus<false>(pawns[0], pawns[1]);
+}
 }  // namespace
 
 void loadWeights(const char* path) {
-    static bool loaded = false;
     if (loaded) throw std::logic_error("pesi gia' caricati");
     weights = readWeights(path);
     loaded = true;
+}
+
+void loadNetwork(const char* path) {
+    if (!loaded || net) throw std::logic_error("la rete richiede un solo caricamento dopo i pesi");
+    auto model = std::make_unique<detail::Network>(path);
+    for (int i = 0; i < 768; ++i) {
+        auto& row = model->cells[i];
+        WhiteFeatures f;
+        addPiece(f, row.nonPawn, row.kings, i % 64, position::pieces[i / 64]);
+        row.balance = balance(f);
+    }
+    net = std::move(model);
+    position::placements = &net->cells;
 }
 
 WhiteFeatures whiteFeatures(const Board& pos) {
@@ -91,34 +138,26 @@ WhiteFeatures whiteFeatures(const Board& pos) {
     for (int sq = 0; sq < 64; ++sq) {
         const char p = pos.piece(sq);
         if (p == '.') continue;
-        const int sign = p <= 'Z' ? 1 : -1;
-        const int rank = sign > 0 ? sq / 8 : 7 - sq / 8;
-        const int points = value(p);
-        f.fixed += sign * points;
-        if (kind(p) != 'p') nonPawn += points;
-        switch (kind(p)) {
-            case 'p':
-                pawns[p == 'P'] |= std::uint64_t{1} << sq;
-                f.fixed += sign * center(sq);
-                f.terms[F::PawnRank] += sign * rank;
-                break;
-            case 'n': f.terms[F::KnightCenter] += sign * center(sq); break;
-            case 'b': f.terms[F::BishopCenter] += sign * center(sq); break;
-            case 'r': if (rank == 6) f.terms[F::RookSeventh] += sign; break;
-            case 'k': kingCenter += sign * center(sq); break;
-        }
+        if (kind(p) == 'p') pawns[p == 'P'] |= std::uint64_t{1} << sq;
+        addPiece(f, nonPawn, kingCenter, sq, p);
     }
-    f.terms[F::Passed] = passedBonus<true>(pawns[1], pawns[0]) - passedBonus<false>(pawns[0], pawns[1]);
+    f.terms[F::Passed] = passed(pawns);
     f.terms[nonPawn <= 1800 ? F::KingLow : F::KingHigh] = kingCenter;
     return f;
 }
 
 int evaluate(const Board& pos) {
-    const auto f = whiteFeatures(pos);
-    int score = f.fixed;
-    for (int i = 0; i < F::Passed; ++i) score += f.terms[i] * weights[i];
-    // Un'unica divisione intera sul saldo dei passati, anche se negativo.
-    score += f.terms[F::Passed] * weights[F::Passed] / 100;
+    int score;
+    if (net) {
+        const auto& acc = pos.accumulator();
+        const auto& sum = acc.sum;
+        score = sum.balance + sum.kings * weights[sum.nonPawn <= 1800 ? F::KingLow : F::KingHigh];
+        score += passed(acc.pawns) * weights[F::Passed] / 100;
+        score += net->correction(pos);
+    } else {
+        const auto f = whiteFeatures(pos);
+        score = balance(f) + f.terms[F::Passed] * weights[F::Passed] / 100;
+    }
     return std::clamp(pos.white() ? score : -score, -28000, 28000);
 }
 

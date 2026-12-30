@@ -11,6 +11,7 @@ int evaluate(const Board& board);  // Centipedoni dal lato al tratto.
 
 // P03-01. Solo all'avvio, prima di creare la sessione e il thread di ricerca.
 void loadWeights(const char* path);
+void loadNetwork(const char* path);  // AUTO-01, dopo i pesi di C.
 
 struct WhiteFeatures {
     int fixed = 0;
