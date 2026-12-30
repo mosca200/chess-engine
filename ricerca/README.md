@@ -4,6 +4,39 @@
 
 Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Operano un solo thread di calcolo e una tabella delle trasposizioni (TT) da 120 MiB. AlphaBeta è la modalità iniziale, PVS il riferimento e SogliaConferma senza riuso il controllo sperimentale.
 
+## P03-01-SEL · Selezione indipendente dei pesi di Andrea
+
+[Rapporto](runs/P03-01-SEL/RAPPORTO.md) · [Piano](runs/P03-01-SEL/PIANO.md) · [Aperture](runs/P03-01-SEL/APERTURE.md) · [Costo](runs/P03-01-SEL/COSTO.md) · [Comandi e ripresa](runs/P03-01-SEL/comandi.md)
+
+Il ramo `esperimenti/p03-01-sel` conserva la stabile e il candidato del pilota con le rispettive impronte. Dalla radice con Node 24.19.0 e chess.js 1.4.0, `node ricerca/sel/avvia.mjs` avvia o riprende la sessione preparata al commit di congelamento. A consegna avvenuta legge il rapporto senza avviare altre ricerche.
+
+Per ricalcolare il primo attraversamento partendo dai PGN e poi controllare tutto l’archivio senza eseguibili, usare
+
+```powershell
+node ricerca/sel/avvia.mjs pgn
+node ricerca/sel/avvia.mjs verifica
+```
+
+Dopo la misura isolata del costo, la selezione usa otto flussi indipendenti a 262.144 nodi per mossa. Il banco prende le coppie in ordine di calendario e blocca nuove assegnazioni alla prima soglia sul prefisso completo. Ogni flusso termina la propria coppia. Le partite eccedenti restano archiviate e separate dalla decisione.
+
+Per riprodurre lo storico P03-01 usare il [checkout del pilota](https://github.com/mosca200/chess-engine/tree/591137377cafbe327f837578e6be278737a27a27). Il relativo manifesto include il mandato precedente.
+
+## P03-01 · Autoapprendimento a nodi fissi
+
+[Rapporto](runs/P03-01/RAPPORTO.md) · [Piano](runs/P03-01/PIANO.md) · [Metodo](runs/P03-01/APPRENDIMENTO.md) · [Comandi e verifica](runs/P03-01/comandi.md)
+
+Il ramo `esperimenti/p03-01` contiene una singola generazione. Dalla radice del progetto, per avviare o riprendere la sessione preparata, eseguire
+
+```powershell
+node ricerca/pilota/avvia.mjs
+```
+
+Con la sessione completa il comando visualizza il rapporto senza giocare. Per verificare l’archivio in un clone con chess.js 1.4.0, usare `node ricerca/pilota/avvia.mjs verifica`. Questa modalità non richiede binari. I registri contengono la storia UCI completa, compresa l’apertura. Le prove e il ricalcolo offline sono documentati in [offline.log](runs/P03-01/offline.log).
+
+Il pilota usa otto partite simultanee a 262.144 nodi per mossa. Le prime 480 partite tra copie della stabile alimentano l’addestratore. Dopo il congelamento dei pesi, 120 partite separate misurano la perdita di validazione. Le 400 della sfida mettono a confronto il candidato e la stabile su 200 aperture a colori scambiati. Il banco si ferma dopo questa generazione.
+
+Nel solo eseguibile sperimentale, il comando PowerShell `& .\ricerca\build\motore.exe --weights .\ricerca\runs\P03-01\C.pesi` carica i coefficienti appresi una volta all’avvio. Senza argomenti restano attivi quelli di base. La modalità separata `--features` legge FEN da standard input per verificare i punteggi usati nell’apprendimento. I profili di gioco e la stabile rimangono invariati.
+
 ## Compilare e verificare
 
 Da PowerShell nella radice di un clone con cronologia Git, con Node.js 24. Per il primo ripristino di chess.js e il download degli strumenti serve una connessione. I percorsi possono contenere spazi.
