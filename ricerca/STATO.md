@@ -1,3 +1,14 @@
+# AUTO-01 · Andrea sceglie cosa studiare
+
+**30 dicembre 2026. Due generazioni completate, nessuna candidatura o promozione.** [Mandato 5bf1fec](https://github.com/mosca200/chess-engine/blob/5bf1feceb490f67b6223cca3aea1800330b22917/ORCHESTRATORE.md) · [Piano 77a87b7](https://github.com/mosca200/chess-engine/commit/77a87b76a56a7386cdd8da4d6e462223ae627ede) · [Dati 251c0c0](https://github.com/mosca200/chess-engine/commit/251c0c0eff2ffdd64ac6c49afc9aa8637e37a855) · [Rapporto](runs/AUTO-01/RAPPORTO.md)
+
+`esperimenti/auto-01` incorpora `0fec750` solo sul ramo sperimentale. [Ciclo riprendibile](auto01), [inferenza incrementale](runs/AUTO-01/INFERENZA.md) e test, [archivi](runs/AUTO-01), guida e stato. Mandato, archivi precedenti e installazioni personali intatti. Nessuna modifica di `main`.
+
+- G0 è C, SHA-256 della Release e dei pesi conformi. G1 ha studiato 55.160 turni di 480 partite storiche S/S. Rete addestrata sulla RTX 3090, parità esatta PyTorch e C++ sui tre modelli.
+- 128 partite G1 contro C, 503 radici distinte di rianalisi e 384 partite finali. Dodici flussi reali in entrambe le fasi. Tra le fasi un errore Windows sul file di avanzamento ha richiesto la ripresa. Nessuna partita duplicata o anomalia di gioco.
+- G2 ottiene 69,5/128 contro G1 (54,30%), 58/128 contro C (45,31%) e 68/128 contro R (53,13%). Il costo isolato è inferiore del 7,92% rispetto a C. I tre intervalli descrittivi includono il 50%. Manca il superamento di C e non è dimostrato il vantaggio della selezione autonoma. G0 resta disponibile.
+- [Comandi e ripresa](runs/AUTO-01/comandi.md), [verdetto automatico](runs/AUTO-01/esito.json) e [secondo conteggio dai PGN](runs/AUTO-01/riscontro.json). Superati 23 test Node e 12 programmi C++. Nessun incarico successivo avviato.
+
 # P03-01-SEL · Selezione indipendente dei pesi di Andrea
 
 **30 dicembre 2026. Selezione positiva, in attesa di riesame.** [Mandato 2be2e19](https://github.com/mosca200/chess-engine/commit/2be2e19c640bdd3703d3e2646426f7797a98ade2) · [Congelamento 650d05d](https://github.com/mosca200/chess-engine/commit/650d05d4864c69e506d1472bcc43cbb82efde435) · [Rapporto](runs/P03-01-SEL/RAPPORTO.md) · [Comandi](runs/P03-01-SEL/comandi.md)

@@ -1,5 +1,20 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-01 · Due generazioni di autoapprendimento
+
+[Rapporto](runs/AUTO-01/RAPPORTO.md) · [Piano](runs/AUTO-01/PIANO.md) · [Comandi e ripresa](runs/AUTO-01/comandi.md) · [Laboratorio](auto01) · [Modelli e impronte](runs/AUTO-01/modelli.json)
+
+La campagna sul ramo `esperimenti/auto-01` è conclusa. G2 ha superato il 50% contro G1 ed è rimasta sotto il 50% contro C. G0 rimane disponibile. Per verificarla dalla radice dopo aver ripristinato chess.js con il lock del progetto, servono Node 24 e i file del ramo. Non occorrono motori, Python o GPU.
+
+```powershell
+node ricerca/auto01/avvia.mjs verifica
+node ricerca/runs/AUTO-01/riscontro.mjs
+```
+
+Il comando unico `node ricerca/auto01/avvia.mjs` effettua la campagna o la riprende dalla semimossa salvata. Sulla consegna conclusa mostra il verdetto. I modelli per il gioco sono autonomi da PyTorch. Dopo la compilazione, `ricerca\build\motore.exe --weights ricerca/runs/P03-01/C.pesi` ripristina C senza rete. L'opzione aggiuntiva `--net ricerca/runs/AUTO-01/G2/rete.bin` abilita G2 solo per quel processo. Si può indicare allo stesso modo la rete di G1 o R. Senza argomenti si torna ai pesi base. Nessun aggiornamento automatico delle installazioni personali.
+
+## Uso del motore
+
 [Stato](STATO.md) · [Rapporto architetturale R01](runs/20261224T104958708Z-R01/RAPPORTO.md) · [Risultati](runs/20261224T104958708Z-R01/finale/derivati/risultati.md) · [Quiescenza](runs/20261224T104958708Z-R01/finale/derivati/profilo.md)
 
 Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Operano un solo thread di calcolo e una tabella delle trasposizioni (TT) da 120 MiB. AlphaBeta è la modalità iniziale, PVS il riferimento e SogliaConferma senza riuso il controllo sperimentale.
