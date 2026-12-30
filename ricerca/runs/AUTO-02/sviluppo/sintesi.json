@@ -1,0 +1,99 @@
+{
+  "n": 3840,
+  "validazione": [
+    "frenchdefense",
+    "englishopening"
+  ],
+  "famiglie": [
+    "carokanndefense",
+    "dutchdefense",
+    "englishopening",
+    "frenchdefense",
+    "kingsindiandefense",
+    "nimzoindiandefense",
+    "queensgambit",
+    "ruylopez",
+    "scotchgame",
+    "siciliandefense"
+  ],
+  "azioni": [
+    {
+      "n": 3840,
+      "migliori": 5,
+      "peggiori": 2,
+      "zeri": 3833,
+      "saldo": 3,
+      "saldo100": 0.078125,
+      "classi": {
+        "invariata": 3753,
+        "dimostrata": 0,
+        "stima": 7,
+        "neutra": 65,
+        "incerta": 15
+      },
+      "senzaPunto": 388,
+      "astensioni": 435,
+      "incomplete": 1505,
+      "concluse": 1900,
+      "superiori": 100,
+      "adottateSuLivelloParziale": 81,
+      "terze": 32,
+      "livelloPerso": 2,
+      "dannoConLivelloPerso": 0,
+      "cambiDiGiudizio": 17,
+      "inversioni": 24
+    },
+    {
+      "n": 3840,
+      "migliori": 16,
+      "peggiori": 8,
+      "zeri": 3816,
+      "saldo": 8,
+      "saldo100": 0.20833333333333334,
+      "classi": {
+        "invariata": 3663,
+        "dimostrata": 0,
+        "stima": 24,
+        "neutra": 135,
+        "incerta": 18
+      },
+      "senzaPunto": 388,
+      "astensioni": 516,
+      "incomplete": 1374,
+      "concluse": 1950,
+      "superiori": 190,
+      "adottateSuLivelloParziale": 167,
+      "terze": 35,
+      "livelloPerso": 1,
+      "dannoConLivelloPerso": 0,
+      "cambiDiGiudizio": 16,
+      "inversioni": 52
+    },
+    {
+      "n": 3840,
+      "migliori": 1,
+      "peggiori": 2,
+      "zeri": 3837,
+      "saldo": -1,
+      "saldo100": -0.026041666666666668,
+      "classi": {
+        "invariata": 3817,
+        "dimostrata": 0,
+        "stima": 3,
+        "neutra": 15,
+        "incerta": 5
+      },
+      "senzaPunto": 388,
+      "astensioni": 611,
+      "incomplete": 1208,
+      "concluse": 2021,
+      "superiori": 24,
+      "adottateSuLivelloParziale": 22,
+      "terze": 44,
+      "livelloPerso": 3,
+      "dannoConLivelloPerso": 1,
+      "cambiDiGiudizio": 5,
+      "inversioni": 5
+    }
+  ]
+}

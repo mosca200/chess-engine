@@ -1,0 +1,242 @@
+[
+  {
+    "storia": [],
+    "risposte": [
+      {
+        "position": "position startpos",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 18 nodes 21 time 0 pv b1c3",
+          "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+          "info depth 3 score cp 18 nodes 607 time 1 pv b1c3",
+          "info depth 4 score cp 0 nodes 2066 time 2 pv b1c3",
+          "info depth 5 score cp 14 nodes 12180 time 8 pv b1c3",
+          "info depth 6 score cp 0 nodes 50564 time 32 pv b1c3",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223285 time 162 tthits 14445 ttbytes 125829120 peakbytes 130408448 mode PVS probes 626 researches 3 evaluations 214019 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b1c3"
+        ],
+        "ns": 162161200
+      },
+      {
+        "position": "position startpos",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 18 nodes 21 time 0 pv b1c3",
+          "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+          "info depth 3 score cp 18 nodes 607 time 1 pv b1c3",
+          "info depth 4 score cp 0 nodes 2066 time 2 pv b1c3",
+          "info depth 5 score cp 14 nodes 12180 time 9 pv b1c3",
+          "info depth 6 score cp 0 nodes 50564 time 36 pv b1c3",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223285 time 183 tthits 14445 ttbytes 125829120 peakbytes 130433024 mode PVS probes 626 researches 3 evaluations 214019 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b1c3"
+        ],
+        "ns": 183452900
+      },
+      {
+        "position": "position startpos",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 18 nodes 21 time 0 pv b1c3",
+          "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+          "info depth 3 score cp 18 nodes 607 time 1 pv b1c3",
+          "info depth 4 score cp 0 nodes 2066 time 2 pv b1c3",
+          "info depth 5 score cp 14 nodes 12180 time 9 pv b1c3",
+          "info depth 6 score cp 0 nodes 50564 time 35 pv b1c3",
+          "info string auto02 {\"d\":0,\"n\":0,\"rami\":[],\"proposte\":[],\"consiglio\":0,\"a\":0,\"finePrima\":0,\"prima\":0,\"fineCoppia\":0,\"limite\":0,\"usata\":0}",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223285 time 183 tthits 14445 ttbytes 125829120 peakbytes 130445312 mode PVS probes 626 researches 3 evaluations 214019 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b1c3"
+        ],
+        "ns": 183601500
+      }
+    ]
+  },
+  {
+    "storia": [
+      "e2e4"
+    ],
+    "risposte": [
+      {
+        "position": "position startpos moves e2e4",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 4 nodes 21 time 0 pv b8c6",
+          "info depth 2 score cp -14 nodes 105 time 0 pv b8c6",
+          "info depth 3 score cp 4 nodes 661 time 0 pv b8c6",
+          "info depth 4 score cp -14 nodes 3079 time 2 pv b8c6",
+          "info depth 5 score cp 0 nodes 15364 time 10 pv b8c6",
+          "info depth 6 score cp -18 nodes 100482 time 69 pv b8c6",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223243 time 188 tthits 17854 ttbytes 125829120 peakbytes 130486272 mode PVS probes 803 researches 8 evaluations 199352 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b8c6"
+        ],
+        "ns": 189061500
+      },
+      {
+        "position": "position startpos moves e2e4",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 4 nodes 21 time 0 pv b8c6",
+          "info depth 2 score cp -14 nodes 105 time 0 pv b8c6",
+          "info depth 3 score cp 4 nodes 661 time 0 pv b8c6",
+          "info depth 4 score cp -14 nodes 3079 time 2 pv b8c6",
+          "info depth 5 score cp 0 nodes 15364 time 11 pv b8c6",
+          "info depth 6 score cp -18 nodes 100482 time 73 pv b8c6",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223243 time 202 tthits 17854 ttbytes 125829120 peakbytes 130461696 mode PVS probes 803 researches 8 evaluations 199352 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b8c6"
+        ],
+        "ns": 202186300
+      },
+      {
+        "position": "position startpos moves e2e4",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 4 nodes 21 time 0 pv b8c6",
+          "info depth 2 score cp -14 nodes 105 time 0 pv b8c6",
+          "info depth 3 score cp 4 nodes 661 time 0 pv b8c6",
+          "info depth 4 score cp -14 nodes 3079 time 2 pv b8c6",
+          "info depth 5 score cp 0 nodes 15364 time 11 pv b8c6",
+          "info depth 6 score cp -18 nodes 100482 time 73 pv b8c6",
+          "info string auto02 {\"d\":6,\"n\":100482,\"rami\":[[\"b8c6\",-18,1,23542],[\"g8f6\",-18,0,32220],[\"a7a5\",-18,0,1428],[\"b7b5\",-20,0,2880],[\"c7c5\",-18,0,1849],[\"d7d5\",-18,0,3214],[\"e7e5\",-18,0,3387],[\"f7f5\",-20,0,1161],[\"g7g5\",-18,0,1516],[\"h7h5\",-18,0,1574],[\"a7a6\",-20,0,984],[\"b7b6\",-19,0,1067],[\"c7c6\",-20,0,1486],[\"d7d6\",-18,0,1593],[\"e7e6\",-20,0,3189],[\"f7f6\",-18,0,510],[\"g7g6\",-18,0,752],[\"h7h6\",-20,0,475],[\"b8a6\",-18,0,1184],[\"g8h6\",-18,0,1106]],\"proposte\":[{\"m\":\"g8f6\",\"s\":0,\"x\":[72,60,49,108,60,105,7,0,-4,4,-18,14,0,128,35,48,128,0,0,-128,0,128,0,0]},{\"m\":\"e7e5\",\"s\":0,\"x\":[72,60,49,108,60,105,7,0,-4,4,-18,14,0,128,35,5,18,0,0,-128,0,0,128,0]},{\"m\":\"c7c6\",\"s\":0,\"x\":[72,60,49,108,60,105,7,0,-4,4,-18,14,0,128,35,2,8,2,0,-128,0,0,0,128]}],\"consiglio\":0,\"a\":0,\"finePrima\":0,\"prima\":0,\"fineCoppia\":0,\"limite\":0,\"usata\":0}",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223243 time 201 tthits 17854 ttbytes 125829120 peakbytes 130469888 mode PVS probes 803 researches 8 evaluations 199352 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b8c6"
+        ],
+        "ns": 201470500
+      }
+    ]
+  },
+  {
+    "storia": [
+      "e2e4",
+      "a7a5",
+      "e4e5",
+      "d7d5"
+    ],
+    "risposte": [
+      {
+        "position": "position startpos moves e2e4 a7a5 e4e5 d7d5",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 9 nodes 39 time 0 pv b1c3",
+          "info depth 2 score cp -9 nodes 165 time 0 pv b1c3",
+          "info depth 3 score cp 9 nodes 1392 time 1 pv b1c3",
+          "info depth 4 score cp -9 nodes 7624 time 5 pv b1c3",
+          "info depth 5 score cp 9 nodes 59248 time 41 pv g1f3",
+          "info depth 6 score cp -5 nodes 237852 time 176 pv g1f3",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 226373 time 196 tthits 17764 ttbytes 125829120 peakbytes 130486272 mode PVS probes 2117 researches 66 evaluations 198677 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove g1f3"
+        ],
+        "ns": 196173700
+      },
+      {
+        "position": "position startpos moves e2e4 a7a5 e4e5 d7d5",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 9 nodes 39 time 0 pv b1c3",
+          "info depth 2 score cp -9 nodes 165 time 0 pv b1c3",
+          "info depth 3 score cp 9 nodes 1392 time 1 pv b1c3",
+          "info depth 4 score cp -9 nodes 7624 time 6 pv b1c3",
+          "info depth 5 score cp 9 nodes 59248 time 46 pv g1f3",
+          "info depth 6 score cp -5 nodes 237852 time 194 pv g1f3",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 226373 time 215 tthits 17764 ttbytes 125829120 peakbytes 130461696 mode PVS probes 2117 researches 66 evaluations 198677 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove g1f3"
+        ],
+        "ns": 215442400
+      },
+      {
+        "position": "position startpos moves e2e4 a7a5 e4e5 d7d5",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 9 nodes 39 time 0 pv b1c3",
+          "info depth 2 score cp -9 nodes 165 time 0 pv b1c3",
+          "info depth 3 score cp 9 nodes 1392 time 1 pv b1c3",
+          "info depth 4 score cp -9 nodes 7624 time 6 pv b1c3",
+          "info depth 5 score cp 9 nodes 59248 time 46 pv g1f3",
+          "info depth 6 score cp -5 nodes 237852 time 195 pv g1f3",
+          "info string auto02 {\"d\":6,\"n\":237852,\"rami\":[[\"g1f3\",-5,1,27691],[\"e5d6\",-13,0,2718],[\"b1c3\",-5,0,3863],[\"f1d3\",-5,0,4609],[\"f1c4\",-9,0,2049],[\"g1e2\",-6,0,3678],[\"f1e2\",-6,0,5162],[\"f1b5\",-5,0,9042],[\"a2a4\",-6,0,5723],[\"b2b4\",-8,0,3279],[\"c2c4\",-5,0,4121],[\"d2d4\",-6,0,9396],[\"f2f4\",-6,0,5487],[\"g2g4\",-6,0,5790],[\"h2h4\",-6,0,4393],[\"b1a3\",-5,0,7215],[\"d1e2\",-5,0,8706],[\"d1f3\",-6,0,6963],[\"d1g4\",-82,0,1546],[\"e1e2\",-11,0,3550],[\"g1h3\",-5,0,5967],[\"a2a3\",-5,0,6142],[\"b2b3\",-5,0,6776],[\"c2c3\",-5,0,6179],[\"d2d3\",-5,0,6716],[\"f2f3\",-6,0,2168],[\"g2g3\",-5,0,5221],[\"h2h3\",-5,0,4926],[\"d1h5\",-5,0,5926],[\"f1a6\",-15,0,1552],[\"e5e6\",-11,0,2049]],\"proposte\":[{\"m\":\"f1b5\",\"s\":0,\"x\":[72,93,116,96,4,109,9,3,-1,1,-14,14,21,128,19,6,41,0,0,-128,0,128,0,0]},{\"m\":\"b1c3\",\"s\":0,\"x\":[72,93,116,96,4,109,9,3,-1,1,-14,14,21,128,19,2,17,0,0,80,85,0,128,0]},{\"m\":\"f2f3\",\"s\":0,\"x\":[72,93,116,96,4,109,9,3,-1,1,-14,14,21,128,19,1,10,1,0,-128,0,0,0,128]}],\"consiglio\":0,\"a\":0,\"finePrima\":0,\"prima\":0,\"fineCoppia\":0,\"limite\":0,\"usata\":0}",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 226373 time 217 tthits 17764 ttbytes 125829120 peakbytes 130469888 mode PVS probes 2117 researches 66 evaluations 198677 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove g1f3"
+        ],
+        "ns": 217464700
+      }
+    ]
+  },
+  {
+    "storia": [
+      "g1f3",
+      "g8f6",
+      "f3g1",
+      "f6g8"
+    ],
+    "risposte": [
+      {
+        "position": "position startpos moves g1f3 g8f6 f3g1 f6g8",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 18 nodes 21 time 0 pv b1c3",
+          "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+          "info depth 3 score cp 18 nodes 607 time 0 pv b1c3",
+          "info depth 4 score cp 0 nodes 2066 time 1 pv b1c3",
+          "info depth 5 score cp 14 nodes 12180 time 7 pv b1c3",
+          "info depth 6 score cp 0 nodes 50564 time 31 pv b1c3",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223285 time 158 tthits 14445 ttbytes 125829120 peakbytes 130486272 mode PVS probes 626 researches 3 evaluations 214019 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b1c3"
+        ],
+        "ns": 158988700
+      },
+      {
+        "position": "position startpos moves g1f3 g8f6 f3g1 f6g8",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 18 nodes 21 time 0 pv b1c3",
+          "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+          "info depth 3 score cp 18 nodes 607 time 0 pv b1c3",
+          "info depth 4 score cp 0 nodes 2066 time 1 pv b1c3",
+          "info depth 5 score cp 14 nodes 12180 time 8 pv b1c3",
+          "info depth 6 score cp 0 nodes 50564 time 34 pv b1c3",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223285 time 175 tthits 14445 ttbytes 125829120 peakbytes 130461696 mode PVS probes 626 researches 3 evaluations 214019 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b1c3"
+        ],
+        "ns": 175827800
+      },
+      {
+        "position": "position startpos moves g1f3 g8f6 f3g1 f6g8",
+        "go": "go nodes 262144",
+        "timeoutMs": 120000,
+        "lines": [
+          "info depth 1 score cp 18 nodes 21 time 0 pv b1c3",
+          "info depth 2 score cp 0 nodes 81 time 0 pv b1c3",
+          "info depth 3 score cp 18 nodes 607 time 0 pv b1c3",
+          "info depth 4 score cp 0 nodes 2066 time 1 pv b1c3",
+          "info depth 5 score cp 14 nodes 12180 time 8 pv b1c3",
+          "info depth 6 score cp 0 nodes 50564 time 34 pv b1c3",
+          "info string auto02 {\"d\":0,\"n\":0,\"rami\":[],\"proposte\":[],\"consiglio\":0,\"a\":0,\"finePrima\":0,\"prima\":0,\"fineCoppia\":0,\"limite\":0,\"usata\":0}",
+          "info string pvs interrupted probe",
+          "info string total nodes 262144 qnodes 223285 time 177 tthits 14445 ttbytes 125829120 peakbytes 130469888 mode PVS probes 626 researches 3 evaluations 214019 decisions 6 open 0 questions 0 interrupted 0",
+          "bestmove b1c3"
+        ],
+        "ns": 177344200
+      }
+    ]
+  }
+]

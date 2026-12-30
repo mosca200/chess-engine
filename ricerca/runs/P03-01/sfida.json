@@ -1,0 +1,5795 @@
+{
+  "totale": {
+    "partite": 400,
+    "vittorie": 204,
+    "patte": 57,
+    "sconfitte": 139,
+    "punti": 232.5,
+    "percentuale": 58.125
+  },
+  "bianco": {
+    "partite": 200,
+    "vittorie": 115,
+    "patte": 20,
+    "sconfitte": 65,
+    "punti": 125,
+    "percentuale": 62.5
+  },
+  "nero": {
+    "partite": 200,
+    "vittorie": 89,
+    "patte": 37,
+    "sconfitte": 74,
+    "punti": 107.5,
+    "percentuale": 53.75
+  },
+  "coppie": [
+    {
+      "coppia": 1,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:309",
+      "bianco": {
+        "id": 601,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 602,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 2,
+      "famiglia": "retiopening",
+      "eco": "A09",
+      "fonte": "a.tsv:277",
+      "bianco": {
+        "id": 603,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 604,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 2,
+      "sconfitte": 0,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 3,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:635",
+      "bianco": {
+        "id": 605,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 606,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 4,
+      "famiglia": "pterodactyldefense",
+      "eco": "B27",
+      "fonte": "b.tsv:488",
+      "bianco": {
+        "id": 607,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 608,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 5,
+      "famiglia": "latviangambit",
+      "eco": "C44",
+      "fonte": "c.tsv:705",
+      "bianco": {
+        "id": 609,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 610,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 6,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:646",
+      "bianco": {
+        "id": 611,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 612,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 7,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:593",
+      "bianco": {
+        "id": 613,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 614,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 8,
+      "famiglia": "moderndefense",
+      "eco": "B07",
+      "fonte": "b.tsv:239",
+      "bianco": {
+        "id": 615,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 616,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 9,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:111",
+      "bianco": {
+        "id": 617,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 618,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 10,
+      "famiglia": "bishopsopening",
+      "eco": "C24",
+      "fonte": "c.tsv:304",
+      "bianco": {
+        "id": 619,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 620,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 2,
+      "sconfitte": 0,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 11,
+      "famiglia": "kingspawngame",
+      "eco": "C20",
+      "fonte": "c.tsv:238",
+      "bianco": {
+        "id": 621,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 622,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 12,
+      "famiglia": "bishopsopening",
+      "eco": "C27",
+      "fonte": "c.tsv:347",
+      "bianco": {
+        "id": 623,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 624,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 13,
+      "famiglia": "retiopening",
+      "eco": "A12",
+      "fonte": "a.tsv:333",
+      "bianco": {
+        "id": 625,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 626,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 14,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:55",
+      "bianco": {
+        "id": 627,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 628,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 15,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:637",
+      "bianco": {
+        "id": 629,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 630,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 16,
+      "famiglia": "viennagame",
+      "eco": "C27",
+      "fonte": "c.tsv:350",
+      "bianco": {
+        "id": 631,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 632,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 17,
+      "famiglia": "grunfelddefense",
+      "eco": "D86",
+      "fonte": "d.tsv:613",
+      "bianco": {
+        "id": 633,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 634,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 18,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:356",
+      "bianco": {
+        "id": 635,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 636,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 19,
+      "famiglia": "benkogambit",
+      "eco": "A57",
+      "fonte": "a.tsv:695",
+      "bianco": {
+        "id": 637,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 638,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 20,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:587",
+      "bianco": {
+        "id": 639,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 640,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 21,
+      "famiglia": "tarraschdefense",
+      "eco": "D32",
+      "fonte": "d.tsv:333",
+      "bianco": {
+        "id": 641,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 642,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 22,
+      "famiglia": "moderndefense",
+      "eco": "B06",
+      "fonte": "b.tsv:200",
+      "bianco": {
+        "id": 643,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 644,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 23,
+      "famiglia": "tarraschdefense",
+      "eco": "D34",
+      "fonte": "d.tsv:357",
+      "bianco": {
+        "id": 645,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 646,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 24,
+      "famiglia": "benkogambit",
+      "eco": "A57",
+      "fonte": "a.tsv:702",
+      "bianco": {
+        "id": 647,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 648,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 25,
+      "famiglia": "catalanopening",
+      "eco": "E00",
+      "fonte": "e.tsv:4",
+      "bianco": {
+        "id": 649,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 650,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 26,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:364",
+      "bianco": {
+        "id": 651,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 652,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 27,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:102",
+      "bianco": {
+        "id": 653,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 654,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 28,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:583",
+      "bianco": {
+        "id": 655,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 656,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 29,
+      "famiglia": "kingspawngame",
+      "eco": "C40",
+      "fonte": "c.tsv:569",
+      "bianco": {
+        "id": 657,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 658,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 2,
+      "sconfitte": 0,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 30,
+      "famiglia": "fourknightsgame",
+      "eco": "C49",
+      "fonte": "c.tsv:828",
+      "bianco": {
+        "id": 659,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 660,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 31,
+      "famiglia": "benkogambit",
+      "eco": "A58",
+      "fonte": "a.tsv:705",
+      "bianco": {
+        "id": 661,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 662,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 32,
+      "famiglia": "catalanopening",
+      "eco": "E01",
+      "fonte": "e.tsv:9",
+      "bianco": {
+        "id": 663,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 664,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 33,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:100",
+      "bianco": {
+        "id": 665,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 666,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 34,
+      "famiglia": "tarraschdefense",
+      "eco": "D32",
+      "fonte": "d.tsv:336",
+      "bianco": {
+        "id": 667,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 668,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 35,
+      "famiglia": "queenspawngame",
+      "eco": "D04",
+      "fonte": "d.tsv:122",
+      "bianco": {
+        "id": 669,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 670,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 36,
+      "famiglia": "fourknightsgame",
+      "eco": "C47",
+      "fonte": "c.tsv:790",
+      "bianco": {
+        "id": 671,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 672,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 37,
+      "famiglia": "fourknightsgame",
+      "eco": "C49",
+      "fonte": "c.tsv:818",
+      "bianco": {
+        "id": 673,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 674,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 2,
+      "sconfitte": 0,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 38,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:94",
+      "bianco": {
+        "id": 675,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 676,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 39,
+      "famiglia": "catalanopening",
+      "eco": "E03",
+      "fonte": "e.tsv:12",
+      "bianco": {
+        "id": 677,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 678,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 40,
+      "famiglia": "grunfelddefense",
+      "eco": "D75",
+      "fonte": "d.tsv:573",
+      "bianco": {
+        "id": 679,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 680,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 41,
+      "famiglia": "petrovsdefense",
+      "eco": "C43",
+      "fonte": "c.tsv:691",
+      "bianco": {
+        "id": 681,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 682,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 42,
+      "famiglia": "queenspawngame",
+      "eco": "D00",
+      "fonte": "d.tsv:59",
+      "bianco": {
+        "id": 683,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 684,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 43,
+      "famiglia": "petrovsdefense",
+      "eco": "C42",
+      "fonte": "c.tsv:674",
+      "bianco": {
+        "id": 685,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 686,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 44,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:592",
+      "bianco": {
+        "id": 687,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 688,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 45,
+      "famiglia": "fourknightsgame",
+      "eco": "C49",
+      "fonte": "c.tsv:826",
+      "bianco": {
+        "id": 689,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 690,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 46,
+      "famiglia": "kingspawngame",
+      "eco": "C40",
+      "fonte": "c.tsv:567",
+      "bianco": {
+        "id": 691,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 692,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 47,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:20",
+      "bianco": {
+        "id": 693,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 694,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 48,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:111",
+      "bianco": {
+        "id": 695,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 696,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 49,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:93",
+      "bianco": {
+        "id": 697,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 698,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 50,
+      "famiglia": "retiopening",
+      "eco": "A12",
+      "fonte": "a.tsv:316",
+      "bianco": {
+        "id": 699,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 700,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 51,
+      "famiglia": "fourknightsgame",
+      "eco": "C48",
+      "fonte": "c.tsv:813",
+      "bianco": {
+        "id": 701,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 702,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 52,
+      "famiglia": "pterodactyldefense",
+      "eco": "A40",
+      "fonte": "a.tsv:535",
+      "bianco": {
+        "id": 703,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 704,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 53,
+      "famiglia": "queenspawngame",
+      "eco": "A46",
+      "fonte": "a.tsv:623",
+      "bianco": {
+        "id": 705,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 706,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 54,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:315",
+      "bianco": {
+        "id": 707,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 708,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 55,
+      "famiglia": "moderndefense",
+      "eco": "A04",
+      "fonte": "a.tsv:189",
+      "bianco": {
+        "id": 709,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 710,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 56,
+      "famiglia": "bishopsopening",
+      "eco": "C23",
+      "fonte": "c.tsv:276",
+      "bianco": {
+        "id": 711,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 712,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 57,
+      "famiglia": "grunfelddefense",
+      "eco": "D99",
+      "fonte": "d.tsv:645",
+      "bianco": {
+        "id": 713,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 714,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 58,
+      "famiglia": "kingsgambit",
+      "eco": "C36",
+      "fonte": "c.tsv:485",
+      "bianco": {
+        "id": 715,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 716,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 59,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:344",
+      "bianco": {
+        "id": 717,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 718,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 60,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:7",
+      "bianco": {
+        "id": 719,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 720,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 61,
+      "famiglia": "fourknightsgame",
+      "eco": "C48",
+      "fonte": "c.tsv:811",
+      "bianco": {
+        "id": 721,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 722,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 62,
+      "famiglia": "benkogambit",
+      "eco": "A58",
+      "fonte": "a.tsv:709",
+      "bianco": {
+        "id": 723,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 724,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 63,
+      "famiglia": "catalanopening",
+      "eco": "E06",
+      "fonte": "e.tsv:20",
+      "bianco": {
+        "id": 725,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 726,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 64,
+      "famiglia": "pircdefense",
+      "eco": "B08",
+      "fonte": "b.tsv:255",
+      "bianco": {
+        "id": 727,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 728,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 65,
+      "famiglia": "viennagame",
+      "eco": "C27",
+      "fonte": "c.tsv:351",
+      "bianco": {
+        "id": 729,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 730,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 66,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:585",
+      "bianco": {
+        "id": 731,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 732,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 67,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:45",
+      "bianco": {
+        "id": 733,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 734,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 68,
+      "famiglia": "kingspawngame",
+      "eco": "C44",
+      "fonte": "c.tsv:703",
+      "bianco": {
+        "id": 735,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 736,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 69,
+      "famiglia": "pircdefense",
+      "eco": "B07",
+      "fonte": "b.tsv:247",
+      "bianco": {
+        "id": 737,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 738,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 70,
+      "famiglia": "moderndefense",
+      "eco": "A40",
+      "fonte": "a.tsv:528",
+      "bianco": {
+        "id": 739,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 740,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 71,
+      "famiglia": "queenspawngame",
+      "eco": "D04",
+      "fonte": "d.tsv:121",
+      "bianco": {
+        "id": 741,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 742,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 72,
+      "famiglia": "catalanopening",
+      "eco": "E08",
+      "fonte": "e.tsv:28",
+      "bianco": {
+        "id": 743,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 744,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 73,
+      "famiglia": "bishopsopening",
+      "eco": "C43",
+      "fonte": "c.tsv:683",
+      "bianco": {
+        "id": 745,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 746,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 74,
+      "famiglia": "tarraschdefense",
+      "eco": "D33",
+      "fonte": "d.tsv:344",
+      "bianco": {
+        "id": 747,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 748,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 75,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:624",
+      "bianco": {
+        "id": 749,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 750,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 76,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:8",
+      "bianco": {
+        "id": 751,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 752,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 77,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:128",
+      "bianco": {
+        "id": 753,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 754,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 78,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:595",
+      "bianco": {
+        "id": 755,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 756,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 79,
+      "famiglia": "retiopening",
+      "eco": "A11",
+      "fonte": "a.tsv:305",
+      "bianco": {
+        "id": 757,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 758,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 80,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:47",
+      "bianco": {
+        "id": 759,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 760,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 81,
+      "famiglia": "benkogambit",
+      "eco": "A58",
+      "fonte": "a.tsv:708",
+      "bianco": {
+        "id": 761,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 762,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 82,
+      "famiglia": "petrovsdefense",
+      "eco": "C42",
+      "fonte": "c.tsv:680",
+      "bianco": {
+        "id": 763,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 764,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 83,
+      "famiglia": "viennagame",
+      "eco": "C28",
+      "fonte": "c.tsv:354",
+      "bianco": {
+        "id": 765,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 766,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 84,
+      "famiglia": "fourknightsgame",
+      "eco": "C48",
+      "fonte": "c.tsv:809",
+      "bianco": {
+        "id": 767,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 768,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 85,
+      "famiglia": "benkogambit",
+      "eco": "A59",
+      "fonte": "a.tsv:713",
+      "bianco": {
+        "id": 769,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 770,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 86,
+      "famiglia": "pircdefense",
+      "eco": "B07",
+      "fonte": "b.tsv:243",
+      "bianco": {
+        "id": 771,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 772,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 2,
+      "sconfitte": 0,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 87,
+      "famiglia": "grunfelddefense",
+      "eco": "E60",
+      "fonte": "e.tsv:243",
+      "bianco": {
+        "id": 773,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 774,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 88,
+      "famiglia": "grunfelddefense",
+      "eco": "D70",
+      "fonte": "d.tsv:564",
+      "bianco": {
+        "id": 775,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 776,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 89,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:118",
+      "bianco": {
+        "id": 777,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 778,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 90,
+      "famiglia": "bishopsopening",
+      "eco": "C26",
+      "fonte": "c.tsv:337",
+      "bianco": {
+        "id": 779,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 780,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 91,
+      "famiglia": "tarraschdefense",
+      "eco": "D33",
+      "fonte": "d.tsv:340",
+      "bianco": {
+        "id": 781,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 782,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 92,
+      "famiglia": "catalanopening",
+      "eco": "E07",
+      "fonte": "e.tsv:23",
+      "bianco": {
+        "id": 783,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 784,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 93,
+      "famiglia": "kingspawngame",
+      "eco": "C44",
+      "fonte": "c.tsv:700",
+      "bianco": {
+        "id": 785,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 786,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 94,
+      "famiglia": "pterodactyldefense",
+      "eco": "B06",
+      "fonte": "b.tsv:230",
+      "bianco": {
+        "id": 787,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 788,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 95,
+      "famiglia": "tarraschdefense",
+      "eco": "D33",
+      "fonte": "d.tsv:345",
+      "bianco": {
+        "id": 789,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 790,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 96,
+      "famiglia": "queenspawngame",
+      "eco": "D02",
+      "fonte": "d.tsv:96",
+      "bianco": {
+        "id": 791,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 792,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 97,
+      "famiglia": "kingsgambit",
+      "eco": "C31",
+      "fonte": "c.tsv:407",
+      "bianco": {
+        "id": 793,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 794,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 98,
+      "famiglia": "moderndefense",
+      "eco": "A41",
+      "fonte": "a.tsv:545",
+      "bianco": {
+        "id": 795,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 796,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 99,
+      "famiglia": "moderndefense",
+      "eco": "B06",
+      "fonte": "b.tsv:191",
+      "bianco": {
+        "id": 797,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 798,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 100,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:42",
+      "bianco": {
+        "id": 799,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 800,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 101,
+      "famiglia": "catalanopening",
+      "eco": "E05",
+      "fonte": "e.tsv:17",
+      "bianco": {
+        "id": 801,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 802,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 102,
+      "famiglia": "kingsgambit",
+      "eco": "C38",
+      "fonte": "c.tsv:524",
+      "bianco": {
+        "id": 803,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 804,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 103,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:602",
+      "bianco": {
+        "id": 805,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 806,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 104,
+      "famiglia": "pircdefense",
+      "eco": "B09",
+      "fonte": "b.tsv:262",
+      "bianco": {
+        "id": 807,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 808,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 105,
+      "famiglia": "grunfelddefense",
+      "eco": "D77",
+      "fonte": "d.tsv:577",
+      "bianco": {
+        "id": 809,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 810,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 106,
+      "famiglia": "bishopsopening",
+      "eco": "C24",
+      "fonte": "c.tsv:297",
+      "bianco": {
+        "id": 811,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 812,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 107,
+      "famiglia": "kingspawngame",
+      "eco": "C40",
+      "fonte": "c.tsv:568",
+      "bianco": {
+        "id": 813,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 814,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 108,
+      "famiglia": "fourknightsgame",
+      "eco": "C47",
+      "fonte": "c.tsv:796",
+      "bianco": {
+        "id": 815,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 816,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 109,
+      "famiglia": "bishopsopening",
+      "eco": "C23",
+      "fonte": "c.tsv:280",
+      "bianco": {
+        "id": 817,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 818,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 110,
+      "famiglia": "retiopening",
+      "eco": "A14",
+      "fonte": "a.tsv:360",
+      "bianco": {
+        "id": 819,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 820,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 111,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:119",
+      "bianco": {
+        "id": 821,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 822,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 112,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:54",
+      "bianco": {
+        "id": 823,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 824,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 113,
+      "famiglia": "benkogambit",
+      "eco": "A57",
+      "fonte": "a.tsv:693",
+      "bianco": {
+        "id": 825,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 826,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 114,
+      "famiglia": "petrovsdefense",
+      "eco": "C43",
+      "fonte": "c.tsv:686",
+      "bianco": {
+        "id": 827,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 828,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 115,
+      "famiglia": "pterodactyldefense",
+      "eco": "A42",
+      "fonte": "a.tsv:560",
+      "bianco": {
+        "id": 829,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 830,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 116,
+      "famiglia": "grunfelddefense",
+      "eco": "D97",
+      "fonte": "d.tsv:640",
+      "bianco": {
+        "id": 831,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 832,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 117,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:27",
+      "bianco": {
+        "id": 833,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 834,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 118,
+      "famiglia": "queenspawngame",
+      "eco": "D00",
+      "fonte": "d.tsv:64",
+      "bianco": {
+        "id": 835,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 836,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 119,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:98",
+      "bianco": {
+        "id": 837,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 838,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 120,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:614",
+      "bianco": {
+        "id": 839,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 840,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 121,
+      "famiglia": "kingspawngame",
+      "eco": "C20",
+      "fonte": "c.tsv:241",
+      "bianco": {
+        "id": 841,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 842,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 122,
+      "famiglia": "pircdefense",
+      "eco": "B09",
+      "fonte": "b.tsv:258",
+      "bianco": {
+        "id": 843,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 844,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 123,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:91",
+      "bianco": {
+        "id": 845,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 846,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 124,
+      "famiglia": "petrovsdefense",
+      "eco": "C42",
+      "fonte": "c.tsv:668",
+      "bianco": {
+        "id": 847,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 848,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 125,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:37",
+      "bianco": {
+        "id": 849,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 850,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 126,
+      "famiglia": "tarraschdefense",
+      "eco": "D34",
+      "fonte": "d.tsv:349",
+      "bianco": {
+        "id": 851,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 852,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 127,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:41",
+      "bianco": {
+        "id": 853,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 854,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 128,
+      "famiglia": "catalanopening",
+      "eco": "E08",
+      "fonte": "e.tsv:29",
+      "bianco": {
+        "id": 855,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 856,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 129,
+      "famiglia": "benkogambit",
+      "eco": "A43",
+      "fonte": "a.tsv:579",
+      "bianco": {
+        "id": 857,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 858,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 130,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:33",
+      "bianco": {
+        "id": 859,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 860,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 131,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:32",
+      "bianco": {
+        "id": 861,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 862,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 132,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:49",
+      "bianco": {
+        "id": 863,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 864,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 133,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:640",
+      "bianco": {
+        "id": 865,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 866,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 134,
+      "famiglia": "tarraschdefense",
+      "eco": "D32",
+      "fonte": "d.tsv:339",
+      "bianco": {
+        "id": 867,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 868,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 135,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:580",
+      "bianco": {
+        "id": 869,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 870,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 136,
+      "famiglia": "pterodactyldefense",
+      "eco": "B27",
+      "fonte": "b.tsv:484",
+      "bianco": {
+        "id": 871,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 872,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 137,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:625",
+      "bianco": {
+        "id": 873,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 874,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 138,
+      "famiglia": "tarraschdefense",
+      "eco": "D34",
+      "fonte": "d.tsv:348",
+      "bianco": {
+        "id": 875,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 876,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 139,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:15",
+      "bianco": {
+        "id": 877,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 878,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 140,
+      "famiglia": "moderndefense",
+      "eco": "A42",
+      "fonte": "a.tsv:556",
+      "bianco": {
+        "id": 879,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 880,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 141,
+      "famiglia": "pterodactyldefense",
+      "eco": "A42",
+      "fonte": "a.tsv:559",
+      "bianco": {
+        "id": 881,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 882,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 142,
+      "famiglia": "retiopening",
+      "eco": "A09",
+      "fonte": "a.tsv:274",
+      "bianco": {
+        "id": 883,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 884,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 143,
+      "famiglia": "pircdefense",
+      "eco": "B09",
+      "fonte": "b.tsv:263",
+      "bianco": {
+        "id": 885,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 886,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 144,
+      "famiglia": "pircdefense",
+      "eco": "B07",
+      "fonte": "b.tsv:242",
+      "bianco": {
+        "id": 887,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 888,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 145,
+      "famiglia": "catalanopening",
+      "eco": "E04",
+      "fonte": "e.tsv:14",
+      "bianco": {
+        "id": 889,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 890,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 146,
+      "famiglia": "kingsgambit",
+      "eco": "C32",
+      "fonte": "c.tsv:420",
+      "bianco": {
+        "id": 891,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 892,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 147,
+      "famiglia": "retiopening",
+      "eco": "A11",
+      "fonte": "a.tsv:309",
+      "bianco": {
+        "id": 893,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 894,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 148,
+      "famiglia": "moderndefense",
+      "eco": "A04",
+      "fonte": "a.tsv:191",
+      "bianco": {
+        "id": 895,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 896,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 149,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:576",
+      "bianco": {
+        "id": 897,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 898,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 150,
+      "famiglia": "queenspawngame",
+      "eco": "D05",
+      "fonte": "d.tsv:128",
+      "bianco": {
+        "id": 899,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 900,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 151,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:622",
+      "bianco": {
+        "id": 901,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 902,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 2,
+      "sconfitte": 0,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 152,
+      "famiglia": "petrovsdefense",
+      "eco": "C42",
+      "fonte": "c.tsv:664",
+      "bianco": {
+        "id": 903,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 904,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 153,
+      "famiglia": "retiopening",
+      "eco": "A12",
+      "fonte": "a.tsv:318",
+      "bianco": {
+        "id": 905,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 906,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 154,
+      "famiglia": "grunfelddefense",
+      "eco": "D94",
+      "fonte": "d.tsv:626",
+      "bianco": {
+        "id": 907,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 908,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 155,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:342",
+      "bianco": {
+        "id": 909,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 910,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 156,
+      "famiglia": "kingspawngame",
+      "eco": "C20",
+      "fonte": "c.tsv:224",
+      "bianco": {
+        "id": 911,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 912,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 157,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:24",
+      "bianco": {
+        "id": 913,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 914,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 158,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:51",
+      "bianco": {
+        "id": 915,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 916,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 159,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:46",
+      "bianco": {
+        "id": 917,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 918,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 160,
+      "famiglia": "scandinaviandefense",
+      "eco": "B01",
+      "fonte": "b.tsv:122",
+      "bianco": {
+        "id": 919,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 920,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 161,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:641",
+      "bianco": {
+        "id": 921,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 922,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 162,
+      "famiglia": "pterodactyldefense",
+      "eco": "A40",
+      "fonte": "a.tsv:534",
+      "bianco": {
+        "id": 923,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 924,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 163,
+      "famiglia": "pircdefense",
+      "eco": "B08",
+      "fonte": "b.tsv:253",
+      "bianco": {
+        "id": 925,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 926,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 164,
+      "famiglia": "grunfelddefense",
+      "eco": "D83",
+      "fonte": "d.tsv:601",
+      "bianco": {
+        "id": 927,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 928,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 165,
+      "famiglia": "tarraschdefense",
+      "eco": "D32",
+      "fonte": "d.tsv:337",
+      "bianco": {
+        "id": 929,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 930,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 166,
+      "famiglia": "bishopsopening",
+      "eco": "C28",
+      "fonte": "c.tsv:353",
+      "bianco": {
+        "id": 931,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 932,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 167,
+      "famiglia": "kingspawngame",
+      "eco": "C20",
+      "fonte": "c.tsv:230",
+      "bianco": {
+        "id": 933,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 934,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 168,
+      "famiglia": "kingsgambit",
+      "eco": "C30",
+      "fonte": "c.tsv:376",
+      "bianco": {
+        "id": 935,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 936,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 169,
+      "famiglia": "grunfelddefense",
+      "eco": "D88",
+      "fonte": "d.tsv:617",
+      "bianco": {
+        "id": 937,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 938,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 170,
+      "famiglia": "petrovsdefense",
+      "eco": "C43",
+      "fonte": "c.tsv:687",
+      "bianco": {
+        "id": 939,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 940,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 171,
+      "famiglia": "pterodactyldefense",
+      "eco": "B06",
+      "fonte": "b.tsv:219",
+      "bianco": {
+        "id": 941,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 942,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 172,
+      "famiglia": "fourknightsgame",
+      "eco": "C47",
+      "fonte": "c.tsv:787",
+      "bianco": {
+        "id": 943,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 944,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 173,
+      "famiglia": "blackmardiemergambit",
+      "eco": "D00",
+      "fonte": "d.tsv:44",
+      "bianco": {
+        "id": 945,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 946,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 174,
+      "famiglia": "pterodactyldefense",
+      "eco": "B06",
+      "fonte": "b.tsv:213",
+      "bianco": {
+        "id": 947,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 948,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 175,
+      "famiglia": "kingsgambit",
+      "eco": "C35",
+      "fonte": "c.tsv:483",
+      "bianco": {
+        "id": 949,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 950,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 176,
+      "famiglia": "kingspawngame",
+      "eco": "C44",
+      "fonte": "c.tsv:704",
+      "bianco": {
+        "id": 951,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 952,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 177,
+      "famiglia": "kingsgambit",
+      "eco": "C34",
+      "fonte": "c.tsv:471",
+      "bianco": {
+        "id": 953,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 954,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 178,
+      "famiglia": "petrovsdefense",
+      "eco": "C42",
+      "fonte": "c.tsv:648",
+      "bianco": {
+        "id": 955,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 956,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 179,
+      "famiglia": "catalanopening",
+      "eco": "E09",
+      "fonte": "e.tsv:36",
+      "bianco": {
+        "id": 957,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 958,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 180,
+      "famiglia": "kingsgambit",
+      "eco": "C39",
+      "fonte": "c.tsv:548",
+      "bianco": {
+        "id": 959,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 960,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 181,
+      "famiglia": "latviangambit",
+      "eco": "C40",
+      "fonte": "c.tsv:588",
+      "bianco": {
+        "id": 961,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 962,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 182,
+      "famiglia": "bishopsopening",
+      "eco": "C23",
+      "fonte": "c.tsv:294",
+      "bianco": {
+        "id": 963,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 964,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 183,
+      "famiglia": "pircdefense",
+      "eco": "B07",
+      "fonte": "b.tsv:245",
+      "bianco": {
+        "id": 965,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 966,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 184,
+      "famiglia": "benkogambit",
+      "eco": "A59",
+      "fonte": "a.tsv:711",
+      "bianco": {
+        "id": 967,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 968,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 185,
+      "famiglia": "petrovsdefense",
+      "eco": "C43",
+      "fonte": "c.tsv:693",
+      "bianco": {
+        "id": 969,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 970,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 186,
+      "famiglia": "nimzowitschdefense",
+      "eco": "B00",
+      "fonte": "b.tsv:40",
+      "bianco": {
+        "id": 971,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 972,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 187,
+      "famiglia": "pircdefense",
+      "eco": "B08",
+      "fonte": "b.tsv:252",
+      "bianco": {
+        "id": 973,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 974,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 188,
+      "famiglia": "bishopsopening",
+      "eco": "C26",
+      "fonte": "c.tsv:336",
+      "bianco": {
+        "id": 975,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 976,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 189,
+      "famiglia": "viennagame",
+      "eco": "C27",
+      "fonte": "c.tsv:348",
+      "bianco": {
+        "id": 977,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 978,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 190,
+      "famiglia": "kingsgambit",
+      "eco": "C33",
+      "fonte": "c.tsv:443",
+      "bianco": {
+        "id": 979,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 980,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 191,
+      "famiglia": "petrovsdefense",
+      "eco": "C43",
+      "fonte": "c.tsv:689",
+      "bianco": {
+        "id": 981,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 982,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 192,
+      "famiglia": "retiopening",
+      "eco": "A14",
+      "fonte": "a.tsv:361",
+      "bianco": {
+        "id": 983,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 984,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 193,
+      "famiglia": "benkogambit",
+      "eco": "A59",
+      "fonte": "a.tsv:712",
+      "bianco": {
+        "id": 985,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 986,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 1,
+      "sconfitte": 1,
+      "punti": 0.5,
+      "percentuale": 25
+    },
+    {
+      "coppia": 194,
+      "famiglia": "kingsgambit",
+      "eco": "C37",
+      "fonte": "c.tsv:499",
+      "bianco": {
+        "id": 987,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 988,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 195,
+      "famiglia": "moderndefense",
+      "eco": "A41",
+      "fonte": "a.tsv:552",
+      "bianco": {
+        "id": 989,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 990,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 196,
+      "famiglia": "fourknightsgame",
+      "eco": "C49",
+      "fonte": "c.tsv:819",
+      "bianco": {
+        "id": 991,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 992,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    },
+    {
+      "coppia": 197,
+      "famiglia": "philidordefense",
+      "eco": "C41",
+      "fonte": "c.tsv:619",
+      "bianco": {
+        "id": 993,
+        "result": "1-0",
+        "punti": 1
+      },
+      "nero": {
+        "id": 994,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 2,
+      "patte": 0,
+      "sconfitte": 0,
+      "punti": 2,
+      "percentuale": 100
+    },
+    {
+      "coppia": 198,
+      "famiglia": "pterodactyldefense",
+      "eco": "A40",
+      "fonte": "a.tsv:537",
+      "bianco": {
+        "id": 995,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 996,
+        "result": "1-0",
+        "punti": 0
+      },
+      "partite": 2,
+      "vittorie": 0,
+      "patte": 0,
+      "sconfitte": 2,
+      "punti": 0,
+      "percentuale": 0
+    },
+    {
+      "coppia": 199,
+      "famiglia": "retiopening",
+      "eco": "A09",
+      "fonte": "a.tsv:279",
+      "bianco": {
+        "id": 997,
+        "result": "1/2-1/2",
+        "punti": 0.5
+      },
+      "nero": {
+        "id": 998,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 1,
+      "sconfitte": 0,
+      "punti": 1.5,
+      "percentuale": 75
+    },
+    {
+      "coppia": 200,
+      "famiglia": "moderndefense",
+      "eco": "A42",
+      "fonte": "a.tsv:557",
+      "bianco": {
+        "id": 999,
+        "result": "0-1",
+        "punti": 0
+      },
+      "nero": {
+        "id": 1000,
+        "result": "0-1",
+        "punti": 1
+      },
+      "partite": 2,
+      "vittorie": 1,
+      "patte": 0,
+      "sconfitte": 1,
+      "punti": 1,
+      "percentuale": 50
+    }
+  ],
+  "distribuzioneCoppie": [
+    {
+      "punti": 0,
+      "numero": 21
+    },
+    {
+      "punti": 0.5,
+      "numero": 15
+    },
+    {
+      "punti": 1,
+      "numero": 88
+    },
+    {
+      "punti": 1.5,
+      "numero": 30
+    },
+    {
+      "punti": 2,
+      "numero": 46
+    }
+  ],
+  "famiglie": [
+    {
+      "famiglia": "benkogambit",
+      "partite": 20,
+      "vittorie": 6,
+      "patte": 5,
+      "sconfitte": 9,
+      "punti": 8.5,
+      "percentuale": 42.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 1,
+        "sconfitte": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 2,
+        "patte": 4,
+        "sconfitte": 4,
+        "punti": 4,
+        "percentuale": 40
+      }
+    },
+    {
+      "famiglia": "bishopsopening",
+      "partite": 20,
+      "vittorie": 9,
+      "patte": 6,
+      "sconfitte": 5,
+      "punti": 12,
+      "percentuale": 60,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 7,
+        "patte": 1,
+        "sconfitte": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 2,
+        "patte": 5,
+        "sconfitte": 3,
+        "punti": 4.5,
+        "percentuale": 45
+      }
+    },
+    {
+      "famiglia": "blackmardiemergambit",
+      "partite": 20,
+      "vittorie": 10,
+      "patte": 3,
+      "sconfitte": 7,
+      "punti": 11.5,
+      "percentuale": 57.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 2,
+        "sconfitte": 3,
+        "punti": 6,
+        "percentuale": 60
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 1,
+        "sconfitte": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    {
+      "famiglia": "catalanopening",
+      "partite": 20,
+      "vittorie": 10,
+      "patte": 1,
+      "sconfitte": 9,
+      "punti": 10.5,
+      "percentuale": 52.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 8,
+        "patte": 0,
+        "sconfitte": 2,
+        "punti": 8,
+        "percentuale": 80
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 2,
+        "patte": 1,
+        "sconfitte": 7,
+        "punti": 2.5,
+        "percentuale": 25
+      }
+    },
+    {
+      "famiglia": "fourknightsgame",
+      "partite": 20,
+      "vittorie": 8,
+      "patte": 4,
+      "sconfitte": 8,
+      "punti": 10,
+      "percentuale": 50,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 3,
+        "patte": 2,
+        "sconfitte": 5,
+        "punti": 4,
+        "percentuale": 40
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 2,
+        "sconfitte": 3,
+        "punti": 6,
+        "percentuale": 60
+      }
+    },
+    {
+      "famiglia": "grunfelddefense",
+      "partite": 20,
+      "vittorie": 13,
+      "patte": 0,
+      "sconfitte": 7,
+      "punti": 13,
+      "percentuale": 65,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 9,
+        "patte": 0,
+        "sconfitte": 1,
+        "punti": 9,
+        "percentuale": 90
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 0,
+        "sconfitte": 6,
+        "punti": 4,
+        "percentuale": 40
+      }
+    },
+    {
+      "famiglia": "kingsgambit",
+      "partite": 20,
+      "vittorie": 14,
+      "patte": 2,
+      "sconfitte": 4,
+      "punti": 15,
+      "percentuale": 75,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 8,
+        "patte": 1,
+        "sconfitte": 1,
+        "punti": 8.5,
+        "percentuale": 85
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 6,
+        "patte": 1,
+        "sconfitte": 3,
+        "punti": 6.5,
+        "percentuale": 65
+      }
+    },
+    {
+      "famiglia": "kingspawngame",
+      "partite": 20,
+      "vittorie": 10,
+      "patte": 4,
+      "sconfitte": 6,
+      "punti": 12,
+      "percentuale": 60,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 6,
+        "patte": 1,
+        "sconfitte": 3,
+        "punti": 6.5,
+        "percentuale": 65
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 3,
+        "sconfitte": 3,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    {
+      "famiglia": "latviangambit",
+      "partite": 20,
+      "vittorie": 9,
+      "patte": 4,
+      "sconfitte": 7,
+      "punti": 11,
+      "percentuale": 55,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 1,
+        "sconfitte": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 3,
+        "sconfitte": 3,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    {
+      "famiglia": "moderndefense",
+      "partite": 20,
+      "vittorie": 11,
+      "patte": 1,
+      "sconfitte": 8,
+      "punti": 11.5,
+      "percentuale": 57.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 0,
+        "sconfitte": 6,
+        "punti": 4,
+        "percentuale": 40
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 7,
+        "patte": 1,
+        "sconfitte": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      }
+    },
+    {
+      "famiglia": "nimzowitschdefense",
+      "partite": 20,
+      "vittorie": 9,
+      "patte": 1,
+      "sconfitte": 10,
+      "punti": 9.5,
+      "percentuale": 47.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 0,
+        "sconfitte": 5,
+        "punti": 5,
+        "percentuale": 50
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 1,
+        "sconfitte": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      }
+    },
+    {
+      "famiglia": "petrovsdefense",
+      "partite": 20,
+      "vittorie": 9,
+      "patte": 4,
+      "sconfitte": 7,
+      "punti": 11,
+      "percentuale": 55,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 2,
+        "sconfitte": 4,
+        "punti": 5,
+        "percentuale": 50
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 2,
+        "sconfitte": 3,
+        "punti": 6,
+        "percentuale": 60
+      }
+    },
+    {
+      "famiglia": "philidordefense",
+      "partite": 20,
+      "vittorie": 11,
+      "patte": 2,
+      "sconfitte": 7,
+      "punti": 12,
+      "percentuale": 60,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 7,
+        "patte": 1,
+        "sconfitte": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 1,
+        "sconfitte": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      }
+    },
+    {
+      "famiglia": "pircdefense",
+      "partite": 20,
+      "vittorie": 10,
+      "patte": 3,
+      "sconfitte": 7,
+      "punti": 11.5,
+      "percentuale": 57.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 1,
+        "sconfitte": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 2,
+        "sconfitte": 3,
+        "punti": 6,
+        "percentuale": 60
+      }
+    },
+    {
+      "famiglia": "pterodactyldefense",
+      "partite": 20,
+      "vittorie": 9,
+      "patte": 2,
+      "sconfitte": 9,
+      "punti": 10,
+      "percentuale": 50,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 1,
+        "sconfitte": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 1,
+        "sconfitte": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    {
+      "famiglia": "queenspawngame",
+      "partite": 20,
+      "vittorie": 10,
+      "patte": 3,
+      "sconfitte": 7,
+      "punti": 11.5,
+      "percentuale": 57.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 1,
+        "sconfitte": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 2,
+        "sconfitte": 3,
+        "punti": 6,
+        "percentuale": 60
+      }
+    },
+    {
+      "famiglia": "retiopening",
+      "partite": 20,
+      "vittorie": 9,
+      "patte": 4,
+      "sconfitte": 7,
+      "punti": 11,
+      "percentuale": 55,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 2,
+        "sconfitte": 4,
+        "punti": 5,
+        "percentuale": 50
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 5,
+        "patte": 2,
+        "sconfitte": 3,
+        "punti": 6,
+        "percentuale": 60
+      }
+    },
+    {
+      "famiglia": "scandinaviandefense",
+      "partite": 20,
+      "vittorie": 11,
+      "patte": 5,
+      "sconfitte": 4,
+      "punti": 13.5,
+      "percentuale": 67.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 7,
+        "patte": 2,
+        "sconfitte": 1,
+        "punti": 8,
+        "percentuale": 80
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 3,
+        "sconfitte": 3,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    {
+      "famiglia": "tarraschdefense",
+      "partite": 20,
+      "vittorie": 12,
+      "patte": 1,
+      "sconfitte": 7,
+      "punti": 12.5,
+      "percentuale": 62.5,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 8,
+        "patte": 0,
+        "sconfitte": 2,
+        "punti": 8,
+        "percentuale": 80
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 4,
+        "patte": 1,
+        "sconfitte": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      }
+    },
+    {
+      "famiglia": "viennagame",
+      "partite": 20,
+      "vittorie": 14,
+      "patte": 2,
+      "sconfitte": 4,
+      "punti": 15,
+      "percentuale": 75,
+      "bianco": {
+        "partite": 10,
+        "vittorie": 7,
+        "patte": 1,
+        "sconfitte": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "nero": {
+        "partite": 10,
+        "vittorie": 7,
+        "patte": 1,
+        "sconfitte": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      }
+    }
+  ],
+  "bootstrap": {
+    "generatore": "Mulberry32",
+    "seme": 53101,
+    "campioni": 10000,
+    "ranghi": [
+      250,
+      9750
+    ],
+    "ordine": [
+      "benkogambit",
+      "bishopsopening",
+      "blackmardiemergambit",
+      "catalanopening",
+      "fourknightsgame",
+      "grunfelddefense",
+      "kingsgambit",
+      "kingspawngame",
+      "latviangambit",
+      "moderndefense",
+      "nimzowitschdefense",
+      "petrovsdefense",
+      "philidordefense",
+      "pircdefense",
+      "pterodactyldefense",
+      "queenspawngame",
+      "retiopening",
+      "scandinaviandefense",
+      "tarraschdefense",
+      "viennagame"
+    ],
+    "istogrammaMezziPunti": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0,
+      1,
+      2,
+      7,
+      5,
+      7,
+      6,
+      8,
+      9,
+      12,
+      14,
+      21,
+      15,
+      11,
+      28,
+      40,
+      45,
+      42,
+      51,
+      62,
+      65,
+      81,
+      79,
+      110,
+      109,
+      120,
+      144,
+      142,
+      153,
+      161,
+      160,
+      213,
+      196,
+      203,
+      211,
+      238,
+      228,
+      241,
+      261,
+      294,
+      284,
+      286,
+      300,
+      311,
+      282,
+      284,
+      275,
+      262,
+      255,
+      249,
+      259,
+      206,
+      232,
+      194,
+      218,
+      207,
+      160,
+      177,
+      154,
+      178,
+      158,
+      123,
+      109,
+      144,
+      110,
+      84,
+      89,
+      85,
+      72,
+      53,
+      57,
+      56,
+      32,
+      35,
+      28,
+      35,
+      29,
+      17,
+      14,
+      9,
+      12,
+      12,
+      10,
+      9,
+      6,
+      6,
+      5,
+      3,
+      5,
+      3,
+      2,
+      2,
+      4,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "limitiMezziPunti": [
+      438,
+      494
+    ]
+  },
+  "inferiore": 54.75,
+  "superiore": 61.75,
+  "promettente": true,
+  "verdetto": "promettente",
+  "markdown": "## Sfida indipendente\n\nC ottiene **232,5 punti su 400 (58,125%)**. Intervallo descrittivo al 95% da **54,75% a 61,75%**.\n\nIl segnale è **promettente**. La perdita di validazione diminuisce. Il limite inferiore supera il 50%.\n\n| C | Vittorie | Patte | Sconfitte | Punti | Punteggio |\n|---|---:|---:|---:|---:|---:|\n| Totale | 204 | 57 | 139 | 232,5 | 58,125% |\n| Bianco | 115 | 20 | 65 | 125 | 62,5% |\n| Nero | 89 | 37 | 74 | 107,5 | 53,75% |\n\n| Famiglia | V | P | S | Punti | Punteggio | C Bianco | C Nero |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| benkogambit | 6 | 5 | 9 | 8,5 | 42,5% | 45% | 40% |\n| bishopsopening | 9 | 6 | 5 | 12 | 60% | 75% | 45% |\n| blackmardiemergambit | 10 | 3 | 7 | 11,5 | 57,5% | 60% | 55% |\n| catalanopening | 10 | 1 | 9 | 10,5 | 52,5% | 80% | 25% |\n| fourknightsgame | 8 | 4 | 8 | 10 | 50% | 40% | 60% |\n| grunfelddefense | 13 | 0 | 7 | 13 | 65% | 90% | 40% |\n| kingsgambit | 14 | 2 | 4 | 15 | 75% | 85% | 65% |\n| kingspawngame | 10 | 4 | 6 | 12 | 60% | 65% | 55% |\n| latviangambit | 9 | 4 | 7 | 11 | 55% | 55% | 55% |\n| moderndefense | 11 | 1 | 8 | 11,5 | 57,5% | 40% | 75% |\n| nimzowitschdefense | 9 | 1 | 10 | 9,5 | 47,5% | 50% | 45% |\n| petrovsdefense | 9 | 4 | 7 | 11 | 55% | 50% | 60% |\n| philidordefense | 11 | 2 | 7 | 12 | 60% | 75% | 45% |\n| pircdefense | 10 | 3 | 7 | 11,5 | 57,5% | 55% | 60% |\n| pterodactyldefense | 9 | 2 | 9 | 10 | 50% | 45% | 55% |\n| queenspawngame | 10 | 3 | 7 | 11,5 | 57,5% | 55% | 60% |\n| retiopening | 9 | 4 | 7 | 11 | 55% | 50% | 60% |\n| scandinaviandefense | 11 | 5 | 4 | 13,5 | 67,5% | 80% | 55% |\n| tarraschdefense | 12 | 1 | 7 | 12,5 | 62,5% | 80% | 45% |\n| viennagame | 14 | 2 | 4 | 15 | 75% | 75% | 75% |\n\nOgni famiglia comprende dieci coppie a colori invertiti. L’intervallo usa 10.000 campioni di 20 famiglie intere con reinserimento, ordine ASCII, Mulberry32 con seme 53101 e ranghi 250 e 9.750 da uno.\n"
+}
