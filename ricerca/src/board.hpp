@@ -1,5 +1,6 @@
 #pragma once
 
+#include "position/accumulator.hpp"
 #include "position/history.hpp"
 #include "position/piece.hpp"
 
@@ -28,6 +29,8 @@ public:
     std::string fen() const;
     bool white() const { return state_.white; }
     char piece(int sq) const { return state_.cells[sq]; }
+    const position::Accumulator& accumulator() const { return state_.accumulator; }
+    int castlingRights() const { return state_.rights; }
     bool inCheck() const;
     bool isCapture(Move move) const {
         return piece(move.to) != '.' || enPassant(move.from, move.to);
@@ -58,6 +61,7 @@ private:
         int halfmove = 0;
         std::uint64_t fullmove = 1;
         position::History history;
+        position::Accumulator accumulator;
     };
 
     State state_;

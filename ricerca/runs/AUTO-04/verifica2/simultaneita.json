@@ -1,0 +1,64 @@
+{
+  "contesto": {
+    "impronta": "d7280420e913d58e58db3478bcdd37c729cf8ff8901e1c682c307c04d11d0552",
+    "calendario": "eb79df0519c47e27de1a392997387ff61a2d6a1e5e05b4c43ef38ada059cf563",
+    "numero": 96,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "base": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "eseguibili": {
+      "A21": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "A22": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "G1": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R21": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R22": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": {
+      "A21": "dcaa3b56448a47050b35648ef67f0c4b3f3af3cb98889cddd133b9d320239dc1",
+      "A22": "d3db4e4f3b804f4bb7ebf30739f3615cc296a424edb0787a2a5aa95d13043237",
+      "G1": "39dcc779d75d56ed905495d21f90c3a31808ef1c3a4df8a83fb80a99a2738933",
+      "R21": "a0f9a4a539c266bff463a4a2f820fd99565d124c1fcbd535a154bf0e078e867d",
+      "R22": "f28603535b12257c6754ca26e55ace0578d5fa6fb695b19e3fe469962496a73d"
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 84,
+  "partite": 96,
+  "turni": 10941,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "A21 / G1": 24,
+    "A22 / G1": 24,
+    "G1 / R21": 24,
+    "G1 / R22": 24
+  },
+  "nsDodici": 139217240400,
+  "nsFinestra": 263470618000,
+  "finestreNulle": 0,
+  "intervalloFineInizioNs": {
+    "osservazioni": 84,
+    "mediana": 43586100,
+    "massimo": 138416800
+  }
+}

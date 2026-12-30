@@ -1,0 +1,606 @@
+{
+  "impronta": "d7280420e913d58e58db3478bcdd37c729cf8ff8901e1c682c307c04d11d0552",
+  "prove": {
+    "G2-C": {
+      "n": 96,
+      "vinte": 34,
+      "patte": 19,
+      "perse": 43,
+      "punti": 43.5,
+      "percentuale": 45.3125,
+      "ic": [
+        39.0625,
+        51.5625
+      ],
+      "pareggio": true,
+      "nonDegenere": true
+    },
+    "G1-C": {
+      "n": 96,
+      "vinte": 30,
+      "patte": 13,
+      "perse": 53,
+      "punti": 36.5,
+      "percentuale": 38.020833333333336,
+      "ic": [
+        28.645833333333332,
+        47.916666666666664
+      ],
+      "pareggio": false,
+      "nonDegenere": true
+    },
+    "G2-G1": {
+      "n": 96,
+      "vinte": 36,
+      "patte": 17,
+      "perse": 43,
+      "punti": 44.5,
+      "percentuale": 46.354166666666664,
+      "ic": [
+        39.583333333333336,
+        52.604166666666664
+      ],
+      "pareggio": true,
+      "nonDegenere": true
+    },
+    "G1-R1": {
+      "n": 96,
+      "vinte": 43,
+      "patte": 9,
+      "perse": 44,
+      "punti": 47.5,
+      "percentuale": 49.479166666666664,
+      "ic": [
+        42.708333333333336,
+        56.770833333333336
+      ],
+      "pareggio": true,
+      "nonDegenere": true
+    },
+    "G2-R2": {
+      "n": 96,
+      "vinte": 33,
+      "patte": 20,
+      "perse": 43,
+      "punti": 43,
+      "percentuale": 44.791666666666664,
+      "ic": [
+        39.0625,
+        50
+      ],
+      "pareggio": true,
+      "nonDegenere": true
+    }
+  },
+  "media": {
+    "percentuale": 47.135416666666664,
+    "ic": [
+      42.1875,
+      52.34375
+    ],
+    "pareggio": true,
+    "nonDegenere": true
+  },
+  "gruppi": {
+    "amsterdamattack": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 3,
+        "perse": 3,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 4,
+        "punti": 3,
+        "percentuale": 37.5
+      }
+    },
+    "australiandefense": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 4,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 1,
+        "patte": 2,
+        "perse": 5,
+        "punti": 2,
+        "percentuale": 25
+      }
+    },
+    "barnesdefense": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 4,
+        "perse": 2,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 0,
+        "patte": 1,
+        "perse": 7,
+        "punti": 0.5,
+        "percentuale": 6.25
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 1,
+        "patte": 2,
+        "perse": 5,
+        "punti": 2,
+        "percentuale": 25
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 3,
+        "perse": 3,
+        "punti": 3.5,
+        "percentuale": 43.75
+      }
+    },
+    "basqueopening": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 5,
+        "perse": 1,
+        "punti": 4.5,
+        "percentuale": 56.25
+      }
+    },
+    "bongcloudattack": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 6,
+        "punti": 2,
+        "percentuale": 25
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      }
+    },
+    "canardopening": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 6,
+        "punti": 1.5,
+        "percentuale": 18.75
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 4,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      }
+    },
+    "horwitzdefense": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 4,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 5,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 1,
+        "punti": 6,
+        "percentuale": 75
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      }
+    },
+    "marienbadsystem": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 6,
+        "patte": 0,
+        "perse": 2,
+        "punti": 6,
+        "percentuale": 75
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 5,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      }
+    },
+    "polishdefense": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 1,
+        "patte": 3,
+        "perse": 4,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 1,
+        "patte": 2,
+        "perse": 5,
+        "punti": 2,
+        "percentuale": 25
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      }
+    },
+    "rubinsteinopening": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 4,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 2,
+        "perse": 2,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      }
+    },
+    "waredefense": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 3,
+        "perse": 3,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      }
+    },
+    "zukertortdefense": {
+      "G2-C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 4,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G1-C": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 5,
+        "punti": 3,
+        "percentuale": 37.5
+      },
+      "G2-G1": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 3,
+        "perse": 2,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "G1-R1": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "G2-R2": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      }
+    }
+  },
+  "seme": 14081,
+  "repliche": 10000,
+  "controlli": true,
+  "condizioni": {
+    "G2-C": false,
+    "G1-C": false,
+    "G2-G1": false,
+    "G1-R1": false,
+    "G2-R2": false
+  },
+  "rapporto": 0.9002013447039134,
+  "costoAmmesso": true,
+  "candidato": false,
+  "autonomia": false,
+  "verdetto": "Fermare la linea e conservare C",
+  "sulCaso": "Vantaggio sul caso da dimostrare"
+}

@@ -1,0 +1,156 @@
+{
+  "nome": "G1",
+  "ambiente": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "memoria": 25769148416,
+    "driver": "621.14",
+    "capability": [
+      8,
+      6
+    ],
+    "deterministico": true,
+    "tf32": false
+  },
+  "partenza": "a051a954f381e661e2189e607cc6ac25c5f82f3f836000cfe056940107778c92",
+  "ordinari": "87ac4b8e09442524eaa993bfa5542cd1ab8e273f6100bf4f2e2cfee3c1293d06",
+  "nuovi": null,
+  "seed": 11011,
+  "passi": 2400,
+  "lr": 0.003,
+  "batch": 512,
+  "righeReplay": 512,
+  "aggiornamenti": [
+    {
+      "passo": 100,
+      "perditaLotto": 0.5407030582427979,
+      "sha": "172f8672f159efab532a086a55677d211c4cab14b2383fb87e7ffc4f6148aa7a"
+    },
+    {
+      "passo": 200,
+      "perditaLotto": 0.5352269411087036,
+      "sha": "afe9da99342e6304b77b8c3115dc7d5e46becd7be2c3b3909ffe64eaee1f878b"
+    },
+    {
+      "passo": 300,
+      "perditaLotto": 0.5219569206237793,
+      "sha": "056e89725d113d8909270f0849bb31d661455cdca342512b876e0ba9f07e05d4"
+    },
+    {
+      "passo": 400,
+      "perditaLotto": 0.5413453578948975,
+      "sha": "97be768f011efd484b1978b29ec4da4e0dc10e85ae62445100c4d54827d139f4"
+    },
+    {
+      "passo": 500,
+      "perditaLotto": 0.545261025428772,
+      "sha": "ed83a27d4c41c7e59516f0acfd128a34fbfeb6f73a8e9cd5990087bce0ad579c"
+    },
+    {
+      "passo": 600,
+      "perditaLotto": 0.532421886920929,
+      "sha": "ab9f2d7af0b5e88c8f33c279c64e9ebf4790a561aa2c7c3b4fac23c9da549acc"
+    },
+    {
+      "passo": 700,
+      "perditaLotto": 0.5272462368011475,
+      "sha": "7e33df565d931d9e407ffda2684987e546a805f4e5a450f3d6cfb58ec82b44bd"
+    },
+    {
+      "passo": 800,
+      "perditaLotto": 0.5247856974601746,
+      "sha": "082ee997b07e58a85605d75c6d750e247213b11d839d2f61f5521f30e56bc470"
+    },
+    {
+      "passo": 900,
+      "perditaLotto": 0.5241314172744751,
+      "sha": "bfe81a7b08a1524309c66e41c96366e4b6b7326aadd378b7f5d245c40e4e62b5"
+    },
+    {
+      "passo": 1000,
+      "perditaLotto": 0.5117965936660767,
+      "sha": "76457967a46a43efb855615bafd8a67a1f17b6aa9094c6a528649bd4daad45d0"
+    },
+    {
+      "passo": 1100,
+      "perditaLotto": 0.5175206065177917,
+      "sha": "95477f22791a698831ee4b8870ae617f481ad70a941dff6db0be7fdb9099e5ea"
+    },
+    {
+      "passo": 1200,
+      "perditaLotto": 0.5198405981063843,
+      "sha": "2ff0b243a5cee1a376cd007792c5b7ad8e6749a0b1d1f0dbcd8ef4d907edd92e"
+    },
+    {
+      "passo": 1300,
+      "perditaLotto": 0.5116685032844543,
+      "sha": "18d8d3ca67377e9d63f8e9bcd1c52b1e40bc3027a7685041de325a47f368185e"
+    },
+    {
+      "passo": 1400,
+      "perditaLotto": 0.5122751593589783,
+      "sha": "d0f1d3a9ec69e0ce33ab33140dd7c6d646dff1c770288fe04ad5d23dd2cd2d83"
+    },
+    {
+      "passo": 1500,
+      "perditaLotto": 0.49772951006889343,
+      "sha": "644019f72cd524cfed66c703cec7929e59bfa7b43408dbf9cd2d296d37949ecd"
+    },
+    {
+      "passo": 1600,
+      "perditaLotto": 0.5308040976524353,
+      "sha": "e0c5b364d7c8d942e25ba4fad1ec40d2b9452407844af48860d8e103f765331c"
+    },
+    {
+      "passo": 1700,
+      "perditaLotto": 0.5128692984580994,
+      "sha": "8848b4728e475464ce780bf63b7ec17f5bcb42a8cbf16d34f26767c0073bd90f"
+    },
+    {
+      "passo": 1800,
+      "perditaLotto": 0.5158793926239014,
+      "sha": "3ecd3e2e604be5657bc2b74c007f58103967caa156df5e1bc50746233b15a38e"
+    },
+    {
+      "passo": 1900,
+      "perditaLotto": 0.5299347043037415,
+      "sha": "9ccc27147bf9e8997eb4c70e84892b6a573c9194c7985fd652aa8e08ab6498d3"
+    },
+    {
+      "passo": 2000,
+      "perditaLotto": 0.533096969127655,
+      "sha": "1a4fa3cc868780d75dc8fd7d281bce9e8e8f36ab16185883264d30d273d3d789"
+    },
+    {
+      "passo": 2100,
+      "perditaLotto": 0.5452101230621338,
+      "sha": "8f4e55a1646bdd227687da679b36deb17d6942717f49f4b90ddf630dff281d49"
+    },
+    {
+      "passo": 2200,
+      "perditaLotto": 0.5202435255050659,
+      "sha": "1208009f451c322bda4b7546ba363e715ef97cee5eb684c6aa37aa7881d15461"
+    },
+    {
+      "passo": 2300,
+      "perditaLotto": 0.5155434608459473,
+      "sha": "305c4a8181ddb535dc9e02db691de37e0a5d25c9dce95ec1d1e7806271f3aaf8"
+    },
+    {
+      "passo": 2400,
+      "perditaLotto": 0.5105897784233093,
+      "sha": "ef77f40bd62fc4beec639b6c2d9018df8819c53ca95b8feb8f3cfad2fa97355e"
+    }
+  ],
+  "picco": 253237760,
+  "ns": 7417652100,
+  "sha256": "ef77f40bd62fc4beec639b6c2d9018df8819c53ca95b8feb8f3cfad2fa97355e",
+  "parita": {
+    "n": 55160,
+    "sha256": "4a1a82866f6efd41a85d70910d028d1027e2074e2686016071b5a5a1a21a39d0",
+    "tolleranzaCp": 0
+  }
+}
