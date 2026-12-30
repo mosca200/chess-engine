@@ -1,5 +1,19 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-02 · Quale variante approfondire
+
+[Rapporto](runs/AUTO-02/RAPPORTO.md) · [Piano](runs/AUTO-02/PIANO.md) · [Comandi e ripristino](runs/AUTO-02/comandi.md) · [Codice](auto02)
+
+La campagna sul ramo `esperimenti/auto-02` si è conclusa al controllo preliminare. Sulle 2.960 decisioni di apprendimento la scelta a posteriori guadagna 0,270 scelte nette ogni 100 rispetto alla migliore priorità fissa. La soglia era 1. Resta in uso C con `--weights ricerca/runs/P03-01/C.pesi` e PVS. Nessun modello addestrato sui dati della campagna e nessuna partita della verifica finale avviata.
+
+Per ricalcolare il risultato dalla radice con Node 24 e chess.js del progetto bastano gli archivi del ramo.
+
+```powershell
+node ricerca/auto02/avvia.mjs verifica
+node ricerca/runs/AUTO-02/riscontro.mjs
+```
+
+
 ## AUTO-01 · Due generazioni di autoapprendimento
 
 [Rapporto](runs/AUTO-01/RAPPORTO.md) · [Piano](runs/AUTO-01/PIANO.md) · [Comandi e ripresa](runs/AUTO-01/comandi.md) · [Laboratorio](auto01) · [Modelli e impronte](runs/AUTO-01/modelli.json)

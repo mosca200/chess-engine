@@ -1,3 +1,12 @@
+# AUTO-02 · Priorità di verifica dentro PVS
+
+**30 dicembre 2026. Chiusura al controllo preliminare, resta C.** [Mandato ae5817b](https://github.com/mosca200/chess-engine/blob/ae5817bd778af83cdb1a6cf4fa7b296382772160/ORCHESTRATORE.md) · [Codice cdc7678](https://github.com/mosca200/chess-engine/commit/cdc7678aa93a9e5e25e1f81b77961af0130d85f4) · [Piano cdc2f3a](https://github.com/mosca200/chess-engine/commit/cdc2f3a7626eace89787fefccded2d426f803e66) · [Dati eda5952](https://github.com/mosca200/chess-engine/commit/eda5952fbe8ad52ce5ff8e36469c863746466002) · [Rapporto](runs/AUTO-02/RAPPORTO.md)
+
+- `esperimenti/auto-02` incorpora `3268783` soltanto sul ramo sperimentale. [Ricerca C++](src/engine/selector.cpp), [ciclo riprendibile](auto02), [archivio](runs/AUTO-02), test e documentazione. Mandato e campagne precedenti intatti.
+- Dalle 480 partite S/S si ottengono 3.840 decisioni distinte. Sulle otto famiglie di apprendimento la migliore delle tre priorità fisse ha saldo +7, la scelta a posteriori +15. Le otto scelte nette aggiuntive valgono 0,270 per 100 contro una soglia di 1. Escluse le 880 decisioni riservate alla validazione.
+- [Esito automatico](runs/AUTO-02/esito.json) in 434,390 secondi, senza anomalie. Nessun addestramento sui dati della campagna. Le 192 partite di verifica, il confronto e il costo isolato restano inutilizzati. Nessuna promozione o modifica di `main`.
+- Superati 13 programmi di test C++, 28 test Node con prova sintetica CUDA, ricalcolo offline e [riscontro dai dialoghi UCI](runs/AUTO-02/riscontro.json). [Comandi](runs/AUTO-02/comandi.md). Nessun incarico successivo avviato.
+
 # AUTO-01 · Andrea sceglie cosa studiare
 
 **30 dicembre 2026. Due generazioni completate, nessuna candidatura o promozione.** [Mandato 5bf1fec](https://github.com/mosca200/chess-engine/blob/5bf1feceb490f67b6223cca3aea1800330b22917/ORCHESTRATORE.md) · [Piano 77a87b7](https://github.com/mosca200/chess-engine/commit/77a87b76a56a7386cdd8da4d6e462223ae627ede) · [Dati 251c0c0](https://github.com/mosca200/chess-engine/commit/251c0c0eff2ffdd64ac6c49afc9aa8637e37a855) · [Rapporto](runs/AUTO-01/RAPPORTO.md)
