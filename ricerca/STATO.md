@@ -1,3 +1,15 @@
+# AUTO-03 · Distribuzione del calcolo fra i turni
+
+**30 dicembre 2026. A resta candidato da confermare. C rimane il riferimento.** [Rapporto](runs/AUTO-03/RAPPORTO.md) · [Verifiche](runs/AUTO-03/riscontro.json) · [Comandi](runs/AUTO-03/comandi.md)
+
+[Mandato 5063c20](https://github.com/mosca200/chess-engine/blob/5063c20afdeb7f56a04bd11c8d4275d4845228e4/ORCHESTRATORE.md) · [Codice 35f23e1](https://github.com/mosca200/chess-engine/commit/35f23e13dd74d173131396f816d40121eda48f37) · [Piano 8e59888](https://github.com/mosca200/chess-engine/commit/8e59888fa86b74709d8f7ec4b88ed9704f7066b0) · [Modello e calendario 5a0c4da](https://github.com/mosca200/chess-engine/commit/5a0c4da7bc0b06da88e91ff3864738b531db4d59) · [Dati 4854a8b](https://github.com/mosca200/chess-engine/commit/4854a8bf0993b1425fb7b99d27311343f67baaaf)
+
+- `esperimenti/auto-03` incorpora `bcc8631` sul solo ramo sperimentale. [Politica C++20](src/engine/allocation.cpp), [ciclo riprendibile](auto03), test e [archivio](runs/AUTO-03). Mandato e archivi precedenti invariati. Priorità AUTO-02 spente.
+- 7.680 storie distinte da 480 partite S/S, 1.228 figli confrontati, 240 passi su RTX 3090, prezzo selezionato 32. Parità esatta in 48.342 decisioni. Calcolare e ignorare il consiglio costa il 5,35% in più nel campione a nodi uguali, inclusa la diagnostica.
+- [Torneo](runs/AUTO-03/esito.json) completato in un'unica campagna di 1.154,882 secondi, 192 partite su 48 radici di 12 famiglie, 12 simultanee. Nessuna anomalia su 21.677 turni. A reinveste 755.499.008 nodi in 2.882 estensioni, con 397 cambi di mossa oltre il limite ordinario.
+- A contro C ottiene 42 vittorie, 23 patte e 31 sconfitte, 55,73% (48,44–64,06%). A contro H ottiene 42 vittorie, 14 patte e 40 sconfitte, 51,04% (45,31–57,29%). Entrambi gli intervalli descrittivi al 95% includono il pareggio. Nessuna promozione o conclusione sulla forza a parità di tempo.
+- Superati 28 test Node e 14 programmi di test C++. [Ricalcolo da archivio Git](runs/AUTO-03/offline.log) e [controllo indipendente dei registri](runs/AUTO-03/riscontro.mjs) conformi.
+
 # AUTO-02 · Priorità di verifica dentro PVS
 
 **30 dicembre 2026. Chiusura al controllo preliminare, resta C.** [Mandato ae5817b](https://github.com/mosca200/chess-engine/blob/ae5817bd778af83cdb1a6cf4fa7b296382772160/ORCHESTRATORE.md) · [Codice cdc7678](https://github.com/mosca200/chess-engine/commit/cdc7678aa93a9e5e25e1f81b77961af0130d85f4) · [Piano cdc2f3a](https://github.com/mosca200/chess-engine/commit/cdc2f3a7626eace89787fefccded2d426f803e66) · [Dati eda5952](https://github.com/mosca200/chess-engine/commit/eda5952fbe8ad52ce5ff8e36469c863746466002) · [Rapporto](runs/AUTO-02/RAPPORTO.md)

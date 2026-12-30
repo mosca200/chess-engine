@@ -1,5 +1,19 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-03 · Come distribuire i nodi fra i turni
+
+[Rapporto](runs/AUTO-03/RAPPORTO.md) · [Piano](runs/AUTO-03/PIANO.md) · [Partite PGN](runs/AUTO-03/partite/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-03/comandi.md) · [Codice](auto03)
+
+Il ramo `esperimenti/auto-03` conserva A come candidato da confermare. Andrea ha ottenuto 53,5/96 contro C e 49/96 contro la regola di stabilità H. Entrambi gli intervalli al 95% includono il pareggio. Rimane in uso C con PVS e `--weights ricerca/runs/P03-01/C.pesi`. La politica sperimentale richiede il banco che conserva i saldi individuali.
+
+Per ricalcolare la campagna e controllare i registri senza eseguire i motori, dalla radice con Node 24 e chess.js del progetto eseguire
+
+```powershell
+node ricerca/auto03/avvia.mjs verifica
+node ricerca/runs/AUTO-03/riscontro.mjs
+```
+
+
 ## AUTO-02 · Quale variante approfondire
 
 [Rapporto](runs/AUTO-02/RAPPORTO.md) · [Piano](runs/AUTO-02/PIANO.md) · [Comandi e ripristino](runs/AUTO-02/comandi.md) · [Codice](auto02)
