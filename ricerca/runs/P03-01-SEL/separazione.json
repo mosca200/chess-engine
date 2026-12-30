@@ -1,0 +1,331 @@
+{
+  "seme": 53102,
+  "partite": 640,
+  "coppie": 320,
+  "famiglie": [
+    {
+      "famiglia": "birdopening",
+      "disponibili": 16,
+      "fonti": 16,
+      "rami": 16,
+      "eco": [
+        "A02",
+        "A03",
+        "B21"
+      ],
+      "estese": 13,
+      "scarti": 0
+    },
+    {
+      "famiglia": "bogoindiandefense",
+      "disponibili": 12,
+      "fonti": 8,
+      "rami": 16,
+      "eco": [
+        "E11"
+      ],
+      "estese": 11,
+      "scarti": 9
+    },
+    {
+      "famiglia": "budapestgambit",
+      "disponibili": 11,
+      "fonti": 10,
+      "rami": 16,
+      "eco": [
+        "A51",
+        "A52"
+      ],
+      "estese": 14,
+      "scarti": 5
+    },
+    {
+      "famiglia": "centergame",
+      "disponibili": 17,
+      "fonti": 14,
+      "rami": 16,
+      "eco": [
+        "C21",
+        "C22"
+      ],
+      "estese": 11,
+      "scarti": 3
+    },
+    {
+      "famiglia": "danishgambit",
+      "disponibili": 8,
+      "fonti": 8,
+      "rami": 13,
+      "eco": [
+        "C21"
+      ],
+      "estese": 12,
+      "scarti": 4
+    },
+    {
+      "famiglia": "englundgambit",
+      "disponibili": 12,
+      "fonti": 12,
+      "rami": 16,
+      "eco": [
+        "A40"
+      ],
+      "estese": 16,
+      "scarti": 1
+    },
+    {
+      "famiglia": "grobopening",
+      "disponibili": 15,
+      "fonti": 15,
+      "rami": 16,
+      "eco": [
+        "A00"
+      ],
+      "estese": 14,
+      "scarti": 0
+    },
+    {
+      "famiglia": "hungarianopening",
+      "disponibili": 13,
+      "fonti": 12,
+      "rami": 16,
+      "eco": [
+        "A00",
+        "A07"
+      ],
+      "estese": 13,
+      "scarti": 1
+    },
+    {
+      "famiglia": "indiandefense",
+      "disponibili": 25,
+      "fonti": 16,
+      "rami": 16,
+      "eco": [
+        "A45",
+        "A47",
+        "A48",
+        "A49",
+        "E00",
+        "E10"
+      ],
+      "estese": 14,
+      "scarti": 0
+    },
+    {
+      "famiglia": "kingsindianattack",
+      "disponibili": 24,
+      "fonti": 16,
+      "rami": 14,
+      "eco": [
+        "A05",
+        "A07",
+        "A08"
+      ],
+      "estese": 8,
+      "scarti": 5
+    },
+    {
+      "famiglia": "londonsystem",
+      "disponibili": 13,
+      "fonti": 11,
+      "rami": 14,
+      "eco": [
+        "A46",
+        "A48",
+        "D01",
+        "D02"
+      ],
+      "estese": 12,
+      "scarti": 2
+    },
+    {
+      "famiglia": "nimzolarsenattack",
+      "disponibili": 8,
+      "fonti": 8,
+      "rami": 16,
+      "eco": [
+        "A01",
+        "A06"
+      ],
+      "estese": 16,
+      "scarti": 0
+    },
+    {
+      "famiglia": "oldindiandefense",
+      "disponibili": 13,
+      "fonti": 11,
+      "rami": 16,
+      "eco": [
+        "A53",
+        "A54",
+        "A55"
+      ],
+      "estese": 14,
+      "scarti": 2
+    },
+    {
+      "famiglia": "polishopening",
+      "disponibili": 18,
+      "fonti": 16,
+      "rami": 16,
+      "eco": [
+        "A00",
+        "A05"
+      ],
+      "estese": 14,
+      "scarti": 0
+    },
+    {
+      "famiglia": "ponzianiopening",
+      "disponibili": 16,
+      "fonti": 14,
+      "rami": 16,
+      "eco": [
+        "C44"
+      ],
+      "estese": 9,
+      "scarti": 4
+    },
+    {
+      "famiglia": "ratdefense",
+      "disponibili": 8,
+      "fonti": 8,
+      "rami": 16,
+      "eco": [
+        "A41",
+        "A82",
+        "B00",
+        "B06",
+        "C00"
+      ],
+      "estese": 16,
+      "scarti": 1
+    },
+    {
+      "famiglia": "richterveresovattack",
+      "disponibili": 8,
+      "fonti": 8,
+      "rami": 16,
+      "eco": [
+        "D01"
+      ],
+      "estese": 14,
+      "scarti": 1
+    },
+    {
+      "famiglia": "trompowskyattack",
+      "disponibili": 9,
+      "fonti": 9,
+      "rami": 16,
+      "eco": [
+        "A45"
+      ],
+      "estese": 13,
+      "scarti": 0
+    },
+    {
+      "famiglia": "vangeetopening",
+      "disponibili": 25,
+      "fonti": 16,
+      "rami": 16,
+      "eco": [
+        "A00",
+        "B00",
+        "B01",
+        "C31"
+      ],
+      "estese": 15,
+      "scarti": 1
+    },
+    {
+      "famiglia": "zukertortopening",
+      "disponibili": 19,
+      "fonti": 16,
+      "rami": 16,
+      "eco": [
+        "A04",
+        "A05",
+        "A06",
+        "A08",
+        "A41"
+      ],
+      "estese": 11,
+      "scarti": 3
+    }
+  ],
+  "pilota": {
+    "famiglie": [
+      "alekhinedefense",
+      "benkogambit",
+      "benonidefense",
+      "bishopsopening",
+      "blackmardiemergambit",
+      "carokanndefense",
+      "catalanopening",
+      "dutchdefense",
+      "englishopening",
+      "fourknightsgame",
+      "frenchdefense",
+      "grunfelddefense",
+      "italiangame",
+      "kingsgambit",
+      "kingsindiandefense",
+      "kingspawngame",
+      "latviangambit",
+      "moderndefense",
+      "nimzoindiandefense",
+      "nimzowitschdefense",
+      "petrovsdefense",
+      "philidordefense",
+      "pircdefense",
+      "pterodactyldefense",
+      "queensgambit",
+      "queensindiandefense",
+      "queenspawngame",
+      "retiopening",
+      "ruylopez",
+      "scandinaviandefense",
+      "scotchgame",
+      "siciliandefense",
+      "slavdefense",
+      "tarraschdefense",
+      "viennagame"
+    ],
+    "partite": 1000,
+    "semimosse": 116487,
+    "libro": {
+      "numero": 4497,
+      "sha256": "8a1252ed8a88feeb9ac63b29454b0bbf42e1fae899cdd1e89b23957aa2bafa73"
+    },
+    "continuazioni": {
+      "numero": 109688,
+      "sha256": "97e14f260e0ea9a7d64e840fe6c03c837382c840be08a4b9ba400153e477fdc7"
+    },
+    "unione": {
+      "numero": 114175,
+      "sha256": "038464d5726a251782fe8a0fae091800fef37b066d132e5b583c6e285f9d2fe0"
+    }
+  },
+  "radici": {
+    "numero": 320,
+    "sha256": "dd62e19a518ba27db2252e60fdc63df6c245fa649f7760773a0a6fda532d269d"
+  },
+  "prefissi": {
+    "numero": 931,
+    "sha256": "0350f99bbe1c1fddff1b2e0aec13592ac33ebf1113a62e5f1988bfd52ec3039f"
+  },
+  "intersezioni": {
+    "libro": 0,
+    "continuazioni": 0,
+    "prefissi": 0,
+    "famiglie": 0
+  },
+  "scarti": {
+    "libro o riserva P03-01": 14,
+    "prefisso di catalogo più lungo": 21,
+    "radice già attraversata": 3,
+    "radice equivalente": 3,
+    "prefisso su radice selezionata": 1
+  }
+}

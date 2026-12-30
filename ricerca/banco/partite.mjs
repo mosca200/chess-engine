@@ -19,7 +19,7 @@ export function startBoard(moves = []) {
 
 // Solo la posizione iniziale e le mosse giocate alimentano lo storico.
 // Consultare end(), anche con le simulazioni di outcome, non lo modifica.
-function gameFromStart(line, maxPlies = Infinity, source = 'Apertura') {
+export function gameFromStart(line, maxPlies = Infinity, source = 'Apertura') {
   const { Chess } = require('chess.js')
   assert.equal(require('chess.js/package.json').version, '1.4.0')
   const board = new Chess()
@@ -99,7 +99,7 @@ function schedule({ openings, white, mode, nodes, maxPlies, timeoutMs }) {
 
 // Lo stesso arbitro guida la raccolta e il rigioco. I comandi conservano
 // l'intera storia, compresa l'apertura, anche a seguito di una cattura.
-function referee(plan, config) {
+export function referee(plan, config) {
   const { board, moves, play, end, history } = gameFromStart(plan.opening, plan.maxPlies)
   const spent = []
   function request() {
@@ -163,7 +163,7 @@ function checkHeaders(text, expected) {
   for (const name of Object.keys(expected)) assert(seen.has(name), 'Intestazione PGN ' + name + ' mancante')
 }
 
-function renderPGN(ref, plan, end) {
+export function renderPGN(ref, plan, end) {
   const headers = { Event: plan.options[1].split(' ').at(-1) + ' ' + plan.go, Site: 'Locale',
     Date: '????.??.??', Round: String(plan.round), White: plan.white, Black: plan.black,
     Result: end.result, Termination: end.reason }

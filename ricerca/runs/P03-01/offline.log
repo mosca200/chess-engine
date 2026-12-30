@@ -1,0 +1,81 @@
+P03-01 · Clone separato, Node v24.19.0, chess.js 1.4.0, senza ricerca/build e senza eseguibili
+Prove del codice congelato 7f0a59d4d07a82ab4b0f72fd729bbea778c87ed3
+
+Fase 1 partite 480 radici 480 famiglie 10 ECO 296 riserve 87
+Fase 2 partite 120 radici 120 famiglie 5 ECO 56 riserve 44
+Fase 3 partite 400 radici 200 famiglie 20 ECO 74 riserve 176
+Orbite del libro 7983
+{"fixtures":4,"featuresRelease":false,"offline":true,"sampling":true,"deduplication":true,"equalGameWeight":true,"frozenValidation":true,"separation":true}
+✔ rigenerazione, quote, ID, colori e famiglie indipendenti (2400.7149ms)
+✔ replay SAN della fonte, esclusione delle radici dai prefissi e del libro dagli esempi (6984.0392ms)
+✔ collisioni delle continuazioni, prima riserva libera e conservazione della coppia (2.2817ms)
+✔ esclusione del doppio avvio e rilascio del blocco (4.4814ms)
+✔ interruzione dopo il rename, coda incompleta, integrità e limite vincolante (18.9699ms)
+✔ coda dinamica, fase drenata, nessuna barriera di gruppo (0.9029ms)
+✔ traccia sintetica, profondità zero, matto, storia e PGN (29.3645ms)
+✔ diecimila campioni indipendenti e ranghi su famiglie in ordine ASCII (79.0978ms)
+✔ inversione dei colori e contabilità di ogni coppia (15.6187ms)
+✔ limite al 50% e intervalli degeneri non promuovono il segnale (14.6614ms)
+✔ risultati mancanti, duplicazioni e scambi di apertura o colori bloccano il calcolo (2.3146ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9518.4233
+## esperimenti/p03-01...origin/esperimenti/p03-01
+
+Verifica del commit dei dati
+02c1b479e7e395739ce73436b725683cac1986aa
+## esperimenti/p03-01...origin/esperimenti/p03-01
+{
+  "salvataggi": 1000,
+  "turni": {
+    "1-S": 55160,
+    "2-S": 13487,
+    "3-S": 23905,
+    "3-C": 23935
+  },
+  "nodi": {
+    "1-S": 14455140332,
+    "2-S": 3535277184,
+    "3-S": 6263662994,
+    "3-C": 6271034315
+  },
+  "arresti128": 49,
+  "oltre200": [
+    43,
+    8,
+    43
+  ],
+  "esempiDistinti": 7200,
+  "conteggiPerColore": [
+    [
+      115,
+      20,
+      65
+    ],
+    [
+      89,
+      37,
+      74
+    ]
+  ],
+  "campioni": 10000,
+  "intervallo": [
+    54.75,
+    61.75
+  ]
+}
+Addestramento · verifica completa UCI e PGN
+Fase 1 verificata · 480/1000
+Validazione · verifica completa UCI e PGN
+Fase 2 verificata · 600/1000
+Sfida · verifica completa UCI e PGN
+Fase 3 verificata · 1000/1000
+Ricalcolo da UCI, campioni, pesi, sfida, rapporto e PGN conformi.
+## esperimenti/p03-01...origin/esperimenti/p03-01
+
+Exit code 0
