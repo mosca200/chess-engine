@@ -1,3 +1,17 @@
+# P03-01-SEL · Selezione indipendente dei pesi di Andrea
+
+**30 dicembre 2026. Selezione positiva, in attesa di riesame.** [Mandato 2be2e19](https://github.com/mosca200/chess-engine/commit/2be2e19c640bdd3703d3e2646426f7797a98ade2) · [Congelamento 650d05d](https://github.com/mosca200/chess-engine/commit/650d05d4864c69e506d1472bcc43cbb82efde435) · [Rapporto](runs/P03-01-SEL/RAPPORTO.md) · [Comandi](runs/P03-01-SEL/comandi.md)
+
+Il ramo `esperimenti/p03-01-sel` incorpora il pilota 5911373 con merge 9709dc1. Sorgenti e pesi di Andrea invariati. [Strumenti](sel) e [archivio](runs/P03-01-SEL) dedicati alla sola selezione. Tutti i contatori della prova sono partiti da zero.
+
+- [Costo isolato](runs/P03-01-SEL/costo.json) sulle stesse 100 posizioni. Su 200 ricerche per versione S impiega 35,963 s e C 36,736 s. **+2,151%** rispetto alla stabile, entro il 10% ammesso.
+- [Calendario](runs/P03-01-SEL/calendario.json) di 320 coppie da 20 nuove famiglie. Zero collisioni con 114.175 orbite del pilota e con i prefissi delle altre linee. Le estensioni legali riguardano 260 delle 320 aperture pianificate.
+- Primo attraversamento alla **coppia 116**, LLR 2,959481 rispetto alla soglia 2,944439. Nelle 232 partite della decisione C totalizza 112 vittorie, 42 patte, 78 sconfitte e **133 punti (57,328%)**. Pentanomiale 11 / 10 / 50 / 24 / 21. Con il Bianco 79,5/116, con il Nero 53,5/116. Il punteggio supera il 50% in 14 famiglie su 20. La correlazione fra aperture limita l’interpretazione dei rischi nominali.
+- La [cronologia](runs/P03-01-SEL/sessione.json) mostra l’arrivo dell’ID 224 che consente di valutare in ordine le coppie dalla 112 alla 116. Già assegnate 125 coppie. Le 9 ulteriori, con 10 vittorie, una patta e 7 sconfitte per C, restano fuori dal calcolo. Nessuna assegnazione successiva.
+- [Controlli](runs/P03-01-SEL/controlli.json) su 250 partite in 818,78 secondi. Otto partite simultanee per 761,70 secondi. In 9 delle 30.456 ricerche fuori libro si è completato il massimo interno di 128 livelli prima del budget. Nessun incidente tecnico. [Prove controllate](runs/P03-01-SEL/prove.log) · [Ricalcolo offline](runs/P03-01-SEL/offline.log) · [Impronte](runs/P03-01-SEL/SHA256SUMS).
+
+La selezione riguarda il gruppo dei sette pesi al budget fissato. Nessun nuovo addestramento, stima Elo, promozione o altra serie.
+
 # P03-01 · Primo ciclo automatico di Andrea
 
 **30 dicembre 2026. Ciclo completato, segnale promettente in attesa di riesame.** [Mandato 8f9ffc4](https://github.com/mosca200/chess-engine/commit/8f9ffc4656f35a6d5c407089ca6cca68fcf8ab1a) · [Piano congelato 7f0a59d](https://github.com/mosca200/chess-engine/commit/7f0a59d4d07a82ab4b0f72fd729bbea778c87ed3) · [Rapporto](runs/P03-01/RAPPORTO.md) · [Comandi](runs/P03-01/comandi.md)

@@ -4,6 +4,23 @@
 
 Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Operano un solo thread di calcolo e una tabella delle trasposizioni (TT) da 120 MiB. AlphaBeta è la modalità iniziale, PVS il riferimento e SogliaConferma senza riuso il controllo sperimentale.
 
+## P03-01-SEL · Selezione indipendente dei pesi di Andrea
+
+[Rapporto](runs/P03-01-SEL/RAPPORTO.md) · [Piano](runs/P03-01-SEL/PIANO.md) · [Aperture](runs/P03-01-SEL/APERTURE.md) · [Costo](runs/P03-01-SEL/COSTO.md) · [Comandi e ripresa](runs/P03-01-SEL/comandi.md)
+
+Il ramo `esperimenti/p03-01-sel` conserva la stabile e il candidato del pilota con le rispettive impronte. Dalla radice con Node 24.19.0 e chess.js 1.4.0, `node ricerca/sel/avvia.mjs` avvia o riprende la sessione preparata al commit di congelamento. A consegna avvenuta legge il rapporto senza avviare altre ricerche.
+
+Per ricalcolare il primo attraversamento partendo dai PGN e poi controllare tutto l’archivio senza eseguibili, usare
+
+```powershell
+node ricerca/sel/avvia.mjs pgn
+node ricerca/sel/avvia.mjs verifica
+```
+
+Dopo la misura isolata del costo, la selezione usa otto flussi indipendenti a 262.144 nodi per mossa. Il banco prende le coppie in ordine di calendario e blocca nuove assegnazioni alla prima soglia sul prefisso completo. Ogni flusso termina la propria coppia. Le partite eccedenti restano archiviate e separate dalla decisione.
+
+Per riprodurre lo storico P03-01 usare il [checkout del pilota](https://github.com/mosca200/chess-engine/tree/591137377cafbe327f837578e6be278737a27a27). Il relativo manifesto include il mandato precedente.
+
 ## P03-01 · Autoapprendimento a nodi fissi
 
 [Rapporto](runs/P03-01/RAPPORTO.md) · [Piano](runs/P03-01/PIANO.md) · [Metodo](runs/P03-01/APPRENDIMENTO.md) · [Comandi e verifica](runs/P03-01/comandi.md)
