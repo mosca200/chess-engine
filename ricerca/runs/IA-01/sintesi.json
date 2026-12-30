@@ -1,0 +1,441 @@
+{
+  "decisioni": 55160,
+  "partite": 480,
+  "astensioni": {
+    "budget insufficiente": 106,
+    "livello assente": 482,
+    "matto già segnalato": 2009,
+    "mossa unica": 777
+  },
+  "F": {
+    "verificate": 51786,
+    "ignote": 51760,
+    "esaurite": 0,
+    "aTetto": 0,
+    "allarmi": 26,
+    "partiteConAllarme": 25,
+    "gruppi": {
+      "cambia": 6,
+      "cp": 14,
+      "matto": 6
+    },
+    "fasce": {
+      "<-50": 16,
+      ">=-50": 3,
+      "matto": 7
+    },
+    "incrocio": {
+      "cambia <-50": 5,
+      "cp >=-50": 3,
+      "cambia matto": 1,
+      "cp <-50": 11,
+      "matto matto": 6
+    },
+    "giudizi": {
+      "difesa": 13,
+      "tutte perdono entro tre": 1
+    },
+    "confermate": [
+      "39/61",
+      "127/60",
+      "133/46",
+      "204/66",
+      "239/52",
+      "254/77",
+      "268/72",
+      "280/67",
+      "289/48",
+      "353/80",
+      "363/34",
+      "412/55",
+      "432/69"
+    ],
+    "fasceConfermate": {
+      ">=-50": 3,
+      "<-50": 10
+    },
+    "partite": [
+      39,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "nodi": 2423818,
+    "ordinamento": 1249225,
+    "ns": 1953640300,
+    "nps": 1240667,
+    "media": 43.94158810732415,
+    "percento": 0.016762385600022946,
+    "mediana": 15,
+    "p95": 180,
+    "massimo": 3920,
+    "scelteCambiate": 1,
+    "decisioniRidotte": 6,
+    "livelliPersi": 6,
+    "distribuzionePersi": {
+      "0": 55154,
+      "1": 6
+    }
+  },
+  "P": {
+    "verificate": 51786,
+    "ignote": 51754,
+    "esaurite": 0,
+    "aTetto": 0,
+    "allarmi": 32,
+    "partiteConAllarme": 31,
+    "gruppi": {
+      "cambia": 6,
+      "cp": 19,
+      "matto": 7
+    },
+    "fasce": {
+      "<-50": 19,
+      ">=-50": 5,
+      "matto": 8
+    },
+    "incrocio": {
+      "cambia <-50": 5,
+      "cp >=-50": 5,
+      "cambia matto": 1,
+      "cp <-50": 14,
+      "matto matto": 7
+    },
+    "giudizi": {
+      "difesa": 16,
+      "tutte perdono entro tre": 3
+    },
+    "confermate": [
+      "39/61",
+      "113/148",
+      "127/60",
+      "133/46",
+      "204/66",
+      "239/52",
+      "254/77",
+      "268/72",
+      "280/67",
+      "289/48",
+      "312/69",
+      "338/42",
+      "353/80",
+      "363/34",
+      "412/55",
+      "432/69"
+    ],
+    "fasceConfermate": {
+      ">=-50": 5,
+      "<-50": 11
+    },
+    "partite": [
+      39,
+      113,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      312,
+      338,
+      353,
+      363,
+      412,
+      432
+    ],
+    "nodi": 11425799,
+    "ordinamento": 7804330,
+    "ns": 6310086800,
+    "nps": 1810720,
+    "media": 207.13921319796955,
+    "percento": 0.07901733901900083,
+    "mediana": 125,
+    "p95": 696,
+    "massimo": 7128,
+    "scelteCambiate": 4,
+    "decisioniRidotte": 26,
+    "livelliPersi": 26,
+    "distribuzionePersi": {
+      "0": 55134,
+      "1": 26
+    }
+  },
+  "totale": {
+    "F": [
+      39,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "P": [
+      39,
+      113,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      312,
+      338,
+      353,
+      363,
+      412,
+      432
+    ],
+    "guadagni": [
+      113,
+      312,
+      338
+    ],
+    "perdite": [],
+    "comuni": [
+      39,
+      127,
+      133,
+      204,
+      239,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "radiciGuadagnate": [
+      "113/148",
+      "312/69",
+      "338/42"
+    ],
+    "radiciPerse": [],
+    "necessita": {
+      "escluso": 3
+    },
+    "necessarie": [
+      "113/148",
+      "312/69",
+      "338/42"
+    ],
+    "guadagniNecessari": [
+      113,
+      312,
+      338
+    ]
+  },
+  "note5": {
+    "F": [
+      39,
+      127,
+      239
+    ],
+    "P": [
+      39,
+      127,
+      239,
+      312,
+      338
+    ],
+    "guadagni": [
+      312,
+      338
+    ],
+    "perdite": [],
+    "comuni": [
+      39,
+      127,
+      239
+    ],
+    "radiciGuadagnate": [
+      "312/69",
+      "338/42"
+    ],
+    "radiciPerse": [],
+    "necessita": {
+      "escluso": 2
+    },
+    "necessarie": [
+      "312/69",
+      "338/42"
+    ],
+    "guadagniNecessari": [
+      312,
+      338
+    ]
+  },
+  "altre": {
+    "F": [
+      133,
+      204,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "P": [
+      113,
+      133,
+      204,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "guadagni": [
+      113
+    ],
+    "perdite": [],
+    "comuni": [
+      133,
+      204,
+      254,
+      268,
+      280,
+      289,
+      353,
+      363,
+      412,
+      432
+    ],
+    "radiciGuadagnate": [
+      "113/148"
+    ],
+    "radiciPerse": [],
+    "necessita": {
+      "escluso": 1
+    },
+    "necessarie": [
+      "113/148"
+    ],
+    "guadagniNecessari": [
+      113
+    ]
+  },
+  "seguito": true,
+  "guadagniSoloNoti": false,
+  "giudice": {
+    "richieste": 19,
+    "esiti": {
+      "difesa": 16,
+      "tutte perdono entro tre": 3
+    },
+    "riusi": 14,
+    "esauriti": [],
+    "ignoti": [],
+    "necessitaIgnota": [],
+    "nodi": 52612,
+    "nodiForzanti": 2638,
+    "ns": 40600200,
+    "nps": 1295856
+  },
+  "prove": {
+    "allarmi": 58,
+    "nodi": 1454,
+    "foglie": 510,
+    "tranquille": 7
+  },
+  "regressioni": [
+    {
+      "id": 39,
+      "turni": 55,
+      "riuso": 46,
+      "F": [
+        61,
+        63,
+        65
+      ],
+      "P": [
+        61,
+        63,
+        65
+      ]
+    },
+    {
+      "id": 127,
+      "turni": 49,
+      "riuso": 41,
+      "F": [
+        60,
+        62,
+        64
+      ],
+      "P": [
+        60,
+        62,
+        64
+      ]
+    },
+    {
+      "id": 239,
+      "turni": 49,
+      "riuso": 41,
+      "F": [
+        52,
+        54,
+        56
+      ],
+      "P": [
+        52,
+        54,
+        56
+      ]
+    },
+    {
+      "id": 312,
+      "turni": 59,
+      "riuso": 47,
+      "F": [
+        73
+      ],
+      "P": [
+        69,
+        71,
+        73
+      ]
+    },
+    {
+      "id": 338,
+      "turni": 36,
+      "riuso": 29,
+      "F": [
+        46
+      ],
+      "P": [
+        42,
+        44,
+        46
+      ]
+    }
+  ]
+}
