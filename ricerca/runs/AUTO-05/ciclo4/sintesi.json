@@ -1,0 +1,57 @@
+{
+  "unione": {
+    "storie": 256,
+    "figli": 512,
+    "terminali": 0,
+    "prove": 1,
+    "nodi": 1073741824,
+    "miglioreRivale": 16,
+    "regressioniGiocata": 16,
+    "inversioni": 19,
+    "cambi": 26,
+    "miglioreGiocata": 103,
+    "classi": {
+      "stima": 119,
+      "dimostrata": 0,
+      "incerta": 40,
+      "neutra": 97
+    }
+  },
+  "riusi": 0,
+  "D": {
+    "storie": 128,
+    "figli": 256,
+    "terminali": 0,
+    "prove": 0,
+    "nodi": 536870912,
+    "miglioreRivale": 10,
+    "regressioniGiocata": 10,
+    "inversioni": 8,
+    "cambi": 14,
+    "miglioreGiocata": 59,
+    "classi": {
+      "stima": 69,
+      "dimostrata": 0,
+      "incerta": 25,
+      "neutra": 34
+    }
+  },
+  "R": {
+    "storie": 128,
+    "figli": 256,
+    "terminali": 0,
+    "prove": 1,
+    "nodi": 536870912,
+    "miglioreRivale": 6,
+    "regressioniGiocata": 6,
+    "inversioni": 11,
+    "cambi": 12,
+    "miglioreGiocata": 44,
+    "classi": {
+      "stima": 50,
+      "dimostrata": 0,
+      "incerta": 15,
+      "neutra": 63
+    }
+  }
+}
