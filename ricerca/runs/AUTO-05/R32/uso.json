@@ -1,0 +1,25 @@
+{
+  "id": "41/99",
+  "firma": "14bc4dc09459bda2dd8ae8f4b45d4ba3b5030d7c31e119a614a2cba3bc43d934",
+  "prima": "b2a346e0ec62c0e76671caa7300e5e522749a3d0786416bfc921dd5e84518a0d",
+  "dopo": "bff7857e79ccc127b32a1cfb61f894695b0dfc91eaa2070a53ece6077cd2a251",
+  "nodi": 262144,
+  "riuso": false,
+  "raw": {
+    "position": "position startpos moves e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 c1g5 e7e6 d4f3 b8c6 a2a4 h7h6 g5e3 e6e5 h2h4 d8a5 f1d3 c8g4 d1b1 g4e6 f3d2 h6h5 h1f1 h8g8 f2f4 f6g4 c3d1 g4h2 f1g1 f8e7 c2c3 e7h4 g2g3 e5f4 e3f4 h4g5 b2b4 a5d8 b4b5 c6e5 f4e5 g5d2 e1d2 h2f3 d2c1 f3g1 e5f4 g7g5 f4e3 g1f3 b5a6 b7a6 d3a6 d8c7 a6e2 a8b8 e2b5 e8f8 a4a5 d6d5 a5a6 g8g7 a6a7 b8a8 b5e2 g5g4 e3f4 c7c6 b1b8 c6c8 b8c8 e6c8 e4d5 f8g8 f4c7 c8d7 a1a3 f7f6 d5d6 f3e5 d1e3 g8f8 e3d5 e5c6 c7b6 c6a7 d5c7 a8d8 a3a7 f6f5 b6d4 g7g6 d4e5 d7c6",
+    "go": "go nodes 262144",
+    "timeoutMs": 120000,
+    "lines": [
+      "info depth 1 score cp 265 nodes 200 time 1 pv e2d3",
+      "info depth 2 score cp 312 nodes 481 time 1 pv e2d3",
+      "info depth 3 score cp 287 nodes 1919 time 2 pv e2d3",
+      "info depth 4 score cp 287 nodes 7832 time 6 pv e2d3",
+      "info depth 5 score cp 271 nodes 51849 time 33 pv a7a5",
+      "info depth 6 score cp 299 nodes 215301 time 139 pv a7a6",
+      "info string pvs interrupted probe",
+      "info string total nodes 262144 qnodes 216334 time 169 tthits 25779 ttbytes 125829120 peakbytes 130543616 mode PVS probes 2093 researches 84 evaluations 176782 decisions 6 open 0 questions 0 interrupted 0",
+      "bestmove a7a6"
+    ],
+    "ns": 169926200
+  }
+}
