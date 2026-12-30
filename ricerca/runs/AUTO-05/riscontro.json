@@ -1,0 +1,1087 @@
+{
+  "impronta": "d86db184879444d1bf6bdb47046c9953a2a2d73235fe0805c7f0155aa4ab2d63",
+  "ms": 4335811,
+  "parita": 246988,
+  "passi": 5760,
+  "cicli": [
+    {
+      "ciclo": 1,
+      "riusi": 17,
+      "D": {
+        "padre": "C",
+        "s0": 0.10432070521638066,
+        "c0": 0.07260621782562036,
+        "errori": [
+          {
+            "nome": "D11",
+            "studio": 0.09311768561231794,
+            "controllo": 0.0696404323146036
+          },
+          {
+            "nome": "D12",
+            "studio": 0.09901928550911086,
+            "controllo": 0.07061502396728564
+          },
+          {
+            "nome": "D13",
+            "studio": 0.09320291861097525,
+            "controllo": 0.06872062311701997
+          },
+          {
+            "nome": "D14",
+            "studio": 0.09309701866416009,
+            "controllo": 0.06914391230848214
+          }
+        ],
+        "scelta": "D13",
+        "p": 11.5,
+        "ammessa": false
+      },
+      "R": {
+        "padre": "C",
+        "s0": 0.10432070521638066,
+        "c0": 0.07260621782562036,
+        "errori": [
+          {
+            "nome": "R11",
+            "studio": 0.09888650739178985,
+            "controllo": 0.07104408012746985
+          },
+          {
+            "nome": "R12",
+            "studio": 0.08503746751457857,
+            "controllo": 0.06996883417024205
+          },
+          {
+            "nome": "R13",
+            "studio": 0.10217235302115141,
+            "controllo": 0.07209316431408545
+          },
+          {
+            "nome": "R14",
+            "studio": 0.10196157838782015,
+            "controllo": 0.07158875060189283
+          }
+        ],
+        "scelta": "R12",
+        "p": 16,
+        "ammessa": false
+      }
+    },
+    {
+      "ciclo": 2,
+      "riusi": 13,
+      "D": {
+        "padre": "C",
+        "s0": 0.09967247826871081,
+        "c0": 0.06454837433774605,
+        "errori": [
+          {
+            "nome": "D21",
+            "studio": 0.09174226784866836,
+            "controllo": 0.06463476758952925
+          },
+          {
+            "nome": "D22",
+            "studio": 0.09612816379200294,
+            "controllo": 0.06451705047364854
+          },
+          {
+            "nome": "D23",
+            "studio": 0.09139299252776183,
+            "controllo": 0.06441799532657425
+          },
+          {
+            "nome": "D24",
+            "studio": 0.09146679715673917,
+            "controllo": 0.06484819921260591
+          }
+        ],
+        "scelta": "D23",
+        "p": 11.5,
+        "ammessa": false
+      },
+      "R": {
+        "padre": "C",
+        "s0": 0.09967247826871081,
+        "c0": 0.06454837433774605,
+        "errori": [
+          {
+            "nome": "R21",
+            "studio": 0.08479081249679594,
+            "controllo": 0.06338667383462522
+          },
+          {
+            "nome": "R22",
+            "studio": 0.09566517707421572,
+            "controllo": 0.06339848043265338
+          },
+          {
+            "nome": "R23",
+            "studio": 0.0953012829220151,
+            "controllo": 0.06374940731092445
+          },
+          {
+            "nome": "R24",
+            "studio": 0.09131653634763201,
+            "controllo": 0.06275880047587906
+          }
+        ],
+        "scelta": "R24",
+        "p": 17,
+        "ammessa": true
+      }
+    },
+    {
+      "ciclo": 3,
+      "riusi": 0,
+      "D": {
+        "padre": "C",
+        "s0": 0.08082896054052913,
+        "c0": 0.07584565034785364,
+        "errori": [
+          {
+            "nome": "D31",
+            "studio": 0.07463858524595438,
+            "controllo": 0.07572596721389882
+          },
+          {
+            "nome": "D32",
+            "studio": 0.07496395010705661,
+            "controllo": 0.0759310197322273
+          },
+          {
+            "nome": "D33",
+            "studio": 0.07511495827849701,
+            "controllo": 0.07453449828482131
+          },
+          {
+            "nome": "D34",
+            "studio": 0.07716664916738046,
+            "controllo": 0.07507896630222897
+          }
+        ],
+        "scelta": "D33",
+        "p": 16,
+        "ammessa": false
+      },
+      "R": {
+        "padre": "R24",
+        "s0": 0.08425815773121352,
+        "c0": 0.05217898506883172,
+        "errori": [
+          {
+            "nome": "R31",
+            "studio": 0.08284238460366317,
+            "controllo": 0.05248062772165049
+          },
+          {
+            "nome": "R32",
+            "studio": 0.07251489702691127,
+            "controllo": 0.05314308819906456
+          },
+          {
+            "nome": "R33",
+            "studio": 0.08133265779406636,
+            "controllo": 0.052358267060478456
+          },
+          {
+            "nome": "R34",
+            "studio": 0.08290394973677076,
+            "controllo": 0.05233814715801911
+          }
+        ],
+        "scelta": "R34",
+        "p": 13.5,
+        "ammessa": false
+      }
+    },
+    {
+      "ciclo": 4,
+      "riusi": 0,
+      "D": {
+        "padre": "C",
+        "s0": 0.0713171631381355,
+        "c0": 0.055170129341299924,
+        "errori": [
+          {
+            "nome": "D41",
+            "studio": 0.06890457226336039,
+            "controllo": 0.054610892616700296
+          },
+          {
+            "nome": "D42",
+            "studio": 0.07035438004368683,
+            "controllo": 0.054799836091166045
+          },
+          {
+            "nome": "D43",
+            "studio": 0.0668242726353154,
+            "controllo": 0.054656839732031615
+          },
+          {
+            "nome": "D44",
+            "studio": 0.06671523473885192,
+            "controllo": 0.054862387356547235
+          }
+        ],
+        "scelta": "D41",
+        "p": 14.5,
+        "ammessa": false
+      },
+      "R": {
+        "padre": "R24",
+        "s0": 0.07940691536649021,
+        "c0": 0.07937008286515941,
+        "errori": [
+          {
+            "nome": "R41",
+            "studio": 0.07816333966209692,
+            "controllo": 0.07971199305740662
+          },
+          {
+            "nome": "R42",
+            "studio": 0.07805678706830978,
+            "controllo": 0.07973220652793371
+          },
+          {
+            "nome": "R43",
+            "studio": 0.07247862532392235,
+            "controllo": 0.07977588488460842
+          },
+          {
+            "nome": "R44",
+            "studio": 0.07808817425972656,
+            "controllo": 0.07970204000422627
+          }
+        ],
+        "scelta": "R44",
+        "p": 16,
+        "ammessa": false
+      }
+    },
+    {
+      "ciclo": 5,
+      "riusi": 0,
+      "D": {
+        "padre": "C",
+        "s0": 0.06321607179862936,
+        "c0": 0.05466138231201703,
+        "errori": [
+          {
+            "nome": "D51",
+            "studio": 0.05990173504138416,
+            "controllo": 0.051298673148058166
+          },
+          {
+            "nome": "D52",
+            "studio": 0.06165042897205207,
+            "controllo": 0.053698732060385154
+          },
+          {
+            "nome": "D53",
+            "studio": 0.06105411453626763,
+            "controllo": 0.052789302424893145
+          },
+          {
+            "nome": "D54",
+            "studio": 0.059432389513842165,
+            "controllo": 0.05168029381161744
+          }
+        ],
+        "scelta": "D51",
+        "p": 19.5,
+        "ammessa": true
+      },
+      "R": {
+        "padre": "R24",
+        "s0": 0.06895602711205746,
+        "c0": 0.07247071682782552,
+        "errori": [
+          {
+            "nome": "R51",
+            "studio": 0.05992520635833875,
+            "controllo": 0.0754384214618895
+          },
+          {
+            "nome": "R52",
+            "studio": 0.06660508359283622,
+            "controllo": 0.07318163859377773
+          },
+          {
+            "nome": "R53",
+            "studio": 0.06801088984265123,
+            "controllo": 0.07288529787916097
+          },
+          {
+            "nome": "R54",
+            "studio": 0.06791467009028941,
+            "controllo": 0.07290332763162186
+          }
+        ],
+        "scelta": "R53",
+        "p": 16,
+        "ammessa": false
+      }
+    },
+    {
+      "ciclo": 6,
+      "riusi": 0,
+      "D": {
+        "padre": "D51",
+        "s0": 0.07566457710445786,
+        "c0": 0.08392667761005174,
+        "errori": [
+          {
+            "nome": "D61",
+            "studio": 0.07199009055074068,
+            "controllo": 0.08292558188307653
+          },
+          {
+            "nome": "D62",
+            "studio": 0.07487423851526784,
+            "controllo": 0.08348017096145831
+          },
+          {
+            "nome": "D63",
+            "studio": 0.07362424471384604,
+            "controllo": 0.08333573505613642
+          },
+          {
+            "nome": "D64",
+            "studio": 0.0747754533594793,
+            "controllo": 0.08329182828713992
+          }
+        ],
+        "scelta": "D61",
+        "p": 13.5,
+        "ammessa": false
+      },
+      "R": {
+        "padre": "R24",
+        "s0": 0.07992742447466507,
+        "c0": 0.08583465440374925,
+        "errori": [
+          {
+            "nome": "R61",
+            "studio": 0.07892894974896301,
+            "controllo": 0.08557772607953103
+          },
+          {
+            "nome": "R62",
+            "studio": 0.07767912396271473,
+            "controllo": 0.08511093111849372
+          },
+          {
+            "nome": "R63",
+            "studio": 0.0789086030110526,
+            "controllo": 0.08562762698730808
+          },
+          {
+            "nome": "R64",
+            "studio": 0.0706804823032598,
+            "controllo": 0.08328656216758025
+          }
+        ],
+        "scelta": "R64",
+        "p": 15.5,
+        "ammessa": false
+      }
+    }
+  ],
+  "linee": {
+    "D": [
+      "C",
+      "D51"
+    ],
+    "R": [
+      "C",
+      "R24"
+    ]
+  },
+  "prove": {
+    "D-C": {
+      "p": 49,
+      "ic": [
+        39.5,
+        58.5
+      ]
+    },
+    "D-P": {
+      "p": 49,
+      "ic": [
+        39.5,
+        58.5
+      ]
+    },
+    "D-R": {
+      "p": 61.5,
+      "ic": [
+        51.5,
+        71.5
+      ]
+    },
+    "R-C": {
+      "p": 44,
+      "ic": [
+        34.5,
+        53.5
+      ]
+    }
+  },
+  "candidato": false,
+  "autonomia": true,
+  "incidente": {
+    "ms": 3890392,
+    "turni": 21135,
+    "concluse": 176,
+    "attive": 12,
+    "id": 182,
+    "ripresaPly": 77
+  },
+  "riepilogo": {
+    "D": {
+      "classi": {
+        "rivale": 60,
+        "giocata": 307,
+        "incerta": 198,
+        "neutra": 203,
+        "dimostrata": 0,
+        "inversioni": 66
+      },
+      "storieSostituite": 215,
+      "ricetteSostituite": 15,
+      "postiCambiati": 19,
+      "medie": {
+        "studio": 0.0567442642551464,
+        "controllo": 0.01772267663084214,
+        "previsione": 0.019280402552317468,
+        "errore": 0.021157742352300196,
+        "erroreAnteprima": 0.01510198147561928
+      },
+      "miglioramenti": {
+        "studio": 24,
+        "controllo": 21
+      }
+    },
+    "R": {
+      "classi": {
+        "rivale": 25,
+        "giocata": 274,
+        "incerta": 103,
+        "neutra": 366,
+        "dimostrata": 0,
+        "inversioni": 76
+      },
+      "storieSostituite": 0,
+      "ricetteSostituite": 0,
+      "postiCambiati": 0,
+      "medie": {
+        "studio": 0.0543233614224658,
+        "controllo": 0.003624864189700415,
+        "previsione": 0.002448046670251271,
+        "errore": 0.012061649432205923,
+        "erroreAnteprima": 0.012061649432205923
+      },
+      "miglioramenti": {
+        "studio": 24,
+        "controllo": 12
+      }
+    }
+  },
+  "banco": {
+    "partite": 1204,
+    "logiche": 1308,
+    "partiteRiutilizzate": 104,
+    "radici": 458,
+    "sostituzioni": 1,
+    "turni": 136680,
+    "turniAddebitati": 147489,
+    "ricerche": 135886,
+    "riusi": 794,
+    "nodi": 35611805740,
+    "nodiAddebitati": 38653462572,
+    "protezioni": 41,
+    "ricambi": 976,
+    "nsDodici": 1786174168600,
+    "fasi": {
+      "studio1": {
+        "partite": 40,
+        "logiche": 80,
+        "partiteRiutilizzate": 40,
+        "radici": 40,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 28,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 55342161400,
+        "nsFinestra": 103340078800,
+        "finestreNulle": 0,
+        "turni": 3743,
+        "riusi": 0,
+        "ricerche": 3743,
+        "turniAddebitati": 7486,
+        "nodi": 981204992,
+        "nodiAddebitati": 1962409984,
+        "protezioni": 0
+      },
+      "controllo1": {
+        "partite": 12,
+        "logiche": 24,
+        "partiteRiutilizzate": 12,
+        "radici": 12,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 0,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 13783597200,
+        "nsFinestra": 51884196300,
+        "finestreNulle": 0,
+        "turni": 1369,
+        "riusi": 0,
+        "ricerche": 1369,
+        "turniAddebitati": 2738,
+        "nodi": 358875136,
+        "nodiAddebitati": 717750272,
+        "protezioni": 0
+      },
+      "sfida1": {
+        "partite": 64,
+        "logiche": 64,
+        "partiteRiutilizzate": 0,
+        "radici": 16,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 52,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 105180053200,
+        "nsFinestra": 185589955400,
+        "finestreNulle": 0,
+        "turni": 7859,
+        "riusi": 64,
+        "ricerche": 7795,
+        "turniAddebitati": 7859,
+        "nodi": 2042085461,
+        "nodiAddebitati": 2058862677,
+        "protezioni": 6
+      },
+      "studio2": {
+        "partite": 40,
+        "logiche": 80,
+        "partiteRiutilizzate": 40,
+        "radici": 40,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 28,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 51602211500,
+        "nsFinestra": 114788613200,
+        "finestreNulle": 0,
+        "turni": 4414,
+        "riusi": 0,
+        "ricerche": 4414,
+        "turniAddebitati": 8828,
+        "nodi": 1157103616,
+        "nodiAddebitati": 2314207232,
+        "protezioni": 0
+      },
+      "controllo2": {
+        "partite": 12,
+        "logiche": 24,
+        "partiteRiutilizzate": 12,
+        "radici": 12,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 0,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 12355908200,
+        "nsFinestra": 41468631200,
+        "finestreNulle": 0,
+        "turni": 1283,
+        "riusi": 0,
+        "ricerche": 1283,
+        "turniAddebitati": 2566,
+        "nodi": 336330752,
+        "nodiAddebitati": 672661504,
+        "protezioni": 0
+      },
+      "sfida2": {
+        "partite": 64,
+        "logiche": 64,
+        "partiteRiutilizzate": 0,
+        "radici": 16,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 52,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 84436318600,
+        "nsFinestra": 170078611600,
+        "finestreNulle": 0,
+        "turni": 6643,
+        "riusi": 72,
+        "ricerche": 6571,
+        "turniAddebitati": 6643,
+        "nodi": 1722030962,
+        "nodiAddebitati": 1740905330,
+        "protezioni": 2
+      },
+      "studio3": {
+        "partite": 80,
+        "logiche": 80,
+        "partiteRiutilizzate": 0,
+        "radici": 40,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 68,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 124362808600,
+        "nsFinestra": 228852553300,
+        "finestreNulle": 0,
+        "turni": 9408,
+        "riusi": 0,
+        "ricerche": 9408,
+        "turniAddebitati": 9408,
+        "nodi": 2466250752,
+        "nodiAddebitati": 2466250752,
+        "protezioni": 0
+      },
+      "controllo3": {
+        "partite": 24,
+        "logiche": 24,
+        "partiteRiutilizzate": 0,
+        "radici": 12,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 12,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 24739435100,
+        "nsFinestra": 68779851900,
+        "finestreNulle": 0,
+        "turni": 2417,
+        "riusi": 0,
+        "ricerche": 2417,
+        "turniAddebitati": 2417,
+        "nodi": 633344370,
+        "nodiAddebitati": 633344370,
+        "protezioni": 1
+      },
+      "sfida3": {
+        "partite": 64,
+        "logiche": 64,
+        "partiteRiutilizzate": 0,
+        "radici": 16,
+        "sostituzioni": 1,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 52,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 93655521900,
+        "nsFinestra": 167745229700,
+        "finestreNulle": 0,
+        "turni": 7061,
+        "riusi": 0,
+        "ricerche": 7061,
+        "turniAddebitati": 7061,
+        "nodi": 1848538211,
+        "nodiAddebitati": 1848538211,
+        "protezioni": 10
+      },
+      "studio4": {
+        "partite": 80,
+        "logiche": 80,
+        "partiteRiutilizzate": 0,
+        "radici": 40,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 68,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 115916255600,
+        "nsFinestra": 200904277600,
+        "finestreNulle": 0,
+        "turni": 8723,
+        "riusi": 0,
+        "ricerche": 8723,
+        "turniAddebitati": 8723,
+        "nodi": 2286187402,
+        "nodiAddebitati": 2286187402,
+        "protezioni": 2
+      },
+      "controllo4": {
+        "partite": 24,
+        "logiche": 24,
+        "partiteRiutilizzate": 0,
+        "radici": 12,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 12,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 32441044600,
+        "nsFinestra": 76545090900,
+        "finestreNulle": 0,
+        "turni": 2997,
+        "riusi": 0,
+        "ricerche": 2997,
+        "turniAddebitati": 2997,
+        "nodi": 784903000,
+        "nodiAddebitati": 784903000,
+        "protezioni": 3
+      },
+      "sfida4": {
+        "partite": 64,
+        "logiche": 64,
+        "partiteRiutilizzate": 0,
+        "radici": 16,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 52,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 85723300300,
+        "nsFinestra": 159733672000,
+        "finestreNulle": 0,
+        "turni": 6842,
+        "riusi": 0,
+        "ricerche": 6842,
+        "turniAddebitati": 6842,
+        "nodi": 1793589248,
+        "nodiAddebitati": 1793589248,
+        "protezioni": 0
+      },
+      "studio5": {
+        "partite": 80,
+        "logiche": 80,
+        "partiteRiutilizzate": 0,
+        "radici": 40,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 68,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 119327273900,
+        "nsFinestra": 213152162600,
+        "finestreNulle": 0,
+        "turni": 9251,
+        "riusi": 0,
+        "ricerche": 9251,
+        "turniAddebitati": 9251,
+        "nodi": 2424836084,
+        "nodiAddebitati": 2424836084,
+        "protezioni": 1
+      },
+      "controllo5": {
+        "partite": 24,
+        "logiche": 24,
+        "partiteRiutilizzate": 0,
+        "radici": 12,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 12,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 32532500600,
+        "nsFinestra": 70813410900,
+        "finestreNulle": 0,
+        "turni": 2772,
+        "riusi": 0,
+        "ricerche": 2772,
+        "turniAddebitati": 2772,
+        "nodi": 726405108,
+        "nodiAddebitati": 726405108,
+        "protezioni": 1
+      },
+      "sfida5": {
+        "partite": 64,
+        "logiche": 64,
+        "partiteRiutilizzate": 0,
+        "radici": 16,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 52,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 100756191700,
+        "nsFinestra": 178113571400,
+        "finestreNulle": 0,
+        "turni": 7524,
+        "riusi": 0,
+        "ricerche": 7524,
+        "turniAddebitati": 7524,
+        "nodi": 1972371456,
+        "nodiAddebitati": 1972371456,
+        "protezioni": 0
+      },
+      "studio6": {
+        "partite": 80,
+        "logiche": 80,
+        "partiteRiutilizzate": 0,
+        "radici": 40,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 68,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 121480247900,
+        "nsFinestra": 211688267100,
+        "finestreNulle": 26,
+        "turni": 9267,
+        "riusi": 0,
+        "ricerche": 9267,
+        "turniAddebitati": 9267,
+        "nodi": 2429028096,
+        "nodiAddebitati": 2429028096,
+        "protezioni": 1
+      },
+      "controllo6": {
+        "partite": 24,
+        "logiche": 24,
+        "partiteRiutilizzate": 0,
+        "radici": 12,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 12,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 28887953000,
+        "nsFinestra": 69993909700,
+        "finestreNulle": 0,
+        "turni": 2743,
+        "riusi": 0,
+        "ricerche": 2743,
+        "turniAddebitati": 2743,
+        "nodi": 719060992,
+        "nodiAddebitati": 719060992,
+        "protezioni": 0
+      },
+      "sfida6": {
+        "partite": 64,
+        "logiche": 64,
+        "partiteRiutilizzate": 0,
+        "radici": 16,
+        "sostituzioni": 0,
+        "sessioni": 1,
+        "pause": 0,
+        "ripreseBrusche": 0,
+        "recuperi": 0,
+        "ricambi": 52,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 90949410000,
+        "nsFinestra": 186375817300,
+        "finestreNulle": 0,
+        "turni": 7631,
+        "riusi": 0,
+        "ricerche": 7631,
+        "turniAddebitati": 7631,
+        "nodi": 2000162675,
+        "nodiAddebitati": 2000162675,
+        "protezioni": 1
+      },
+      "finale": {
+        "partite": 300,
+        "logiche": 300,
+        "partiteRiutilizzate": 0,
+        "radici": 50,
+        "sostituzioni": 0,
+        "sessioni": 2,
+        "pause": 0,
+        "ripreseBrusche": 1,
+        "recuperi": 0,
+        "ricambi": 288,
+        "massimoPartite": 12,
+        "massimoRicerche": 12,
+        "nsDodici": 492701975300,
+        "nsFinestra": 773989927300,
+        "finestreNulle": 2,
+        "turni": 34733,
+        "riusi": 658,
+        "ricerche": 34075,
+        "turniAddebitati": 34733,
+        "nodi": 8929497427,
+        "nodiAddebitati": 9101988179,
+        "protezioni": 13
+      }
+    },
+    "rianalisi": {
+      "storie": 1506,
+      "riusi": 30,
+      "figli": 3012,
+      "terminali": 1,
+      "ricerche": 3011,
+      "protezioni": 0,
+      "prove": 16,
+      "nodi": 6314524672,
+      "nodiAddebitati": 6440353792,
+      "cicli": [
+        {
+          "ciclo": 1,
+          "storie": 239,
+          "riusi": 17,
+          "figli": 478,
+          "terminali": 0,
+          "ricerche": 478,
+          "protezioni": 0,
+          "prove": 2,
+          "nodi": 1002438656,
+          "nodiAddebitati": 1073741824,
+          "classi": {
+            "stima": 104,
+            "dimostrata": 0,
+            "incerta": 54,
+            "neutra": 81
+          }
+        },
+        {
+          "ciclo": 2,
+          "storie": 243,
+          "riusi": 13,
+          "figli": 486,
+          "terminali": 0,
+          "ricerche": 486,
+          "protezioni": 0,
+          "prove": 1,
+          "nodi": 1019215872,
+          "nodiAddebitati": 1073741824,
+          "classi": {
+            "stima": 98,
+            "dimostrata": 0,
+            "incerta": 54,
+            "neutra": 91
+          }
+        },
+        {
+          "ciclo": 3,
+          "storie": 256,
+          "riusi": 0,
+          "figli": 512,
+          "terminali": 1,
+          "ricerche": 511,
+          "protezioni": 0,
+          "prove": 5,
+          "nodi": 1071644672,
+          "nodiAddebitati": 1071644672,
+          "classi": {
+            "stima": 109,
+            "dimostrata": 0,
+            "incerta": 54,
+            "neutra": 93
+          }
+        },
+        {
+          "ciclo": 4,
+          "storie": 256,
+          "riusi": 0,
+          "figli": 512,
+          "terminali": 0,
+          "ricerche": 512,
+          "protezioni": 0,
+          "prove": 1,
+          "nodi": 1073741824,
+          "nodiAddebitati": 1073741824,
+          "classi": {
+            "stima": 119,
+            "dimostrata": 0,
+            "incerta": 40,
+            "neutra": 97
+          }
+        },
+        {
+          "ciclo": 5,
+          "storie": 256,
+          "riusi": 0,
+          "figli": 512,
+          "terminali": 0,
+          "ricerche": 512,
+          "protezioni": 0,
+          "prove": 6,
+          "nodi": 1073741824,
+          "nodiAddebitati": 1073741824,
+          "classi": {
+            "stima": 109,
+            "dimostrata": 0,
+            "incerta": 50,
+            "neutra": 97
+          }
+        },
+        {
+          "ciclo": 6,
+          "storie": 256,
+          "riusi": 0,
+          "figli": 512,
+          "terminali": 0,
+          "ricerche": 512,
+          "protezioni": 0,
+          "prove": 1,
+          "nodi": 1073741824,
+          "nodiAddebitati": 1073741824,
+          "classi": {
+            "stima": 113,
+            "dimostrata": 0,
+            "incerta": 39,
+            "neutra": 104
+          }
+        }
+      ]
+    }
+  }
+}

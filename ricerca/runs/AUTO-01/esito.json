@@ -1,0 +1,4018 @@
+{
+  "sviluppo": {
+    "candidato": "G1",
+    "avversario": "C",
+    "n": 128,
+    "v": 37,
+    "p": 24,
+    "s": 67,
+    "punti": 49,
+    "percentuale": 38.28125,
+    "ic": [
+      33.203125,
+      43.359375
+    ],
+    "bianco": {
+      "n": 64,
+      "v": 16,
+      "p": 15,
+      "s": 33,
+      "punti": 23.5,
+      "percentuale": 36.71875
+    },
+    "nero": {
+      "n": 64,
+      "v": 21,
+      "p": 9,
+      "s": 34,
+      "punti": 25.5,
+      "percentuale": 39.84375
+    },
+    "famiglie": [
+      {
+        "famiglia": "carokanndefense",
+        "n": 16,
+        "v": 3,
+        "p": 3,
+        "s": 10,
+        "punti": 4.5,
+        "percentuale": 28.125,
+        "coppie": [
+          {
+            "coppia": 3,
+            "id": [
+              5,
+              6
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 16,
+            "id": [
+              31,
+              32
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 19,
+            "id": [
+              37,
+              38
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 31,
+            "id": [
+              61,
+              62
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 34,
+            "id": [
+              67,
+              68
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 48,
+            "id": [
+              95,
+              96
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 49,
+            "id": [
+              97,
+              98
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 63,
+            "id": [
+              125,
+              126
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "englishopening",
+        "n": 16,
+        "v": 7,
+        "p": 2,
+        "s": 7,
+        "punti": 8,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 2,
+            "id": [
+              3,
+              4
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 10,
+            "id": [
+              19,
+              20
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 17,
+            "id": [
+              33,
+              34
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 29,
+            "id": [
+              57,
+              58
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 37,
+            "id": [
+              73,
+              74
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 43,
+            "id": [
+              85,
+              86
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 50,
+            "id": [
+              99,
+              100
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 62,
+            "id": [
+              123,
+              124
+            ],
+            "punti": 1.5
+          }
+        ]
+      },
+      {
+        "famiglia": "frenchdefense",
+        "n": 16,
+        "v": 4,
+        "p": 3,
+        "s": 9,
+        "punti": 5.5,
+        "percentuale": 34.375,
+        "coppie": [
+          {
+            "coppia": 8,
+            "id": [
+              15,
+              16
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 11,
+            "id": [
+              21,
+              22
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 18,
+            "id": [
+              35,
+              36
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 28,
+            "id": [
+              55,
+              56
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 39,
+            "id": [
+              77,
+              78
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 41,
+            "id": [
+              81,
+              82
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 52,
+            "id": [
+              103,
+              104
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 64,
+            "id": [
+              127,
+              128
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "kingsindiandefense",
+        "n": 16,
+        "v": 4,
+        "p": 4,
+        "s": 8,
+        "punti": 6,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 7,
+            "id": [
+              13,
+              14
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 9,
+            "id": [
+              17,
+              18
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 22,
+            "id": [
+              43,
+              44
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 30,
+            "id": [
+              59,
+              60
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 35,
+            "id": [
+              69,
+              70
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 44,
+            "id": [
+              87,
+              88
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 51,
+            "id": [
+              101,
+              102
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 61,
+            "id": [
+              121,
+              122
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "nimzoindiandefense",
+        "n": 16,
+        "v": 4,
+        "p": 2,
+        "s": 10,
+        "punti": 5,
+        "percentuale": 31.25,
+        "coppie": [
+          {
+            "coppia": 1,
+            "id": [
+              1,
+              2
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 12,
+            "id": [
+              23,
+              24
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 23,
+            "id": [
+              45,
+              46
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 25,
+            "id": [
+              49,
+              50
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 38,
+            "id": [
+              75,
+              76
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 45,
+            "id": [
+              89,
+              90
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 53,
+            "id": [
+              105,
+              106
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 60,
+            "id": [
+              119,
+              120
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "queensgambit",
+        "n": 16,
+        "v": 4,
+        "p": 4,
+        "s": 8,
+        "punti": 6,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 4,
+            "id": [
+              7,
+              8
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 15,
+            "id": [
+              29,
+              30
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 20,
+            "id": [
+              39,
+              40
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 27,
+            "id": [
+              53,
+              54
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 36,
+            "id": [
+              71,
+              72
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 47,
+            "id": [
+              93,
+              94
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 55,
+            "id": [
+              109,
+              110
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 57,
+            "id": [
+              113,
+              114
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "ruylopez",
+        "n": 16,
+        "v": 5,
+        "p": 2,
+        "s": 9,
+        "punti": 6,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 5,
+            "id": [
+              9,
+              10
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 14,
+            "id": [
+              27,
+              28
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 24,
+            "id": [
+              47,
+              48
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 32,
+            "id": [
+              63,
+              64
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 40,
+            "id": [
+              79,
+              80
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 42,
+            "id": [
+              83,
+              84
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 56,
+            "id": [
+              111,
+              112
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 58,
+            "id": [
+              115,
+              116
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "siciliandefense",
+        "n": 16,
+        "v": 6,
+        "p": 4,
+        "s": 6,
+        "punti": 8,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 6,
+            "id": [
+              11,
+              12
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 13,
+            "id": [
+              25,
+              26
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 21,
+            "id": [
+              41,
+              42
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 26,
+            "id": [
+              51,
+              52
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 33,
+            "id": [
+              65,
+              66
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 46,
+            "id": [
+              91,
+              92
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 54,
+            "id": [
+              107,
+              108
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 59,
+            "id": [
+              117,
+              118
+            ],
+            "punti": 0
+          }
+        ]
+      }
+    ],
+    "bootstrap": {
+      "generatore": "Mulberry32",
+      "seme": 11050,
+      "repliche": 10000,
+      "ranghi": [
+        250,
+        9750
+      ],
+      "estrazioni": 8,
+      "ordine": [
+        "carokanndefense",
+        "englishopening",
+        "frenchdefense",
+        "kingsindiandefense",
+        "nimzoindiandefense",
+        "queensgambit",
+        "ruylopez",
+        "siciliandefense"
+      ],
+      "mezziPunti": [
+        9,
+        16,
+        11,
+        12,
+        10,
+        12,
+        12,
+        16
+      ],
+      "istogramma": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        3,
+        9,
+        8,
+        31,
+        38,
+        84,
+        78,
+        142,
+        208,
+        194,
+        254,
+        307,
+        425,
+        405,
+        446,
+        518,
+        567,
+        591,
+        594,
+        571,
+        540,
+        558,
+        503,
+        481,
+        434,
+        371,
+        349,
+        278,
+        232,
+        184,
+        160,
+        114,
+        87,
+        68,
+        40,
+        44,
+        24,
+        28,
+        8,
+        4,
+        8,
+        3,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limiti": [
+        85,
+        111
+      ]
+    }
+  },
+  "G1": {
+    "candidato": "G2",
+    "avversario": "G1",
+    "n": 128,
+    "v": 59,
+    "p": 21,
+    "s": 48,
+    "punti": 69.5,
+    "percentuale": 54.296875,
+    "ic": [
+      47.265625,
+      60.9375
+    ],
+    "bianco": {
+      "n": 64,
+      "v": 36,
+      "p": 10,
+      "s": 18,
+      "punti": 41,
+      "percentuale": 64.0625
+    },
+    "nero": {
+      "n": 64,
+      "v": 23,
+      "p": 11,
+      "s": 30,
+      "punti": 28.5,
+      "percentuale": 44.53125
+    },
+    "famiglie": [
+      {
+        "famiglia": "barnesopening",
+        "n": 8,
+        "v": 2,
+        "p": 3,
+        "s": 3,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 6,
+            "id": [
+              159,
+              160
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 30,
+            "id": [
+              303,
+              304
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 46,
+            "id": [
+              399,
+              400
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 52,
+            "id": [
+              435,
+              436
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "borgdefense",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 5,
+            "id": [
+              153,
+              154
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 17,
+            "id": [
+              225,
+              226
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 41,
+            "id": [
+              369,
+              370
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 54,
+            "id": [
+              447,
+              448
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "elephantgambit",
+        "n": 8,
+        "v": 4,
+        "p": 1,
+        "s": 3,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 16,
+            "id": [
+              219,
+              220
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 25,
+            "id": [
+              273,
+              274
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 45,
+            "id": [
+              393,
+              394
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 53,
+            "id": [
+              441,
+              442
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "englishdefense",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 1,
+            "id": [
+              129,
+              130
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 28,
+            "id": [
+              291,
+              292
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 37,
+            "id": [
+              345,
+              346
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 58,
+            "id": [
+              471,
+              472
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "kadasopening",
+        "n": 8,
+        "v": 3,
+        "p": 4,
+        "s": 1,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 2,
+            "id": [
+              135,
+              136
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 29,
+            "id": [
+              297,
+              298
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 43,
+            "id": [
+              381,
+              382
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 64,
+            "id": [
+              507,
+              508
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "kangaroodefense",
+        "n": 8,
+        "v": 3,
+        "p": 0,
+        "s": 5,
+        "punti": 3,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 4,
+            "id": [
+              147,
+              148
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 31,
+            "id": [
+              309,
+              310
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 33,
+            "id": [
+              321,
+              322
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 49,
+            "id": [
+              417,
+              418
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "kingsknightopening",
+        "n": 8,
+        "v": 5,
+        "p": 1,
+        "s": 2,
+        "punti": 5.5,
+        "percentuale": 68.75,
+        "coppie": [
+          {
+            "coppia": 14,
+            "id": [
+              207,
+              208
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 22,
+            "id": [
+              255,
+              256
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 38,
+            "id": [
+              351,
+              352
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 51,
+            "id": [
+              429,
+              430
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "liondefense",
+        "n": 8,
+        "v": 5,
+        "p": 0,
+        "s": 3,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 12,
+            "id": [
+              195,
+              196
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 24,
+            "id": [
+              267,
+              268
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 42,
+            "id": [
+              375,
+              376
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 55,
+            "id": [
+              453,
+              454
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "mexicandefense",
+        "n": 8,
+        "v": 5,
+        "p": 0,
+        "s": 3,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 13,
+            "id": [
+              201,
+              202
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 20,
+            "id": [
+              243,
+              244
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 48,
+            "id": [
+              411,
+              412
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 62,
+            "id": [
+              495,
+              496
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "mikenasdefense",
+        "n": 8,
+        "v": 1,
+        "p": 2,
+        "s": 5,
+        "punti": 2,
+        "percentuale": 25,
+        "coppie": [
+          {
+            "coppia": 7,
+            "id": [
+              165,
+              166
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 27,
+            "id": [
+              285,
+              286
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 36,
+            "id": [
+              339,
+              340
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 60,
+            "id": [
+              483,
+              484
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "owendefense",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 11,
+            "id": [
+              189,
+              190
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 21,
+            "id": [
+              249,
+              250
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 39,
+            "id": [
+              357,
+              358
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 50,
+            "id": [
+              423,
+              424
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "portugueseopening",
+        "n": 8,
+        "v": 5,
+        "p": 1,
+        "s": 2,
+        "punti": 5.5,
+        "percentuale": 68.75,
+        "coppie": [
+          {
+            "coppia": 9,
+            "id": [
+              177,
+              178
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 32,
+            "id": [
+              315,
+              316
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 40,
+            "id": [
+              363,
+              364
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 56,
+            "id": [
+              459,
+              460
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "threeknightsopening",
+        "n": 8,
+        "v": 4,
+        "p": 2,
+        "s": 2,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 15,
+            "id": [
+              213,
+              214
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 26,
+            "id": [
+              279,
+              280
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 44,
+            "id": [
+              387,
+              388
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 63,
+            "id": [
+              501,
+              502
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "torreattack",
+        "n": 8,
+        "v": 3,
+        "p": 3,
+        "s": 2,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 10,
+            "id": [
+              183,
+              184
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 23,
+            "id": [
+              261,
+              262
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 35,
+            "id": [
+              333,
+              334
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 57,
+            "id": [
+              465,
+              466
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "vantkruijsopening",
+        "n": 8,
+        "v": 6,
+        "p": 1,
+        "s": 1,
+        "punti": 6.5,
+        "percentuale": 81.25,
+        "coppie": [
+          {
+            "coppia": 3,
+            "id": [
+              141,
+              142
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 18,
+            "id": [
+              231,
+              232
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 47,
+            "id": [
+              405,
+              406
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 61,
+            "id": [
+              489,
+              490
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "wareopening",
+        "n": 8,
+        "v": 4,
+        "p": 0,
+        "s": 4,
+        "punti": 4,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 8,
+            "id": [
+              171,
+              172
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 19,
+            "id": [
+              237,
+              238
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 34,
+            "id": [
+              327,
+              328
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 59,
+            "id": [
+              477,
+              478
+            ],
+            "punti": 2
+          }
+        ]
+      }
+    ],
+    "bootstrap": {
+      "generatore": "Mulberry32",
+      "seme": 11050,
+      "repliche": 10000,
+      "ranghi": [
+        250,
+        9750
+      ],
+      "estrazioni": 16,
+      "ordine": [
+        "barnesopening",
+        "borgdefense",
+        "elephantgambit",
+        "englishdefense",
+        "kadasopening",
+        "kangaroodefense",
+        "kingsknightopening",
+        "liondefense",
+        "mexicandefense",
+        "mikenasdefense",
+        "owendefense",
+        "portugueseopening",
+        "threeknightsopening",
+        "torreattack",
+        "vantkruijsopening",
+        "wareopening"
+      ],
+      "mezziPunti": [
+        7,
+        7,
+        9,
+        7,
+        10,
+        6,
+        11,
+        10,
+        10,
+        4,
+        7,
+        11,
+        10,
+        9,
+        13,
+        8
+      ],
+      "istogramma": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
+        3,
+        3,
+        3,
+        5,
+        13,
+        14,
+        20,
+        19,
+        29,
+        35,
+        52,
+        56,
+        86,
+        82,
+        109,
+        137,
+        138,
+        182,
+        205,
+        247,
+        268,
+        311,
+        327,
+        356,
+        396,
+        401,
+        432,
+        397,
+        437,
+        468,
+        448,
+        469,
+        382,
+        365,
+        430,
+        344,
+        335,
+        292,
+        271,
+        263,
+        194,
+        202,
+        166,
+        127,
+        106,
+        86,
+        66,
+        51,
+        31,
+        29,
+        22,
+        25,
+        20,
+        14,
+        10,
+        11,
+        3,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limiti": [
+        121,
+        156
+      ]
+    }
+  },
+  "C": {
+    "candidato": "G2",
+    "avversario": "C",
+    "n": 128,
+    "v": 48,
+    "p": 20,
+    "s": 60,
+    "punti": 58,
+    "percentuale": 45.3125,
+    "ic": [
+      38.671875,
+      51.953125
+    ],
+    "bianco": {
+      "n": 64,
+      "v": 30,
+      "p": 9,
+      "s": 25,
+      "punti": 34.5,
+      "percentuale": 53.90625
+    },
+    "nero": {
+      "n": 64,
+      "v": 18,
+      "p": 11,
+      "s": 35,
+      "punti": 23.5,
+      "percentuale": 36.71875
+    },
+    "famiglie": [
+      {
+        "famiglia": "barnesopening",
+        "n": 8,
+        "v": 4,
+        "p": 1,
+        "s": 3,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 6,
+            "id": [
+              161,
+              162
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 30,
+            "id": [
+              305,
+              306
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 46,
+            "id": [
+              401,
+              402
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 52,
+            "id": [
+              437,
+              438
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "borgdefense",
+        "n": 8,
+        "v": 3,
+        "p": 0,
+        "s": 5,
+        "punti": 3,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 5,
+            "id": [
+              155,
+              156
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 17,
+            "id": [
+              227,
+              228
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 41,
+            "id": [
+              371,
+              372
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 54,
+            "id": [
+              449,
+              450
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "elephantgambit",
+        "n": 8,
+        "v": 3,
+        "p": 3,
+        "s": 2,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 16,
+            "id": [
+              221,
+              222
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 25,
+            "id": [
+              275,
+              276
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 45,
+            "id": [
+              395,
+              396
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 53,
+            "id": [
+              443,
+              444
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "englishdefense",
+        "n": 8,
+        "v": 3,
+        "p": 4,
+        "s": 1,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 1,
+            "id": [
+              131,
+              132
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 28,
+            "id": [
+              293,
+              294
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 37,
+            "id": [
+              347,
+              348
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 58,
+            "id": [
+              473,
+              474
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "kadasopening",
+        "n": 8,
+        "v": 2,
+        "p": 2,
+        "s": 4,
+        "punti": 3,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 2,
+            "id": [
+              137,
+              138
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 29,
+            "id": [
+              299,
+              300
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 43,
+            "id": [
+              383,
+              384
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 64,
+            "id": [
+              509,
+              510
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "kangaroodefense",
+        "n": 8,
+        "v": 4,
+        "p": 0,
+        "s": 4,
+        "punti": 4,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 4,
+            "id": [
+              149,
+              150
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 31,
+            "id": [
+              311,
+              312
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 33,
+            "id": [
+              323,
+              324
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 49,
+            "id": [
+              419,
+              420
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "kingsknightopening",
+        "n": 8,
+        "v": 1,
+        "p": 1,
+        "s": 6,
+        "punti": 1.5,
+        "percentuale": 18.75,
+        "coppie": [
+          {
+            "coppia": 14,
+            "id": [
+              209,
+              210
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 22,
+            "id": [
+              257,
+              258
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 38,
+            "id": [
+              353,
+              354
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 51,
+            "id": [
+              431,
+              432
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "liondefense",
+        "n": 8,
+        "v": 5,
+        "p": 1,
+        "s": 2,
+        "punti": 5.5,
+        "percentuale": 68.75,
+        "coppie": [
+          {
+            "coppia": 12,
+            "id": [
+              197,
+              198
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 24,
+            "id": [
+              269,
+              270
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 42,
+            "id": [
+              377,
+              378
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 55,
+            "id": [
+              455,
+              456
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "mexicandefense",
+        "n": 8,
+        "v": 3,
+        "p": 0,
+        "s": 5,
+        "punti": 3,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 13,
+            "id": [
+              203,
+              204
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 20,
+            "id": [
+              245,
+              246
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 48,
+            "id": [
+              413,
+              414
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 62,
+            "id": [
+              497,
+              498
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "mikenasdefense",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 7,
+            "id": [
+              167,
+              168
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 27,
+            "id": [
+              287,
+              288
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 36,
+            "id": [
+              341,
+              342
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 60,
+            "id": [
+              485,
+              486
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "owendefense",
+        "n": 8,
+        "v": 3,
+        "p": 2,
+        "s": 3,
+        "punti": 4,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 11,
+            "id": [
+              191,
+              192
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 21,
+            "id": [
+              251,
+              252
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 39,
+            "id": [
+              359,
+              360
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 50,
+            "id": [
+              425,
+              426
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "portugueseopening",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 9,
+            "id": [
+              179,
+              180
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 32,
+            "id": [
+              317,
+              318
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 40,
+            "id": [
+              365,
+              366
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 56,
+            "id": [
+              461,
+              462
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "threeknightsopening",
+        "n": 8,
+        "v": 4,
+        "p": 2,
+        "s": 2,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 15,
+            "id": [
+              215,
+              216
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 26,
+            "id": [
+              281,
+              282
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 44,
+            "id": [
+              389,
+              390
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 63,
+            "id": [
+              503,
+              504
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "torreattack",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 10,
+            "id": [
+              185,
+              186
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 23,
+            "id": [
+              263,
+              264
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 35,
+            "id": [
+              335,
+              336
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 57,
+            "id": [
+              467,
+              468
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "vantkruijsopening",
+        "n": 8,
+        "v": 2,
+        "p": 0,
+        "s": 6,
+        "punti": 2,
+        "percentuale": 25,
+        "coppie": [
+          {
+            "coppia": 3,
+            "id": [
+              143,
+              144
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 18,
+            "id": [
+              233,
+              234
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 47,
+            "id": [
+              407,
+              408
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 61,
+            "id": [
+              491,
+              492
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "wareopening",
+        "n": 8,
+        "v": 2,
+        "p": 1,
+        "s": 5,
+        "punti": 2.5,
+        "percentuale": 31.25,
+        "coppie": [
+          {
+            "coppia": 8,
+            "id": [
+              173,
+              174
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 19,
+            "id": [
+              239,
+              240
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 34,
+            "id": [
+              329,
+              330
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 59,
+            "id": [
+              479,
+              480
+            ],
+            "punti": 0
+          }
+        ]
+      }
+    ],
+    "bootstrap": {
+      "generatore": "Mulberry32",
+      "seme": 11050,
+      "repliche": 10000,
+      "ranghi": [
+        250,
+        9750
+      ],
+      "estrazioni": 16,
+      "ordine": [
+        "barnesopening",
+        "borgdefense",
+        "elephantgambit",
+        "englishdefense",
+        "kadasopening",
+        "kangaroodefense",
+        "kingsknightopening",
+        "liondefense",
+        "mexicandefense",
+        "mikenasdefense",
+        "owendefense",
+        "portugueseopening",
+        "threeknightsopening",
+        "torreattack",
+        "vantkruijsopening",
+        "wareopening"
+      ],
+      "mezziPunti": [
+        9,
+        6,
+        9,
+        10,
+        6,
+        8,
+        3,
+        11,
+        6,
+        7,
+        8,
+        7,
+        10,
+        7,
+        4,
+        5
+      ],
+      "istogramma": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        4,
+        4,
+        10,
+        8,
+        10,
+        12,
+        22,
+        40,
+        45,
+        46,
+        67,
+        90,
+        83,
+        124,
+        142,
+        176,
+        195,
+        244,
+        255,
+        282,
+        355,
+        365,
+        378,
+        432,
+        419,
+        449,
+        484,
+        485,
+        498,
+        463,
+        436,
+        397,
+        367,
+        351,
+        334,
+        306,
+        274,
+        244,
+        210,
+        175,
+        159,
+        119,
+        100,
+        75,
+        75,
+        36,
+        46,
+        25,
+        24,
+        15,
+        13,
+        13,
+        8,
+        1,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limiti": [
+        99,
+        133
+      ]
+    }
+  },
+  "R": {
+    "candidato": "G2",
+    "avversario": "R",
+    "n": 128,
+    "v": 55,
+    "p": 26,
+    "s": 47,
+    "punti": 68,
+    "percentuale": 53.125,
+    "ic": [
+      48.828125,
+      57.8125
+    ],
+    "bianco": {
+      "n": 64,
+      "v": 32,
+      "p": 13,
+      "s": 19,
+      "punti": 38.5,
+      "percentuale": 60.15625
+    },
+    "nero": {
+      "n": 64,
+      "v": 23,
+      "p": 13,
+      "s": 28,
+      "punti": 29.5,
+      "percentuale": 46.09375
+    },
+    "famiglie": [
+      {
+        "famiglia": "barnesopening",
+        "n": 8,
+        "v": 4,
+        "p": 1,
+        "s": 3,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 6,
+            "id": [
+              163,
+              164
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 30,
+            "id": [
+              307,
+              308
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 46,
+            "id": [
+              403,
+              404
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 52,
+            "id": [
+              439,
+              440
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "borgdefense",
+        "n": 8,
+        "v": 4,
+        "p": 0,
+        "s": 4,
+        "punti": 4,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 5,
+            "id": [
+              157,
+              158
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 17,
+            "id": [
+              229,
+              230
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 41,
+            "id": [
+              373,
+              374
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 54,
+            "id": [
+              451,
+              452
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "elephantgambit",
+        "n": 8,
+        "v": 4,
+        "p": 2,
+        "s": 2,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 16,
+            "id": [
+              223,
+              224
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 25,
+            "id": [
+              277,
+              278
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 45,
+            "id": [
+              397,
+              398
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 53,
+            "id": [
+              445,
+              446
+            ],
+            "punti": 1.5
+          }
+        ]
+      },
+      {
+        "famiglia": "englishdefense",
+        "n": 8,
+        "v": 3,
+        "p": 3,
+        "s": 2,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 1,
+            "id": [
+              133,
+              134
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 28,
+            "id": [
+              295,
+              296
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 37,
+            "id": [
+              349,
+              350
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 58,
+            "id": [
+              475,
+              476
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "kadasopening",
+        "n": 8,
+        "v": 2,
+        "p": 3,
+        "s": 3,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 2,
+            "id": [
+              139,
+              140
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 29,
+            "id": [
+              301,
+              302
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 43,
+            "id": [
+              385,
+              386
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 64,
+            "id": [
+              511,
+              512
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "kangaroodefense",
+        "n": 8,
+        "v": 3,
+        "p": 2,
+        "s": 3,
+        "punti": 4,
+        "percentuale": 50,
+        "coppie": [
+          {
+            "coppia": 4,
+            "id": [
+              151,
+              152
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 31,
+            "id": [
+              313,
+              314
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 33,
+            "id": [
+              325,
+              326
+            ],
+            "punti": 0
+          },
+          {
+            "coppia": 49,
+            "id": [
+              421,
+              422
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "kingsknightopening",
+        "n": 8,
+        "v": 3,
+        "p": 3,
+        "s": 2,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 14,
+            "id": [
+              211,
+              212
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 22,
+            "id": [
+              259,
+              260
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 38,
+            "id": [
+              355,
+              356
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 51,
+            "id": [
+              433,
+              434
+            ],
+            "punti": 0.5
+          }
+        ]
+      },
+      {
+        "famiglia": "liondefense",
+        "n": 8,
+        "v": 4,
+        "p": 1,
+        "s": 3,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 12,
+            "id": [
+              199,
+              200
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 24,
+            "id": [
+              271,
+              272
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 42,
+            "id": [
+              379,
+              380
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 55,
+            "id": [
+              457,
+              458
+            ],
+            "punti": 1.5
+          }
+        ]
+      },
+      {
+        "famiglia": "mexicandefense",
+        "n": 8,
+        "v": 5,
+        "p": 0,
+        "s": 3,
+        "punti": 5,
+        "percentuale": 62.5,
+        "coppie": [
+          {
+            "coppia": 13,
+            "id": [
+              205,
+              206
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 20,
+            "id": [
+              247,
+              248
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 48,
+            "id": [
+              415,
+              416
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 62,
+            "id": [
+              499,
+              500
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "mikenasdefense",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 7,
+            "id": [
+              169,
+              170
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 27,
+            "id": [
+              289,
+              290
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 36,
+            "id": [
+              343,
+              344
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 60,
+            "id": [
+              487,
+              488
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "owendefense",
+        "n": 8,
+        "v": 3,
+        "p": 3,
+        "s": 2,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 11,
+            "id": [
+              193,
+              194
+            ],
+            "punti": 1.5
+          },
+          {
+            "coppia": 21,
+            "id": [
+              253,
+              254
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 39,
+            "id": [
+              361,
+              362
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 50,
+            "id": [
+              427,
+              428
+            ],
+            "punti": 2
+          }
+        ]
+      },
+      {
+        "famiglia": "portugueseopening",
+        "n": 8,
+        "v": 3,
+        "p": 3,
+        "s": 2,
+        "punti": 4.5,
+        "percentuale": 56.25,
+        "coppie": [
+          {
+            "coppia": 9,
+            "id": [
+              181,
+              182
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 32,
+            "id": [
+              319,
+              320
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 40,
+            "id": [
+              367,
+              368
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 56,
+            "id": [
+              463,
+              464
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "threeknightsopening",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 15,
+            "id": [
+              217,
+              218
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 26,
+            "id": [
+              283,
+              284
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 44,
+            "id": [
+              391,
+              392
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 63,
+            "id": [
+              505,
+              506
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "torreattack",
+        "n": 8,
+        "v": 2,
+        "p": 2,
+        "s": 4,
+        "punti": 3,
+        "percentuale": 37.5,
+        "coppie": [
+          {
+            "coppia": 10,
+            "id": [
+              187,
+              188
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 23,
+            "id": [
+              265,
+              266
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 35,
+            "id": [
+              337,
+              338
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 57,
+            "id": [
+              469,
+              470
+            ],
+            "punti": 0
+          }
+        ]
+      },
+      {
+        "famiglia": "vantkruijsopening",
+        "n": 8,
+        "v": 6,
+        "p": 0,
+        "s": 2,
+        "punti": 6,
+        "percentuale": 75,
+        "coppie": [
+          {
+            "coppia": 3,
+            "id": [
+              145,
+              146
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 18,
+            "id": [
+              235,
+              236
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 47,
+            "id": [
+              409,
+              410
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 61,
+            "id": [
+              493,
+              494
+            ],
+            "punti": 1
+          }
+        ]
+      },
+      {
+        "famiglia": "wareopening",
+        "n": 8,
+        "v": 3,
+        "p": 1,
+        "s": 4,
+        "punti": 3.5,
+        "percentuale": 43.75,
+        "coppie": [
+          {
+            "coppia": 8,
+            "id": [
+              175,
+              176
+            ],
+            "punti": 2
+          },
+          {
+            "coppia": 19,
+            "id": [
+              241,
+              242
+            ],
+            "punti": 1
+          },
+          {
+            "coppia": 34,
+            "id": [
+              331,
+              332
+            ],
+            "punti": 0.5
+          },
+          {
+            "coppia": 59,
+            "id": [
+              481,
+              482
+            ],
+            "punti": 0
+          }
+        ]
+      }
+    ],
+    "bootstrap": {
+      "generatore": "Mulberry32",
+      "seme": 11050,
+      "repliche": 10000,
+      "ranghi": [
+        250,
+        9750
+      ],
+      "estrazioni": 16,
+      "ordine": [
+        "barnesopening",
+        "borgdefense",
+        "elephantgambit",
+        "englishdefense",
+        "kadasopening",
+        "kangaroodefense",
+        "kingsknightopening",
+        "liondefense",
+        "mexicandefense",
+        "mikenasdefense",
+        "owendefense",
+        "portugueseopening",
+        "threeknightsopening",
+        "torreattack",
+        "vantkruijsopening",
+        "wareopening"
+      ],
+      "mezziPunti": [
+        9,
+        8,
+        10,
+        9,
+        7,
+        8,
+        9,
+        9,
+        10,
+        7,
+        9,
+        9,
+        7,
+        6,
+        12,
+        7
+      ],
+      "istogramma": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        3,
+        14,
+        24,
+        37,
+        50,
+        89,
+        117,
+        155,
+        219,
+        293,
+        342,
+        411,
+        473,
+        531,
+        617,
+        672,
+        708,
+        663,
+        659,
+        610,
+        609,
+        533,
+        449,
+        405,
+        331,
+        256,
+        196,
+        147,
+        117,
+        73,
+        56,
+        44,
+        36,
+        18,
+        17,
+        8,
+        4,
+        4,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limiti": [
+        125,
+        148
+      ]
+    }
+  },
+  "costoRelativo": -0.07918967916458526,
+  "anomalie": 0,
+  "candidato": false,
+  "selezione": false
+}

@@ -1,5 +1,6 @@
 #include "local.hpp"
 #include "order.hpp"
+#include "selector.hpp"
 
 namespace chess::detail {
 
@@ -96,6 +97,7 @@ void Local::quiescence(Board& pos, std::vector<Move>& moves, int& best, int beta
 template<bool profile>
 int Local::searchMove(Board& child, int depth, int ply, int alpha, int beta, Move move,
                       Refutation& last, std::uint64_t parent, bool first) {
+    const auto start = info.nodes;
     auto solve = [&](PvsStep step) {
         const auto before = info.nodes;
         const int lower = step == PvsStep::Probe ? -alpha - 1 : -beta;
@@ -109,6 +111,8 @@ int Local::searchMove(Board& child, int depth, int ply, int alpha, int beta, Mov
             if (aborted() && info.interrupted == PvsStep::None) info.interrupted = step;
         }
         if (!aborted() && score < 0 && child.claimable()) score = 0;
+        if (!ply && budget.limits.priority && !budget.cancelled())
+            budget.limits.priority->observe(move, depth, alpha, score, info.nodes - start, info.nodes, step);
         return score;
     };
     if (!usePvs || !depth || first || beta - alpha <= 1) return solve(PvsStep::None);
@@ -158,6 +162,7 @@ int Local::visit(Board& pos, int depth, int ply, int alpha, int beta, Move& choi
     if (ply == 0) hint = info.best;
     if constexpr (profile) meter->sort(pos, moves, hint, depth);
     else order(pos, moves, hint);
+    if (!ply && budget.limits.priority) budget.limits.priority->promote(moves, depth);
     if (trace && moves.front() == hint) trace->tt = hint;
     if (exchange && exchange->suggestion.from >= 0) {
         const auto ranks = detail::promoteDefense(moves, hint, exchange->suggestion);

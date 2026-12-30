@@ -1,0 +1,424 @@
+{
+  "impronta": "d86db184879444d1bf6bdb47046c9953a2a2d73235fe0805c7f0155aa4ab2d63",
+  "prove": {
+    "D-C": {
+      "fonte": "D-C",
+      "invertita": false,
+      "n": 100,
+      "vinte": 40,
+      "patte": 18,
+      "perse": 42,
+      "punti": 49,
+      "percentuale": 49,
+      "ic": [
+        39.5,
+        58.5
+      ],
+      "nonDegenere": true
+    },
+    "D-P": {
+      "fonte": "D-C",
+      "invertita": false,
+      "n": 100,
+      "vinte": 40,
+      "patte": 18,
+      "perse": 42,
+      "punti": 49,
+      "percentuale": 49,
+      "ic": [
+        39.5,
+        58.5
+      ],
+      "nonDegenere": true
+    },
+    "D-R": {
+      "fonte": "D-R",
+      "invertita": false,
+      "n": 100,
+      "vinte": 53,
+      "patte": 17,
+      "perse": 30,
+      "punti": 61.5,
+      "percentuale": 61.5,
+      "ic": [
+        51.5,
+        71.5
+      ],
+      "nonDegenere": true
+    },
+    "R-C": {
+      "fonte": "R-C",
+      "invertita": false,
+      "n": 100,
+      "vinte": 36,
+      "patte": 16,
+      "perse": 48,
+      "punti": 44,
+      "percentuale": 44,
+      "ic": [
+        34.5,
+        53.5
+      ],
+      "nonDegenere": true
+    }
+  },
+  "gruppi": {
+    "creepycrawlyformation": {
+      "D-C": {
+        "n": 10,
+        "vinte": 2,
+        "patte": 3,
+        "perse": 5,
+        "punti": 3.5,
+        "percentuale": 35
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 2,
+        "patte": 3,
+        "perse": 5,
+        "punti": 3.5,
+        "percentuale": 35
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 8,
+        "patte": 0,
+        "perse": 2,
+        "punti": 8,
+        "percentuale": 80
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 2,
+        "punti": 7,
+        "percentuale": 70
+      }
+    },
+    "czechdefense": {
+      "D-C": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 3,
+        "perse": 3,
+        "punti": 5.5,
+        "percentuale": 55
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 3,
+        "perse": 3,
+        "punti": 5.5,
+        "percentuale": 55
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 7,
+        "patte": 2,
+        "perse": 1,
+        "punti": 8,
+        "percentuale": 80
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 7,
+        "punti": 3,
+        "percentuale": 30
+      }
+    },
+    "dorydefense": {
+      "D-C": {
+        "n": 10,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 7,
+        "punti": 2.5,
+        "percentuale": 25
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 7,
+        "punti": 2.5,
+        "percentuale": 25
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 6,
+        "patte": 3,
+        "perse": 1,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 1,
+        "patte": 2,
+        "perse": 7,
+        "punti": 2,
+        "percentuale": 20
+      }
+    },
+    "dresdenopening": {
+      "D-C": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 5,
+        "punti": 5,
+        "percentuale": 50
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 5,
+        "punti": 5,
+        "percentuale": 50
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 2,
+        "perse": 4,
+        "punti": 5,
+        "percentuale": 50
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 6,
+        "patte": 1,
+        "perse": 3,
+        "punti": 6.5,
+        "percentuale": 65
+      }
+    },
+    "durasgambit": {
+      "D-C": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 3,
+        "perse": 2,
+        "punti": 6.5,
+        "percentuale": 65
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 3,
+        "perse": 2,
+        "punti": 6.5,
+        "percentuale": 65
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 3,
+        "perse": 3,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    "eastindiandefense": {
+      "D-C": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 6,
+        "punti": 3.5,
+        "percentuale": 35
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 6,
+        "punti": 3.5,
+        "percentuale": 35
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 6,
+        "punti": 4,
+        "percentuale": 40
+      }
+    },
+    "friedfoxdefense": {
+      "D-C": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 3,
+        "perse": 2,
+        "punti": 6.5,
+        "percentuale": 65
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 3,
+        "perse": 2,
+        "punti": 6.5,
+        "percentuale": 65
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 1,
+        "patte": 4,
+        "perse": 5,
+        "punti": 3,
+        "percentuale": 30
+      }
+    },
+    "globalopening": {
+      "D-C": {
+        "n": 10,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 2,
+        "punti": 7.5,
+        "percentuale": 75
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 2,
+        "patte": 5,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 45
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 4,
+        "punti": 5.5,
+        "percentuale": 55
+      }
+    },
+    "gunderamdefense": {
+      "D-C": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 6,
+        "punti": 3.5,
+        "percentuale": 35
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 6,
+        "punti": 3.5,
+        "percentuale": 35
+      }
+    },
+    "irishgambit": {
+      "D-C": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 5,
+        "punti": 4,
+        "percentuale": 40
+      },
+      "D-P": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 5,
+        "punti": 4,
+        "percentuale": 40
+      },
+      "D-R": {
+        "n": 10,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 5,
+        "punti": 4.5,
+        "percentuale": 45
+      },
+      "R-C": {
+        "n": 10,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 5,
+        "punti": 4,
+        "percentuale": 40
+      }
+    }
+  },
+  "seme": 15081,
+  "repliche": 10000,
+  "fisiche": 1204,
+  "logiche": 1308,
+  "riusi": 104,
+  "rapporto": 0.9074124667347003,
+  "condizioni": {
+    "aggiornamenti": false,
+    "primaria": false,
+    "ultimoPasso": false,
+    "costo": true,
+    "controlli": true
+  },
+  "candidato": false,
+  "autonomia": true,
+  "verdetto": "Esito negativo, conservare C",
+  "sulCaso": "Vantaggio di D su R nel confronto finale"
+}

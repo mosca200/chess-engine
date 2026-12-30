@@ -1,0 +1,19 @@
+git rev-parse HEAD
+4854a8bf0993b1425fb7b99d27311343f67baaaf
+Test-Path ricerca/build
+False
+node ricerca/auto03/avvia.mjs verifica
+2026-12-30T14:59:21.0564023+01:00
+2026-12-30T13:59:36.252Z Tracce estese, prefissi e rianalisi
+Riscontro AUTO-02 {"storie":2960,"invariate":2924,"spesi":775946240,"risparmio":354810881,"cambiTaglio":644}
+2026-12-30T14:00:11.128Z Apprendimento, validazione e parità
+Prezzo selezionato 32 modello b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b
+2026-12-30T14:00:11.262Z Aperture e congelamento
+2026-12-30T14:00:49.719Z Costo isolato a nodi uguali
+2026-12-30T14:00:49.732Z Torneo A contro C e H
+2026-12-30T14:01:49.216Z Contabilità, ricampionamento e verdetto
+Punti A 53.5 contro C e 49 contro H
+Ricalcolo offline conforme torneo completo
+node ricerca/runs/AUTO-03/riscontro.mjs
+Riscontro JSON identico
+2026-12-30T15:01:50.2581372+01:00
