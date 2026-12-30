@@ -1,0 +1,55 @@
+{
+  "contesto": {
+    "impronta": "d86db184879444d1bf6bdb47046c9953a2a2d73235fe0805c7f0155aa4ab2d63",
+    "calendario": "9cee40085d64325a98437cc250295e936e3c4936c64ab34bd23bd2979529bcd0",
+    "numero": 40,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "base": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "eseguibili": {
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e"
+    },
+    "pesi": {
+      "C": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e"
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 28,
+  "riusi": 0,
+  "ricerche": 3743,
+  "partite": 40,
+  "turni": 3743,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "C / C": 40
+  },
+  "nsDodici": 55342161400,
+  "nsFinestra": 103340078800,
+  "finestreNulle": 0,
+  "intervalloFineInizioNs": {
+    "osservazioni": 28,
+    "mediana": 44575900,
+    "massimo": 87529900
+  }
+}
