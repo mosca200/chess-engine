@@ -1,5 +1,18 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-06 breve · Previsioni, mosse e scelta della ricerca
+
+[Rapporto](runs/AUTO-06/RAPPORTO.md) · [Piano e comando](runs/AUTO-06/PIANO.md) · [Diagnosi per ciclo](runs/AUTO-06/DETTAGLIO.md) · [Margine per famiglia](runs/AUTO-06/margine.json) · [Costi e verifiche](runs/AUTO-06/VERIFICHE.md) · [Codice](auto06)
+
+Nei sei controlli di AUTO-05 l'88,4% della riduzione dell'errore medio si ottiene senza cambiare la mossa. Il saldo dei cambi secondo C è +4 su 2.285 storie. Nello studio separato delle tre ricerche, il massimo retrospettivo supera SogliaConferma di 12 scelte nette su 5.920. La soglia di 60 ferma l'esperimento prima dell'addestramento. Resta il riferimento C con PVS.
+
+Per il ricalcolo offline dalla radice di `esperimenti/auto-06` si usano Node 24 e chess.js del progetto. Il secondo controllo richiede solo i moduli standard Node.
+
+```powershell
+node ricerca/auto06/avvia.mjs verifica
+node ricerca/runs/AUTO-06/riscontro.mjs
+```
+
 ## AUTO-05 · Sei cicli con memoria cumulativa
 
 [Rapporto](runs/AUTO-05/RAPPORTO.md) · [Piano](runs/AUTO-05/PIANO.md) · [Genealogia](runs/AUTO-05/genealogia.json) · [48 proposte](runs/AUTO-05/DETTAGLIO.md) · [Finale in PGN](runs/AUTO-05/finale/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-05/comandi.md) · [Codice](auto05)

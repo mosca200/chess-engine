@@ -1,3 +1,12 @@
+# AUTO-06 breve · Dalla previsione alla mossa e alla scelta della ricerca
+
+**30 dicembre 2026. Si conserva C con PVS. Arresto prima dell'addestramento.** [Rapporto](runs/AUTO-06/RAPPORTO.md) · [Piano](runs/AUTO-06/PIANO.md) · [Impronte e verifiche](runs/AUTO-06/VERIFICHE.md) · [Archivio](runs/AUTO-06)
+
+- Il ramo `esperimenti/auto-06` parte dal [mandato 46aa31f](https://github.com/mosca200/chess-engine/commit/46aa31fe1f09d9788a52deae802578dc4186ef88) e incorpora AUTO-05 a `6b45599` solo nella copia sperimentale. Codice, criteri, semi e campioni congelati prima delle ricerche. Sorgenti dei motori e archivi precedenti invariati.
+- [Previsioni e mosse](runs/AUTO-06/DETTAGLIO.md). Su 2.285 storie cambiano 748 mosse. C stima 48 guadagni e 44 regressioni. L'88,4% della riduzione dell'errore medio riguarda mosse uguali. Sulle 372 storie di R24, D51 ottiene 8 guadagni e 8 regressioni. Le altre ricerche condividono un guadagno e una regressione, senza occasioni favorevoli sfuggite a D51.
+- [Scelta della ricerca](runs/AUTO-06/margine.json). Su 5.920 storie di studio, 5.632 accordi e 288 divergenze. Saldi contro PVS di −14 per AlphaBeta e +28 per SogliaConferma. Massimo retrospettivo +40, margine 12 sotto la soglia di 60. Nessun addestramento, verifica sulle famiglie riservate, costo isolato o torneo. Nessuna conclusione sulla forza in partita.
+- Un avvio, [990,903 secondi cumulati](runs/AUTO-06/tempi.json) su 2.400 e 23.944 ricerche nuove. Superati i [15 test](runs/AUTO-06/test.log), compresa la ripresa senza duplicati in presenza di errori di salvataggio. [Ricalcolo da copia pulita](runs/AUTO-06/offline.log) e [controllo indipendente](runs/AUTO-06/riscontro.json) conformi.
+
 # AUTO-05 · Esperienza cumulativa e scelta del genitore
 
 **30 dicembre 2026. Si conserva C. D supera R in questa prova.** [Rapporto](runs/AUTO-05/RAPPORTO.md) · [Esito](runs/AUTO-05/esito.json) · [Verifiche](runs/AUTO-05/riscontro.json) · [Comandi](runs/AUTO-05/comandi.md)
