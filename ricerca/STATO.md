@@ -1,3 +1,15 @@
+# AUTO-04 · Due generazioni autonome e controlli casuali
+
+**30 dicembre 2026. Linea fermata, si conserva C. Vantaggio sul caso da dimostrare.** [Rapporto](runs/AUTO-04/RAPPORTO.md) · [Esito](runs/AUTO-04/esito.json) · [Verifiche](runs/AUTO-04/riscontro.json) · [Comandi](runs/AUTO-04/comandi.md)
+
+[Mandato b62414a](https://github.com/mosca200/chess-engine/blob/b62414a4cc57c4938518b9552c37588dc6b8e872/ORCHESTRATORE.md) · [Codice aaf9d1b](https://github.com/mosca200/chess-engine/commit/aaf9d1b2d3d9c60ef945fafed14ab9e32ae9714a) · [Piano 55c45cd](https://github.com/mosca200/chess-engine/commit/55c45cdbcc67d30f8a7c037762b6cd6d96dcfec0) · [Genealogia 4591dbb](https://github.com/mosca200/chess-engine/commit/4591dbb3c9d8fa743469ab1eb4763340e5946f4a) · [Archivio c47802c](https://github.com/mosca200/chess-engine/commit/c47802ca460f31e7e55c82280b8ff3dbe6525385)
+
+- Il ramo `esperimenti/auto-04` incorpora `a628bd6` solo nella copia sperimentale. [Ciclo unico](auto04/avvia.mjs), [diagnosi](auto04/diagnosi.mjs), [addestramento](auto04/rete.py), [archivio](runs/AUTO-04) e prove. Codice della ricerca, mandato e archivi precedenti invariati. Le politiche AUTO-02 e AUTO-03 restano spente.
+- 96 partite di studio, 192 di validazione e 480 finali. 12 simultanee, 91.845 turni, 2.889,758 secondi di campagna su 3.600. Nessuna vittoria tecnica o violazione di budget. 710 storie rianalizzate per 1.420 figli distinti nelle rispettive storie, uno terminale. Otto reti con 320 passi ciascuna sulla RTX 3090 e parità esatta sulle 13.756 valutazioni di addestramento.
+- La [selezione](runs/AUTO-04/genealogia.json) sceglie A11 e R12 nella prima generazione, A21 e R21 nella seconda. La regressione locale del 5,17% di G1 sul risultato nel gruppo 2 induce A22 a ridurre da 6 a 2 il peso dei giudizi profondi stabili. Solo R22 riduce l'errore previsto, ma perde la selezione in partita.
+- G2–C 45,31% (39,06–51,56%), G1–C 38,02% (28,65–47,92%), G2–G1 46,35% (39,58–52,60%). Rapporto di tempo isolato G2/C pari a 0,9002. G1–R1 49,48%, G2–R2 44,79%, media 47,14% (42,19–52,34%). Intervalli descrittivi al 95% da famiglie intere. Nessuna promozione o conclusione sulla forza a parità di tempo.
+- 22 test Node superati, compresi i campioni sintetici e la ripresa. [Ricalcolo da archivio Git](runs/AUTO-04/offline.log) e [controllo separato dei registri](runs/AUTO-04/riscontro.mjs) conformi.
+
 # AUTO-03 · Distribuzione del calcolo fra i turni
 
 **30 dicembre 2026. A resta candidato da confermare. C rimane il riferimento.** [Rapporto](runs/AUTO-03/RAPPORTO.md) · [Verifiche](runs/AUTO-03/riscontro.json) · [Comandi](runs/AUTO-03/comandi.md)

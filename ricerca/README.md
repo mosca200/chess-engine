@@ -1,5 +1,18 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-04 · Due generazioni autonome a quota fissa
+
+[Rapporto](runs/AUTO-04/RAPPORTO.md) · [Piano](runs/AUTO-04/PIANO.md) · [Genealogia](runs/AUTO-04/genealogia.json) · [Finale in PGN](runs/AUTO-04/finale/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-04/comandi.md) · [Codice](auto04)
+
+Il ciclo di `esperimenti/auto-04` si ferma dopo 768 partite. G2 ottiene 43,5/96 contro C e 44,5/96 contro G1. La media contro le proposte casuali selezionate nelle due generazioni è 47,14%. Nessuna promozione. Si conserva C con PVS e `--weights ricerca/runs/P03-01/C.pesi`. La politica A di AUTO-03 rimane archiviata separatamente.
+
+Per ricalcolare la consegna da registri e pesi, dalla radice con Node 24 e chess.js del progetto eseguire
+
+```powershell
+node ricerca/auto04/avvia.mjs verifica
+node ricerca/runs/AUTO-04/riscontro.mjs
+```
+
 ## AUTO-03 · Come distribuire i nodi fra i turni
 
 [Rapporto](runs/AUTO-03/RAPPORTO.md) · [Piano](runs/AUTO-03/PIANO.md) · [Partite PGN](runs/AUTO-03/partite/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-03/comandi.md) · [Codice](auto03)
