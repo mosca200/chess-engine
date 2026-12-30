@@ -1,0 +1,34 @@
+✔ esclusione del doppio avvio e rilascio del blocco (7.02ms)
+✔ interruzione dopo il rename, coda incompleta, integrità e limite vincolante (22.3342ms)
+✔ coda dinamica, fase drenata, nessuna barriera di gruppo (1.1231ms)
+✔ traccia sintetica, profondità zero, matto, storia e PGN (38.5769ms)
+✔ giri, ID, colori, famiglie disgiunte e ramo per coppia (7.825ms)
+✔ rigioco da startpos con arbitro, prefisso più lungo e simmetrie (1062.9373ms)
+✔ scarti effettivi e collisioni simulate, anche su prefissi comuni (4.4219ms)
+✔ distribuzione continua, lacuna, prima soglia durante recupero multiplo e drenaggio dopo ripresa (13.0836ms)
+✔ pausa pulita dopo otto assegnazioni, ripresa in ordine e tetto assoluto di 640 senza soglia (181.9401ms)
+✔ ripresa con seconda partita prenotata, rifiuto di cronologia, log e decisione incoerenti (9.0937ms)
+✔ il guasto di un flusso arresta le assegnazioni senza esiti d’ufficio (4.0682ms)
+✔ prime dieci per famiglia, sesto esempio, alternanza e storia iniziale (49.2046ms)
+✔ la soglia esatta passa, un nanosecondo in più ferma la selezione (4.299ms)
+✔ controlli di comandi, barriere, intervalli, esito di ricerca e ordine (10.2876ms)
+✔ 400 risposte sintetiche e quattro escluse, rapporto delle somme e profondità zero (4475.735ms)
+✔ la prima lacuna blocca anche coppie successive complete e il primo passaggio rimane definitivo (7.6397ms)
+✔ segno dal lato di C, cinque celle, due patte e una vittoria per parte, prima soglia negativa (1.0019ms)
+✔ tetto a 320 coppie, nessuna decisione con il solo ID 639 (9.1725ms)
+✔ rifiuto di coppie incoerenti, doppi ID, esiti incompleti e lacune anche negli extra (3.2757ms)
+✔ ricalcolo solo dai PGN sintetici a coppie invertite, rigetto di intestazioni e mosse alterate (78.5113ms)
+✔ LLR pentanomiale dal lato del candidato, zeri e cella centrale aggregata (2.5498ms)
+✔ limiti applicati prima di arrotondare come nella stampa dell’arbitro (0.3663ms)
+✔ conteggi malformati rifiutati (6.7464ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4716.9884
+Campione di costo, 100 storie verificate, 404 richieste pianificate. SHA-256 ed81312436ad9f116d857486156d14e7deed57ca5e573dbed837339b07833365
+9709dc1861fa13210bfbd1c872fd1ddbb9f830e2
+2026-12-30T11:10:35.7926816+01:00

@@ -1,0 +1,177 @@
+{
+  "secondiCosto": 75.26,
+  "partite": 250,
+  "gioco": {
+    "inizio": "2026-12-30T10:13:45.753Z",
+    "fine": "2026-12-30T10:27:24.535Z",
+    "durataMs": [
+      0,
+      23586,
+      9379,
+      825,
+      6950,
+      755,
+      7521,
+      8064,
+      761702
+    ],
+    "esempio": {
+      "da": "2026-12-30T10:13:45.757Z",
+      "a": "2026-12-30T10:13:58.337Z",
+      "id": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ]
+    }
+  },
+  "statistiche": {
+    "versioni": {
+      "3-C": {
+        "risposte": 15238,
+        "visite": 3993675499,
+        "nodi": {
+          "min": 3328,
+          "p10": 262144,
+          "mediana": 262144,
+          "p90": 262144,
+          "max": 262144
+        },
+        "profondita": {
+          "min": 3,
+          "p10": 5,
+          "mediana": 6,
+          "p90": 8,
+          "max": 128
+        },
+        "senzaLivello": 0,
+        "nsPipe": 3114876698000,
+        "msInterni": 3101835,
+        "piccoSingolo": 131133440
+      },
+      "3-S": {
+        "risposte": 15218,
+        "visite": 3988223659,
+        "nodi": {
+          "min": 2687,
+          "p10": 262144,
+          "mediana": 262144,
+          "p90": 262144,
+          "max": 262144
+        },
+        "profondita": {
+          "min": 3,
+          "p10": 5,
+          "mediana": 6,
+          "p90": 8,
+          "max": 128
+        },
+        "senzaLivello": 0,
+        "nsPipe": 3041868818600,
+        "msInterni": 3029135,
+        "piccoSingolo": 131084288
+      }
+    },
+    "anticipi": [
+      {
+        "id": 26,
+        "ply": 226,
+        "versione": "C",
+        "nodi": 3328,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 72,
+        "ply": 327,
+        "versione": "S",
+        "nodi": 193876,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 72,
+        "ply": 328,
+        "versione": "C",
+        "nodi": 150596,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 72,
+        "ply": 329,
+        "versione": "S",
+        "nodi": 21503,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 72,
+        "ply": 330,
+        "versione": "C",
+        "nodi": 15541,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 72,
+        "ply": 331,
+        "versione": "S",
+        "nodi": 3442,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 111,
+        "ply": 283,
+        "versione": "C",
+        "nodi": 4338,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 115,
+        "ply": 300,
+        "versione": "S",
+        "nodi": 2687,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 225,
+        "ply": 224,
+        "versione": "S",
+        "nodi": 5479,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      }
+    ]
+  },
+  "oltre200": 25,
+  "turni": 30456,
+  "pgnSHA256": "43c99b2798f87d291c27d5b2416fa7a1cb164774c822ccb740d9c0616efe025c",
+  "confermaPGN": {
+    "stop": true,
+    "esito": "positiva",
+    "prefisso": 116,
+    "llr": 2.9594811277688877,
+    "conteggi": [
+      11,
+      10,
+      50,
+      24,
+      21
+    ]
+  },
+  "esiti": {
+    "materiale insufficiente": 10,
+    "matto": 207,
+    "reclamo per 50 mosse": 13,
+    "reclamo per triplice ripetizione": 20
+  }
+}
