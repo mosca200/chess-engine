@@ -1,0 +1,2751 @@
+{
+  "calendario": [
+    {
+      "fase": "sfida2",
+      "apertura": 1,
+      "famiglia": "slavdefense",
+      "eco": "D14",
+      "fonte": "d.tsv:200",
+      "nome": "Slav Defense: Exchange Variation, Symmetrical Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f3e5",
+        "e7e6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "c4d5",
+        "c6d5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "c1f4",
+        "c8f5",
+        "f3e5",
+        "e7e6"
+      ],
+      "fen": "r2qkb1r/pp3ppp/2n1pn2/3pNb2/3P1B2/2N5/PP2PPPP/R2QKB1R w KQkq - 0 8",
+      "chiave": "r2qkb1r/pp2pppp/2n5/3p1b2/3PnB2/2N1PN2/PP3PPP/R2QKB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 2,
+      "famiglia": "alekhinedefense",
+      "eco": "B04",
+      "fonte": "b.tsv:179",
+      "nome": "Alekhine Defense: Modern Variation, Larsen Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d5f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "d6e5",
+        "b1c3",
+        "d5f6"
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/5n2/4p3/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "chiave": "r1bqkb1r/ppp2ppp/2n2n2/3p4/4P3/5N2/PPP1PPPP/RNBQKB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 3,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:306",
+      "nome": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4e5",
+        "h7h6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "f8e7",
+        "e4e5",
+        "h7h6"
+      ],
+      "fen": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 4,
+      "famiglia": "queenspawngame",
+      "eco": "D02",
+      "fonte": "d.tsv:95",
+      "nome": "Queen's Pawn Game: London System",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b7b6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2",
+        "b7b6",
+        "g2g3"
+      ],
+      "fen": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 5,
+      "famiglia": "slavdefense",
+      "eco": "D11",
+      "fonte": "d.tsv:189",
+      "nome": "Slav Defense: Modern Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "f8g7"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d5c4",
+        "f1g2",
+        "g7g6",
+        "b1c3",
+        "f8g7"
+      ],
+      "fen": "rnbqk2r/pp2ppbp/2p2np1/8/2pP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/pp2ppbp/2n2np1/2Pp4/8/2P2NP1/PP2PPBP/RNBQK2R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 6,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:647",
+      "nome": "Queen's Pawn Game: Barry Attack, Tarzan Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "d1d2",
+        "b8c6",
+        "g2g3"
+      ],
+      "fen": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq - 0 6",
+      "chiave": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 7,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:358",
+      "nome": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f1c4",
+        "f8c5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5",
+        "f1c4",
+        "f8c5"
+      ],
+      "fen": "rnbqk2r/ppp3pp/8/2bpPp2/2B1n3/2N2Q2/PPPP2PP/R1B1K1NR w KQkq - 2 7",
+      "chiave": "r1b1k1nr/pppp2pp/2n2q2/2b1N3/2BPpP2/8/PPP3PP/RNBQK2R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 8,
+      "famiglia": "alekhinedefense",
+      "eco": "B02",
+      "fonte": "b.tsv:156",
+      "nome": "Alekhine Defense: Two Pawns Attack, Tate Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "a7a6",
+        "b1c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "c2c4",
+        "d5b6",
+        "a2a4",
+        "a7a6",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/1ppppppp/pn6/4P3/P1P5/2N5/1P1P1PPP/R1BQKBNR b KQkq - 1 5",
+      "chiave": "r1bqkbnr/1p1p1ppp/2n5/p1p5/4p3/PN6/1PPPPPPP/RNBQKB1R w KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 9,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:646",
+      "nome": "Queen's Pawn Game: Barry Attack, Grünfeld Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4e5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "e8g8",
+        "f1e2",
+        "e7e5",
+        "d4e5"
+      ],
+      "fen": "rnbq1rk1/ppp2pbp/5np1/3pP3/5B2/2N1PN2/PPP1BPPP/R2QK2R b KQ - 0 7",
+      "chiave": "r2qk2r/ppp1bppp/2n1pn2/5b2/3Pp3/5NP1/PPP2PBP/RNBQ1RK1 w kq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 10,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:341",
+      "nome": "Vienna Game: Mieses Variation, Erben Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g1f3",
+        "g7g5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "g1f3",
+        "g7g5"
+      ],
+      "fen": "rnbqkb1r/pp3p1p/2p2n2/3Pp1p1/8/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqkb1r/pppp1p1p/2n2np1/8/3pP1P1/2P2N2/PP3P1P/RNBQKB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 11,
+      "famiglia": "slavdefense",
+      "eco": "D15",
+      "fonte": "d.tsv:207",
+      "nome": "Slav Defense: Geller Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c6c5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "b1c3",
+        "d5c4",
+        "e2e4",
+        "b7b5",
+        "e4e5",
+        "c6c5",
+        "d4d5"
+      ],
+      "fen": "rnbqkb1r/p3pppp/5n2/1ppPP3/2p5/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 7",
+      "chiave": "r1bqkb1r/pp3ppp/2n2n2/2P5/1PPpp3/5N2/P3PPPP/RNBQKB1R w KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 12,
+      "famiglia": "alekhinedefense",
+      "eco": "B05",
+      "fonte": "b.tsv:185",
+      "nome": "Alekhine Defense: Modern Variation, Panov Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g4f3",
+        "d1f3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq - 0 6",
+      "chiave": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 13,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:331",
+      "nome": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d2d4",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "h7h5",
+        "g1f3",
+        "h5h4",
+        "d2d4",
+        "g8f6"
+      ],
+      "fen": "r1bqk2r/pppp1pp1/2n2n2/2b1p3/3PP2p/2N2NP1/PPP2PBP/R1BQK2R w KQkq - 1 7",
+      "chiave": "r1bqk2r/ppp2pbp/2n2np1/3pp2P/2B1P3/2N2N2/PPPP1PP1/R1BQK2R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 14,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:115",
+      "nome": "Queen's Pawn Game: Torre Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c7c5",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "b8d7",
+        "f1d3",
+        "c7c5",
+        "b1c3"
+      ],
+      "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq - 1 6",
+      "chiave": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 15,
+      "famiglia": "slavdefense",
+      "eco": "D45",
+      "fonte": "d.tsv:443",
+      "nome": "Semi-Slav Defense: Stonewall Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g2g3",
+        "e4f6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c2c4",
+        "c7c6",
+        "b1c3",
+        "e7e6",
+        "e2e3",
+        "f6e4",
+        "f1d3",
+        "f7f5",
+        "g2g3",
+        "e4f6"
+      ],
+      "fen": "rnbqkb1r/pp4pp/2p1pn2/3p1p2/2PP4/2NBPNP1/PP3P1P/R1BQK2R w KQkq - 1 8",
+      "chiave": "r1bqk2r/pp3p1p/2nbpnp1/2pp4/3P1P2/2P1PN2/PP4PP/RNBQKB1R b KQkq -"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 16,
+      "famiglia": "alekhinedefense",
+      "eco": "B03",
+      "fonte": "b.tsv:172",
+      "nome": "Alekhine Defense: Four Pawns Attack, Trifunovic Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d6d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "d5b6",
+        "f2f4",
+        "c8f5",
+        "b1c3",
+        "d6d5"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/1n6/3pPb2/2PP1P2/2N5/PP4PP/R1BQKBNR w KQkq - 0 7",
+      "chiave": "r1bqkbnr/pp4pp/2n5/2pp1p2/3PpB2/1N6/PPP1PPPP/RN1QKB1R b KQkq -"
+    }
+  ],
+  "sostituzioni": [],
+  "intersezioni": 0,
+  "precedenti": {
+    "numero": 19002,
+    "sha256": "19ae186b1cb8a4bd17257f0537b3c3b728ca88ab1af03dd08e17d4fe869052d2"
+  },
+  "radici": {
+    "numero": 16,
+    "sha256": "e6fc46d77d68edc6451a3106c5c8bd8bbf0177b675fe203314dad70cbc9efb73"
+  },
+  "partite": [
+    {
+      "fase": "sfida2",
+      "apertura": 1,
+      "famiglia": "slavdefense",
+      "eco": "D14",
+      "fonte": "d.tsv:200",
+      "nome": "Slav Defense: Exchange Variation, Symmetrical Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f3e5",
+        "e7e6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "c4d5",
+        "c6d5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "c1f4",
+        "c8f5",
+        "f3e5",
+        "e7e6"
+      ],
+      "fen": "r2qkb1r/pp3ppp/2n1pn2/3pNb2/3P1B2/2N5/PP2PPPP/R2QKB1R w KQkq - 0 8",
+      "chiave": "r2qkb1r/pp2pppp/2n5/3p1b2/3PnB2/2N1PN2/PP3PPP/R2QKB1R b KQkq -",
+      "id": 1,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 1,
+      "famiglia": "slavdefense",
+      "eco": "D14",
+      "fonte": "d.tsv:200",
+      "nome": "Slav Defense: Exchange Variation, Symmetrical Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f3e5",
+        "e7e6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "c4d5",
+        "c6d5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "c1f4",
+        "c8f5",
+        "f3e5",
+        "e7e6"
+      ],
+      "fen": "r2qkb1r/pp3ppp/2n1pn2/3pNb2/3P1B2/2N5/PP2PPPP/R2QKB1R w KQkq - 0 8",
+      "chiave": "r2qkb1r/pp2pppp/2n5/3p1b2/3PnB2/2N1PN2/PP3PPP/R2QKB1R b KQkq -",
+      "id": 2,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 2,
+      "famiglia": "alekhinedefense",
+      "eco": "B04",
+      "fonte": "b.tsv:179",
+      "nome": "Alekhine Defense: Modern Variation, Larsen Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d5f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "d6e5",
+        "b1c3",
+        "d5f6"
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/5n2/4p3/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "chiave": "r1bqkb1r/ppp2ppp/2n2n2/3p4/4P3/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "id": 3,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 2,
+      "famiglia": "alekhinedefense",
+      "eco": "B04",
+      "fonte": "b.tsv:179",
+      "nome": "Alekhine Defense: Modern Variation, Larsen Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d5f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "d6e5",
+        "b1c3",
+        "d5f6"
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/5n2/4p3/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "chiave": "r1bqkb1r/ppp2ppp/2n2n2/3p4/4P3/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "id": 4,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 3,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:306",
+      "nome": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4e5",
+        "h7h6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "f8e7",
+        "e4e5",
+        "h7h6"
+      ],
+      "fen": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "id": 5,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 3,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:306",
+      "nome": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4e5",
+        "h7h6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "f8e7",
+        "e4e5",
+        "h7h6"
+      ],
+      "fen": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "id": 6,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 4,
+      "famiglia": "queenspawngame",
+      "eco": "D02",
+      "fonte": "d.tsv:95",
+      "nome": "Queen's Pawn Game: London System",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b7b6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2",
+        "b7b6",
+        "g2g3"
+      ],
+      "fen": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq -",
+      "id": 7,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 4,
+      "famiglia": "queenspawngame",
+      "eco": "D02",
+      "fonte": "d.tsv:95",
+      "nome": "Queen's Pawn Game: London System",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b7b6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2",
+        "b7b6",
+        "g2g3"
+      ],
+      "fen": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq -",
+      "id": 8,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 5,
+      "famiglia": "slavdefense",
+      "eco": "D11",
+      "fonte": "d.tsv:189",
+      "nome": "Slav Defense: Modern Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "f8g7"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d5c4",
+        "f1g2",
+        "g7g6",
+        "b1c3",
+        "f8g7"
+      ],
+      "fen": "rnbqk2r/pp2ppbp/2p2np1/8/2pP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/pp2ppbp/2n2np1/2Pp4/8/2P2NP1/PP2PPBP/RNBQK2R b KQkq -",
+      "id": 9,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 5,
+      "famiglia": "slavdefense",
+      "eco": "D11",
+      "fonte": "d.tsv:189",
+      "nome": "Slav Defense: Modern Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "f8g7"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d5c4",
+        "f1g2",
+        "g7g6",
+        "b1c3",
+        "f8g7"
+      ],
+      "fen": "rnbqk2r/pp2ppbp/2p2np1/8/2pP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/pp2ppbp/2n2np1/2Pp4/8/2P2NP1/PP2PPBP/RNBQK2R b KQkq -",
+      "id": 10,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 6,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:647",
+      "nome": "Queen's Pawn Game: Barry Attack, Tarzan Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "d1d2",
+        "b8c6",
+        "g2g3"
+      ],
+      "fen": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq - 0 6",
+      "chiave": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq -",
+      "id": 11,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 6,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:647",
+      "nome": "Queen's Pawn Game: Barry Attack, Tarzan Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "d1d2",
+        "b8c6",
+        "g2g3"
+      ],
+      "fen": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq - 0 6",
+      "chiave": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq -",
+      "id": 12,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 7,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:358",
+      "nome": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f1c4",
+        "f8c5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5",
+        "f1c4",
+        "f8c5"
+      ],
+      "fen": "rnbqk2r/ppp3pp/8/2bpPp2/2B1n3/2N2Q2/PPPP2PP/R1B1K1NR w KQkq - 2 7",
+      "chiave": "r1b1k1nr/pppp2pp/2n2q2/2b1N3/2BPpP2/8/PPP3PP/RNBQK2R b KQkq -",
+      "id": 13,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 7,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:358",
+      "nome": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f1c4",
+        "f8c5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5",
+        "f1c4",
+        "f8c5"
+      ],
+      "fen": "rnbqk2r/ppp3pp/8/2bpPp2/2B1n3/2N2Q2/PPPP2PP/R1B1K1NR w KQkq - 2 7",
+      "chiave": "r1b1k1nr/pppp2pp/2n2q2/2b1N3/2BPpP2/8/PPP3PP/RNBQK2R b KQkq -",
+      "id": 14,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 8,
+      "famiglia": "alekhinedefense",
+      "eco": "B02",
+      "fonte": "b.tsv:156",
+      "nome": "Alekhine Defense: Two Pawns Attack, Tate Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "a7a6",
+        "b1c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "c2c4",
+        "d5b6",
+        "a2a4",
+        "a7a6",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/1ppppppp/pn6/4P3/P1P5/2N5/1P1P1PPP/R1BQKBNR b KQkq - 1 5",
+      "chiave": "r1bqkbnr/1p1p1ppp/2n5/p1p5/4p3/PN6/1PPPPPPP/RNBQKB1R w KQkq -",
+      "id": 15,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 8,
+      "famiglia": "alekhinedefense",
+      "eco": "B02",
+      "fonte": "b.tsv:156",
+      "nome": "Alekhine Defense: Two Pawns Attack, Tate Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "a7a6",
+        "b1c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "c2c4",
+        "d5b6",
+        "a2a4",
+        "a7a6",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/1ppppppp/pn6/4P3/P1P5/2N5/1P1P1PPP/R1BQKBNR b KQkq - 1 5",
+      "chiave": "r1bqkbnr/1p1p1ppp/2n5/p1p5/4p3/PN6/1PPPPPPP/RNBQKB1R w KQkq -",
+      "id": 16,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 9,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:646",
+      "nome": "Queen's Pawn Game: Barry Attack, Grünfeld Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4e5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "e8g8",
+        "f1e2",
+        "e7e5",
+        "d4e5"
+      ],
+      "fen": "rnbq1rk1/ppp2pbp/5np1/3pP3/5B2/2N1PN2/PPP1BPPP/R2QK2R b KQ - 0 7",
+      "chiave": "r2qk2r/ppp1bppp/2n1pn2/5b2/3Pp3/5NP1/PPP2PBP/RNBQ1RK1 w kq -",
+      "id": 17,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 9,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:646",
+      "nome": "Queen's Pawn Game: Barry Attack, Grünfeld Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4e5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "e8g8",
+        "f1e2",
+        "e7e5",
+        "d4e5"
+      ],
+      "fen": "rnbq1rk1/ppp2pbp/5np1/3pP3/5B2/2N1PN2/PPP1BPPP/R2QK2R b KQ - 0 7",
+      "chiave": "r2qk2r/ppp1bppp/2n1pn2/5b2/3Pp3/5NP1/PPP2PBP/RNBQ1RK1 w kq -",
+      "id": 18,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 10,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:341",
+      "nome": "Vienna Game: Mieses Variation, Erben Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g1f3",
+        "g7g5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "g1f3",
+        "g7g5"
+      ],
+      "fen": "rnbqkb1r/pp3p1p/2p2n2/3Pp1p1/8/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqkb1r/pppp1p1p/2n2np1/8/3pP1P1/2P2N2/PP3P1P/RNBQKB1R b KQkq -",
+      "id": 19,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 10,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:341",
+      "nome": "Vienna Game: Mieses Variation, Erben Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g1f3",
+        "g7g5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "g1f3",
+        "g7g5"
+      ],
+      "fen": "rnbqkb1r/pp3p1p/2p2n2/3Pp1p1/8/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqkb1r/pppp1p1p/2n2np1/8/3pP1P1/2P2N2/PP3P1P/RNBQKB1R b KQkq -",
+      "id": 20,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 11,
+      "famiglia": "slavdefense",
+      "eco": "D15",
+      "fonte": "d.tsv:207",
+      "nome": "Slav Defense: Geller Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c6c5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "b1c3",
+        "d5c4",
+        "e2e4",
+        "b7b5",
+        "e4e5",
+        "c6c5",
+        "d4d5"
+      ],
+      "fen": "rnbqkb1r/p3pppp/5n2/1ppPP3/2p5/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 7",
+      "chiave": "r1bqkb1r/pp3ppp/2n2n2/2P5/1PPpp3/5N2/P3PPPP/RNBQKB1R w KQkq -",
+      "id": 21,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 11,
+      "famiglia": "slavdefense",
+      "eco": "D15",
+      "fonte": "d.tsv:207",
+      "nome": "Slav Defense: Geller Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c6c5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "b1c3",
+        "d5c4",
+        "e2e4",
+        "b7b5",
+        "e4e5",
+        "c6c5",
+        "d4d5"
+      ],
+      "fen": "rnbqkb1r/p3pppp/5n2/1ppPP3/2p5/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 7",
+      "chiave": "r1bqkb1r/pp3ppp/2n2n2/2P5/1PPpp3/5N2/P3PPPP/RNBQKB1R w KQkq -",
+      "id": 22,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 12,
+      "famiglia": "alekhinedefense",
+      "eco": "B05",
+      "fonte": "b.tsv:185",
+      "nome": "Alekhine Defense: Modern Variation, Panov Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g4f3",
+        "d1f3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq - 0 6",
+      "chiave": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq -",
+      "id": 23,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 12,
+      "famiglia": "alekhinedefense",
+      "eco": "B05",
+      "fonte": "b.tsv:185",
+      "nome": "Alekhine Defense: Modern Variation, Panov Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g4f3",
+        "d1f3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq - 0 6",
+      "chiave": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq -",
+      "id": 24,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 13,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:331",
+      "nome": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d2d4",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "h7h5",
+        "g1f3",
+        "h5h4",
+        "d2d4",
+        "g8f6"
+      ],
+      "fen": "r1bqk2r/pppp1pp1/2n2n2/2b1p3/3PP2p/2N2NP1/PPP2PBP/R1BQK2R w KQkq - 1 7",
+      "chiave": "r1bqk2r/ppp2pbp/2n2np1/3pp2P/2B1P3/2N2N2/PPPP1PP1/R1BQK2R b KQkq -",
+      "id": 25,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 13,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:331",
+      "nome": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d2d4",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "h7h5",
+        "g1f3",
+        "h5h4",
+        "d2d4",
+        "g8f6"
+      ],
+      "fen": "r1bqk2r/pppp1pp1/2n2n2/2b1p3/3PP2p/2N2NP1/PPP2PBP/R1BQK2R w KQkq - 1 7",
+      "chiave": "r1bqk2r/ppp2pbp/2n2np1/3pp2P/2B1P3/2N2N2/PPPP1PP1/R1BQK2R b KQkq -",
+      "id": 26,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 14,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:115",
+      "nome": "Queen's Pawn Game: Torre Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c7c5",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "b8d7",
+        "f1d3",
+        "c7c5",
+        "b1c3"
+      ],
+      "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq - 1 6",
+      "chiave": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq -",
+      "id": 27,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 14,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:115",
+      "nome": "Queen's Pawn Game: Torre Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c7c5",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "b8d7",
+        "f1d3",
+        "c7c5",
+        "b1c3"
+      ],
+      "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq - 1 6",
+      "chiave": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq -",
+      "id": 28,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 15,
+      "famiglia": "slavdefense",
+      "eco": "D45",
+      "fonte": "d.tsv:443",
+      "nome": "Semi-Slav Defense: Stonewall Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g2g3",
+        "e4f6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c2c4",
+        "c7c6",
+        "b1c3",
+        "e7e6",
+        "e2e3",
+        "f6e4",
+        "f1d3",
+        "f7f5",
+        "g2g3",
+        "e4f6"
+      ],
+      "fen": "rnbqkb1r/pp4pp/2p1pn2/3p1p2/2PP4/2NBPNP1/PP3P1P/R1BQK2R w KQkq - 1 8",
+      "chiave": "r1bqk2r/pp3p1p/2nbpnp1/2pp4/3P1P2/2P1PN2/PP4PP/RNBQKB1R b KQkq -",
+      "id": 29,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 15,
+      "famiglia": "slavdefense",
+      "eco": "D45",
+      "fonte": "d.tsv:443",
+      "nome": "Semi-Slav Defense: Stonewall Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g2g3",
+        "e4f6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c2c4",
+        "c7c6",
+        "b1c3",
+        "e7e6",
+        "e2e3",
+        "f6e4",
+        "f1d3",
+        "f7f5",
+        "g2g3",
+        "e4f6"
+      ],
+      "fen": "rnbqkb1r/pp4pp/2p1pn2/3p1p2/2PP4/2NBPNP1/PP3P1P/R1BQK2R w KQkq - 1 8",
+      "chiave": "r1bqk2r/pp3p1p/2nbpnp1/2pp4/3P1P2/2P1PN2/PP4PP/RNBQKB1R b KQkq -",
+      "id": 30,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 16,
+      "famiglia": "alekhinedefense",
+      "eco": "B03",
+      "fonte": "b.tsv:172",
+      "nome": "Alekhine Defense: Four Pawns Attack, Trifunovic Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d6d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "d5b6",
+        "f2f4",
+        "c8f5",
+        "b1c3",
+        "d6d5"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/1n6/3pPb2/2PP1P2/2N5/PP4PP/R1BQKBNR w KQkq - 0 7",
+      "chiave": "r1bqkbnr/pp4pp/2n5/2pp1p2/3PpB2/1N6/PPP1PPPP/RN1QKB1R b KQkq -",
+      "id": 31,
+      "bianco": "D23",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 16,
+      "famiglia": "alekhinedefense",
+      "eco": "B03",
+      "fonte": "b.tsv:172",
+      "nome": "Alekhine Defense: Four Pawns Attack, Trifunovic Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d6d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "d5b6",
+        "f2f4",
+        "c8f5",
+        "b1c3",
+        "d6d5"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/1n6/3pPb2/2PP1P2/2N5/PP4PP/R1BQKBNR w KQkq - 0 7",
+      "chiave": "r1bqkbnr/pp4pp/2n5/2pp1p2/3PpB2/1N6/PPP1PPPP/RN1QKB1R b KQkq -",
+      "id": 32,
+      "bianco": "C",
+      "nero": "D23"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 1,
+      "famiglia": "slavdefense",
+      "eco": "D14",
+      "fonte": "d.tsv:200",
+      "nome": "Slav Defense: Exchange Variation, Symmetrical Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f3e5",
+        "e7e6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "c4d5",
+        "c6d5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "c1f4",
+        "c8f5",
+        "f3e5",
+        "e7e6"
+      ],
+      "fen": "r2qkb1r/pp3ppp/2n1pn2/3pNb2/3P1B2/2N5/PP2PPPP/R2QKB1R w KQkq - 0 8",
+      "chiave": "r2qkb1r/pp2pppp/2n5/3p1b2/3PnB2/2N1PN2/PP3PPP/R2QKB1R b KQkq -",
+      "id": 33,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 1,
+      "famiglia": "slavdefense",
+      "eco": "D14",
+      "fonte": "d.tsv:200",
+      "nome": "Slav Defense: Exchange Variation, Symmetrical Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f3e5",
+        "e7e6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "c4d5",
+        "c6d5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "c1f4",
+        "c8f5",
+        "f3e5",
+        "e7e6"
+      ],
+      "fen": "r2qkb1r/pp3ppp/2n1pn2/3pNb2/3P1B2/2N5/PP2PPPP/R2QKB1R w KQkq - 0 8",
+      "chiave": "r2qkb1r/pp2pppp/2n5/3p1b2/3PnB2/2N1PN2/PP3PPP/R2QKB1R b KQkq -",
+      "id": 34,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 2,
+      "famiglia": "alekhinedefense",
+      "eco": "B04",
+      "fonte": "b.tsv:179",
+      "nome": "Alekhine Defense: Modern Variation, Larsen Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d5f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "d6e5",
+        "b1c3",
+        "d5f6"
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/5n2/4p3/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "chiave": "r1bqkb1r/ppp2ppp/2n2n2/3p4/4P3/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "id": 35,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 2,
+      "famiglia": "alekhinedefense",
+      "eco": "B04",
+      "fonte": "b.tsv:179",
+      "nome": "Alekhine Defense: Modern Variation, Larsen Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d5f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "d6e5",
+        "b1c3",
+        "d5f6"
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/5n2/4p3/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 6",
+      "chiave": "r1bqkb1r/ppp2ppp/2n2n2/3p4/4P3/5N2/PPP1PPPP/RNBQKB1R b KQkq -",
+      "id": 36,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 3,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:306",
+      "nome": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4e5",
+        "h7h6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "f8e7",
+        "e4e5",
+        "h7h6"
+      ],
+      "fen": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "id": 37,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 3,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:306",
+      "nome": "Vienna Gambit, with Max Lange Defense: Cunningham Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4e5",
+        "h7h6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "f2f4",
+        "e5f4",
+        "g1f3",
+        "f8e7",
+        "e4e5",
+        "h7h6"
+      ],
+      "fen": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqk1nr/ppppbpp1/2n4p/4P3/5p2/2N2N2/PPPP2PP/R1BQKB1R w KQkq -",
+      "id": 38,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 4,
+      "famiglia": "queenspawngame",
+      "eco": "D02",
+      "fonte": "d.tsv:95",
+      "nome": "Queen's Pawn Game: London System",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b7b6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2",
+        "b7b6",
+        "g2g3"
+      ],
+      "fen": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq -",
+      "id": 39,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 4,
+      "famiglia": "queenspawngame",
+      "eco": "D02",
+      "fonte": "d.tsv:95",
+      "nome": "Queen's Pawn Game: London System",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b7b6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1f4",
+        "c7c5",
+        "e2e3",
+        "b8c6",
+        "b1d2",
+        "b7b6",
+        "g2g3"
+      ],
+      "fen": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/p3pppp/1pn2n2/2pp4/3P1B2/4PNP1/PPPN1P1P/R2QKB1R b KQkq -",
+      "id": 40,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 5,
+      "famiglia": "slavdefense",
+      "eco": "D11",
+      "fonte": "d.tsv:189",
+      "nome": "Slav Defense: Modern Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "f8g7"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d5c4",
+        "f1g2",
+        "g7g6",
+        "b1c3",
+        "f8g7"
+      ],
+      "fen": "rnbqk2r/pp2ppbp/2p2np1/8/2pP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/pp2ppbp/2n2np1/2Pp4/8/2P2NP1/PP2PPBP/RNBQK2R b KQkq -",
+      "id": 41,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 5,
+      "famiglia": "slavdefense",
+      "eco": "D11",
+      "fonte": "d.tsv:189",
+      "nome": "Slav Defense: Modern Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "f8g7"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "g2g3",
+        "d5c4",
+        "f1g2",
+        "g7g6",
+        "b1c3",
+        "f8g7"
+      ],
+      "fen": "rnbqk2r/pp2ppbp/2p2np1/8/2pP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/pp2ppbp/2n2np1/2Pp4/8/2P2NP1/PP2PPBP/RNBQK2R b KQkq -",
+      "id": 42,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 6,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:647",
+      "nome": "Queen's Pawn Game: Barry Attack, Tarzan Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "d1d2",
+        "b8c6",
+        "g2g3"
+      ],
+      "fen": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq - 0 6",
+      "chiave": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq -",
+      "id": 43,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 6,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:647",
+      "nome": "Queen's Pawn Game: Barry Attack, Tarzan Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "g2g3"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "d1d2",
+        "b8c6",
+        "g2g3"
+      ],
+      "fen": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq - 0 6",
+      "chiave": "r1bqk2r/ppp1ppbp/2n2np1/3p4/3P1B2/2N2NP1/PPPQPP1P/R3KB1R b KQkq -",
+      "id": 44,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 7,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:358",
+      "nome": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f1c4",
+        "f8c5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5",
+        "f1c4",
+        "f8c5"
+      ],
+      "fen": "rnbqk2r/ppp3pp/8/2bpPp2/2B1n3/2N2Q2/PPPP2PP/R1B1K1NR w KQkq - 2 7",
+      "chiave": "r1b1k1nr/pppp2pp/2n2q2/2b1N3/2BPpP2/8/PPP3PP/RNBQK2R b KQkq -",
+      "id": 45,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 7,
+      "famiglia": "viennagame",
+      "eco": "C29",
+      "fonte": "c.tsv:358",
+      "nome": "Vienna Game: Vienna Gambit, Bardeleben Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f1c4",
+        "f8c5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "d1f3",
+        "f7f5",
+        "f1c4",
+        "f8c5"
+      ],
+      "fen": "rnbqk2r/ppp3pp/8/2bpPp2/2B1n3/2N2Q2/PPPP2PP/R1B1K1NR w KQkq - 2 7",
+      "chiave": "r1b1k1nr/pppp2pp/2n2q2/2b1N3/2BPpP2/8/PPP3PP/RNBQK2R b KQkq -",
+      "id": 46,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 8,
+      "famiglia": "alekhinedefense",
+      "eco": "B02",
+      "fonte": "b.tsv:156",
+      "nome": "Alekhine Defense: Two Pawns Attack, Tate Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "a7a6",
+        "b1c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "c2c4",
+        "d5b6",
+        "a2a4",
+        "a7a6",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/1ppppppp/pn6/4P3/P1P5/2N5/1P1P1PPP/R1BQKBNR b KQkq - 1 5",
+      "chiave": "r1bqkbnr/1p1p1ppp/2n5/p1p5/4p3/PN6/1PPPPPPP/RNBQKB1R w KQkq -",
+      "id": 47,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 8,
+      "famiglia": "alekhinedefense",
+      "eco": "B02",
+      "fonte": "b.tsv:156",
+      "nome": "Alekhine Defense: Two Pawns Attack, Tate Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "a7a6",
+        "b1c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "c2c4",
+        "d5b6",
+        "a2a4",
+        "a7a6",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/1ppppppp/pn6/4P3/P1P5/2N5/1P1P1PPP/R1BQKBNR b KQkq - 1 5",
+      "chiave": "r1bqkbnr/1p1p1ppp/2n5/p1p5/4p3/PN6/1PPPPPPP/RNBQKB1R w KQkq -",
+      "id": 48,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 9,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:646",
+      "nome": "Queen's Pawn Game: Barry Attack, Grünfeld Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4e5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "e8g8",
+        "f1e2",
+        "e7e5",
+        "d4e5"
+      ],
+      "fen": "rnbq1rk1/ppp2pbp/5np1/3pP3/5B2/2N1PN2/PPP1BPPP/R2QK2R b KQ - 0 7",
+      "chiave": "r2qk2r/ppp1bppp/2n1pn2/5b2/3Pp3/5NP1/PPP2PBP/RNBQ1RK1 w kq -",
+      "id": 49,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 9,
+      "famiglia": "queenspawngame",
+      "eco": "A48",
+      "fonte": "a.tsv:646",
+      "nome": "Queen's Pawn Game: Barry Attack, Grünfeld Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4e5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "g1f3",
+        "g7g6",
+        "b1c3",
+        "d7d5",
+        "c1f4",
+        "f8g7",
+        "e2e3",
+        "e8g8",
+        "f1e2",
+        "e7e5",
+        "d4e5"
+      ],
+      "fen": "rnbq1rk1/ppp2pbp/5np1/3pP3/5B2/2N1PN2/PPP1BPPP/R2QK2R b KQ - 0 7",
+      "chiave": "r2qk2r/ppp1bppp/2n1pn2/5b2/3Pp3/5NP1/PPP2PBP/RNBQ1RK1 w kq -",
+      "id": 50,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 10,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:341",
+      "nome": "Vienna Game: Mieses Variation, Erben Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g1f3",
+        "g7g5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "g1f3",
+        "g7g5"
+      ],
+      "fen": "rnbqkb1r/pp3p1p/2p2n2/3Pp1p1/8/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqkb1r/pppp1p1p/2n2np1/8/3pP1P1/2P2N2/PP3P1P/RNBQKB1R b KQkq -",
+      "id": 51,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 10,
+      "famiglia": "viennagame",
+      "eco": "C26",
+      "fonte": "c.tsv:341",
+      "nome": "Vienna Game: Mieses Variation, Erben Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g1f3",
+        "g7g5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g2g3",
+        "d7d5",
+        "e4d5",
+        "c7c6",
+        "g1f3",
+        "g7g5"
+      ],
+      "fen": "rnbqkb1r/pp3p1p/2p2n2/3Pp1p1/8/2N2NP1/PPPP1P1P/R1BQKB1R w KQkq - 0 6",
+      "chiave": "r1bqkb1r/pppp1p1p/2n2np1/8/3pP1P1/2P2N2/PP3P1P/RNBQKB1R b KQkq -",
+      "id": 52,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 11,
+      "famiglia": "slavdefense",
+      "eco": "D15",
+      "fonte": "d.tsv:207",
+      "nome": "Slav Defense: Geller Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c6c5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "b1c3",
+        "d5c4",
+        "e2e4",
+        "b7b5",
+        "e4e5",
+        "c6c5",
+        "d4d5"
+      ],
+      "fen": "rnbqkb1r/p3pppp/5n2/1ppPP3/2p5/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 7",
+      "chiave": "r1bqkb1r/pp3ppp/2n2n2/2P5/1PPpp3/5N2/P3PPPP/RNBQKB1R w KQkq -",
+      "id": 53,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 11,
+      "famiglia": "slavdefense",
+      "eco": "D15",
+      "fonte": "d.tsv:207",
+      "nome": "Slav Defense: Geller Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c6c5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "c7c6",
+        "g1f3",
+        "g8f6",
+        "b1c3",
+        "d5c4",
+        "e2e4",
+        "b7b5",
+        "e4e5",
+        "c6c5",
+        "d4d5"
+      ],
+      "fen": "rnbqkb1r/p3pppp/5n2/1ppPP3/2p5/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 7",
+      "chiave": "r1bqkb1r/pp3ppp/2n2n2/2P5/1PPpp3/5N2/P3PPPP/RNBQKB1R w KQkq -",
+      "id": 54,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 12,
+      "famiglia": "alekhinedefense",
+      "eco": "B05",
+      "fonte": "b.tsv:185",
+      "nome": "Alekhine Defense: Modern Variation, Panov Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g4f3",
+        "d1f3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq - 0 6",
+      "chiave": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq -",
+      "id": 55,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 12,
+      "famiglia": "alekhinedefense",
+      "eco": "B05",
+      "fonte": "b.tsv:185",
+      "nome": "Alekhine Defense: Modern Variation, Panov Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g4f3",
+        "d1f3"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq - 0 6",
+      "chiave": "rn1qkb1r/ppp1pppp/3p4/3nP3/3P4/5Q1P/PPP2PP1/RNB1KB1R b KQkq -",
+      "id": 56,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 13,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:331",
+      "nome": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d2d4",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "h7h5",
+        "g1f3",
+        "h5h4",
+        "d2d4",
+        "g8f6"
+      ],
+      "fen": "r1bqk2r/pppp1pp1/2n2n2/2b1p3/3PP2p/2N2NP1/PPP2PBP/R1BQK2R w KQkq - 1 7",
+      "chiave": "r1bqk2r/ppp2pbp/2n2np1/3pp2P/2B1P3/2N2N2/PPPP1PP1/R1BQK2R b KQkq -",
+      "id": 57,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 13,
+      "famiglia": "viennagame",
+      "eco": "C25",
+      "fonte": "c.tsv:331",
+      "nome": "Vienna Game: Paulsen Variation, Mariotti Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d2d4",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "b1c3",
+        "b8c6",
+        "g2g3",
+        "f8c5",
+        "f1g2",
+        "h7h5",
+        "g1f3",
+        "h5h4",
+        "d2d4",
+        "g8f6"
+      ],
+      "fen": "r1bqk2r/pppp1pp1/2n2n2/2b1p3/3PP2p/2N2NP1/PPP2PBP/R1BQK2R w KQkq - 1 7",
+      "chiave": "r1bqk2r/ppp2pbp/2n2np1/3pp2P/2B1P3/2N2N2/PPPP1PP1/R1BQK2R b KQkq -",
+      "id": 58,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 14,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:115",
+      "nome": "Queen's Pawn Game: Torre Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c7c5",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "b8d7",
+        "f1d3",
+        "c7c5",
+        "b1c3"
+      ],
+      "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq - 1 6",
+      "chiave": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq -",
+      "id": 59,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 14,
+      "famiglia": "queenspawngame",
+      "eco": "D03",
+      "fonte": "d.tsv:115",
+      "nome": "Queen's Pawn Game: Torre Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c7c5",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "e2e3",
+        "b8d7",
+        "f1d3",
+        "c7c5",
+        "b1c3"
+      ],
+      "fen": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq - 1 6",
+      "chiave": "r1bqkb1r/pp1n1ppp/4pn2/2pp2B1/3P4/2NBPN2/PPP2PPP/R2QK2R b KQkq -",
+      "id": 60,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 15,
+      "famiglia": "slavdefense",
+      "eco": "D45",
+      "fonte": "d.tsv:443",
+      "nome": "Semi-Slav Defense: Stonewall Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g2g3",
+        "e4f6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c2c4",
+        "c7c6",
+        "b1c3",
+        "e7e6",
+        "e2e3",
+        "f6e4",
+        "f1d3",
+        "f7f5",
+        "g2g3",
+        "e4f6"
+      ],
+      "fen": "rnbqkb1r/pp4pp/2p1pn2/3p1p2/2PP4/2NBPNP1/PP3P1P/R1BQK2R w KQkq - 1 8",
+      "chiave": "r1bqk2r/pp3p1p/2nbpnp1/2pp4/3P1P2/2P1PN2/PP4PP/RNBQKB1R b KQkq -",
+      "id": 61,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 15,
+      "famiglia": "slavdefense",
+      "eco": "D45",
+      "fonte": "d.tsv:443",
+      "nome": "Semi-Slav Defense: Stonewall Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g2g3",
+        "e4f6"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "g1f3",
+        "g8f6",
+        "c2c4",
+        "c7c6",
+        "b1c3",
+        "e7e6",
+        "e2e3",
+        "f6e4",
+        "f1d3",
+        "f7f5",
+        "g2g3",
+        "e4f6"
+      ],
+      "fen": "rnbqkb1r/pp4pp/2p1pn2/3p1p2/2PP4/2NBPNP1/PP3P1P/R1BQK2R w KQkq - 1 8",
+      "chiave": "r1bqk2r/pp3p1p/2nbpnp1/2pp4/3P1P2/2P1PN2/PP4PP/RNBQKB1R b KQkq -",
+      "id": 62,
+      "bianco": "C",
+      "nero": "R24"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 16,
+      "famiglia": "alekhinedefense",
+      "eco": "B03",
+      "fonte": "b.tsv:172",
+      "nome": "Alekhine Defense: Four Pawns Attack, Trifunovic Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d6d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "d5b6",
+        "f2f4",
+        "c8f5",
+        "b1c3",
+        "d6d5"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/1n6/3pPb2/2PP1P2/2N5/PP4PP/R1BQKBNR w KQkq - 0 7",
+      "chiave": "r1bqkbnr/pp4pp/2n5/2pp1p2/3PpB2/1N6/PPP1PPPP/RN1QKB1R b KQkq -",
+      "id": 63,
+      "bianco": "R24",
+      "nero": "C"
+    },
+    {
+      "fase": "sfida2",
+      "apertura": 16,
+      "famiglia": "alekhinedefense",
+      "eco": "B03",
+      "fonte": "b.tsv:172",
+      "nome": "Alekhine Defense: Four Pawns Attack, Trifunovic Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "d6d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "g8f6",
+        "e4e5",
+        "f6d5",
+        "d2d4",
+        "d7d6",
+        "c2c4",
+        "d5b6",
+        "f2f4",
+        "c8f5",
+        "b1c3",
+        "d6d5"
+      ],
+      "fen": "rn1qkb1r/ppp1pppp/1n6/3pPb2/2PP1P2/2N5/PP4PP/R1BQKBNR w KQkq - 0 7",
+      "chiave": "r1bqkbnr/pp4pp/2n5/2pp1p2/3PpB2/1N6/PPP1PPPP/RN1QKB1R b KQkq -",
+      "id": 64,
+      "bianco": "C",
+      "nero": "R24"
+    }
+  ],
+  "ruoli": {
+    "D": {
+      "a": "D23",
+      "b": "C",
+      "inizio": 0,
+      "fine": 32,
+      "fonte": "D",
+      "inversa": false
+    },
+    "R": {
+      "a": "R24",
+      "b": "C",
+      "inizio": 32,
+      "fine": 64,
+      "fonte": "R",
+      "inversa": false
+    }
+  }
+}
