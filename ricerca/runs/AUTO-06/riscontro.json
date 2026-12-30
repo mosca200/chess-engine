@@ -1,0 +1,209 @@
+{
+  "D": {
+    "n": 2285,
+    "uguali": 1537,
+    "diverse": 748,
+    "guadagni": 48,
+    "regressioni": 44,
+    "neutri": 575,
+    "incerti": 81,
+    "saldo": 4,
+    "classi": {
+      "invariata": 1537,
+      "dimostrata": 0,
+      "stima": 92,
+      "neutra": 575,
+      "incerta": 81
+    }
+  },
+  "R6": {
+    "n": 372,
+    "uguali": 212,
+    "diverse": 160,
+    "guadagni": 8,
+    "regressioni": 8,
+    "neutri": 134,
+    "incerti": 10,
+    "saldo": 0,
+    "classi": {
+      "invariata": 212,
+      "dimostrata": 0,
+      "stima": 16,
+      "neutra": 134,
+      "incerta": 10
+    }
+  },
+  "studio": {
+    "n": 5920,
+    "identiche": 5632,
+    "divergenti": 288,
+    "treMosse": 0,
+    "figli": 576,
+    "saldi": {
+      "PVS": 0,
+      "AlphaBeta": -14,
+      "SogliaConferma": 28
+    },
+    "massimo": 40,
+    "migliorFisso": 28,
+    "margine": 12,
+    "unico": {
+      "PVS": 1,
+      "AlphaBeta": 2,
+      "SogliaConferma": 38
+    },
+    "soglia": 60,
+    "prosegue": false
+  },
+  "dialoghi": {
+    "D1": {
+      "storie": 384,
+      "genitoriD": 384,
+      "divergenti": 143,
+      "treMosse": 0,
+      "figli": 286,
+      "terminali": 0,
+      "nuoveRadici": 384,
+      "nuoviFigli": 286,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 700448768,
+      "protezioni": {}
+    },
+    "D2": {
+      "storie": 384,
+      "genitoriD": 384,
+      "divergenti": 154,
+      "treMosse": 0,
+      "figli": 308,
+      "terminali": 0,
+      "nuoveRadici": 384,
+      "nuoviFigli": 308,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 746586112,
+      "protezioni": {}
+    },
+    "D3": {
+      "storie": 382,
+      "genitoriD": 382,
+      "divergenti": 150,
+      "treMosse": 0,
+      "figli": 300,
+      "terminali": 0,
+      "nuoveRadici": 382,
+      "nuoviFigli": 300,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 729284608,
+      "protezioni": {}
+    },
+    "D4": {
+      "storie": 384,
+      "genitoriD": 384,
+      "divergenti": 92,
+      "treMosse": 0,
+      "figli": 184,
+      "terminali": 0,
+      "nuoveRadici": 384,
+      "nuoviFigli": 184,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 486539264,
+      "protezioni": {}
+    },
+    "D5": {
+      "storie": 384,
+      "genitoriD": 384,
+      "divergenti": 127,
+      "treMosse": 0,
+      "figli": 254,
+      "terminali": 0,
+      "nuoveRadici": 384,
+      "nuoviFigli": 254,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 633339904,
+      "protezioni": {}
+    },
+    "D6": {
+      "storie": 367,
+      "genitoriD": 367,
+      "divergenti": 82,
+      "treMosse": 0,
+      "figli": 164,
+      "terminali": 0,
+      "nuoveRadici": 367,
+      "nuoviFigli": 164,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 440139776,
+      "protezioni": {}
+    },
+    "R6": {
+      "storie": 372,
+      "genitoriD": 0,
+      "divergenti": 168,
+      "treMosse": 5,
+      "figli": 341,
+      "terminali": 0,
+      "nuoveRadici": 1488,
+      "nuoviFigli": 339,
+      "riusiRadici": 0,
+      "riusiFigli": 2,
+      "nodiNuovi": 1100480768,
+      "protezioni": {
+        "C-SogliaConferma": {
+          "n": 2,
+          "diverseDaPVS": 0,
+          "storieDivergenti": 0
+        }
+      }
+    },
+    "studio": {
+      "storie": 5920,
+      "genitoriD": 0,
+      "divergenti": 288,
+      "treMosse": 0,
+      "figli": 576,
+      "terminali": 0,
+      "nuoveRadici": 17760,
+      "nuoviFigli": 576,
+      "riusiRadici": 0,
+      "riusiFigli": 0,
+      "nodiNuovi": 5817878281,
+      "protezioni": {
+        "C-SogliaConferma": {
+          "n": 173,
+          "diverseDaPVS": 0,
+          "storieDivergenti": 0
+        },
+        "C-PVS": {
+          "n": 1,
+          "diverseDaPVS": 0,
+          "storieDivergenti": 0
+        },
+        "C-AlphaBeta": {
+          "n": 1,
+          "diverseDaPVS": 0,
+          "storieDivergenti": 0
+        }
+      }
+    }
+  },
+  "totale": {
+    "storie": 8577,
+    "genitoriD": 2285,
+    "divergenti": 1204,
+    "treMosse": 5,
+    "figli": 2413,
+    "terminali": 0,
+    "nuoveRadici": 21533,
+    "nuoviFigli": 2411,
+    "riusiRadici": 0,
+    "riusiFigli": 2,
+    "nodiNuovi": 10654697481,
+    "nuovi": 23944,
+    "riusi": 2
+  }
+}
