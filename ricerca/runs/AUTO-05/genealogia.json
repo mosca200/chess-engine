@@ -1,0 +1,847 @@
+{
+  "linee": {
+    "D": [
+      "C",
+      "D51"
+    ],
+    "R": [
+      "C",
+      "R24"
+    ]
+  },
+  "cicli": [
+    {
+      "ciclo": 1,
+      "padri": {
+        "D": "C",
+        "R": "C"
+      },
+      "decisioni": {
+        "D": {
+          "genitore": "C",
+          "scelta": "D13",
+          "sha256": "07d872c7b6716dc7618d5afc5dc2cb57757ff26e5582b0f2575bdc9a1c24fa53",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 8,
+          "patte": 7,
+          "perse": 17,
+          "punti": 11.5,
+          "percentuale": 35.9375,
+          "gruppi": {
+            "viennagame": {
+              "n": 8,
+              "vinte": 1,
+              "patte": 2,
+              "perse": 5,
+              "punti": 2,
+              "percentuale": 25
+            },
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 0,
+              "perse": 5,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 4,
+              "perse": 1,
+              "punti": 5,
+              "percentuale": 62.5
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 1,
+              "patte": 1,
+              "perse": 6,
+              "punti": 1.5,
+              "percentuale": 18.75
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "C"
+        },
+        "R": {
+          "genitore": "C",
+          "scelta": "R12",
+          "sha256": "cbe07437dc6062a6ace4dcef1174516e98644e9f3688119c3d95030f842971f4",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 13,
+          "patte": 6,
+          "perse": 13,
+          "punti": 16,
+          "percentuale": 50,
+          "gruppi": {
+            "viennagame": {
+              "n": 8,
+              "vinte": 6,
+              "patte": 0,
+              "perse": 2,
+              "punti": 6,
+              "percentuale": 75
+            },
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 2,
+              "perse": 4,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 3,
+              "perse": 2,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 1,
+              "perse": 5,
+              "punti": 2.5,
+              "percentuale": 31.25
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "C"
+        }
+      },
+      "riusi": 17,
+      "orbite": 12897
+    },
+    {
+      "ciclo": 2,
+      "padri": {
+        "D": "C",
+        "R": "C"
+      },
+      "decisioni": {
+        "D": {
+          "genitore": "C",
+          "scelta": "D23",
+          "sha256": "0cc1938bd24c9aa0c2f541e0b483e90fdfaaf6889a0a8dfbb672f9d37ac4ebdb",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 10,
+          "patte": 3,
+          "perse": 19,
+          "punti": 11.5,
+          "percentuale": 35.9375,
+          "gruppi": {
+            "slavdefense": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 1,
+              "perse": 5,
+              "punti": 2.5,
+              "percentuale": 31.25
+            },
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 0,
+              "perse": 4,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 1,
+              "perse": 5,
+              "punti": 2.5,
+              "percentuale": 31.25
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 1,
+              "perse": 5,
+              "punti": 2.5,
+              "percentuale": 31.25
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "C"
+        },
+        "R": {
+          "genitore": "C",
+          "scelta": "R24",
+          "sha256": "399c926239712170657fcf46385b90ca8656d1b338559569cb6a32e9a5705675",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 13,
+          "patte": 8,
+          "perse": 11,
+          "punti": 17,
+          "percentuale": 53.125,
+          "gruppi": {
+            "slavdefense": {
+              "n": 8,
+              "vinte": 5,
+              "patte": 2,
+              "perse": 1,
+              "punti": 6,
+              "percentuale": 75
+            },
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 0,
+              "perse": 6,
+              "punti": 2,
+              "percentuale": 25
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 3,
+              "perse": 2,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 3,
+              "perse": 2,
+              "punti": 4.5,
+              "percentuale": 56.25
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": true,
+            "nuova": true
+          },
+          "accettata": true,
+          "prossimo": "R24"
+        }
+      },
+      "riusi": 13,
+      "orbite": 25254
+    },
+    {
+      "ciclo": 3,
+      "padri": {
+        "D": "C",
+        "R": "R24"
+      },
+      "decisioni": {
+        "D": {
+          "genitore": "C",
+          "scelta": "D33",
+          "sha256": "61a4dc0edb2c08e9f1fa19316c3cf2627892ff6e6612e14828ae8ee7b44ab911",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 13,
+          "patte": 6,
+          "perse": 13,
+          "punti": 16,
+          "percentuale": 50,
+          "gruppi": {
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 2,
+              "perse": 3,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 2,
+              "perse": 3,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 1,
+              "perse": 4,
+              "punti": 3.5,
+              "percentuale": 43.75
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "C"
+        },
+        "R": {
+          "genitore": "R24",
+          "scelta": "R34",
+          "sha256": "157f8e38a7a9fa1df8b5c15916ea5723fbc953a7d935f9a77da19792ef0b7425",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 11,
+          "patte": 5,
+          "perse": 16,
+          "punti": 13.5,
+          "percentuale": 42.1875,
+          "gruppi": {
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 0,
+              "perse": 5,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 2,
+              "perse": 4,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 2,
+              "perse": 3,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 1,
+              "perse": 4,
+              "punti": 3.5,
+              "percentuale": 43.75
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": false,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "R24"
+        }
+      },
+      "riusi": 0,
+      "orbite": 43680
+    },
+    {
+      "ciclo": 4,
+      "padri": {
+        "D": "C",
+        "R": "R24"
+      },
+      "decisioni": {
+        "D": {
+          "genitore": "C",
+          "scelta": "D41",
+          "sha256": "b3bcb389c640b5cf25773af681162db6df1d002fbc14c33018c2a3873c8257cf",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 13,
+          "patte": 3,
+          "perse": 16,
+          "punti": 14.5,
+          "percentuale": 45.3125,
+          "gruppi": {
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 1,
+              "perse": 5,
+              "punti": 2.5,
+              "percentuale": 31.25
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 0,
+              "perse": 5,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "C"
+        },
+        "R": {
+          "genitore": "R24",
+          "scelta": "R44",
+          "sha256": "79266ac435d8d9f404003b8a3d98db2b2e5367a96b618adefc164019b32b3d98",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 15,
+          "patte": 2,
+          "perse": 15,
+          "punti": 16,
+          "percentuale": 50,
+          "gruppi": {
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 0,
+              "perse": 4,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 0,
+              "perse": 4,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 1,
+              "perse": 4,
+              "punti": 3.5,
+              "percentuale": 43.75
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": false,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "R24"
+        }
+      },
+      "riusi": 0,
+      "orbite": 61931
+    },
+    {
+      "ciclo": 5,
+      "padri": {
+        "D": "C",
+        "R": "R24"
+      },
+      "decisioni": {
+        "D": {
+          "genitore": "C",
+          "scelta": "D51",
+          "sha256": "21f6c9c26a61cf53f2942b7b8fcffe8e44db74b02c29ad5b224e3f688a8f8818",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 18,
+          "patte": 3,
+          "perse": 11,
+          "punti": 19.5,
+          "percentuale": 60.9375,
+          "gruppi": {
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 5,
+              "patte": 0,
+              "perse": 3,
+              "punti": 5,
+              "percentuale": 62.5
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 1,
+              "perse": 4,
+              "punti": 3.5,
+              "percentuale": 43.75
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 6,
+              "patte": 1,
+              "perse": 1,
+              "punti": 6.5,
+              "percentuale": 81.25
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": true,
+            "nuova": true
+          },
+          "accettata": true,
+          "prossimo": "D51"
+        },
+        "R": {
+          "genitore": "R24",
+          "scelta": "R53",
+          "sha256": "b5b51a9454f65c93b4ee17652a4a4348457c37e01a83a473d7a66196c5e5d089",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 15,
+          "patte": 2,
+          "perse": 15,
+          "punti": 16,
+          "percentuale": 50,
+          "gruppi": {
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 0,
+              "perse": 4,
+              "punti": 4,
+              "percentuale": 50
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 1,
+              "perse": 4,
+              "punti": 3.5,
+              "percentuale": 43.75
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 5,
+              "patte": 1,
+              "perse": 2,
+              "punti": 5.5,
+              "percentuale": 68.75
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 0,
+              "perse": 5,
+              "punti": 3,
+              "percentuale": 37.5
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": false,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "R24"
+        }
+      },
+      "riusi": 0,
+      "orbite": 81130
+    },
+    {
+      "ciclo": 6,
+      "padri": {
+        "D": "D51",
+        "R": "R24"
+      },
+      "decisioni": {
+        "D": {
+          "genitore": "D51",
+          "scelta": "D61",
+          "sha256": "2ddf2c0362efa4a7eca7f927e56777723d38f6c24479acfa5c2df39bed19eb72",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 10,
+          "patte": 7,
+          "perse": 15,
+          "punti": 13.5,
+          "percentuale": 42.1875,
+          "gruppi": {
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 1,
+              "perse": 4,
+              "punti": 3.5,
+              "percentuale": 43.75
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 3,
+              "patte": 0,
+              "perse": 5,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 2,
+              "perse": 4,
+              "punti": 3,
+              "percentuale": 37.5
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 4,
+              "perse": 2,
+              "punti": 4,
+              "percentuale": 50
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "D51"
+        },
+        "R": {
+          "genitore": "R24",
+          "scelta": "R64",
+          "sha256": "9acc90bc759e91199c44e487dcf04faaf51156becde1af6a1d0e9a595aa43fcb",
+          "giaPresente": null,
+          "n": 32,
+          "vinte": 12,
+          "patte": 7,
+          "perse": 13,
+          "punti": 15.5,
+          "percentuale": 48.4375,
+          "gruppi": {
+            "alekhinedefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "viennagame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 3,
+              "perse": 3,
+              "punti": 3.5,
+              "percentuale": 43.75
+            },
+            "slavdefense": {
+              "n": 8,
+              "vinte": 4,
+              "patte": 1,
+              "perse": 3,
+              "punti": 4.5,
+              "percentuale": 56.25
+            },
+            "queenspawngame": {
+              "n": 8,
+              "vinte": 2,
+              "patte": 2,
+              "perse": 4,
+              "punti": 3,
+              "percentuale": 37.5
+            }
+          },
+          "condizioni": {
+            "copertura": true,
+            "errore": true,
+            "punti": false,
+            "nuova": true
+          },
+          "accettata": false,
+          "prossimo": "R24"
+        }
+      },
+      "riusi": 0,
+      "orbite": 100199
+    }
+  ],
+  "firme": {
+    "C": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "D11": "6e3f49f2a3a9d96cb36cb459160e8597d562af3a2c3678c9170073970ec0be47",
+    "R11": "75d44618b6c6bcd97ba0ff02f3fc29dca4eebf99b1b9654fa86cfacaeb8f9b6f",
+    "D12": "da4068d4fede7758442fcc26e845870ee77a3c7d8684e91889e0ff866335c2b6",
+    "R12": "cbe07437dc6062a6ace4dcef1174516e98644e9f3688119c3d95030f842971f4",
+    "D13": "07d872c7b6716dc7618d5afc5dc2cb57757ff26e5582b0f2575bdc9a1c24fa53",
+    "R13": "1a0fc704165c1fbe9bc37ebc88495c12c793c6018c39ce8c07ba70dad5078708",
+    "D14": "de1303d5d2cb715b35363ae6b283d1ebcd36f522d2451c33a587e15d3383d3f6",
+    "R14": "4a3a578e1f0c9e60b56dbbec292ba5b8585fb95cfe240f3e49ce1f60c80c29c1",
+    "D21": "895cb51bcf48d518df433390abc8562983a130b1d50a22287a42d1d5abc1451a",
+    "R21": "ddf0aa3563be1de0c4978dc4f69434f0f2b88373795d082f82b6885940b47471",
+    "D22": "352f072d526b1b4d88d9a53db4b3cf57f0b07942809a042c57d3e96b92f9cd43",
+    "R22": "22070d44a4a1bfb9a29e4593d69c52661f95a326cf1905df71035667ce6eccb1",
+    "D23": "0cc1938bd24c9aa0c2f541e0b483e90fdfaaf6889a0a8dfbb672f9d37ac4ebdb",
+    "R23": "798cb940accfb0004f126c5df978d176f4d49a3b537c796daa401ddbb4000e91",
+    "D24": "fc4afa834c454f12ee25cbff6e97994dbd43df0c2bd7eab011506c6028fec2ee",
+    "R24": "399c926239712170657fcf46385b90ca8656d1b338559569cb6a32e9a5705675",
+    "D31": "d98362a4125c9e251d27397217f30c10bea0f07e51b013204de22856e1725715",
+    "R31": "87fcd21ca8cc5230acecb9eeb857f39892f6a434dde1bde1fa32316259ca6847",
+    "D32": "1f76117aae172566890c03d4dd07d19a9c89c66cc5a493e392a3daa16a1af64b",
+    "R32": "14bc4dc09459bda2dd8ae8f4b45d4ba3b5030d7c31e119a614a2cba3bc43d934",
+    "D33": "61a4dc0edb2c08e9f1fa19316c3cf2627892ff6e6612e14828ae8ee7b44ab911",
+    "R33": "aa5915df280561d4a5be6ae3a71a9431143bd8c7ed425ae8252df599b18eae17",
+    "D34": "00c27c44e665128dfa34631c4b9e8ba53421432b69444fa571442521f4b8cdaf",
+    "R34": "157f8e38a7a9fa1df8b5c15916ea5723fbc953a7d935f9a77da19792ef0b7425",
+    "D41": "b3bcb389c640b5cf25773af681162db6df1d002fbc14c33018c2a3873c8257cf",
+    "R41": "fa0f16956e1118fec829331c4ff3fe287668da743c25ddc23f0a67929fc7649c",
+    "D42": "016762c8f150fcf3d94abc62364bf8d0dcea2e9352c5d5fdfdc4b66f61e3acff",
+    "R42": "2aeaf3173f39138644a5c1effba53b98b13209f45aae2ad2ea5076c7b3f4dc46",
+    "D43": "6eac5089fe2dbab5bd78137542e168309363960f2deb33f64a57d34953d553d8",
+    "R43": "39f50633bbe80ebb12696ca384724f5af0fcda32b05654d75b1cbbc52d4a24ed",
+    "D44": "a8c54a1501a917455d77898cbcb27c449715ea7b6350a6068766763c2e06f642",
+    "R44": "79266ac435d8d9f404003b8a3d98db2b2e5367a96b618adefc164019b32b3d98",
+    "D51": "21f6c9c26a61cf53f2942b7b8fcffe8e44db74b02c29ad5b224e3f688a8f8818",
+    "R51": "52edf38b409a080103fdb09113003e71b37119ed89292e85bcd9cad31b6b013d",
+    "D52": "5cebeef6cd82346e914a64764fae2741d25a08c08673cb398e7cba8dfe025db3",
+    "R52": "8389c6990e23f46965b6c9aa2db922f39f04ea2f662131d6a62aed1315da26e5",
+    "D53": "e3360160d2bc985d366e3297dd7ab38523acea144de858d772e3bbb2ac18bb7d",
+    "R53": "b5b51a9454f65c93b4ee17652a4a4348457c37e01a83a473d7a66196c5e5d089",
+    "D54": "0b402d9a957399f42b6cc75a6035d532073afcd0f373207214f85cf4a795bb5e",
+    "R54": "72bf8ceeda037e5eaa472841ba9da1d5f8c0ee3d59d3c2734e206007086a2418",
+    "D61": "2ddf2c0362efa4a7eca7f927e56777723d38f6c24479acfa5c2df39bed19eb72",
+    "R61": "a68822305f9bf8cbd759ce43adeb2895ada0c25788e095083ceaa82033e4722c",
+    "D62": "fd5ad71df7a2c34c71c65ee04b949223a4cda02b4269831947ac01bc5dbd06a0",
+    "R62": "ebe5c55c806400af7f5467dc7eff09c1b5239254d533f1986725ea5647cf6a3f",
+    "D63": "1816c14af2b97076cafa0883654b64a922eb18d862d161c162259450093528c8",
+    "R63": "606394b36f36b180474ccf54458eab6a05f5411f63e20c4fb0433aafeb4f8541",
+    "D64": "c74fcd375e8177065d78a0af994a61643027571e15e879d15f785132681fc794",
+    "R64": "9acc90bc759e91199c44e487dcf04faaf51156becde1af6a1d0e9a595aa43fcb"
+  },
+  "prova": {
+    "modelli": {
+      "C": "C",
+      "D": "D51",
+      "R": "R24",
+      "P": "C"
+    },
+    "ruoli": {
+      "C": "C",
+      "D": "D51",
+      "R": "R24",
+      "P": "C"
+    },
+    "nomi": [
+      "C",
+      "D51",
+      "R24"
+    ],
+    "firme": {
+      "C": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "D51": "21f6c9c26a61cf53f2942b7b8fcffe8e44db74b02c29ad5b224e3f688a8f8818",
+      "R24": "399c926239712170657fcf46385b90ca8656d1b338559569cb6a32e9a5705675"
+    },
+    "coppie": [
+      [
+        "D51",
+        "C"
+      ],
+      [
+        "D51",
+        "R24"
+      ],
+      [
+        "R24",
+        "C"
+      ]
+    ],
+    "richieste": {
+      "D-C": {
+        "a": "D51",
+        "b": "C",
+        "fonte": "D-C",
+        "invertita": false
+      },
+      "D-P": {
+        "a": "D51",
+        "b": "C",
+        "fonte": "D-C",
+        "invertita": false
+      },
+      "D-R": {
+        "a": "D51",
+        "b": "R24",
+        "fonte": "D-R",
+        "invertita": false
+      },
+      "R-C": {
+        "a": "R24",
+        "b": "C",
+        "fonte": "R-C",
+        "invertita": false
+      }
+    },
+    "aggiornamenti": {
+      "D": 1,
+      "R": 1
+    }
+  }
+}
