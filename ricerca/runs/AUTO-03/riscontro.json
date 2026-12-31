@@ -1,0 +1,92 @@
+{
+  "sviluppo": {
+    "storie": 7680,
+    "vecchie": 2960,
+    "invariate": 2924,
+    "risparmio": 354810881,
+    "costi": [
+      1091987229,
+      2012757740,
+      3823124204
+    ],
+    "divergenze": 614,
+    "figli": 1228,
+    "ricerche": 9186,
+    "nodi": 6641156203
+  },
+  "partite": 192,
+  "picco": 12,
+  "nsDodici": 316227826400,
+  "risultati": {
+    "C": {
+      "vinte": 42,
+      "patte": 23,
+      "perse": 31,
+      "punti": 53.5,
+      "ic": [
+        48.4375,
+        64.0625
+      ]
+    },
+    "H": {
+      "vinte": 42,
+      "patte": 14,
+      "perse": 40,
+      "punti": 49,
+      "ic": [
+        45.3125,
+        57.291666666666664
+      ]
+    }
+  },
+  "uso": {
+    "A": {
+      "turni": 10843,
+      "nodi": 2762564377,
+      "spesiOltreQuota": 755499008,
+      "diversoDaH": 2997,
+      "azioni": [
+        6680,
+        1281,
+        2882
+      ],
+      "residuo": 79863015
+    },
+    "C": {
+      "turni": 5402,
+      "nodi": 1416101888,
+      "spesiOltreQuota": 0,
+      "diversoDaH": 3658,
+      "azioni": [
+        0,
+        5402,
+        0
+      ],
+      "residuo": 0
+    },
+    "H": {
+      "turni": 5432,
+      "nodi": 1174015199,
+      "spesiOltreQuota": 250871808,
+      "diversoDaH": 0,
+      "azioni": [
+        3686,
+        789,
+        957
+      ],
+      "residuo": 249951009
+    }
+  },
+  "estensioni": 2882,
+  "livelliEstesi": 1634,
+  "cambiEstesi": 397,
+  "costo": {
+    "C": 17612916500,
+    "I": 18555227300
+  },
+  "nodi": {
+    "C": 25165824,
+    "I": 25165824
+  },
+  "candidato": true
+}

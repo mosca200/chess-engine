@@ -1,0 +1,67 @@
+{
+  "partite": 512,
+  "simultanee": {
+    "sviluppo": {
+      "massimo": 12,
+      "durataNs": 221491547100
+    },
+    "finale": {
+      "massimo": 12,
+      "durataNs": 754900112100
+    }
+  },
+  "serie": {
+    "sviluppo": {
+      "vinte": 37,
+      "patte": 24,
+      "perse": 67,
+      "punti": 49,
+      "ic": [
+        33.203125,
+        43.359375
+      ]
+    },
+    "G1": {
+      "vinte": 59,
+      "patte": 21,
+      "perse": 48,
+      "punti": 69.5,
+      "ic": [
+        47.265625,
+        60.9375
+      ]
+    },
+    "C": {
+      "vinte": 48,
+      "patte": 20,
+      "perse": 60,
+      "punti": 58,
+      "ic": [
+        38.671875,
+        51.953125
+      ]
+    },
+    "R": {
+      "vinte": 55,
+      "patte": 26,
+      "perse": 47,
+      "punti": 68,
+      "ic": [
+        48.828125,
+        57.8125
+      ]
+    }
+  },
+  "repliche": 40000,
+  "tempi": {
+    "C": 18416423900,
+    "G1": 16958521600,
+    "G2": 16958033200,
+    "R": 16970573300
+  },
+  "comuni": 9,
+  "radici": 503,
+  "massimo": 3932160,
+  "candidato": false,
+  "selezione": false
+}

@@ -1,0 +1,479 @@
+{
+  "seme": 17012,
+  "primaria": false,
+  "prove": {
+    "C": {
+      "n": 96,
+      "vinte": 36,
+      "patte": 14,
+      "perse": 46,
+      "punti": 43,
+      "percentuale": 44.791666666666664,
+      "ic": [
+        37.5,
+        52.604166666666664
+      ],
+      "includePareggio": true
+    },
+    "V": {
+      "n": 96,
+      "vinte": 41,
+      "patte": 10,
+      "perse": 45,
+      "punti": 46,
+      "percentuale": 47.916666666666664,
+      "ic": [
+        39.583333333333336,
+        56.25
+      ],
+      "includePareggio": true
+    }
+  },
+  "minimo": {
+    "percentuale": 44.791666666666664,
+    "ic": [
+      36.979166666666664,
+      50
+    ],
+    "includePareggio": true
+  },
+  "regolare": true,
+  "superaEntrambi": false,
+  "candidato": false,
+  "semeBootstrap": 17081,
+  "repliche": 10000,
+  "famiglie": {
+    "amaropening": {
+      "C": {
+        "n": 4,
+        "vinte": 0,
+        "patte": 1,
+        "perse": 3,
+        "punti": 0.5,
+        "percentuale": 12.5
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "amazonattack": {
+      "C": {
+        "n": 4,
+        "vinte": 0,
+        "patte": 2,
+        "perse": 2,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 0,
+        "patte": 2,
+        "perse": 2,
+        "punti": 1,
+        "percentuale": 25
+      }
+    },
+    "amsterdamattack": {
+      "C": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      },
+      "V": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      }
+    },
+    "anderssensopening": {
+      "C": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      },
+      "V": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 2,
+        "punti": 1.5,
+        "percentuale": 37.5
+      }
+    },
+    "australiandefense": {
+      "C": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 0,
+        "punti": 3,
+        "percentuale": 75
+      },
+      "V": {
+        "n": 4,
+        "vinte": 0,
+        "patte": 1,
+        "perse": 3,
+        "punti": 0.5,
+        "percentuale": 12.5
+      }
+    },
+    "barnesdefense": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 2,
+        "punti": 1.5,
+        "percentuale": 37.5
+      },
+      "V": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      }
+    },
+    "basqueopening": {
+      "C": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 1,
+        "punti": 2.5,
+        "percentuale": 62.5
+      },
+      "V": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 0,
+        "punti": 3.5,
+        "percentuale": 87.5
+      }
+    },
+    "blumenfeldcountergambit": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 2,
+        "punti": 1.5,
+        "percentuale": 37.5
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "bongcloudattack": {
+      "C": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "canardopening": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      }
+    },
+    "carrdefense": {
+      "C": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 1,
+        "punti": 2.5,
+        "percentuale": 62.5
+      }
+    },
+    "clemenzopening": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 2,
+        "punti": 1.5,
+        "percentuale": 37.5
+      }
+    },
+    "collesystem": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "creepycrawlyformation": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 2,
+        "perse": 1,
+        "punti": 2,
+        "percentuale": 50
+      },
+      "V": {
+        "n": 4,
+        "vinte": 0,
+        "patte": 1,
+        "perse": 3,
+        "punti": 0.5,
+        "percentuale": 12.5
+      }
+    },
+    "czechdefense": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 2,
+        "perse": 1,
+        "punti": 2,
+        "percentuale": 50
+      },
+      "V": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      }
+    },
+    "dorydefense": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      }
+    },
+    "dresdenopening": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 2,
+        "punti": 1.5,
+        "percentuale": 37.5
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "durasgambit": {
+      "C": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "eastindiandefense": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      }
+    },
+    "friedfoxdefense": {
+      "C": {
+        "n": 4,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 1,
+        "punti": 3,
+        "percentuale": 75
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      }
+    },
+    "globalopening": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 1,
+        "perse": 2,
+        "punti": 1.5,
+        "percentuale": 37.5
+      },
+      "V": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      }
+    },
+    "goldsmithdefense": {
+      "C": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 1,
+        "punti": 2.5,
+        "percentuale": 62.5
+      }
+    },
+    "horwitzdefense": {
+      "C": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      },
+      "V": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 1,
+        "punti": 2.5,
+        "percentuale": 62.5
+      }
+    },
+    "marienbadsystem": {
+      "C": {
+        "n": 4,
+        "vinte": 2,
+        "patte": 0,
+        "perse": 2,
+        "punti": 2,
+        "percentuale": 50
+      },
+      "V": {
+        "n": 4,
+        "vinte": 1,
+        "patte": 0,
+        "perse": 3,
+        "punti": 1,
+        "percentuale": 25
+      }
+    }
+  }
+}

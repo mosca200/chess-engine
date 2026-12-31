@@ -1,0 +1,122 @@
+{
+  "D": [
+    {
+      "ciclo": 1,
+      "genitore": "C",
+      "sha256": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "studio": "studio1",
+      "campioneFile": "ciclo1/D/studio.json.gz",
+      "scelteFile": "ciclo1/D/scelte.json",
+      "archivio": "ciclo1/DR/confronti.json.gz",
+      "filtro": "D",
+      "righe": 1243,
+      "rianalisi": {
+        "storie": 128,
+        "figli": 256,
+        "terminali": 0,
+        "prove": 2,
+        "nodi": 536870912,
+        "miglioreRivale": 11,
+        "regressioniGiocata": 11,
+        "inversioni": 9,
+        "cambi": 10,
+        "miglioreGiocata": 48,
+        "classi": {
+          "stima": 59,
+          "dimostrata": 0,
+          "incerta": 39,
+          "neutra": 30
+        }
+      }
+    },
+    {
+      "ciclo": 2,
+      "genitore": "C",
+      "sha256": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "studio": "studio2",
+      "campioneFile": "ciclo2/D/studio.json.gz",
+      "scelteFile": "ciclo2/D/scelte.json",
+      "archivio": "ciclo2/DR/confronti.json.gz",
+      "filtro": "D",
+      "righe": 1280,
+      "rianalisi": {
+        "storie": 128,
+        "figli": 256,
+        "terminali": 0,
+        "prove": 1,
+        "nodi": 536870912,
+        "miglioreRivale": 9,
+        "regressioniGiocata": 9,
+        "inversioni": 11,
+        "cambi": 19,
+        "miglioreGiocata": 50,
+        "classi": {
+          "stima": 59,
+          "dimostrata": 0,
+          "incerta": 42,
+          "neutra": 27
+        }
+      }
+    }
+  ],
+  "R": [
+    {
+      "ciclo": 1,
+      "genitore": "C",
+      "sha256": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "studio": "studio1",
+      "campioneFile": "ciclo1/D/studio.json.gz",
+      "scelteFile": "ciclo1/R/scelte.json",
+      "archivio": "ciclo1/DR/confronti.json.gz",
+      "filtro": "R",
+      "righe": 1243,
+      "rianalisi": {
+        "storie": 128,
+        "figli": 256,
+        "terminali": 0,
+        "prove": 1,
+        "nodi": 536870912,
+        "miglioreRivale": 3,
+        "regressioniGiocata": 3,
+        "inversioni": 16,
+        "cambi": 15,
+        "miglioreGiocata": 49,
+        "classi": {
+          "stima": 52,
+          "dimostrata": 0,
+          "incerta": 21,
+          "neutra": 55
+        }
+      }
+    },
+    {
+      "ciclo": 2,
+      "genitore": "C",
+      "sha256": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "studio": "studio2",
+      "campioneFile": "ciclo2/D/studio.json.gz",
+      "scelteFile": "ciclo2/R/scelte.json",
+      "archivio": "ciclo2/DR/confronti.json.gz",
+      "filtro": "R",
+      "righe": 1280,
+      "rianalisi": {
+        "storie": 128,
+        "figli": 256,
+        "terminali": 0,
+        "prove": 0,
+        "nodi": 536870912,
+        "miglioreRivale": 7,
+        "regressioniGiocata": 7,
+        "inversioni": 15,
+        "cambi": 8,
+        "miglioreGiocata": 39,
+        "classi": {
+          "stima": 46,
+          "dimostrata": 0,
+          "incerta": 16,
+          "neutra": 66
+        }
+      }
+    }
+  ]
+}

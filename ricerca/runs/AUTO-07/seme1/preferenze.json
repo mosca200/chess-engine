@@ -1,0 +1,1505 @@
+{
+  "seme": 17011,
+  "n": 816,
+  "ordinate": 106,
+  "metodi": {
+    "C": {
+      "eqm": 0.00952558740705263,
+      "perditaP": 0.0023813968517631574,
+      "corrette": 42,
+      "errate": 41,
+      "pari": 23
+    },
+    "P": {
+      "eqm": 0.00944956695877675,
+      "perditaP": 0.0023623917396941876,
+      "corrette": 50,
+      "errate": 55,
+      "pari": 1
+    },
+    "V": {
+      "eqm": 0.010282157365812995,
+      "perditaP": 0.0025705393414532486,
+      "corrette": 53,
+      "errate": 51,
+      "pari": 2
+    }
+  },
+  "confronti": {
+    "P-C": {
+      "riduzione": 0.00007602044827587952,
+      "correzioni": 5,
+      "regressioni": 6,
+      "saldo": -1,
+      "daPari": 23,
+      "aPari": 1,
+      "ancoraPari": 0,
+      "matrice": {
+        "corretta": {
+          "corretta": 36,
+          "pari": 0,
+          "errata": 6
+        },
+        "pari": {
+          "corretta": 9,
+          "pari": 0,
+          "errata": 14
+        },
+        "errata": {
+          "corretta": 5,
+          "pari": 1,
+          "errata": 35
+        }
+      }
+    },
+    "V-C": {
+      "riduzione": -0.0007565699587603648,
+      "correzioni": 11,
+      "regressioni": 7,
+      "saldo": 4,
+      "daPari": 21,
+      "aPari": 0,
+      "ancoraPari": 2,
+      "matrice": {
+        "corretta": {
+          "corretta": 35,
+          "pari": 0,
+          "errata": 7
+        },
+        "pari": {
+          "corretta": 7,
+          "pari": 2,
+          "errata": 14
+        },
+        "errata": {
+          "corretta": 11,
+          "pari": 0,
+          "errata": 30
+        }
+      }
+    },
+    "P-V": {
+      "riduzione": 0.0008325904070362444,
+      "correzioni": 12,
+      "regressioni": 15,
+      "saldo": -3,
+      "daPari": 2,
+      "aPari": 1,
+      "ancoraPari": 0,
+      "matrice": {
+        "corretta": {
+          "corretta": 37,
+          "pari": 1,
+          "errata": 15
+        },
+        "pari": {
+          "corretta": 1,
+          "pari": 0,
+          "errata": 1
+        },
+        "errata": {
+          "corretta": 12,
+          "pari": 0,
+          "errata": 39
+        }
+      }
+    }
+  },
+  "famiglie": {
+    "frenchdefense": {
+      "n": 208,
+      "ordinate": 24,
+      "metodi": {
+        "C": {
+          "eqm": 0.009830781946135243,
+          "perditaP": 0.002457695486533811,
+          "corrette": 10,
+          "errate": 8,
+          "pari": 6
+        },
+        "P": {
+          "eqm": 0.009919847153721108,
+          "perditaP": 0.002479961788430277,
+          "corrette": 13,
+          "errate": 11,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.010942246196518375,
+          "perditaP": 0.002735561549129594,
+          "corrette": 15,
+          "errate": 8,
+          "pari": 1
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -0.00008906520758586445,
+          "correzioni": 1,
+          "regressioni": 0,
+          "saldo": 1,
+          "daPari": 6,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 10,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 4
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 7
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0011114642503831321,
+          "correzioni": 4,
+          "regressioni": 1,
+          "saldo": 3,
+          "daPari": 5,
+          "aPari": 0,
+          "ancoraPari": 1,
+          "matrice": {
+            "corretta": {
+              "corretta": 9,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 1,
+              "errata": 3
+            },
+            "errata": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 4
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0010223990427972677,
+          "correzioni": 2,
+          "regressioni": 4,
+          "saldo": -2,
+          "daPari": 1,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 11,
+              "pari": 0,
+              "errata": 4
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 1
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        }
+      }
+    },
+    "kingsgambit": {
+      "n": 168,
+      "ordinate": 29,
+      "metodi": {
+        "C": {
+          "eqm": 0.008467397837124361,
+          "perditaP": 0.0021168494592810902,
+          "corrette": 14,
+          "errate": 11,
+          "pari": 4
+        },
+        "P": {
+          "eqm": 0.008490739711417075,
+          "perditaP": 0.002122684927854269,
+          "corrette": 14,
+          "errate": 15,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.00938101714487057,
+          "perditaP": 0.0023452542862176426,
+          "corrette": 14,
+          "errate": 15,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -0.000023341874292714254,
+          "correzioni": 1,
+          "regressioni": 2,
+          "saldo": -1,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 12,
+              "pari": 0,
+              "errata": 2
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 3
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 10
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0009136193077462097,
+          "correzioni": 2,
+          "regressioni": 4,
+          "saldo": -2,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 10,
+              "pari": 0,
+              "errata": 4
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 9
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0008902774334534954,
+          "correzioni": 3,
+          "regressioni": 3,
+          "saldo": 0,
+          "daPari": 0,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 11,
+              "pari": 0,
+              "errata": 3
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 12
+            }
+          }
+        }
+      }
+    },
+    "italiangame": {
+      "n": 196,
+      "ordinate": 31,
+      "metodi": {
+        "C": {
+          "eqm": 0.011382859647961707,
+          "perditaP": 0.002845714911990427,
+          "corrette": 8,
+          "errate": 15,
+          "pari": 8
+        },
+        "P": {
+          "eqm": 0.010712570442880489,
+          "perditaP": 0.002678142610720122,
+          "corrette": 13,
+          "errate": 17,
+          "pari": 1
+        },
+        "V": {
+          "eqm": 0.01170387286734209,
+          "perditaP": 0.0029259682168355223,
+          "corrette": 11,
+          "errate": 19,
+          "pari": 1
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": 0.0006702892050812186,
+          "correzioni": 2,
+          "regressioni": 1,
+          "saldo": 1,
+          "daPari": 8,
+          "aPari": 1,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 7,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 4
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 1,
+              "errata": 12
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0003210132193803821,
+          "correzioni": 3,
+          "regressioni": 2,
+          "saldo": 1,
+          "daPari": 7,
+          "aPari": 0,
+          "ancoraPari": 1,
+          "matrice": {
+            "corretta": {
+              "corretta": 6,
+              "pari": 0,
+              "errata": 2
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 1,
+              "errata": 5
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 12
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0009913024244616007,
+          "correzioni": 4,
+          "regressioni": 2,
+          "saldo": 2,
+          "daPari": 1,
+          "aPari": 1,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 8,
+              "pari": 1,
+              "errata": 2
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 15
+            }
+          }
+        }
+      }
+    },
+    "englishopening": {
+      "n": 244,
+      "ordinate": 22,
+      "metodi": {
+        "C": {
+          "eqm": 0.008502103900497644,
+          "perditaP": 0.002125525975124411,
+          "corrette": 10,
+          "errate": 7,
+          "pari": 5
+        },
+        "P": {
+          "eqm": 0.008694304721578623,
+          "perditaP": 0.002173576180394656,
+          "corrette": 10,
+          "errate": 12,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.009197882128238813,
+          "perditaP": 0.0022994705320597032,
+          "corrette": 13,
+          "errate": 9,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -0.00019220082108097926,
+          "correzioni": 1,
+          "regressioni": 3,
+          "saldo": -2,
+          "daPari": 5,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 7,
+              "pari": 0,
+              "errata": 3
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 3
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.000695778227741169,
+          "correzioni": 2,
+          "regressioni": 0,
+          "saldo": 2,
+          "daPari": 5,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 10,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 4
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0005035774066601897,
+          "correzioni": 3,
+          "regressioni": 6,
+          "saldo": -3,
+          "daPari": 0,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 7,
+              "pari": 0,
+              "errata": 6
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        }
+      }
+    }
+  },
+  "blocchi": {
+    "D1": {
+      "n": 128,
+      "ordinate": 14,
+      "metodi": {
+        "C": {
+          "eqm": 0.005178422286673278,
+          "perditaP": 0.0012946055716683196,
+          "corrette": 4,
+          "errate": 6,
+          "pari": 4
+        },
+        "P": {
+          "eqm": 0.005179232592289668,
+          "perditaP": 0.001294808148072417,
+          "corrette": 7,
+          "errate": 7,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.007001450358567888,
+          "perditaP": 0.001750362589641972,
+          "corrette": 6,
+          "errate": 7,
+          "pari": 1
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -8.103056163893604e-7,
+          "correzioni": 1,
+          "regressioni": 0,
+          "saldo": 1,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.00182302807189461,
+          "correzioni": 1,
+          "regressioni": 0,
+          "saldo": 1,
+          "daPari": 3,
+          "aPari": 0,
+          "ancoraPari": 1,
+          "matrice": {
+            "corretta": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 1,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0018222177662782207,
+          "correzioni": 1,
+          "regressioni": 1,
+          "saldo": 0,
+          "daPari": 1,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 5,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        }
+      }
+    },
+    "D2": {
+      "n": 142,
+      "ordinate": 21,
+      "metodi": {
+        "C": {
+          "eqm": 0.005090446008487461,
+          "perditaP": 0.0012726115021218652,
+          "corrette": 10,
+          "errate": 8,
+          "pari": 3
+        },
+        "P": {
+          "eqm": 0.005002167633659892,
+          "perditaP": 0.001250541908414973,
+          "corrette": 8,
+          "errate": 13,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.005017556398312279,
+          "perditaP": 0.0012543890995780698,
+          "corrette": 12,
+          "errate": 8,
+          "pari": 1
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": 0.00008827837482756895,
+          "correzioni": 0,
+          "regressioni": 3,
+          "saldo": -3,
+          "daPari": 3,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 7,
+              "pari": 0,
+              "errata": 3
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 8
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": 0.00007288961017518168,
+          "correzioni": 3,
+          "regressioni": 1,
+          "saldo": 2,
+          "daPari": 2,
+          "aPari": 0,
+          "ancoraPari": 1,
+          "matrice": {
+            "corretta": {
+              "corretta": 9,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 1,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.000015388764652387275,
+          "correzioni": 2,
+          "regressioni": 6,
+          "saldo": -4,
+          "daPari": 1,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 6,
+              "pari": 0,
+              "errata": 6
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 1
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        }
+      }
+    },
+    "D3": {
+      "n": 127,
+      "ordinate": 14,
+      "metodi": {
+        "C": {
+          "eqm": 0.015082848962179273,
+          "perditaP": 0.0037707122405448183,
+          "corrette": 6,
+          "errate": 6,
+          "pari": 2
+        },
+        "P": {
+          "eqm": 0.014530022897920289,
+          "perditaP": 0.003632505724480072,
+          "corrette": 9,
+          "errate": 4,
+          "pari": 1
+        },
+        "V": {
+          "eqm": 0.015391868301826497,
+          "perditaP": 0.0038479670754566243,
+          "corrette": 8,
+          "errate": 6,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": 0.0005528260642589846,
+          "correzioni": 2,
+          "regressioni": 0,
+          "saldo": 2,
+          "daPari": 2,
+          "aPari": 1,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 6,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 1
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 1,
+              "errata": 3
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0003090193396472242,
+          "correzioni": 1,
+          "regressioni": 1,
+          "saldo": 0,
+          "daPari": 2,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 5,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0008618454039062088,
+          "correzioni": 3,
+          "regressioni": 1,
+          "saldo": 2,
+          "daPari": 0,
+          "aPari": 1,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 6,
+              "pari": 1,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 3
+            }
+          }
+        }
+      }
+    },
+    "D4": {
+      "n": 81,
+      "ordinate": 12,
+      "metodi": {
+        "C": {
+          "eqm": 0.004762866258682428,
+          "perditaP": 0.001190716564670607,
+          "corrette": 3,
+          "errate": 6,
+          "pari": 3
+        },
+        "P": {
+          "eqm": 0.005565227647279524,
+          "perditaP": 0.001391306911819881,
+          "corrette": 3,
+          "errate": 9,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.0066144616454497365,
+          "perditaP": 0.0016536154113624341,
+          "corrette": 6,
+          "errate": 6,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -0.000802361388597096,
+          "correzioni": 0,
+          "regressioni": 2,
+          "saldo": -2,
+          "daPari": 3,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 2
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 1
+            },
+            "errata": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0018515953867673084,
+          "correzioni": 4,
+          "regressioni": 2,
+          "saldo": 2,
+          "daPari": 3,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 2
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 2
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0010492339981702124,
+          "correzioni": 1,
+          "regressioni": 4,
+          "saldo": -3,
+          "daPari": 0,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 4
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        }
+      }
+    },
+    "D5": {
+      "n": 110,
+      "ordinate": 17,
+      "metodi": {
+        "C": {
+          "eqm": 0.012247313193427239,
+          "perditaP": 0.0030618282983568097,
+          "corrette": 8,
+          "errate": 6,
+          "pari": 3
+        },
+        "P": {
+          "eqm": 0.012017873566657204,
+          "perditaP": 0.003004468391664301,
+          "corrette": 8,
+          "errate": 9,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.013430135858881462,
+          "perditaP": 0.0033575339647203654,
+          "corrette": 9,
+          "errate": 8,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": 0.00022943962677003486,
+          "correzioni": 0,
+          "regressioni": 1,
+          "saldo": -1,
+          "daPari": 3,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 7,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.001182822665454223,
+          "correzioni": 1,
+          "regressioni": 1,
+          "saldo": 0,
+          "daPari": 3,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 7,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0014122622922242579,
+          "correzioni": 0,
+          "regressioni": 1,
+          "saldo": -1,
+          "daPari": 0,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 8,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 8
+            }
+          }
+        }
+      }
+    },
+    "D6": {
+      "n": 77,
+      "ordinate": 13,
+      "metodi": {
+        "C": {
+          "eqm": 0.01073093974920954,
+          "perditaP": 0.002682734937302385,
+          "corrette": 5,
+          "errate": 4,
+          "pari": 4
+        },
+        "P": {
+          "eqm": 0.010731766959245383,
+          "perditaP": 0.0026829417398113458,
+          "corrette": 6,
+          "errate": 7,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.01205350836676235,
+          "perditaP": 0.0030133770916905877,
+          "corrette": 5,
+          "errate": 8,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -8.27210035843004e-7,
+          "correzioni": 1,
+          "regressioni": 0,
+          "saldo": 1,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 5,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 4
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 3
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0013225686175528106,
+          "correzioni": 0,
+          "regressioni": 1,
+          "saldo": -1,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 3
+            },
+            "errata": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 4
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0013217414075169676,
+          "correzioni": 2,
+          "regressioni": 1,
+          "saldo": 1,
+          "daPari": 0,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 6
+            }
+          }
+        }
+      }
+    },
+    "R6": {
+      "n": 151,
+      "ordinate": 15,
+      "metodi": {
+        "C": {
+          "eqm": 0.012664881729399778,
+          "perditaP": 0.0031662204323499444,
+          "corrette": 6,
+          "errate": 5,
+          "pari": 4
+        },
+        "P": {
+          "eqm": 0.012537672628538641,
+          "perditaP": 0.0031344181571346602,
+          "corrette": 9,
+          "errate": 6,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.012487337746459,
+          "perditaP": 0.00312183443661475,
+          "corrette": 7,
+          "errate": 8,
+          "pari": 0
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": 0.0001272091008611368,
+          "correzioni": 1,
+          "regressioni": 0,
+          "saldo": 1,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 6,
+              "pari": 0,
+              "errata": 0
+            },
+            "pari": {
+              "corretta": 2,
+              "pari": 0,
+              "errata": 2
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 4
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": 0.00017754398294077788,
+          "correzioni": 1,
+          "regressioni": 1,
+          "saldo": 0,
+          "daPari": 4,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 5,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 3
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 4
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": -0.00005033488207964107,
+          "correzioni": 3,
+          "regressioni": 1,
+          "saldo": 2,
+          "daPari": 0,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 6,
+              "pari": 0,
+              "errata": 1
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "tratto": {
+    "w": {
+      "n": 424,
+      "ordinate": 58,
+      "metodi": {
+        "C": {
+          "eqm": 0.010411395813054662,
+          "perditaP": 0.0026028489532636655,
+          "corrette": 20,
+          "errate": 26,
+          "pari": 12
+        },
+        "P": {
+          "eqm": 0.010456148351448504,
+          "perditaP": 0.002614037087862126,
+          "corrette": 27,
+          "errate": 30,
+          "pari": 1
+        },
+        "V": {
+          "eqm": 0.011240394115016636,
+          "perditaP": 0.002810098528754159,
+          "corrette": 28,
+          "errate": 29,
+          "pari": 1
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": -0.000044752538393841995,
+          "correzioni": 4,
+          "regressioni": 2,
+          "saldo": 2,
+          "daPari": 12,
+          "aPari": 1,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 18,
+              "pari": 0,
+              "errata": 2
+            },
+            "pari": {
+              "corretta": 5,
+              "pari": 0,
+              "errata": 7
+            },
+            "errata": {
+              "corretta": 4,
+              "pari": 1,
+              "errata": 21
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0008289983019619737,
+          "correzioni": 8,
+          "regressioni": 3,
+          "saldo": 5,
+          "daPari": 11,
+          "aPari": 0,
+          "ancoraPari": 1,
+          "matrice": {
+            "corretta": {
+              "corretta": 17,
+              "pari": 0,
+              "errata": 3
+            },
+            "pari": {
+              "corretta": 3,
+              "pari": 1,
+              "errata": 8
+            },
+            "errata": {
+              "corretta": 8,
+              "pari": 0,
+              "errata": 18
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0007842457635681317,
+          "correzioni": 8,
+          "regressioni": 8,
+          "saldo": 0,
+          "daPari": 1,
+          "aPari": 1,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 19,
+              "pari": 1,
+              "errata": 8
+            },
+            "pari": {
+              "corretta": 0,
+              "pari": 0,
+              "errata": 1
+            },
+            "errata": {
+              "corretta": 8,
+              "pari": 0,
+              "errata": 21
+            }
+          }
+        }
+      }
+    },
+    "b": {
+      "n": 392,
+      "ordinate": 48,
+      "metodi": {
+        "C": {
+          "eqm": 0.008567468110764715,
+          "perditaP": 0.0021418670276911788,
+          "corrette": 22,
+          "errate": 15,
+          "pari": 11
+        },
+        "P": {
+          "eqm": 0.008360815656499106,
+          "perditaP": 0.0020902039141247764,
+          "corrette": 23,
+          "errate": 25,
+          "pari": 0
+        },
+        "V": {
+          "eqm": 0.00924569720851108,
+          "perditaP": 0.00231142430212777,
+          "corrette": 25,
+          "errate": 22,
+          "pari": 1
+        }
+      },
+      "confronti": {
+        "P-C": {
+          "riduzione": 0.00020665245426560938,
+          "correzioni": 1,
+          "regressioni": 4,
+          "saldo": -3,
+          "daPari": 11,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 18,
+              "pari": 0,
+              "errata": 4
+            },
+            "pari": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 7
+            },
+            "errata": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 14
+            }
+          }
+        },
+        "V-C": {
+          "riduzione": -0.0006782290977463655,
+          "correzioni": 3,
+          "regressioni": 4,
+          "saldo": -1,
+          "daPari": 10,
+          "aPari": 0,
+          "ancoraPari": 1,
+          "matrice": {
+            "corretta": {
+              "corretta": 18,
+              "pari": 0,
+              "errata": 4
+            },
+            "pari": {
+              "corretta": 4,
+              "pari": 1,
+              "errata": 6
+            },
+            "errata": {
+              "corretta": 3,
+              "pari": 0,
+              "errata": 12
+            }
+          }
+        },
+        "P-V": {
+          "riduzione": 0.0008848815520119749,
+          "correzioni": 4,
+          "regressioni": 7,
+          "saldo": -3,
+          "daPari": 1,
+          "aPari": 0,
+          "ancoraPari": 0,
+          "matrice": {
+            "corretta": {
+              "corretta": 18,
+              "pari": 0,
+              "errata": 7
+            },
+            "pari": {
+              "corretta": 1,
+              "pari": 0,
+              "errata": 0
+            },
+            "errata": {
+              "corretta": 4,
+              "pari": 0,
+              "errata": 18
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "contesto": {
+    "impronta": "59acd92a03e930433b8a8575d2004409f3caad6cb95c63f64c33eeb2f180b0b5",
+    "calendario": "d4612103261f5b427a006edfeeadf84cbb42b65a8635e55821ea15e25e452e6b",
+    "numero": 240,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "eseguibili": {
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "A": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+    "strategie": {
+      "C": "C",
+      "A": "A",
+      "ER11": [
+        "donne",
+        1,
+        "A",
+        "C"
+      ],
+      "ER12": [
+        "credito",
+        262143,
+        [
+          "pedoni",
+          14,
+          "C",
+          "S"
+        ],
+        "S"
+      ],
+      "ER13": [
+        "credito",
+        0,
+        [
+          "pedoni",
+          6,
+          "C",
+          "A"
+        ],
+        "C"
+      ],
+      "ER14": [
+        "credito",
+        0,
+        "C",
+        "A"
+      ]
+    },
+    "interprete": "2aac6c8567297b11788a3d67f08d41a26cd46a11ccfcdfd4d3ff136080702101"
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 228,
+  "riusi": 8908,
+  "ricerche": 18311,
+  "partite": 240,
+  "turni": 27219,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "A / C": 48,
+    "C / ER11": 48,
+    "C / ER12": 48,
+    "C / ER13": 48,
+    "C / ER14": 48
+  },
+  "nsDodici": 221633000800,
+  "nsFinestra": 437159011400,
+  "finestreNulle": 0,
+  "intervalloFineInizioNs": {
+    "osservazioni": 228,
+    "mediana": 31695300,
+    "massimo": 93459500
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "fase": "torneo completo",
+  "impronta": "ac1c1723f62d35685cd019498e532d2cb54208ebc939ccccc6a8b5fab44c7d38",
+  "modello": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+  "candidato": true,
+  "anomalie": 0,
+  "C": {
+    "n": 96,
+    "vinte": 42,
+    "patte": 23,
+    "perse": 31,
+    "punti": 53.5,
+    "percentuale": 55.729166666666664,
+    "ic": [
+      48.4375,
+      64.0625
+    ],
+    "pareggioPossibile": true,
+    "bianco": {
+      "n": 48,
+      "vinte": 25,
+      "patte": 14,
+      "perse": 9,
+      "punti": 32,
+      "percentuale": 66.66666666666667
+    },
+    "nero": {
+      "n": 48,
+      "vinte": 17,
+      "patte": 9,
+      "perse": 22,
+      "punti": 21.5,
+      "percentuale": 44.791666666666664
+    },
+    "uso": {
+      "A": {
+        "turni": 5408,
+        "nodi": 1377438572,
+        "senzaPunto": 521,
+        "arresti": 3337,
+        "ordinari": 631,
+        "estensioni": 1440,
+        "oltreQuota": 1440,
+        "risparmi": 417723540,
+        "reinvestiti": 377487360,
+        "creditoInutilizzato": 40236180,
+        "diversoDaH": 1465,
+        "decisioni": [
+          [
+            2755,
+            292,
+            290
+          ],
+          [
+            108,
+            521,
+            2
+          ],
+          [
+            773,
+            0,
+            667
+          ]
+        ],
+        "nodiPerTurno": 254703.8779585799,
+        "percentualeDiversaH": 27.089497041420117,
+        "percentualeDiversaAlPunto": 29.977491303458155
+      },
+      "C": {
+        "turni": 5402,
+        "nodi": 1416101888,
+        "senzaPunto": 509,
+        "arresti": 0,
+        "ordinari": 5402,
+        "estensioni": 0,
+        "oltreQuota": 0,
+        "risparmi": 0,
+        "reinvestiti": 0,
+        "creditoInutilizzato": 0,
+        "diversoDaH": 3658,
+        "decisioni": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3658,
+            1744,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "nodiPerTurno": 262144,
+        "percentualeDiversaH": 67.7156608663458,
+        "percentualeDiversaAlPunto": 74.75986102595544
+      }
+    }
+  },
+  "H": {
+    "n": 96,
+    "vinte": 42,
+    "patte": 14,
+    "perse": 40,
+    "punti": 49,
+    "percentuale": 51.041666666666664,
+    "ic": [
+      45.3125,
+      57.291666666666664
+    ],
+    "pareggioPossibile": true,
+    "bianco": {
+      "n": 48,
+      "vinte": 26,
+      "patte": 9,
+      "perse": 13,
+      "punti": 30.5,
+      "percentuale": 63.541666666666664
+    },
+    "nero": {
+      "n": 48,
+      "vinte": 16,
+      "patte": 5,
+      "perse": 27,
+      "punti": 18.5,
+      "percentuale": 38.541666666666664
+    },
+    "uso": {
+      "A": {
+        "turni": 5435,
+        "nodi": 1385125805,
+        "senzaPunto": 545,
+        "arresti": 3343,
+        "ordinari": 650,
+        "estensioni": 1442,
+        "oltreQuota": 1442,
+        "risparmi": 417638483,
+        "reinvestiti": 378011648,
+        "creditoInutilizzato": 39626835,
+        "diversoDaH": 1532,
+        "decisioni": [
+          [
+            2730,
+            328,
+            285
+          ],
+          [
+            103,
+            545,
+            2
+          ],
+          [
+            814,
+            0,
+            628
+          ]
+        ],
+        "nodiPerTurno": 254852.9540018399,
+        "percentualeDiversaH": 28.187672493100276,
+        "percentualeDiversaAlPunto": 31.32924335378323
+      },
+      "H": {
+        "turni": 5432,
+        "nodi": 1174015199,
+        "senzaPunto": 528,
+        "arresti": 3686,
+        "ordinari": 789,
+        "estensioni": 957,
+        "oltreQuota": 957,
+        "risparmi": 500822817,
+        "reinvestiti": 250871808,
+        "creditoInutilizzato": 249951009,
+        "diversoDaH": 0,
+        "decisioni": [
+          [
+            3686,
+            0,
+            0
+          ],
+          [
+            0,
+            789,
+            0
+          ],
+          [
+            0,
+            0,
+            957
+          ]
+        ],
+        "nodiPerTurno": 216129.4548969072,
+        "percentualeDiversaH": 0,
+        "percentualeDiversaAlPunto": 0
+      }
+    }
+  },
+  "perFamiglia": [
+    {
+      "famiglia": "amaropening",
+      "C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 4,
+        "perse": 2,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "H": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      }
+    },
+    {
+      "famiglia": "amazonattack",
+      "C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 1,
+        "perse": 5,
+        "punti": 2.5,
+        "percentuale": 31.25
+      },
+      "H": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 5,
+        "punti": 3,
+        "percentuale": 37.5
+      }
+    },
+    {
+      "famiglia": "anderssensopening",
+      "C": {
+        "n": 8,
+        "vinte": 6,
+        "patte": 1,
+        "perse": 1,
+        "punti": 6.5,
+        "percentuale": 81.25
+      },
+      "H": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 1,
+        "punti": 6,
+        "percentuale": 75
+      }
+    },
+    {
+      "famiglia": "blumenfeldcountergambit",
+      "C": {
+        "n": 8,
+        "vinte": 6,
+        "patte": 1,
+        "perse": 1,
+        "punti": 6.5,
+        "percentuale": 81.25
+      },
+      "H": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      }
+    },
+    {
+      "famiglia": "carrdefense",
+      "C": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "H": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      }
+    },
+    {
+      "famiglia": "clemenzopening",
+      "C": {
+        "n": 8,
+        "vinte": 1,
+        "patte": 5,
+        "perse": 2,
+        "punti": 3.5,
+        "percentuale": 43.75
+      },
+      "H": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 4,
+        "perse": 2,
+        "punti": 4,
+        "percentuale": 50
+      }
+    },
+    {
+      "famiglia": "collesystem",
+      "C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 2,
+        "perse": 2,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "H": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 1,
+        "perse": 4,
+        "punti": 3.5,
+        "percentuale": 43.75
+      }
+    },
+    {
+      "famiglia": "goldsmithdefense",
+      "C": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 3,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "H": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 3,
+        "perse": 3,
+        "punti": 3.5,
+        "percentuale": 43.75
+      }
+    },
+    {
+      "famiglia": "hippopotamusdefense",
+      "C": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      },
+      "H": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      }
+    },
+    {
+      "famiglia": "miesesopening",
+      "C": {
+        "n": 8,
+        "vinte": 2,
+        "patte": 4,
+        "perse": 2,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "H": {
+        "n": 8,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 3,
+        "punti": 5,
+        "percentuale": 62.5
+      }
+    },
+    {
+      "famiglia": "sodiumattack",
+      "C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 3,
+        "punti": 4.5,
+        "percentuale": 56.25
+      },
+      "H": {
+        "n": 8,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 5,
+        "punti": 3,
+        "percentuale": 37.5
+      }
+    },
+    {
+      "famiglia": "stgeorgedefense",
+      "C": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      },
+      "H": {
+        "n": 8,
+        "vinte": 4,
+        "patte": 0,
+        "perse": 4,
+        "punti": 4,
+        "percentuale": 50
+      }
+    }
+  ],
+  "seme": 13044,
+  "repliche": 10000,
+  "ranghi": [
+    250,
+    9750
+  ],
+  "uso": {
+    "A": {
+      "turni": 10843,
+      "nodi": 2762564377,
+      "senzaPunto": 1066,
+      "arresti": 6680,
+      "ordinari": 1281,
+      "estensioni": 2882,
+      "oltreQuota": 2882,
+      "risparmi": 835362023,
+      "reinvestiti": 755499008,
+      "creditoInutilizzato": 79863015,
+      "diversoDaH": 2997,
+      "decisioni": [
+        [
+          5485,
+          620,
+          575
+        ],
+        [
+          211,
+          1066,
+          4
+        ],
+        [
+          1587,
+          0,
+          1295
+        ]
+      ],
+      "nodiPerTurno": 254778.60158627687,
+      "percentualeDiversaH": 27.639952042792586,
+      "percentualeDiversaAlPunto": 30.653574716170606
+    },
+    "C": {
+      "turni": 5402,
+      "nodi": 1416101888,
+      "senzaPunto": 509,
+      "arresti": 0,
+      "ordinari": 5402,
+      "estensioni": 0,
+      "oltreQuota": 0,
+      "risparmi": 0,
+      "reinvestiti": 0,
+      "creditoInutilizzato": 0,
+      "diversoDaH": 3658,
+      "decisioni": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3658,
+          1744,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "nodiPerTurno": 262144,
+      "percentualeDiversaH": 67.7156608663458,
+      "percentualeDiversaAlPunto": 74.75986102595544
+    },
+    "H": {
+      "turni": 5432,
+      "nodi": 1174015199,
+      "senzaPunto": 528,
+      "arresti": 3686,
+      "ordinari": 789,
+      "estensioni": 957,
+      "oltreQuota": 957,
+      "risparmi": 500822817,
+      "reinvestiti": 250871808,
+      "creditoInutilizzato": 249951009,
+      "diversoDaH": 0,
+      "decisioni": [
+        [
+          3686,
+          0,
+          0
+        ],
+        [
+          0,
+          789,
+          0
+        ],
+        [
+          0,
+          0,
+          957
+        ]
+      ],
+      "nodiPerTurno": 216129.4548969072,
+      "percentualeDiversaH": 0,
+      "percentualeDiversaAlPunto": 0
+    }
+  },
+  "esempi": {
+    "vittoria": {
+      "priorita": 3,
+      "id": 1,
+      "famiglia": "blumenfeldcountergambit",
+      "bianco": "A",
+      "nero": "C",
+      "result": "1-0",
+      "ply": 63,
+      "creditoPrima": 737311,
+      "creditoDopo": 475167,
+      "nodi": 524288,
+      "extra": 262144,
+      "fonti": [
+        {
+          "ply": 45,
+          "mossa": "d1c1",
+          "risparmio": 137753,
+          "usati": 22368
+        },
+        {
+          "ply": 47,
+          "mossa": "h3g4",
+          "risparmio": 168669,
+          "usati": 168669
+        },
+        {
+          "ply": 49,
+          "mossa": "d2f3",
+          "risparmio": 143735,
+          "usati": 71107
+        }
+      ],
+      "punto": {
+        "d": 5,
+        "n": 67497,
+        "mossa": "g2h3"
+      },
+      "ordinaria": {
+        "d": 5,
+        "n": 67497,
+        "mossa": "g2h3"
+      },
+      "ultima": {
+        "d": 6,
+        "n": 405030,
+        "mossa": "b7a7"
+      },
+      "cambio": true,
+      "diversaH": true,
+      "h": 0
+    },
+    "sconfitta": {
+      "priorita": 3,
+      "id": 20,
+      "famiglia": "miesesopening",
+      "bianco": "H",
+      "nero": "A",
+      "result": "1-0",
+      "ply": 110,
+      "creditoPrima": 691528,
+      "creditoDopo": 429384,
+      "nodi": 524288,
+      "extra": 262144,
+      "fonti": [
+        {
+          "ply": 94,
+          "mossa": "a5b4",
+          "risparmio": 194881,
+          "usati": 185837
+        },
+        {
+          "ply": 96,
+          "mossa": "d7e6",
+          "risparmio": 92913,
+          "usati": 76307
+        }
+      ],
+      "punto": {
+        "d": 7,
+        "n": 225894,
+        "mossa": "c4d4"
+      },
+      "ordinaria": {
+        "d": 7,
+        "n": 225894,
+        "mossa": "c4d4"
+      },
+      "ultima": {
+        "d": 8,
+        "n": 476469,
+        "mossa": "c4c2"
+      },
+      "cambio": true,
+      "diversaH": true,
+      "h": 0
+    },
+    "patta": {
+      "priorita": 3,
+      "id": 3,
+      "famiglia": "blumenfeldcountergambit",
+      "bianco": "A",
+      "nero": "H",
+      "result": "1/2-1/2",
+      "ply": 63,
+      "creditoPrima": 737311,
+      "creditoDopo": 475167,
+      "nodi": 524288,
+      "extra": 262144,
+      "fonti": [
+        {
+          "ply": 45,
+          "mossa": "d1c1",
+          "risparmio": 137753,
+          "usati": 22368
+        },
+        {
+          "ply": 47,
+          "mossa": "h3g4",
+          "risparmio": 168669,
+          "usati": 168669
+        },
+        {
+          "ply": 49,
+          "mossa": "d2f3",
+          "risparmio": 143735,
+          "usati": 71107
+        }
+      ],
+      "punto": {
+        "d": 5,
+        "n": 67497,
+        "mossa": "g2h3"
+      },
+      "ordinaria": {
+        "d": 5,
+        "n": 67497,
+        "mossa": "g2h3"
+      },
+      "ultima": {
+        "d": 6,
+        "n": 405030,
+        "mossa": "b7a7"
+      },
+      "cambio": true,
+      "diversaH": true,
+      "h": 0
+    }
+  }
+}

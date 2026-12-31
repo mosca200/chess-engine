@@ -1,0 +1,619 @@
+{
+  "partite": 768,
+  "radici": 168,
+  "turni": 91845,
+  "nodi": 24063292113,
+  "fasi": {
+    "studio1": {
+      "partite": 48,
+      "turni": 5172,
+      "nodi": 1355808768,
+      "limiti": [],
+      "ricambi": 36,
+      "picco": 12,
+      "massimo": 12,
+      "nsDodici": 16441910200,
+      "esiti": {
+        "matto": 37,
+        "materiale insufficiente": 5,
+        "reclamo per triplice ripetizione": 5,
+        "reclamo per 50 mosse": 1
+      },
+      "punteggi": {
+        "Bianco": {
+          "n": 48,
+          "vinte": 23,
+          "patte": 11,
+          "perse": 14,
+          "punti": 28.5,
+          "percentuale": 59.375
+        }
+      }
+    },
+    "verifica1": {
+      "partite": 96,
+      "turni": 10560,
+      "nodi": 2766520135,
+      "limiti": [
+        {
+          "id": 12,
+          "ply": 299,
+          "nodi": 3570
+        },
+        {
+          "id": 17,
+          "ply": 228,
+          "nodi": 5103
+        },
+        {
+          "id": 27,
+          "ply": 299,
+          "nodi": 46570
+        },
+        {
+          "id": 27,
+          "ply": 300,
+          "nodi": 47931
+        },
+        {
+          "id": 27,
+          "ply": 301,
+          "nodi": 5709
+        },
+        {
+          "id": 27,
+          "ply": 302,
+          "nodi": 3456
+        },
+        {
+          "id": 59,
+          "ply": 201,
+          "nodi": 2164
+        }
+      ],
+      "ricambi": 84,
+      "picco": 12,
+      "massimo": 12,
+      "nsDodici": 16625862300,
+      "esiti": {
+        "matto": 80,
+        "reclamo per triplice ripetizione": 7,
+        "reclamo per 50 mosse": 7,
+        "stallo": 1,
+        "materiale insufficiente": 1
+      },
+      "punteggi": {
+        "A11-C": {
+          "n": 24,
+          "vinte": 10,
+          "patte": 4,
+          "perse": 10,
+          "punti": 12,
+          "percentuale": 50
+        },
+        "R11-C": {
+          "n": 24,
+          "vinte": 6,
+          "patte": 2,
+          "perse": 16,
+          "punti": 7,
+          "percentuale": 29.166666666666668
+        },
+        "A12-C": {
+          "n": 24,
+          "vinte": 5,
+          "patte": 5,
+          "perse": 14,
+          "punti": 7.5,
+          "percentuale": 31.25
+        },
+        "R12-C": {
+          "n": 24,
+          "vinte": 7,
+          "patte": 5,
+          "perse": 12,
+          "punti": 9.5,
+          "percentuale": 39.583333333333336
+        }
+      }
+    },
+    "studio2": {
+      "partite": 48,
+      "turni": 5947,
+      "nodi": 1557847561,
+      "limiti": [
+        {
+          "id": 12,
+          "ply": 254,
+          "nodi": 4332
+        },
+        {
+          "id": 46,
+          "ply": 279,
+          "nodi": 88373
+        },
+        {
+          "id": 46,
+          "ply": 280,
+          "nodi": 87427
+        },
+        {
+          "id": 46,
+          "ply": 281,
+          "nodi": 3940
+        },
+        {
+          "id": 46,
+          "ply": 282,
+          "nodi": 3841
+        }
+      ],
+      "ricambi": 36,
+      "picco": 12,
+      "massimo": 12,
+      "nsDodici": 67510343600,
+      "esiti": {
+        "matto": 37,
+        "materiale insufficiente": 5,
+        "reclamo per triplice ripetizione": 5,
+        "reclamo per 50 mosse": 1
+      },
+      "punteggi": {
+        "Bianco": {
+          "n": 48,
+          "vinte": 23,
+          "patte": 11,
+          "perse": 14,
+          "punti": 28.5,
+          "percentuale": 59.375
+        }
+      }
+    },
+    "verifica2": {
+      "partite": 96,
+      "turni": 10941,
+      "nodi": 2865896649,
+      "limiti": [
+        {
+          "id": 18,
+          "ply": 224,
+          "nodi": 5485
+        },
+        {
+          "id": 28,
+          "ply": 236,
+          "nodi": 4720
+        },
+        {
+          "id": 51,
+          "ply": 230,
+          "nodi": 4086
+        },
+        {
+          "id": 63,
+          "ply": 241,
+          "nodi": 4592
+        },
+        {
+          "id": 79,
+          "ply": 276,
+          "nodi": 14024
+        },
+        {
+          "id": 79,
+          "ply": 277,
+          "nodi": 4339
+        },
+        {
+          "id": 85,
+          "ply": 241,
+          "nodi": 57366
+        },
+        {
+          "id": 85,
+          "ply": 242,
+          "nodi": 40517
+        },
+        {
+          "id": 85,
+          "ply": 243,
+          "nodi": 3312
+        }
+      ],
+      "ricambi": 84,
+      "picco": 12,
+      "massimo": 12,
+      "nsDodici": 139217240400,
+      "esiti": {
+        "matto": 84,
+        "materiale insufficiente": 2,
+        "reclamo per 50 mosse": 7,
+        "reclamo per triplice ripetizione": 3
+      },
+      "punteggi": {
+        "A21-G1": {
+          "n": 24,
+          "vinte": 10,
+          "patte": 3,
+          "perse": 11,
+          "punti": 11.5,
+          "percentuale": 47.916666666666664
+        },
+        "R21-G1": {
+          "n": 24,
+          "vinte": 12,
+          "patte": 3,
+          "perse": 9,
+          "punti": 13.5,
+          "percentuale": 56.25
+        },
+        "A22-G1": {
+          "n": 24,
+          "vinte": 10,
+          "patte": 3,
+          "perse": 11,
+          "punti": 11.5,
+          "percentuale": 47.916666666666664
+        },
+        "R22-G1": {
+          "n": 24,
+          "vinte": 10,
+          "patte": 3,
+          "perse": 11,
+          "punti": 11.5,
+          "percentuale": 47.916666666666664
+        }
+      }
+    },
+    "finale": {
+      "partite": 480,
+      "turni": 59225,
+      "nodi": 15517219000,
+      "limiti": [
+        {
+          "id": 35,
+          "ply": 236,
+          "nodi": 218363
+        },
+        {
+          "id": 35,
+          "ply": 237,
+          "nodi": 30960
+        },
+        {
+          "id": 35,
+          "ply": 238,
+          "nodi": 19334
+        },
+        {
+          "id": 35,
+          "ply": 239,
+          "nodi": 3569
+        },
+        {
+          "id": 42,
+          "ply": 299,
+          "nodi": 4461
+        },
+        {
+          "id": 44,
+          "ply": 227,
+          "nodi": 5108
+        },
+        {
+          "id": 49,
+          "ply": 382,
+          "nodi": 76353
+        },
+        {
+          "id": 49,
+          "ply": 383,
+          "nodi": 13022
+        },
+        {
+          "id": 49,
+          "ply": 384,
+          "nodi": 5362
+        },
+        {
+          "id": 52,
+          "ply": 195,
+          "nodi": 240412
+        },
+        {
+          "id": 52,
+          "ply": 196,
+          "nodi": 32802
+        },
+        {
+          "id": 52,
+          "ply": 197,
+          "nodi": 20970
+        },
+        {
+          "id": 52,
+          "ply": 198,
+          "nodi": 3444
+        },
+        {
+          "id": 53,
+          "ply": 311,
+          "nodi": 14021
+        },
+        {
+          "id": 53,
+          "ply": 312,
+          "nodi": 4338
+        },
+        {
+          "id": 164,
+          "ply": 286,
+          "nodi": 3941
+        },
+        {
+          "id": 199,
+          "ply": 257,
+          "nodi": 3309
+        },
+        {
+          "id": 209,
+          "ply": 228,
+          "nodi": 2927
+        },
+        {
+          "id": 287,
+          "ply": 315,
+          "nodi": 9608
+        },
+        {
+          "id": 287,
+          "ply": 316,
+          "nodi": 5103
+        },
+        {
+          "id": 314,
+          "ply": 267,
+          "nodi": 4850
+        },
+        {
+          "id": 320,
+          "ply": 317,
+          "nodi": 44333
+        },
+        {
+          "id": 320,
+          "ply": 318,
+          "nodi": 37748
+        },
+        {
+          "id": 320,
+          "ply": 319,
+          "nodi": 1792
+        },
+        {
+          "id": 341,
+          "ply": 212,
+          "nodi": 4463
+        },
+        {
+          "id": 346,
+          "ply": 250,
+          "nodi": 3960
+        },
+        {
+          "id": 379,
+          "ply": 255,
+          "nodi": 4199
+        },
+        {
+          "id": 385,
+          "ply": 256,
+          "nodi": 4717
+        },
+        {
+          "id": 388,
+          "ply": 279,
+          "nodi": 4846
+        },
+        {
+          "id": 403,
+          "ply": 233,
+          "nodi": 4086
+        },
+        {
+          "id": 431,
+          "ply": 228,
+          "nodi": 3309
+        },
+        {
+          "id": 435,
+          "ply": 212,
+          "nodi": 22855
+        },
+        {
+          "id": 435,
+          "ply": 213,
+          "nodi": 6635
+        },
+        {
+          "id": 471,
+          "ply": 299,
+          "nodi": 25828
+        },
+        {
+          "id": 471,
+          "ply": 300,
+          "nodi": 24612
+        }
+      ],
+      "ricambi": 468,
+      "picco": 12,
+      "massimo": 12,
+      "nsDodici": 864346468700,
+      "esiti": {
+        "reclamo per 50 mosse": 28,
+        "matto": 402,
+        "reclamo per triplice ripetizione": 27,
+        "materiale insufficiente": 23
+      },
+      "punteggi": {
+        "G2-C": {
+          "n": 96,
+          "vinte": 34,
+          "patte": 19,
+          "perse": 43,
+          "punti": 43.5,
+          "percentuale": 45.3125,
+          "ic": [
+            39.0625,
+            51.5625
+          ],
+          "pareggio": true,
+          "nonDegenere": true
+        },
+        "G1-C": {
+          "n": 96,
+          "vinte": 30,
+          "patte": 13,
+          "perse": 53,
+          "punti": 36.5,
+          "percentuale": 38.020833333333336,
+          "ic": [
+            28.645833333333332,
+            47.916666666666664
+          ],
+          "pareggio": false,
+          "nonDegenere": true
+        },
+        "G2-G1": {
+          "n": 96,
+          "vinte": 36,
+          "patte": 17,
+          "perse": 43,
+          "punti": 44.5,
+          "percentuale": 46.354166666666664,
+          "ic": [
+            39.583333333333336,
+            52.604166666666664
+          ],
+          "pareggio": true,
+          "nonDegenere": true
+        },
+        "G1-R1": {
+          "n": 96,
+          "vinte": 43,
+          "patte": 9,
+          "perse": 44,
+          "punti": 47.5,
+          "percentuale": 49.479166666666664,
+          "ic": [
+            42.708333333333336,
+            56.770833333333336
+          ],
+          "pareggio": true,
+          "nonDegenere": true
+        },
+        "G2-R2": {
+          "n": 96,
+          "vinte": 33,
+          "patte": 20,
+          "perse": 43,
+          "punti": 43,
+          "percentuale": 44.791666666666664,
+          "ic": [
+            39.0625,
+            50
+          ],
+          "pareggio": true,
+          "nonDegenere": true
+        }
+      }
+    }
+  },
+  "generazioni": [
+    {
+      "padre": "C",
+      "esempiPerRete": 1727,
+      "storie": 352,
+      "figli": 704,
+      "terminali": 0,
+      "nodi": 1476395008,
+      "figliAddebitati": 768,
+      "nodiAddebitati": 1610612736,
+      "autonomo": "A11",
+      "casuale": "R12",
+      "regressione": false
+    },
+    {
+      "padre": "G1",
+      "esempiPerRete": 1712,
+      "storie": 358,
+      "figli": 716,
+      "terminali": 1,
+      "nodi": 1499463680,
+      "figliAddebitati": 768,
+      "nodiAddebitati": 1608515584,
+      "autonomo": "A21",
+      "casuale": "R21",
+      "regressione": true
+    }
+  ],
+  "costo": {
+    "C": {
+      "turni": 60,
+      "nodi": 15728640,
+      "ns": 11402584500,
+      "differenti": 0,
+      "rapporto": 1
+    },
+    "G1": {
+      "turni": 60,
+      "nodi": 15728640,
+      "ns": 10289637400,
+      "differenti": 60,
+      "rapporto": 0.9023951894414814
+    },
+    "G2": {
+      "turni": 60,
+      "nodi": 15728640,
+      "ns": 10264621900,
+      "differenti": 60,
+      "rapporto": 0.9002013447039134
+    },
+    "R1": {
+      "turni": 60,
+      "nodi": 15728640,
+      "ns": 10287188400,
+      "differenti": 60,
+      "rapporto": 0.9021804135720284
+    },
+    "R2": {
+      "turni": 60,
+      "nodi": 15728640,
+      "ns": 10266480100,
+      "differenti": 60,
+      "rapporto": 0.9003643077584735
+    }
+  },
+  "media": {
+    "percentuale": 47.135416666666664,
+    "ic": [
+      42.1875,
+      52.34375
+    ],
+    "pareggio": true,
+    "nonDegenere": true
+  },
+  "condizioni": {
+    "G2-C": false,
+    "G1-C": false,
+    "G2-G1": false,
+    "G1-R1": false,
+    "G2-R2": false
+  },
+  "costoAmmesso": true,
+  "candidato": false,
+  "autonomia": false,
+  "verdetto": "Fermare la linea e conservare C",
+  "sulCaso": "Vantaggio sul caso da dimostrare"
+}

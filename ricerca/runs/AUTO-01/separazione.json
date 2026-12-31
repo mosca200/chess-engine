@@ -1,0 +1,470 @@
+{
+  "seme": 53103,
+  "storico": {
+    "manifesti": {
+      "P04-05": "608bffd69f98a104cd8341e87096a86c4a01a5a4daa044c6e479a0b9ccc90ff1",
+      "P03-01": "626185cfa5699e14b9f9bc0d1976c9cbda871a45e0351e99cc595c7d6f9239b1",
+      "P03-01-SEL": "6275f10e32a0240f0326f924093a52ed56f668fe6b55e4f2cf5f5b5c00c820d8"
+    },
+    "antecedenti": {
+      "numero": 176523,
+      "sha256": "f0da24cad9010fa5d61e3439e189ba0881e43bba438b0542cb01001067896c3e"
+    },
+    "finoAP0405": {
+      "trattiAggiunti": 18016,
+      "numero": 194404,
+      "sha256": "da973e29a37c9fee1cb0b2c0daa14402938d6bc5554d4f819d98953760b32d76"
+    },
+    "pilota": {
+      "partite": 1000,
+      "semimosse": 116487,
+      "libro": {
+        "numero": 4497,
+        "sha256": "8a1252ed8a88feeb9ac63b29454b0bbf42e1fae899cdd1e89b23957aa2bafa73"
+      },
+      "giocate": {
+        "numero": 109688,
+        "sha256": "97e14f260e0ea9a7d64e840fe6c03c837382c840be08a4b9ba400153e477fdc7"
+      }
+    },
+    "selezione": {
+      "partite": 250,
+      "semimosse": 30456,
+      "libro": {
+        "numero": 1250,
+        "sha256": "58bfea1ca983cdfa1994e8d4d1ed81c50ae67c5a240ec7e1eaa6fa2f55e0c2ed"
+      },
+      "giocate": {
+        "numero": 28615,
+        "sha256": "65fa2f350626e5121ec17a300a7a24ad90bdddff7c5792ca5108917c79635293"
+      }
+    },
+    "totale": {
+      "numero": 335301,
+      "sha256": "838268e7495b9124136c20e75ab673781bce2962bdda8ae1086f01fad32d385d"
+    },
+    "famiglie": [
+      "alekhinedefense",
+      "benkogambit",
+      "benonidefense",
+      "birdopening",
+      "bishopsopening",
+      "blackmardiemergambit",
+      "bogoindiandefense",
+      "budapestgambit",
+      "carokanndefense",
+      "catalanopening",
+      "centergame",
+      "danishgambit",
+      "dutchdefense",
+      "englishopening",
+      "englundgambit",
+      "fourknightsgame",
+      "frenchdefense",
+      "grobopening",
+      "grunfelddefense",
+      "hungarianopening",
+      "indiandefense",
+      "italiangame",
+      "kingsgambit",
+      "kingsindianattack",
+      "kingsindiandefense",
+      "kingspawngame",
+      "latviangambit",
+      "londonsystem",
+      "moderndefense",
+      "nimzoindiandefense",
+      "nimzolarsenattack",
+      "nimzowitschdefense",
+      "oldindiandefense",
+      "petrovsdefense",
+      "philidordefense",
+      "pircdefense",
+      "polishopening",
+      "ponzianiopening",
+      "pterodactyldefense",
+      "queensgambit",
+      "queensindiandefense",
+      "queenspawngame",
+      "ratdefense",
+      "retiopening",
+      "richterveresovattack",
+      "ruylopez",
+      "scandinaviandefense",
+      "scotchgame",
+      "siciliandefense",
+      "slavdefense",
+      "tarraschdefense",
+      "trompowskyattack",
+      "vangeetopening",
+      "viennagame",
+      "zukertortopening"
+    ],
+    "formazione": [
+      "carokanndefense",
+      "dutchdefense",
+      "englishopening",
+      "frenchdefense",
+      "kingsindiandefense",
+      "nimzoindiandefense",
+      "queensgambit",
+      "ruylopez",
+      "scotchgame",
+      "siciliandefense"
+    ]
+  },
+  "catalogo": 3865,
+  "usate": [
+    {
+      "fase": 1,
+      "famiglia": "siciliandefense",
+      "disponibili": 295,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 0,
+      "eco": [
+        "B20",
+        "B21",
+        "B25",
+        "B58",
+        "B63",
+        "B75"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "queensgambit",
+      "disponibili": 203,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 0,
+      "eco": [
+        "D27",
+        "D31",
+        "D32",
+        "D35",
+        "D40"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "frenchdefense",
+      "disponibili": 172,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 0,
+      "eco": [
+        "C11",
+        "C13",
+        "C14",
+        "C18"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "englishopening",
+      "disponibili": 150,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 0,
+      "eco": [
+        "A25",
+        "A28",
+        "A29",
+        "A37"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "ruylopez",
+      "disponibili": 147,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 0,
+      "eco": [
+        "C63",
+        "C66",
+        "C67",
+        "C69",
+        "C80",
+        "C88"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "carokanndefense",
+      "disponibili": 92,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 4,
+      "eco": [
+        "B10",
+        "B12",
+        "B13"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "nimzoindiandefense",
+      "disponibili": 85,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 3,
+      "eco": [
+        "E20",
+        "E43",
+        "E51"
+      ]
+    },
+    {
+      "fase": 1,
+      "famiglia": "kingsindiandefense",
+      "disponibili": 82,
+      "linee": 8,
+      "fonti": 8,
+      "estese": 2,
+      "eco": [
+        "E60",
+        "E61",
+        "E62",
+        "E73"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "owendefense",
+      "disponibili": 7,
+      "linee": 4,
+      "fonti": 4,
+      "estese": 4,
+      "eco": [
+        "B00"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "englishdefense",
+      "disponibili": 6,
+      "linee": 4,
+      "fonti": 3,
+      "estese": 3,
+      "eco": [
+        "A40"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "liondefense",
+      "disponibili": 6,
+      "linee": 4,
+      "fonti": 4,
+      "estese": 4,
+      "eco": [
+        "B00",
+        "B07"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "threeknightsopening",
+      "disponibili": 6,
+      "linee": 4,
+      "fonti": 3,
+      "estese": 4,
+      "eco": [
+        "C46"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "torreattack",
+      "disponibili": 6,
+      "linee": 4,
+      "fonti": 4,
+      "estese": 4,
+      "eco": [
+        "A46",
+        "A48"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "barnesopening",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 3,
+      "estese": 4,
+      "eco": [
+        "A00",
+        "C20"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "elephantgambit",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 3,
+      "estese": 4,
+      "eco": [
+        "C40"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "kadasopening",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 4,
+      "estese": 4,
+      "eco": [
+        "A00"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "vantkruijsopening",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 4,
+      "estese": 4,
+      "eco": [
+        "A00"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "borgdefense",
+      "disponibili": 3,
+      "linee": 4,
+      "fonti": 3,
+      "estese": 4,
+      "eco": [
+        "B00"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "mikenasdefense",
+      "disponibili": 3,
+      "linee": 4,
+      "fonti": 2,
+      "estese": 4,
+      "eco": [
+        "A40"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "wareopening",
+      "disponibili": 3,
+      "linee": 4,
+      "fonti": 3,
+      "estese": 4,
+      "eco": [
+        "A00"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "kangaroodefense",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "estese": 4,
+      "eco": [
+        "A40"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "kingsknightopening",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "estese": 4,
+      "eco": [
+        "C44"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "mexicandefense",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "estese": 4,
+      "eco": [
+        "A50"
+      ]
+    },
+    {
+      "fase": 2,
+      "famiglia": "portugueseopening",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "estese": 4,
+      "eco": [
+        "C20"
+      ]
+    }
+  ],
+  "escluse": [
+    {
+      "famiglia": "rubinsteinopening",
+      "linee": 8,
+      "fonti": 1
+    },
+    {
+      "famiglia": "blumenfeldcountergambit",
+      "linee": 0,
+      "fonti": 0
+    },
+    {
+      "famiglia": "collesystem",
+      "linee": 0,
+      "fonti": 0
+    },
+    {
+      "famiglia": "stgeorgedefense",
+      "linee": 8,
+      "fonti": 1
+    },
+    {
+      "famiglia": "amaropening",
+      "linee": 8,
+      "fonti": 1
+    },
+    {
+      "famiglia": "formation",
+      "linee": 0,
+      "fonti": 0
+    },
+    {
+      "famiglia": "marienbadsystem",
+      "linee": 0,
+      "fonti": 0
+    }
+  ],
+  "scarti": {
+    "storica": 288,
+    "radice già attraversata": 4,
+    "prefisso di catalogo più lungo": 11,
+    "terminale o mossa unica": 3,
+    "radice equivalente": 4
+  },
+  "radici": {
+    "numero": 192,
+    "sha256": "82d529963cc9494fba1637b9b70875ce4f975627ceddf4bed719165357c2899b"
+  },
+  "prefissi": {
+    "numero": 668,
+    "sha256": "0900951bcdaa83a24ee87713fe8dfb28f7803eb0c1ef2cca59d6255870186cce"
+  },
+  "intersezioni": {
+    "storico": 0,
+    "prefissi": 0,
+    "famiglie": 0
+  }
+}

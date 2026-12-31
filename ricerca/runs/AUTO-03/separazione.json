@@ -1,0 +1,320 @@
+{
+  "seme": 53105,
+  "storico": {
+    "manifesti": {
+      "P04-05": "608bffd69f98a104cd8341e87096a86c4a01a5a4daa044c6e479a0b9ccc90ff1",
+      "P03-01-SEL": "6275f10e32a0240f0326f924093a52ed56f668fe6b55e4f2cf5f5b5c00c820d8",
+      "AUTO-01": "d9f3b509db5334c263e200a42807cfa32c8c25984742afa3b4eac7012d8e27ee"
+    },
+    "primaDiAuto01": {
+      "numero": 335301,
+      "sha256": "838268e7495b9124136c20e75ab673781bce2962bdda8ae1086f01fad32d385d"
+    },
+    "famiglie": [
+      "alekhinedefense",
+      "barnesopening",
+      "benkogambit",
+      "benonidefense",
+      "birdopening",
+      "bishopsopening",
+      "blackmardiemergambit",
+      "bogoindiandefense",
+      "borgdefense",
+      "budapestgambit",
+      "carokanndefense",
+      "catalanopening",
+      "centergame",
+      "danishgambit",
+      "dutchdefense",
+      "elephantgambit",
+      "englishdefense",
+      "englishopening",
+      "englundgambit",
+      "fourknightsgame",
+      "frenchdefense",
+      "grobopening",
+      "grunfelddefense",
+      "hungarianopening",
+      "indiandefense",
+      "italiangame",
+      "kadasopening",
+      "kangaroodefense",
+      "kingsgambit",
+      "kingsindianattack",
+      "kingsindiandefense",
+      "kingsknightopening",
+      "kingspawngame",
+      "latviangambit",
+      "liondefense",
+      "londonsystem",
+      "mexicandefense",
+      "mikenasdefense",
+      "moderndefense",
+      "nimzoindiandefense",
+      "nimzolarsenattack",
+      "nimzowitschdefense",
+      "oldindiandefense",
+      "owendefense",
+      "petrovsdefense",
+      "philidordefense",
+      "pircdefense",
+      "polishopening",
+      "ponzianiopening",
+      "portugueseopening",
+      "pterodactyldefense",
+      "queensgambit",
+      "queensindiandefense",
+      "queenspawngame",
+      "ratdefense",
+      "retiopening",
+      "richterveresovattack",
+      "ruylopez",
+      "scandinaviandefense",
+      "scotchgame",
+      "siciliandefense",
+      "slavdefense",
+      "tarraschdefense",
+      "threeknightsopening",
+      "torreattack",
+      "trompowskyattack",
+      "vangeetopening",
+      "vantkruijsopening",
+      "viennagame",
+      "wareopening",
+      "zukertortopening"
+    ],
+    "auto01": {
+      "partite": 512,
+      "semimosse": 64649,
+      "libro": {
+        "numero": 859,
+        "sha256": "54b0f1280e17bd89d64220df1594b49b64bf6a1ee226cd96b9c5e0363c0c7c38"
+      },
+      "giocate": {
+        "numero": 59878,
+        "sha256": "cb0feef1a392c6011a697e3ef42f3611d4c39f1c3d27101ef1b1381dc1499979"
+      },
+      "rianalisi": {
+        "numero": 2562,
+        "sha256": "d8cd7b89161cec4bc3a60e2ef41619b70da9d869573cc5bdbb2aa28973ba8f72"
+      }
+    },
+    "aggiuntive": {
+      "numero": 13130,
+      "sha256": "df47e41c31f9ac33841233bb4e78c64199f6c242e464156fbead704770adbe38"
+    },
+    "totale": {
+      "numero": 399368,
+      "sha256": "92551d9a47a6493ebbdad4d9145da6edd8a1762df60a8dccf5bd81916f2b9897"
+    },
+    "auto02": {
+      "archivio": "22458fc463f933a93f0500e91af570b8436568f192c27738030d62e37b05a6a8",
+      "numero": 8220,
+      "sha256": "9b9014d51ba6be0ee60e3472fa56438d9e8379422ba02ec8a42bde41a111a4ff"
+    },
+    "auto03": {
+      "numero": 9442,
+      "sha256": "3c4ef06ea65c207473d4cd0f9dfc5a4367582260879bc6d28bd1167244ce0d89"
+    }
+  },
+  "catalogo": 3865,
+  "scarti": {
+    "storica": 1,
+    "radice equivalente": 3
+  },
+  "escluse": [],
+  "usate": [
+    {
+      "famiglia": "blumenfeldcountergambit",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 4,
+      "origini": [
+        "e.tsv:37",
+        "e.tsv:38",
+        "e.tsv:39",
+        "e.tsv:40"
+      ],
+      "eco": [
+        "E10"
+      ],
+      "secondeAggiunte": 4
+    },
+    {
+      "famiglia": "miesesopening",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 3,
+      "origini": [
+        "a.tsv:69",
+        "a.tsv:70",
+        "a.tsv:71"
+      ],
+      "eco": [
+        "A00"
+      ],
+      "secondeAggiunte": 4
+    },
+    {
+      "famiglia": "sodiumattack",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 4,
+      "origini": [
+        "a.tsv:100",
+        "a.tsv:101",
+        "a.tsv:102",
+        "a.tsv:99"
+      ],
+      "eco": [
+        "A00"
+      ],
+      "secondeAggiunte": 4
+    },
+    {
+      "famiglia": "stgeorgedefense",
+      "disponibili": 4,
+      "linee": 4,
+      "fonti": 4,
+      "origini": [
+        "b.tsv:78",
+        "b.tsv:79",
+        "b.tsv:80",
+        "b.tsv:81"
+      ],
+      "eco": [
+        "B00"
+      ],
+      "secondeAggiunte": 3
+    },
+    {
+      "famiglia": "amaropening",
+      "disponibili": 3,
+      "linee": 4,
+      "fonti": 3,
+      "origini": [
+        "a.tsv:2",
+        "a.tsv:3",
+        "a.tsv:4"
+      ],
+      "eco": [
+        "A00"
+      ],
+      "secondeAggiunte": 3
+    },
+    {
+      "famiglia": "collesystem",
+      "disponibili": 3,
+      "linee": 4,
+      "fonti": 3,
+      "origini": [
+        "a.tsv:188",
+        "a.tsv:495",
+        "a.tsv:496"
+      ],
+      "eco": [
+        "A04",
+        "A40"
+      ],
+      "secondeAggiunte": 2
+    },
+    {
+      "famiglia": "amazonattack",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "origini": [
+        "a.tsv:583",
+        "d.tsv:2"
+      ],
+      "eco": [
+        "A45",
+        "D00"
+      ],
+      "secondeAggiunte": 3
+    },
+    {
+      "famiglia": "anderssensopening",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "origini": [
+        "a.tsv:6",
+        "a.tsv:7"
+      ],
+      "eco": [
+        "A00"
+      ],
+      "secondeAggiunte": 2
+    },
+    {
+      "famiglia": "carrdefense",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "origini": [
+        "b.tsv:7",
+        "b.tsv:8"
+      ],
+      "eco": [
+        "B00"
+      ],
+      "secondeAggiunte": 2
+    },
+    {
+      "famiglia": "clemenzopening",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "origini": [
+        "a.tsv:13",
+        "a.tsv:14"
+      ],
+      "eco": [
+        "A00"
+      ],
+      "secondeAggiunte": 4
+    },
+    {
+      "famiglia": "goldsmithdefense",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "origini": [
+        "b.tsv:11",
+        "b.tsv:12"
+      ],
+      "eco": [
+        "B00"
+      ],
+      "secondeAggiunte": 4
+    },
+    {
+      "famiglia": "hippopotamusdefense",
+      "disponibili": 2,
+      "linee": 4,
+      "fonti": 2,
+      "origini": [
+        "b.tsv:13",
+        "b.tsv:14"
+      ],
+      "eco": [
+        "B00"
+      ],
+      "secondeAggiunte": 4
+    }
+  ],
+  "radici": {
+    "numero": 48,
+    "sha256": "e915257947de92105740bebcaa1768ba8b9b7a97c4886f5f9d6e92d42f107085"
+  },
+  "prefissi": {
+    "numero": 235,
+    "sha256": "bf875a8744a9f6ddc5cb0ea174b6b7393adfed11168aa8c857c4f937065645e5"
+  },
+  "intersezioni": {
+    "storico": 0,
+    "prefissi": 0,
+    "famiglie": 0
+  }
+}

@@ -1,0 +1,714 @@
+{
+  "radici": [
+    {
+      "famiglia": "scotchgame",
+      "eco": "C45",
+      "fonte": "c.tsv:766",
+      "nome": "Scotch Game: Paulsen Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "g7g6",
+        "c1e3"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "d8h4",
+        "d4f5",
+        "g7g6",
+        "c1e3"
+      ],
+      "fen": "r1b1kbnr/pppp1p1p/2n3p1/5N2/4P2q/4B3/PPP2PPP/RN1QKB1R b KQkq - 1 6",
+      "chiave": "r1b1kbnr/pppp1p1p/2n3p1/5N2/4P2q/4B3/PPP2PPP/RN1QKB1R b KQkq -"
+    },
+    {
+      "famiglia": "siciliandefense",
+      "eco": "B90",
+      "fonte": "b.tsv:749",
+      "nome": "Sicilian Defense: Najdorf Variation, Adams Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4f3"
+      ],
+      "mosse": [
+        "e2e4",
+        "c7c5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c5d4",
+        "f3d4",
+        "g8f6",
+        "b1c3",
+        "a7a6",
+        "h2h3",
+        "e7e5",
+        "d4f3"
+      ],
+      "fen": "rnbqkb1r/1p3ppp/p2p1n2/4p3/4P3/2N2N1P/PPP2PP1/R1BQKB1R b KQkq - 1 7",
+      "chiave": "r1bqkb1r/ppp2pp1/2n2n1p/4p3/4P3/P2P1N2/1P3PPP/RNBQKB1R w KQkq -"
+    },
+    {
+      "famiglia": "ruylopez",
+      "eco": "C71",
+      "fonte": "c.tsv:1122",
+      "nome": "Ruy Lopez: Morphy Defense, Modern Steinitz Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g8f6",
+        "e1g1"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1b5",
+        "a7a6",
+        "b5a4",
+        "d7d6",
+        "b1c3",
+        "g8f6",
+        "e1g1"
+      ],
+      "fen": "r1bqkb1r/1pp2ppp/p1np1n2/4p3/B3P3/2N2N2/PPPP1PPP/R1BQ1RK1 b kq - 3 6",
+      "chiave": "r1bq1rk1/pppp1ppp/2n2n2/b3p3/4P3/P1NP1N2/1PP2PPP/R1BQKB1R w KQ -"
+    },
+    {
+      "famiglia": "nimzoindiandefense",
+      "eco": "E53",
+      "fonte": "e.tsv:230",
+      "nome": "Nimzo-Indian Defense: Normal Variation, Gligoric System",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "c4d5",
+        "e6d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "b1c3",
+        "f8b4",
+        "e2e3",
+        "e8g8",
+        "f1d3",
+        "d7d5",
+        "g1f3",
+        "c7c5",
+        "c4d5",
+        "e6d5"
+      ],
+      "fen": "rnbq1rk1/pp3ppp/5n2/2pp4/1b1P4/2NBPN2/PP3PPP/R1BQK2R w KQ - 0 8",
+      "chiave": "r1bqk2r/pp3ppp/2nbpn2/1B1p4/2PP4/5N2/PP3PPP/RNBQ1RK1 b kq -"
+    },
+    {
+      "famiglia": "dutchdefense",
+      "eco": "A82",
+      "fonte": "a.tsv:782",
+      "nome": "Dutch Defense: Staunton Gambit, Tartakower Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "d7d5",
+        "f1g2"
+      ],
+      "mosse": [
+        "d2d4",
+        "f7f5",
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "g2g4",
+        "d7d5",
+        "f1g2"
+      ],
+      "fen": "rnbqkb1r/ppp1p1pp/5n2/3p4/3Pp1P1/2N5/PPP2PBP/R1BQK1NR b KQkq - 1 5",
+      "chiave": "r1bqk1nr/ppp2pbp/2n5/3pP1p1/3P4/5N2/PPP1P1PP/RNBQKB1R w KQkq -"
+    },
+    {
+      "famiglia": "kingsindiandefense",
+      "eco": "E64",
+      "fonte": "e.tsv:275",
+      "nome": "King's Indian Defense: Fianchetto Variation, Pterodactyl Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "b1c3",
+        "b8c6"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "g2g3",
+        "c7c5",
+        "f1g2",
+        "d8a5",
+        "b1c3",
+        "b8c6"
+      ],
+      "fen": "r1b1k2r/pp1pppbp/2n2np1/q1p5/2PP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq - 4 7",
+      "chiave": "r1b1k2r/pp1pppbp/2n2np1/q1p5/2PP4/2N2NP1/PP2PPBP/R1BQK2R w KQkq -"
+    },
+    {
+      "famiglia": "queensgambit",
+      "eco": "D07",
+      "fonte": "d.tsv:155",
+      "nome": "Queen's Gambit Declined: Chigorin Defense",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e6e5",
+        "d4e5"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "b8c6",
+        "b1c3",
+        "e7e6",
+        "g1f3",
+        "g8f6",
+        "a2a3",
+        "e6e5",
+        "d4e5"
+      ],
+      "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pP3/2P5/P1N2N2/1P2PPPP/R1BQKB1R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/1p2pppp/p1n2n2/2p5/3Pp3/2N2N2/PPP2PPP/R1BQKB1R w KQkq -"
+    },
+    {
+      "famiglia": "carokanndefense",
+      "eco": "B10",
+      "fonte": "b.tsv:290",
+      "nome": "Caro-Kann Defense: St. Patrick's Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "g1f3",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "c7c6",
+        "b1c3",
+        "d7d5",
+        "h2h3",
+        "e7e5",
+        "g1f3",
+        "g8f6"
+      ],
+      "fen": "rnbqkb1r/pp3ppp/2p2n2/3pp3/4P3/2N2N1P/PPPP1PP1/R1BQKB1R w KQkq - 2 5",
+      "chiave": "r1bqkb1r/pppp1pp1/2n2n1p/4p3/3PP3/2P2N2/PP3PPP/RNBQKB1R b KQkq -"
+    },
+    {
+      "famiglia": "scotchgame",
+      "eco": "C44",
+      "fonte": "c.tsv:740",
+      "nome": "Scotch Game: Scotch Gambit, Dubois Réti Defense",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "f3d4",
+        "g7g6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "g8f6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "g7g6"
+      ],
+      "fen": "r1bqkb1r/pppp1p1p/2n2np1/8/2BNP3/8/PPP2PPP/RNBQK2R w KQkq - 0 6",
+      "chiave": "r1bqkb1r/pppp1p1p/2n2np1/8/2BNP3/8/PPP2PPP/RNBQK2R w KQkq -"
+    },
+    {
+      "famiglia": "kingsindiandefense",
+      "eco": "E90",
+      "fonte": "e.tsv:338",
+      "nome": "King's Indian Defense: Larsen Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "e7e5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "b1c3",
+        "f8g7",
+        "e2e4",
+        "d7d6",
+        "g1f3",
+        "e8g8",
+        "c1e3",
+        "e7e5",
+        "d4d5"
+      ],
+      "fen": "rnbq1rk1/ppp2pbp/3p1np1/3Pp3/2P1P3/2N1BN2/PP3PPP/R2QKB1R b KQ - 0 7",
+      "chiave": "r2qkb1r/pp3ppp/2n1bn2/2p1p3/3pP3/3P1NP1/PPP2PBP/RNBQ1RK1 w kq -"
+    },
+    {
+      "famiglia": "carokanndefense",
+      "eco": "B12",
+      "fonte": "b.tsv:317",
+      "nome": "Caro-Kann Defense: Mieses Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e5",
+        "g1f3",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "c7c6",
+        "d2d4",
+        "d7d5",
+        "c1e3",
+        "e7e5",
+        "g1f3",
+        "g8f6"
+      ],
+      "fen": "rnbqkb1r/pp3ppp/2p2n2/3pp3/3PP3/4BN2/PPP2PPP/RN1QKB1R w KQkq - 2 5",
+      "chiave": "rn1qkb1r/ppp2ppp/4bn2/3pp3/3PP3/2P2N2/PP3PPP/RNBQKB1R b KQkq -"
+    },
+    {
+      "famiglia": "nimzoindiandefense",
+      "eco": "E28",
+      "fonte": "e.tsv:162",
+      "nome": "Nimzo-Indian Defense: Sämisch Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "c7c5",
+        "d4d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "b1c3",
+        "f8b4",
+        "e2e3",
+        "e8g8",
+        "a2a3",
+        "b4c3",
+        "b2c3",
+        "c7c5",
+        "d4d5"
+      ],
+      "fen": "rnbq1rk1/pp1p1ppp/4pn2/2pP4/2P5/P1P1P3/5PPP/R1BQKBNR b KQ - 0 7",
+      "chiave": "r1bqkbnr/5ppp/p1p1p3/2p5/2Pp4/4PN2/PP1P1PPP/RNBQ1RK1 w kq -"
+    },
+    {
+      "famiglia": "queensgambit",
+      "eco": "D23",
+      "fonte": "d.tsv:257",
+      "nome": "Queen's Gambit Accepted: Mannheim Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e7e6",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "d5c4",
+        "g1f3",
+        "g8f6",
+        "d1a4",
+        "c7c6",
+        "a4c4",
+        "e7e6",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/pp3ppp/2p1pn2/8/2QP4/2N2N2/PP2PPPP/R1B1KB1R b KQkq - 1 6",
+      "chiave": "r1b1kb1r/pp2pppp/2n2n2/2qp4/8/2P1PN2/PP3PPP/RNBQKB1R w KQkq -"
+    },
+    {
+      "famiglia": "ruylopez",
+      "eco": "C77",
+      "fonte": "c.tsv:1135",
+      "nome": "Ruy Lopez: Morphy Defense, Anderssen Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d7d6",
+        "d3d4"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1b5",
+        "a7a6",
+        "b5a4",
+        "g8f6",
+        "d2d3",
+        "d7d6",
+        "d3d4"
+      ],
+      "fen": "r1bqkb1r/1pp2ppp/p1np1n2/4p3/B2PP3/5N2/PPP2PPP/RNBQK2R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/1pp2ppp/p1np1n2/4p3/B2PP3/5N2/PPP2PPP/RNBQK2R b KQkq -"
+    },
+    {
+      "famiglia": "dutchdefense",
+      "eco": "A91",
+      "fonte": "a.tsv:808",
+      "nome": "Dutch Defense: Classical Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "g1f3",
+        "d7d6"
+      ],
+      "mosse": [
+        "d2d4",
+        "f7f5",
+        "c2c4",
+        "g8f6",
+        "g2g3",
+        "e7e6",
+        "f1g2",
+        "f8e7",
+        "g1f3",
+        "d7d6"
+      ],
+      "fen": "rnbqk2r/ppp1b1pp/3ppn2/5p2/2PP4/5NP1/PP2PPBP/RNBQK2R w KQkq - 0 6",
+      "chiave": "rnbqk2r/pp2ppbp/5np1/2pp4/5P2/3PPN2/PPP1B1PP/RNBQK2R b KQkq -"
+    },
+    {
+      "famiglia": "siciliandefense",
+      "eco": "B90",
+      "fonte": "b.tsv:758",
+      "nome": "Sicilian Defense: Najdorf Variation, Petronić Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d6d5",
+        "e4d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "c7c5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c5d4",
+        "f3d4",
+        "g8f6",
+        "b1c3",
+        "a7a6",
+        "h1g1",
+        "d6d5",
+        "e4d5"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p4n2/3P4/3N4/2N5/PPP2PPP/R1BQKBR1 b Qkq - 0 7",
+      "chiave": "r1bqkbr1/ppp2ppp/2n5/3n4/3p4/P4N2/1P2PPPP/RNBQKB1R w KQq -"
+    },
+    {
+      "famiglia": "dutchdefense",
+      "eco": "A81",
+      "fonte": "a.tsv:773",
+      "nome": "Dutch Defense: Blackburne Variation",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "d7d5",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "f7f5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "e7e6",
+        "g1h3",
+        "d7d5",
+        "b1c3"
+      ],
+      "fen": "rnbqkb1r/ppp3pp/4pn2/3p1p2/3P4/2N3PN/PPP1PPBP/R1BQK2R b KQkq - 1 5",
+      "chiave": "r1bqk2r/ppp1ppbp/2n3pn/3p4/3P1P2/4PN2/PPP3PP/RNBQKB1R w KQkq -"
+    },
+    {
+      "famiglia": "scotchgame",
+      "eco": "C45",
+      "fonte": "c.tsv:759",
+      "nome": "Scotch Game: Horwitz Attack",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "d7d6",
+        "f1e2"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "d2d4",
+        "e5d4",
+        "f3d4",
+        "d8h4",
+        "d4b5",
+        "d7d6",
+        "f1e2"
+      ],
+      "fen": "r1b1kbnr/ppp2ppp/2np4/1N6/4P2q/8/PPP1BPPP/RNBQK2R b KQkq - 1 6",
+      "chiave": "r1b1kbnr/ppp2ppp/2np4/1N6/4P2q/8/PPP1BPPP/RNBQK2R b KQkq -"
+    },
+    {
+      "famiglia": "carokanndefense",
+      "eco": "B10",
+      "fonte": "b.tsv:285",
+      "nome": "Caro-Kann Defense: Labahn Attack, Double Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "a7a6",
+        "b1c3",
+        "g8f6"
+      ],
+      "mosse": [
+        "e2e4",
+        "c7c6",
+        "b2b4",
+        "d7d5",
+        "b4b5",
+        "a7a6",
+        "b1c3",
+        "g8f6"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p1p2n2/1P1p4/4P3/2N5/P1PP1PPP/R1BQKBNR w KQkq - 2 5",
+      "chiave": "r1bqkbnr/p1pp1ppp/2n5/4p3/1p1P4/P1P2N2/1P2PPPP/RNBQKB1R b KQkq -"
+    },
+    {
+      "famiglia": "nimzoindiandefense",
+      "eco": "E52",
+      "fonte": "e.tsv:228",
+      "nome": "Nimzo-Indian Defense: Normal Variation, Schlechter Defense",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "g2g3",
+        "c8b7"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "e7e6",
+        "b1c3",
+        "f8b4",
+        "e2e3",
+        "e8g8",
+        "f1d3",
+        "d7d5",
+        "g1f3",
+        "b7b6",
+        "g2g3",
+        "c8b7"
+      ],
+      "fen": "rn1q1rk1/pbp2ppp/1p2pn2/3p4/1bPP4/2NBPNP1/PP3P1P/R1BQK2R w KQ - 1 8",
+      "chiave": "r1bqk2r/pp3p1p/2nbpnp1/1Bpp4/3P4/1P2PN2/PBP2PPP/RN1Q1RK1 b kq -"
+    },
+    {
+      "famiglia": "siciliandefense",
+      "eco": "B90",
+      "fonte": "b.tsv:750",
+      "nome": "Sicilian Defense: Najdorf Variation, Dekker Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d6d5",
+        "e4d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "c7c5",
+        "g1f3",
+        "d7d6",
+        "d2d4",
+        "c5d4",
+        "f3d4",
+        "g8f6",
+        "b1c3",
+        "a7a6",
+        "g2g4",
+        "d6d5",
+        "e4d5"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p4n2/3P4/3N2P1/2N5/PPP2P1P/R1BQKB1R b KQkq - 0 7",
+      "chiave": "r1bqkb1r/ppp2p1p/2n5/3n2p1/3p4/P4N2/1P2PPPP/RNBQKB1R w KQkq -"
+    },
+    {
+      "famiglia": "ruylopez",
+      "eco": "C77",
+      "fonte": "c.tsv:1139",
+      "nome": "Ruy Lopez: Morphy Defense, Mackenzie Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "d7d5",
+        "c2c4"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1b5",
+        "a7a6",
+        "b5a4",
+        "g8f6",
+        "d2d4",
+        "d7d5",
+        "c2c4"
+      ],
+      "fen": "r1bqkb1r/1pp2ppp/p1n2n2/3pp3/B1PPP3/5N2/PP3PPP/RNBQK2R b KQkq - 0 6",
+      "chiave": "r1bqkb1r/1pp2ppp/p1n2n2/3pp3/B1PPP3/5N2/PP3PPP/RNBQK2R b KQkq -"
+    },
+    {
+      "famiglia": "kingsindiandefense",
+      "eco": "E76",
+      "fonte": "e.tsv:309",
+      "nome": "King's Indian Defense: Four Pawns Attack, Modern Defense",
+      "indici": [
+        0,
+        1
+      ],
+      "aggiunte": [
+        "d1d2",
+        "d6d5"
+      ],
+      "mosse": [
+        "d2d4",
+        "g8f6",
+        "c2c4",
+        "g7g6",
+        "b1c3",
+        "f8g7",
+        "e2e4",
+        "d7d6",
+        "f2f4",
+        "b8a6",
+        "d1d2",
+        "d6d5"
+      ],
+      "fen": "r1bqk2r/ppp1ppbp/n4np1/3p4/2PPPP2/2N5/PP1Q2PP/R1B1KBNR w KQkq - 0 7",
+      "chiave": "r1b1kbnr/pp1q2pp/2n5/2pppp2/3P4/N4NP1/PPP1PPBP/R1BQK2R b KQkq -"
+    },
+    {
+      "famiglia": "queensgambit",
+      "eco": "D09",
+      "fonte": "d.tsv:173",
+      "nome": "Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g8f6",
+        "b1c3"
+      ],
+      "mosse": [
+        "d2d4",
+        "d7d5",
+        "c2c4",
+        "e7e5",
+        "d4e5",
+        "d5d4",
+        "g1f3",
+        "b8c6",
+        "g2g3",
+        "g8f6",
+        "b1c3"
+      ],
+      "fen": "r1bqkb1r/ppp2ppp/2n2n2/4P3/2Pp4/2N2NP1/PP2PP1P/R1BQKB1R b KQkq - 2 6",
+      "chiave": "r1bqkb1r/pp2pp1p/2n2np1/2pP4/4p3/2N2N2/PPP2PPP/R1BQKB1R w KQkq -"
+    }
+  ],
+  "sostituzioni": [],
+  "intersezioni": 0,
+  "impossibilita": [],
+  "precedenti": {
+    "numero": 6046,
+    "sha256": "b95b62e9ce8c604867aa278ce84dc65c7f0077051db5fbbcc6e624edd17140ca"
+  },
+  "riserveAttraversate": 0
+}

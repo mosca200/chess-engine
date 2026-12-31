@@ -1,0 +1,100 @@
+{
+  "impronta": "59acd92a03e930433b8a8575d2004409f3caad6cb95c63f64c33eeb2f180b0b5",
+  "ms": 3092712,
+  "limiteMs": 7200000,
+  "avvii": [
+    {
+      "utc": "2026-12-31T13:31:22.680Z",
+      "prima": 0
+    }
+  ],
+  "fasi": [
+    {
+      "nome": "Campioni",
+      "inizioMs": 0,
+      "ms": 962,
+      "utc": "2026-12-31T13:31:22.681Z"
+    },
+    {
+      "nome": "Calendari e riserve",
+      "inizioMs": 962,
+      "ms": 47398,
+      "utc": "2026-12-31T13:31:23.642Z"
+    },
+    {
+      "nome": "gen1/preparazione",
+      "inizioMs": 48360,
+      "ms": 1266,
+      "utc": "2026-12-31T13:32:11.040Z"
+    },
+    {
+      "nome": "gen1/partite",
+      "inizioMs": 49626,
+      "ms": 439271,
+      "utc": "2026-12-31T13:32:12.306Z"
+    },
+    {
+      "nome": "gen1/decisione",
+      "inizioMs": 488897,
+      "ms": 1848,
+      "utc": "2026-12-31T13:39:31.569Z"
+    },
+    {
+      "nome": "gen2/preparazione",
+      "inizioMs": 490745,
+      "ms": 1624,
+      "utc": "2026-12-31T13:39:33.416Z"
+    },
+    {
+      "nome": "gen2/partite",
+      "inizioMs": 492369,
+      "ms": 855625,
+      "utc": "2026-12-31T13:39:35.041Z"
+    },
+    {
+      "nome": "gen2/decisione",
+      "inizioMs": 1347994,
+      "ms": 2667,
+      "utc": "2026-12-31T13:53:50.653Z"
+    },
+    {
+      "nome": "gen3/preparazione",
+      "inizioMs": 1350661,
+      "ms": 1557,
+      "utc": "2026-12-31T13:53:53.320Z"
+    },
+    {
+      "nome": "gen3/partite",
+      "inizioMs": 1352218,
+      "ms": 870514,
+      "utc": "2026-12-31T13:53:54.877Z"
+    },
+    {
+      "nome": "gen3/decisione",
+      "inizioMs": 2222732,
+      "ms": 4812,
+      "utc": "2026-12-31T14:08:25.380Z"
+    },
+    {
+      "nome": "finale/preparazione",
+      "inizioMs": 2227544,
+      "ms": 2262,
+      "utc": "2026-12-31T14:08:30.192Z"
+    },
+    {
+      "nome": "finale/partite",
+      "inizioMs": 2229806,
+      "ms": 861091,
+      "utc": "2026-12-31T14:08:32.454Z"
+    },
+    {
+      "nome": "finale/decisione",
+      "inizioMs": 3090897,
+      "ms": 1815,
+      "utc": "2026-12-31T14:22:53.537Z"
+    }
+  ],
+  "stato": "conclusa",
+  "progresso": null,
+  "utc": "2026-12-31T14:22:55.351Z"
+}

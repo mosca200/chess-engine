@@ -1,0 +1,158 @@
+{
+  "ER": {
+    "generazione": 1,
+    "percorso": "ER",
+    "genitore": "A",
+    "seme": 18011,
+    "n": 23680,
+    "tentativi": 9,
+    "scarti": {
+      "costante": 2,
+      "identica": 0,
+      "concentrazione": 2,
+      "rara": 1,
+      "vicina": 0
+    },
+    "strategie": [
+      {
+        "id": "A",
+        "albero": "A",
+        "dimensione": 0,
+        "foglie": {
+          "": 23680
+        },
+        "frequenze": {
+          "A": 23680,
+          "C": 0,
+          "S": 0
+        },
+        "impronta": "d08db221196b5390c3040df57e352c263baa301447a0cf6048997a2e03d14707",
+        "cambi": 0,
+        "distanze": {},
+        "tipo": "genitore"
+      },
+      {
+        "id": "ER11",
+        "albero": [
+          "donne",
+          1,
+          "A",
+          "C"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 12880,
+          "F": 10800
+        },
+        "frequenze": {
+          "A": 12880,
+          "C": 10800,
+          "S": 0
+        },
+        "impronta": "e58d9a1d961c46e142cd552de0f274a38eeb08b4b924cc680d65e113735e3744",
+        "cambi": 10800,
+        "distanze": {
+          "A": 10800
+        },
+        "tipo": "nuova",
+        "tentativo": 5
+      },
+      {
+        "id": "ER12",
+        "albero": [
+          "credito",
+          262143,
+          [
+            "pedoni",
+            14,
+            "C",
+            "S"
+          ],
+          "S"
+        ],
+        "dimensione": 2,
+        "foglie": {
+          "VV": 11336,
+          "VF": 504,
+          "F": 11840
+        },
+        "frequenze": {
+          "A": 0,
+          "C": 11336,
+          "S": 12344
+        },
+        "impronta": "99ee3efc8b6512a2a12a10d4bb507de71c4597053eab0a07e8cb7aa4aecc4d59",
+        "cambi": 23680,
+        "distanze": {
+          "A": 23680,
+          "ER11": 18782
+        },
+        "tipo": "nuova",
+        "tentativo": 7
+      },
+      {
+        "id": "ER13",
+        "albero": [
+          "credito",
+          0,
+          [
+            "pedoni",
+            6,
+            "C",
+            "A"
+          ],
+          "C"
+        ],
+        "dimensione": 2,
+        "foglie": {
+          "VV": 1828,
+          "VF": 4092,
+          "F": 17760
+        },
+        "frequenze": {
+          "A": 4092,
+          "C": 19588,
+          "S": 0
+        },
+        "impronta": "4cecb2a2a99766a9820932786e89490824307fd476d67daf892bf7e0243ed8c0",
+        "cambi": 19588,
+        "distanze": {
+          "A": 19588,
+          "ER11": 13908,
+          "ER12": 16184
+        },
+        "tipo": "nuova",
+        "tentativo": 8
+      },
+      {
+        "id": "ER14",
+        "albero": [
+          "credito",
+          0,
+          "C",
+          "A"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 5920,
+          "F": 17760
+        },
+        "frequenze": {
+          "A": 17760,
+          "C": 5920,
+          "S": 0
+        },
+        "impronta": "2eedcdcf307a27046b5faa1eda8a29ce0af9577c5ea46ff0206fb41f417f3019",
+        "cambi": 5920,
+        "distanze": {
+          "A": 5920,
+          "ER11": 11320,
+          "ER12": 18012,
+          "ER13": 21852
+        },
+        "tipo": "nuova",
+        "tentativo": 9
+      }
+    ]
+  }
+}
