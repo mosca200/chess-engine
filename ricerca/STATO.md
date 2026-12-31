@@ -1,3 +1,12 @@
+# AUTO-07 · Preferenze, mosse e partite con tre inizializzazioni
+
+**31 dicembre 2026. Nessuna candidatura. Si conserva C con PVS.** [Rapporto](runs/AUTO-07/RAPPORTO.md) · [Decisione primaria](runs/AUTO-07/primaria.json) · [Tre semi](runs/AUTO-07/esito.json) · [Costi e verifiche](runs/AUTO-07/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-07` parte dal [mandato esteso 2b3583a](https://github.com/mosca200/chess-engine/commit/2b3583aa28b4615a6cd92cbecba601e34e2ffb0d) e incorpora AUTO-06 solo nella copia sperimentale. [Protocollo](runs/AUTO-07/PIANO.md), semi e codice congelati prima dell'estrazione. [Partizioni, calendario e riserve](https://github.com/mosca200/chess-engine/commit/92dba046fd4d1e0c5d4b692561e2fd4e3d9fee18) registrati prima dell'addestramento.
+- Su 858 coppie di studio sono state addestrate P e V da una base comune per ciascun seme. Nella [diagnosi retrospettiva](runs/AUTO-07/DETTAGLIO.md) su 816 coppie P riduce l'errore sul divario dello 0,40–0,80% rispetto a C. Sulle 1.760 storie riservate, dopo ricerca PVS, i saldi di P contro C sono −8, −12 e −17 secondo il giudice interno.
+- Sulle stesse 48 aperture nuove in 24 famiglie note, P ottiene contro C e V rispettivamente 42 e 42,5 punti su 96 con il primo seme, 43 e 46 con il secondo, 36,5 e 50 con il terzo. Minimi 43,75%, 44,79% e 38,02%. Il primo seme decide. Nessuna replica supera il 50% in entrambi i confronti.
+- 576 partite completate in un'unica campagna di [2.397,766 secondi](runs/AUTO-07/tempi.json) su 7.200. Dodici partite simultanee, nessuna anomalia. [35 test](runs/AUTO-07/test.log) superati. [Ricalcolo da copia pulita](runs/AUTO-07/offline.log) e [controllo indipendente](runs/AUTO-07/riscontro.json) conformi. Motore e archivi precedenti invariati.
+
 # AUTO-06 breve · Dalla previsione alla mossa e alla scelta della ricerca
 
 **30 dicembre 2026. Si conserva C con PVS. Arresto prima dell'addestramento.** [Rapporto](runs/AUTO-06/RAPPORTO.md) · [Piano](runs/AUTO-06/PIANO.md) · [Impronte e verifiche](runs/AUTO-06/VERIFICHE.md) · [Archivio](runs/AUTO-06)

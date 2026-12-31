@@ -1,5 +1,18 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-07 · Apprendere la preferenza fra due mosse
+
+[Rapporto](runs/AUTO-07/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-07/PIANO.md) · [Dati](runs/AUTO-07/DATI.md) · [Reti](runs/AUTO-07/RETI.md) · [Tabelle per famiglia](runs/AUTO-07/DETTAGLIO.md) · [Pesi, PGN e registri](runs/AUTO-07/VERIFICHE.md) · [Codice](auto07)
+
+P ha imparato il divario fra due figli e V i loro valori individuali. Nella prova primaria P ha ottenuto 42/96 contro C e 42,5/96 contro V. In nessuno dei tre semi ha superato entrambi gli avversari. Si conserva C con PVS.
+
+Per il ricalcolo offline dalla radice di `esperimenti/auto-07` servono Node 24 e chess.js del progetto. Il secondo controllo usa solo i moduli standard Node.
+
+```powershell
+node ricerca/auto07/avvia.mjs verifica
+node ricerca/runs/AUTO-07/riscontro.mjs
+```
+
 ## AUTO-06 breve · Previsioni, mosse e scelta della ricerca
 
 [Rapporto](runs/AUTO-06/RAPPORTO.md) · [Piano e comando](runs/AUTO-06/PIANO.md) · [Diagnosi per ciclo](runs/AUTO-06/DETTAGLIO.md) · [Margine per famiglia](runs/AUTO-06/margine.json) · [Costi e verifiche](runs/AUTO-06/VERIFICHE.md) · [Codice](auto06)
