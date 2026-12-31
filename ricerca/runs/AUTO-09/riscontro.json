@@ -1,0 +1,204 @@
+{
+  "esito": {
+    "impronta": "5521a319a7883a2ebc34217aee2b4ece4c0a1b48c2bca4bf6d8ee83f1f810d45",
+    "arresto": "piano completato",
+    "primaria": "R34-A",
+    "partite": 1728,
+    "completa": true,
+    "seme": 19081,
+    "repliche": 10000,
+    "prove": {
+      "R34-A": {
+        "n": 288,
+        "vinte": 102,
+        "patte": 62,
+        "perse": 124,
+        "punti": 133,
+        "percentuale": 46.18055555555556,
+        "ic": [
+          43.40277777777778,
+          48.958333333333336
+        ],
+        "includePareggio": false
+      },
+      "R34-C": {
+        "n": 288,
+        "vinte": 127,
+        "patte": 52,
+        "perse": 109,
+        "punti": 153,
+        "percentuale": 53.125,
+        "ic": [
+          48.611111111111114,
+          57.638888888888886
+        ],
+        "includePareggio": true
+      },
+      "R34-M": {
+        "n": 288,
+        "vinte": 104,
+        "patte": 59,
+        "perse": 125,
+        "punti": 133.5,
+        "percentuale": 46.354166666666664,
+        "ic": [
+          42.53472222222222,
+          50.520833333333336
+        ],
+        "includePareggio": true
+      },
+      "A-C": {
+        "n": 288,
+        "vinte": 130,
+        "patte": 58,
+        "perse": 100,
+        "punti": 159,
+        "percentuale": 55.208333333333336,
+        "ic": [
+          51.90972222222222,
+          58.50694444444444
+        ],
+        "includePareggio": false
+      },
+      "A-M": {
+        "n": 288,
+        "vinte": 114,
+        "patte": 54,
+        "perse": 120,
+        "punti": 141,
+        "percentuale": 48.958333333333336,
+        "ic": [
+          45.486111111111114,
+          52.951388888888886
+        ],
+        "includePareggio": true
+      },
+      "M-C": {
+        "n": 288,
+        "vinte": 120,
+        "patte": 62,
+        "perse": 106,
+        "punti": 151,
+        "percentuale": 52.43055555555556,
+        "ic": [
+          47.56944444444444,
+          56.94444444444444
+        ],
+        "includePareggio": true
+      }
+    },
+    "minimo": {
+      "n": 288,
+      "punti": 133,
+      "percentuale": 46.18055555555556,
+      "ic": [
+        42.361111111111114,
+        48.09027777777778
+      ],
+      "includePareggio": false
+    },
+    "supera": {
+      "A": false,
+      "C": true,
+      "M": false
+    },
+    "comparabile": true,
+    "anomalie": 0,
+    "candidato": false,
+    "verdetto": "R34 non candidato, C-PVS resta stabile",
+    "sceltaContestuale": "R34 non supera M nel campione"
+  },
+  "ms": 2839304,
+  "totale": {
+    "turni": 190260,
+    "nodi": 48815545025,
+    "riusi": 75543,
+    "ricerche": 114717,
+    "nodiFisici": 29766138376,
+    "nsFisici": 30042792984700,
+    "nodiPerTurno": 256572.82153369073
+  },
+  "controlloM": {
+    "numero": 288,
+    "scelte": 47704,
+    "distinte": 19058,
+    "verificheFraAvversari": 28646
+  },
+  "misure": {
+    "R34": {
+      "partite": 288,
+      "turni": 15869,
+      "A": 11482,
+      "C": 4387,
+      "transizioni": 15581,
+      "cambi": 2534,
+      "arresti": 7063,
+      "estensioni": 2918,
+      "sottoQuota": 7068,
+      "oltreQuota": 2918,
+      "limiteProfonditaPrimaDelTetto": 5,
+      "nodi": 4045770675,
+      "creditoIniziale": 0,
+      "creditoResiduo": 114192461,
+      "quotaA": 0.7235490579116517,
+      "frequenzaCambio": 0.16263397728002055,
+      "nodiPerTurno": 254948.05438275883,
+      "creditoMedioResiduo": 396501.60069444444
+    },
+    "M": {
+      "partite": 288,
+      "turni": 15879,
+      "A": 11611,
+      "C": 4268,
+      "transizioni": 15591,
+      "cambi": 2787,
+      "arresti": 7230,
+      "estensioni": 3003,
+      "sottoQuota": 7234,
+      "oltreQuota": 3003,
+      "limiteProfonditaPrimaDelTetto": 4,
+      "nodi": 4045702454,
+      "creditoIniziale": 0,
+      "creditoResiduo": 116882122,
+      "quotaA": 0.731217331066188,
+      "frequenzaCambio": 0.1787569751779873,
+      "nodiPerTurno": 254783.20133509667,
+      "creditoMedioResiduo": 405840.7013888889
+    },
+    "scarti": {
+      "quotaAPP": 0.7668273154536399,
+      "cambiPP": 1.6122997897966762,
+      "nodiPercento": -0.06466142605452957
+    },
+    "entroTolleranza": {
+      "quotaAPP": true,
+      "cambiPP": true,
+      "nodiPercento": true
+    }
+  },
+  "controC": {
+    "coppie": 288,
+    "identiche": 138,
+    "esitiCoincidenti": 235,
+    "miglioriR34": 24,
+    "miglioriA": 29,
+    "deltaPunti": -6,
+    "semimosseComuni": 21733,
+    "verifichePariCondizioni": 15136,
+    "modalitaDiversaMossaUguale": 2126,
+    "partiteConModalitaDiversaMossaUguale": 276,
+    "stessaModalitaCreditoDiversoMossaUguale": 4471,
+    "divergenzeModalitaDiversa": 74,
+    "divergenzeCreditoDiverso": 76,
+    "divergenzeEntrambeDifferenze": 62
+  },
+  "coerenza": {
+    "turni": 190260,
+    "chiavi": 105452,
+    "verifiche": 84808,
+    "riusi": 75543,
+    "verificheFraRicercheFisiche": 9265,
+    "fraGiocatoriDiversi": 22124,
+    "anomalie": 0
+  }
+}
