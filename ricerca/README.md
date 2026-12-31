@@ -1,5 +1,18 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-08 · Strategie selezionate con i punti delle partite
+
+[Rapporto](runs/AUTO-08/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-08/PIANO.md) · [Grammatica](runs/AUTO-08/ALBERI.md) · [Genealogia e comportamento](runs/AUTO-08/DETTAGLIO.md) · [Calendari](runs/AUTO-08/APERTURE.md) · [Turni e credito](runs/AUTO-08/TURNI.md) · [Costi, PGN e registri](runs/AUTO-08/VERIFICHE.md) · [Codice](auto08)
+
+Andrea seleziona per punti alberi che scelgono fra PVS fisso, SogliaConferma e PVS con allocatore. Nella prova separata la strategia evoluta E ha ottenuto 40,5/96 contro R, selezionata tra proposte nuove e il proprio genitore. Contro C ha ottenuto 48/96. Nessuna candidatura. Resta C con PVS.
+
+I [due alberi finali](runs/AUTO-08/finalisti.json) sono dati caricabili dall'interprete. Per ricalcolare la campagna dalla radice di `esperimenti/auto-08` servono Node 24 e chess.js del laboratorio. Il secondo comando usa solo la libreria standard di Node.
+
+```powershell
+node ricerca/auto08/avvia.mjs verifica
+node ricerca/runs/AUTO-08/riscontro.mjs
+```
+
 ## AUTO-07 · Apprendere la preferenza fra due mosse
 
 [Rapporto](runs/AUTO-07/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-07/PIANO.md) · [Dati](runs/AUTO-07/DATI.md) · [Reti](runs/AUTO-07/RETI.md) · [Tabelle per famiglia](runs/AUTO-07/DETTAGLIO.md) · [Pesi, PGN e registri](runs/AUTO-07/VERIFICHE.md) · [Codice](auto07)

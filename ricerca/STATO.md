@@ -1,3 +1,12 @@
+# AUTO-08 · Mutazione e proposte nuove a parità di prove
+
+**31 dicembre 2026. Nessuna candidatura. Si conserva C con PVS.** [Rapporto](runs/AUTO-08/RAPPORTO.md) · [Esito](runs/AUTO-08/esito.json) · [Genealogia](runs/AUTO-08/DETTAGLIO.md) · [Verifiche](runs/AUTO-08/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-08` parte dal [mandato e9b3767](https://github.com/mosca200/chess-engine/commit/e9b3767dc1a56edbcdf3b71d5a75d4b7f1c09342) e incorpora AUTO-07 nella sola copia sperimentale. [Codice e piano](runs/AUTO-08/piano.json) sono congelati prima delle misure.
+- A ha vinto la prima generazione con 26/48. E ha poi scelto E22 e infine E31, che seleziona C con zero o una donna e S con almeno due. R ha scelto R24 e infine R34, che alterna A e C secondo il contatore delle 50 mosse. I [finalisti](runs/AUTO-08/finalisti.json) hanno segnato entrambi 28/48 contro C nell'ultima fase di studio.
+- Sulle 48 nuove radici di 24 famiglie note E ottiene 40,5/96 contro R (42,19%, intervallo descrittivo 34,90–48,96%), 48/96 contro C, 43/96 contro A e 49,5/96 contro S. E supera il 50% solo contro S. Una traiettoria per percorso limita l'attribuzione del risultato alla mutazione.
+- [3.092,712 secondi](runs/AUTO-08/tempi.json) su 7.200, 1.152 partite di sviluppo e 384 finali con 12 flussi, 180.195 turni e 128.954 ricerche fisiche. Nessuna anomalia. [27 test](runs/AUTO-08/test.log) superati. [Ricalcolo da copia pulita](runs/AUTO-08/offline.log) e [controllo separato](runs/AUTO-08/riscontro.json). Motore e archivi precedenti invariati.
+
 # AUTO-07 · Preferenze, mosse e partite con tre inizializzazioni
 
 **31 dicembre 2026. Nessuna candidatura. Si conserva C con PVS.** [Rapporto](runs/AUTO-07/RAPPORTO.md) · [Decisione primaria](runs/AUTO-07/primaria.json) · [Tre semi](runs/AUTO-07/esito.json) · [Costi e verifiche](runs/AUTO-07/VERIFICHE.md)
