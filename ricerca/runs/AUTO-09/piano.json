@@ -1,0 +1,158 @@
+{
+  "mandato": "cd9e5fa9e40bd26c0086c860ca333ffcc6dde5dc",
+  "storico": "6aeeb8c21b624a6a6526379f1e2fabc110c82b14",
+  "codice": "6df7f075670dfcef024441fa5729ad304a4eb61b",
+  "utc": "2026-12-31T15:23:54.423Z",
+  "ambiente": {
+    "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+    "logici": 16,
+    "sistema": "10.0.26300",
+    "node": "v24.19.0"
+  },
+  "eseguibili": {
+    "base": "e22deec7f97f349a35d3035d3a855d3a6123278e",
+    "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "politica": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+    "modello": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+    "interprete": "2aac6c8567297b11788a3d67f08d41a26cd46a11ccfcdfd4d3ff136080702101"
+  },
+  "secondi": 7200,
+  "riservaMs": 30000,
+  "semi": {
+    "M": 19011,
+    "aperture": 19061,
+    "bootstrap": 19081
+  },
+  "quota": 262144,
+  "tettoA": 524288,
+  "flussi": 12,
+  "ttMiB": 120,
+  "thread": 1,
+  "ponder": false,
+  "modalita": [
+    "C",
+    "A"
+  ],
+  "giocatori": [
+    "R34",
+    "A",
+    "C",
+    "M"
+  ],
+  "coppie": [
+    [
+      "R34",
+      "A"
+    ],
+    [
+      "R34",
+      "C"
+    ],
+    [
+      "R34",
+      "M"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "A",
+      "M"
+    ],
+    [
+      "M",
+      "C"
+    ]
+  ],
+  "famiglie": 24,
+  "radici": 144,
+  "riserve": 144,
+  "blocchi": 6,
+  "partite": 1728,
+  "perConfronto": 288,
+  "bootstrap": 10000,
+  "primaria": "R34-A",
+  "tolleranze": {
+    "quotaAPP": 5,
+    "cambiPP": 5,
+    "nodiPercento": 5
+  },
+  "criterio": "R34 candidato solo sopra il 50% contro A, C e M, con M comparabile e prova completa senza anomalie",
+  "sha256": {
+    "../ORCHESTRATORE.md": "f6780324d3b25e3b61273cd1ca483185c3978e8a4222c38a7d8cd78a2a4c8ccf",
+    "auto06/archivio.mjs": "df7a1e0128badcd6b426decc1de379c0eee5a401d37d6152a1a89f22fbb2cc9b",
+    "auto06/avvia.mjs": "d925c423a176cdb49cc43e50d5855d43183a3e4ec53df551f12150fd83020a55",
+    "auto06/controlli.mjs": "8373c3f2c80658b35df09ccda7a3258416a64edc9e088e76a90105057e4a646c",
+    "auto06/controlli.test.mjs": "a955f99c6c70916c2e44cc95d3a38537d10898672bc4ce80bf631f0b958308cb",
+    "auto06/diagnosi.mjs": "bc49f392aa1741c72794ad306ab0dae2f2cd96e919a6a778a1613ff2fbdb1a3a",
+    "auto06/diagnosi.test.mjs": "b66efa0fcf0f9d8f4d4ab3a679951b1532a0fd6165f5ee396c0b37cb5e430401",
+    "auto06/piano.mjs": "f122b73abdbe9e50c63338516b80837edc49d0afb7d34c1681d552a519c79b51",
+    "auto06/ricerca.mjs": "fbfb63145ec1e856374f7632496120a735c08db7b45e99e68e5bc0f53b8820d4",
+    "auto06/serie.mjs": "416e15d11974e734a86b693adae58d0da82754f366d4ade1a582988c370abbce",
+    "auto06/serie.test.mjs": "44ae68d01fa739468693867be009d7ad8b4f91ce6f7bfa35b82bcbb44a0e3e43",
+    "auto06/studio.mjs": "55ffa773b4dde977032161f4055bb66c1c12828acef7ad39a9e370e1eedca7e2",
+    "auto06/studio.test.mjs": "da85455b03fddd972de56dbb96bf68fc4787b846d68ef4dcb14a0d4fddd0c465",
+    "auto07/avvia.mjs": "0b408edabf7bd5ca0652d15490c9de1bd49e31531ecf5b6afd42983409376342",
+    "auto07/calendario.mjs": "3b0eabfb846a46979aa6f721450a02aae07477852476d15de63bfae1cd78a196",
+    "auto07/calendario.test.mjs": "256cacc0d2560c10ec18b3ea4d29135e8ee2789ebd4cfb2a02aaa3a9a9cff2fe",
+    "auto07/dati.mjs": "a3a309592ea73281d759f5540fd30e37d4c4883b48877877d54e7314327da4e9",
+    "auto07/dati.test.mjs": "982d05e95668215d26f98a03cb7541b2e24db24c5b5c0be0e0a045f8050ed1c3",
+    "auto07/esito.mjs": "c38bb15b6fd5b85ad04081497e202356b56b059a64f293c3a9feec7d99555fcd",
+    "auto07/mosse.mjs": "a21e62335958b63603b1bf71643a4bdd08f6320b8d4cf90bb130d4602010d655",
+    "auto07/mosse.test.mjs": "b4ca2d844611a6dd5716c4ee1879bff0b94df9ab0582ba19927a7a82333a9255",
+    "auto07/partite.mjs": "8629fc276d9f725d37b8d4a3bbfe1b4937ed17e63974c976246b7031c2c7e6e7",
+    "auto07/partite.test.mjs": "7ac3d06752d468311b43ab623d6a2bbaadb93e9cbc61c8aa4d01166b32c9478d",
+    "auto07/piano.mjs": "6cacd45b190d0a8b52a5b9a21ff0a938e2028e10a5a3f024bd4b23268a008e13",
+    "auto07/preferenza.mjs": "1a19bd7f9063f5a2438046a7bd290cd16a1153a46066c8d666fe4d01ad6aa81a",
+    "auto07/rete.py": "a48efde217a0ea788d092440cc5a4bd452115ecc4cd475cac433e34460be5cbf",
+    "auto07/reti.mjs": "f61b05c27aa3933f28793d7d44dd10128a64d6a483af0228cab9ca205c007179",
+    "auto07/reti.test.mjs": "4a63400e4d9a407926c51a345036da81630d86a9840ba6bb797184e44ff5140a",
+    "auto07/tempo.mjs": "799e87546f6629f16af91b99298873451cd6baa41c80659b112d2726b38e42b6",
+    "auto08/alberi.mjs": "8f02ce4bdbe370cb1ec28f46660e99fbdc66368a39a5750f98fa4b72c32116c5",
+    "auto08/alberi.test.mjs": "bd883972d9863dd8a2fae4c95257f7c2c404e4adf1f2c6f1e45de34d7b612cae",
+    "auto08/aperture.mjs": "04ebe8c584c780527851f2e8106f75f6d5a5a85cd684df10e06d659dddbd0d56",
+    "auto08/aperture.test.mjs": "8ef0d12b5abd1f44757a56d72e3927343c3f88bd62e301c2716efbc161363ecb",
+    "auto08/avvia.mjs": "e04637ffc7d914c72757ad5c121ca6a9c856958467317f2d782c58ec65c52a28",
+    "auto08/coda.mjs": "60932ba09b1b0a655a025d535b27d1dcf24794d169d34c10c26058223d3392fb",
+    "auto08/coda.test.mjs": "3cf027d8bce260f0bf08fb78f02867fe53a02950344a541a741919a76de1f2eb",
+    "auto08/compila.ps1": "30721acb9f87319456c992ad9b0d682dc5cdb3148f372fb571165b2854857fc8",
+    "auto08/esito.mjs": "4497400d9cfddbfea215342ddfc8946c7e87082e71267d50943c3cdcc06d32cd",
+    "auto08/esito.test.mjs": "ecf9f3233affde76e409e85c014910f4cf37647e7d36feb9a12cedfd9258bb5b",
+    "auto08/interprete.cpp": "241bed70db720ea6decc6445db5fb2115da3d52614b712fec63972e8402e5c80",
+    "auto08/partite.mjs": "981133a1b932d0120856aa543a6ccf5f993e540dd4ddf611b0a838dbd1336a16",
+    "auto08/piano.mjs": "306c8fd911682145da4eb1830055cec62fbff0970e23c6ba0fc7a473dcae0785",
+    "auto08/turni.mjs": "5d7aeeb34cec6d4292ffe4a081845b1ecb6f07cd1e00fcb072fa9244f7a2951b",
+    "auto08/turni.test.mjs": "78045ec09391b478c73e85b0b632bec964425dfed975363083af468e0a832cd1",
+    "auto09/aperture.mjs": "f29003feb6534ae516e3cac954a372dddd8b574acae09c6c811972de9b42106f",
+    "auto09/aperture.test.mjs": "18d3737891b3d33a42a8be0f1c1a63476844f64e870ab600866aee9f475fa1e6",
+    "auto09/avvia.mjs": "19e6300b00785ce6acf785799fc2feb58471c5f0d4ed78159a1c0d728e7a08dc",
+    "auto09/banco.test.mjs": "26279e0d682ac1923f8c45194ca654573c7ae9ce2c507918d117ed3ddbf0bf86",
+    "auto09/calendario.mjs": "4d2dbe77a1e54ae4ac662c3efa3d351498a9421302e2c2b96e220608e0e019de",
+    "auto09/esito.mjs": "1c9cc6b7c10cfb2bdcfb9ac8b32355a79b545eac9cc20359c42df1f63c396716",
+    "auto09/esito.test.mjs": "c070197370ca83a5873fd9b5db1592682b629275e628753075e9c47748dee653",
+    "auto09/partite.mjs": "d130ac1f2fa1042e761ab95d7e83a0bd88507651979e8f60fab625e6adb5c83f",
+    "auto09/piano.mjs": "31a53872b405639e459cb65941b853ce47df07ac1edb6bff75f59062605a5dd5",
+    "auto09/strategie.mjs": "77d90dfff27322591335be816b78b716c18772e0a6718f202202c4f969216e43",
+    "auto09/strategie.test.mjs": "d35da911afddf2d5be3e0f9bf1831ffb465c0e1991673c8cd5b7543dd1b0aa08",
+    "auto09/turni.mjs": "d2480bd9d9aaecb1c8456085b28d7da7a557ec5a5273b306d685b288cd6230c6",
+    "runs/AUTO-01/requirements.txt": "a65f58ea8129cdc14f124960c5e0799b5373fed461fe5d92b69ad13f75f1cc9c",
+    "runs/AUTO-03/SHA256SUMS": "df25bebbbed508decb14c8cb00ed98fe68bad788bd58d6dded8b9a3e5c4d597f",
+    "runs/AUTO-03/build.json": "ac8053532d2f0499dfb223287fb846734942705b5f77805539712f21456979d2",
+    "runs/AUTO-03/modello.txt": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+    "runs/AUTO-05/SHA256SUMS": "6695d404756fff87afd257bc04480ea3bf1282b6aae77b4ed3d2e945edbdcda1",
+    "runs/AUTO-05/piano.json": "d86db184879444d1bf6bdb47046c9953a2a2d73235fe0805c7f0155aa4ab2d63",
+    "runs/AUTO-06/SHA256SUMS": "9a1cf3639e94cef268d43adf13904f9b322d1b0e58c38cd94200944ab5276bb6",
+    "runs/AUTO-06/piano.json": "0425e0300a77cce0d7be6de487e2e066c02749f4fca3e3d44c0c901f733a3253",
+    "runs/AUTO-07/SHA256SUMS": "6ca07f6cc453a7c529e7c8847f8b281d72453ee56e7f156926c6cb45c5ab696e",
+    "runs/AUTO-07/piano.json": "c2950e821c33125f96fde6ab0f189e9d846d7a8faaeeacd7f9a30f986607f06b",
+    "runs/AUTO-08/SHA256SUMS": "8b5526c7d6b8f05799f4353710ba0825ac8ab3a65442835ef240698b3f5d1100",
+    "runs/AUTO-08/piano.json": "59acd92a03e930433b8a8575d2004409f3caad6cb95c63f64c33eeb2f180b0b5",
+    "runs/AUTO-09/APERTURE.md": "fc3c03c69c36aea1f6dd60835947727f4f452e1decf768c2c664befc6568574c",
+    "runs/AUTO-09/MISURE.md": "7a5ae171a342bb31cb0edb5a9ec99920c050fd33ed67d346c783ae8c44fe5307",
+    "runs/AUTO-09/PIANO.md": "c99e6a1b7d9c1af43004e7212bb85e6396227c169ebeb856fba866adecda1a42",
+    "runs/AUTO-09/STRATEGIE.md": "bc2b458e28416582a8a198ab6c7ae4311633a098ef0a3bc26f2006301c7bb222",
+    "runs/AUTO-09/test.log": "5f0e4c71416ac14b06494bde22433411d53ebd941a4ab832d32ae3c905428247"
+  }
+}
