@@ -1,0 +1,35 @@
+✔ salvataggio con rename transitoriamente negato, una sola risposta (53.2142ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1253.1662ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (24.1012ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (3790.2191ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (63.3597ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (23.3205ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (15.6906ms)
+✔ segnali al tratto, inclusione della soglia e cambio di modalità con il saldo (6ms)
+✔ grammatica, riduzioni ricorsive e confronto fra ordinamenti diversi (1.666ms)
+✔ tre generazioni ripetibili, controllo indipendente e vincoli di diversità comuni (185.0379ms)
+✔ C++20 e riferimento JS concordano sulle soglie e su dodici richieste concorrenti (50.944ms)
+✔ errore del processo invalida la coda senza trasformarlo in una scelta (22.3507ms)
+✔ Tre generazioni e finale, ordine, riserve, orbite e prefissi (6225.4271ms)
+✔ Trasposizione e cambio colori, prima riserva libera in famiglia e ripresa (1.4938ms)
+✔ Famiglie insufficienti senza ricorso a quelle inedite (3676.7849ms)
+✔ dodici partite, salvataggio prima della chiusura, ripresa in altra cartella e dodici riusi (480.1032ms)
+✔ parità a punti, genitore, poi dimensione poi ordine (1.3101ms)
+✔ prima generazione comune e identità fra percorsi con punteggi separati (7.0225ms)
+✔ finale appaiata, fonti condivise, identità senza punti e nessuna candidatura artificiale (388.8122ms)
+✔ nodi addebitati, nodi fisici, credito riportato e modalità effettive (0.8502ms)
+✔ saldo personale da zero, passaggi A S C A, reinvestimento dopo ripresa e nessun duplicato (132.9846ms)
+✔ salvataggio terminale, PGN e convalida offline senza selettore C++ (61.3063ms)
+✔ triplice ripetizione, storia del libro compresa (32.0651ms)
+✔ riuso simultaneo solo con la stessa politica, verifica della fonte e ripresa (20.7676ms)
+✔ una fonte non salvata blocca anche i consumatori senza produrre un risultato (9.8661ms)
+✔ nessun go su scelta divergente, nessuna vittoria tecnica su protocollo errato o credito insufficiente (10.0646ms)
+✔ interprete C++ e due processi UCI reali su storia sintetica, passaggi S C S e A S A (1363.5405ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10072.6276
