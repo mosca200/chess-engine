@@ -1,0 +1,443 @@
+2026-12-30T20:39:06.399Z Calendari e storico 45002 ms
+2026-12-30T20:39:06.676Z studio1 45279 ms
+2026-12-30T20:39:39.938Z studio1 {"fase":"partite","concluse":8,"totali":40,"attive":12} 78540 ms
+2026-12-30T20:40:10.745Z studio1 {"fase":"partite","concluse":23,"totali":40,"attive":12} 109348 ms
+2026-12-30T20:40:44.421Z studio1 {"fase":"partite","concluse":37,"totali":40,"attive":3} 143024 ms
+2026-12-30T20:40:51.331Z studio1 {"fase":"partite","concluse":40,"totali":40,"attive":0} 149934 ms
+2026-12-30T20:40:51.499Z Scelte 1 150102 ms
+ciclo 1 registra storie e previsioni prima delle rianalisi e25e8259fd67521b71872cca1292da07afb1b2d9
+2026-12-30T20:40:55.211Z Rianalisi ciclo1/DR 153814 ms
+2026-12-30T20:41:27.300Z Rianalisi ciclo1/DR {"fase":"figli","concluse":84,"totali":239} 185904 ms
+2026-12-30T20:41:58.612Z Rianalisi ciclo1/DR {"fase":"figli","concluse":168,"totali":239} 217216 ms
+2026-12-30T20:42:22.975Z Rianalisi ciclo1/DR {"fase":"figli","concluse":239,"totali":239} 241578 ms
+2026-12-30T20:42:23.006Z Ipotesi 1 241610 ms
+ciclo 1 fissa memoria cumulativa e otto ipotesi prima di addestrare 47fb191c6a40e6cc5c7ee3306ee81189ea56a97b
+2026-12-30T20:42:23.827Z Aggiornamento D11 242430 ms
+2026-12-30T20:42:28.194Z Aggiornamento R11 246798 ms
+2026-12-30T20:42:32.531Z Aggiornamento D12 251135 ms
+2026-12-30T20:42:36.818Z Aggiornamento R12 255422 ms
+2026-12-30T20:42:41.115Z Aggiornamento D13 259719 ms
+2026-12-30T20:42:45.431Z Aggiornamento R13 264035 ms
+2026-12-30T20:42:49.729Z Aggiornamento D14 268333 ms
+2026-12-30T20:42:54.107Z Aggiornamento R14 272710 ms
+ciclo 1 congela le otto reti prima del controllo fdb4f36edae8dafd2ad184491d72b56e940432fb
+2026-12-30T20:42:59.369Z controllo1 277972 ms
+2026-12-30T20:43:31.736Z controllo1 {"fase":"partite","concluse":10,"totali":12,"attive":2} 310340 ms
+2026-12-30T20:43:52.341Z controllo1 {"fase":"partite","concluse":12,"totali":12,"attive":0} 330946 ms
+2026-12-30T20:43:52.423Z Trasferimento 1 331028 ms
+ciclo 1 sceglie i minimi prima delle sfide 773890781308eea51c9e6baf9e993fbc2358f79a
+2026-12-30T20:43:53.494Z sfida1 332099 ms
+2026-12-30T20:44:26.438Z sfida1 {"fase":"partite","concluse":7,"totali":64,"attive":12} 365042 ms
+2026-12-30T20:45:00.260Z sfida1 {"fase":"partite","concluse":17,"totali":64,"attive":12} 398864 ms
+2026-12-30T20:45:31.649Z sfida1 {"fase":"partite","concluse":28,"totali":64,"attive":12} 430253 ms
+2026-12-30T20:46:02.883Z sfida1 {"fase":"partite","concluse":38,"totali":64,"attive":12} 461487 ms
+2026-12-30T20:46:33.608Z sfida1 {"fase":"partite","concluse":53,"totali":64,"attive":11} 492213 ms
+2026-12-30T20:47:00.410Z sfida1 {"fase":"partite","concluse":64,"totali":64,"attive":0} 519015 ms
+2026-12-30T20:47:00.680Z Decisioni 1 519285 ms
+D C D13 11.5 { copertura: true, errore: true, punti: false, nuova: true } => C
+R C R12 16 { copertura: true, errore: true, punti: false, nuova: true } => C
+ciclo 1 registra le decisioni e il riscontro di tutte le proposte a4a6ebe37774e2877cd12351951b99d5ebad93dc
+2026-12-30T20:47:02.541Z studio2 521146 ms
+2026-12-30T20:47:34.645Z studio2 {"fase":"partite","concluse":5,"totali":40,"attive":12} 553250 ms
+2026-12-30T20:48:07.714Z studio2 {"fase":"partite","concluse":18,"totali":40,"attive":12} 586319 ms
+2026-12-30T20:48:39.974Z studio2 {"fase":"partite","concluse":34,"totali":40,"attive":6} 618580 ms
+2026-12-30T20:48:58.450Z studio2 {"fase":"partite","concluse":40,"totali":40,"attive":0} 637055 ms
+2026-12-30T20:48:58.604Z Scelte 2 637210 ms
+ciclo 2 registra storie e previsioni prima delle rianalisi 8ab934074683d8bb870f8395b3e67e7a87bf7345
+2026-12-30T20:49:02.734Z Rianalisi ciclo2/DR 641339 ms
+2026-12-30T20:49:34.671Z Rianalisi ciclo2/DR {"fase":"figli","concluse":84,"totali":243} 673277 ms
+2026-12-30T20:50:08.085Z Rianalisi ciclo2/DR {"fase":"figli","concluse":180,"totali":243} 706691 ms
+2026-12-30T20:50:29.375Z Rianalisi ciclo2/DR {"fase":"figli","concluse":243,"totali":243} 727982 ms
+2026-12-30T20:50:29.407Z Ipotesi 2 728013 ms
+ciclo 2 fissa memoria cumulativa e otto ipotesi prima di addestrare 21079b76f26c62959cf3dce0e29ea6dcad1ca7b6
+2026-12-30T20:50:30.305Z Aggiornamento D21 728911 ms
+2026-12-30T20:50:34.658Z Aggiornamento R21 733264 ms
+2026-12-30T20:50:38.969Z Aggiornamento D22 737576 ms
+2026-12-30T20:50:43.298Z Aggiornamento R22 741904 ms
+2026-12-30T20:50:47.592Z Aggiornamento D23 746198 ms
+2026-12-30T20:50:52.038Z Aggiornamento R23 750644 ms
+2026-12-30T20:50:56.399Z Aggiornamento D24 755006 ms
+2026-12-30T20:51:00.739Z Aggiornamento R24 759346 ms
+ciclo 2 congela le otto reti prima del controllo a9510abd324b9ade585d9e70610675f9cd528810
+2026-12-30T20:51:05.970Z controllo2 764576 ms
+2026-12-30T20:51:43.194Z controllo2 {"fase":"partite","concluse":11,"totali":12,"attive":1} 801801 ms
+2026-12-30T20:51:48.483Z controllo2 {"fase":"partite","concluse":12,"totali":12,"attive":0} 807090 ms
+2026-12-30T20:51:48.559Z Trasferimento 2 807166 ms
+ciclo 2 sceglie i minimi prima delle sfide ae9f3e68222531e18b7b45691578506335aeeaeb
+2026-12-30T20:51:49.615Z sfida2 808222 ms
+2026-12-30T20:52:19.936Z sfida2 {"fase":"partite","concluse":11,"totali":64,"attive":12} 838543 ms
+2026-12-30T20:52:50.321Z sfida2 {"fase":"partite","concluse":23,"totali":64,"attive":12} 868929 ms
+2026-12-30T20:53:24.660Z sfida2 {"fase":"partite","concluse":38,"totali":64,"attive":12} 903267 ms
+2026-12-30T20:53:55.637Z sfida2 {"fase":"partite","concluse":51,"totali":64,"attive":12} 934245 ms
+2026-12-30T20:54:32.598Z sfida2 {"fase":"partite","concluse":63,"totali":64,"attive":1} 971205 ms
+2026-12-30T20:54:40.928Z sfida2 {"fase":"partite","concluse":64,"totali":64,"attive":0} 979535 ms
+2026-12-30T20:54:41.151Z Decisioni 2 979758 ms
+D C D23 11.5 { copertura: true, errore: true, punti: false, nuova: true } => C
+R C R24 17 { copertura: true, errore: true, punti: true, nuova: true } => R24
+ciclo 2 registra le decisioni e il riscontro di tutte le proposte 1ee30c106e917c1aaf9e4514770ee076a50091ee
+2026-12-30T20:54:42.709Z studio3 981317 ms
+2026-12-30T20:55:13.511Z studio3 {"fase":"partite","concluse":9,"totali":80,"attive":12} 1012119 ms
+2026-12-30T20:55:46.453Z studio3 {"fase":"partite","concluse":22,"totali":80,"attive":12} 1045061 ms
+2026-12-30T20:56:17.241Z studio3 {"fase":"partite","concluse":35,"totali":80,"attive":12} 1075849 ms
+2026-12-30T20:56:49.449Z studio3 {"fase":"partite","concluse":47,"totali":80,"attive":12} 1108057 ms
+2026-12-30T20:57:19.769Z studio3 {"fase":"partite","concluse":57,"totali":80,"attive":12} 1138377 ms
+2026-12-30T20:57:49.903Z studio3 {"fase":"partite","concluse":67,"totali":80,"attive":12} 1168511 ms
+2026-12-30T20:58:33.121Z studio3 {"fase":"partite","concluse":80,"totali":80,"attive":0} 1211730 ms
+2026-12-30T20:58:33.447Z Scelte 3 1212056 ms
+ciclo 3 registra storie e previsioni prima delle rianalisi e4a3f2efb325c58afbce687b5cd70398ccaf1688
+2026-12-30T20:58:39.852Z Rianalisi ciclo3/D 1218461 ms
+2026-12-30T20:59:12.444Z Rianalisi ciclo3/D {"fase":"figli","concluse":84,"totali":128} 1251053 ms
+2026-12-30T20:59:27.265Z Rianalisi ciclo3/D {"fase":"figli","concluse":128,"totali":128} 1265874 ms
+2026-12-30T20:59:27.284Z Rianalisi ciclo3/R 1265893 ms
+2026-12-30T21:00:00.516Z Rianalisi ciclo3/R {"fase":"figli","concluse":96,"totali":128} 1299126 ms
+2026-12-30T21:00:10.574Z Rianalisi ciclo3/R {"fase":"figli","concluse":128,"totali":128} 1309184 ms
+2026-12-30T21:00:10.597Z Ipotesi 3 1309207 ms
+ciclo 3 fissa memoria cumulativa e otto ipotesi prima di addestrare 1d69020b9a0a94cea1fe1fc8dba4fed9c6b8223f
+2026-12-30T21:00:11.607Z Aggiornamento D31 1310216 ms
+2026-12-30T21:00:16.238Z Aggiornamento R31 1314848 ms
+2026-12-30T21:00:20.744Z Aggiornamento D32 1319353 ms
+2026-12-30T21:00:25.222Z Aggiornamento R32 1323831 ms
+2026-12-30T21:00:29.641Z Aggiornamento D33 1328250 ms
+2026-12-30T21:00:34.061Z Aggiornamento R33 1332671 ms
+2026-12-30T21:00:38.480Z Aggiornamento D34 1337089 ms
+2026-12-30T21:00:42.853Z Aggiornamento R34 1341462 ms
+ciclo 3 congela le otto reti prima del controllo 60a5d126fcb64c1387ba5c7a8412c378d14f270c
+2026-12-30T21:00:48.294Z controllo3 1346903 ms
+2026-12-30T21:01:18.995Z controllo3 {"fase":"partite","concluse":7,"totali":24,"attive":12} 1377604 ms
+2026-12-30T21:01:51.884Z controllo3 {"fase":"partite","concluse":23,"totali":24,"attive":1} 1410494 ms
+2026-12-30T21:01:58.500Z controllo3 {"fase":"partite","concluse":24,"totali":24,"attive":0} 1417109 ms
+2026-12-30T21:01:58.635Z Trasferimento 3 1417244 ms
+ciclo 3 sceglie i minimi prima delle sfide 5ea6ede2b2834675a6ae1b3c83eca3dc6aa1875c
+2026-12-30T21:01:59.914Z sfida3 1418523 ms
+2026-12-30T21:02:30.130Z sfida3 {"fase":"partite","concluse":10,"totali":64,"attive":12} 1448740 ms
+2026-12-30T21:03:01.202Z sfida3 {"fase":"partite","concluse":22,"totali":64,"attive":12} 1479812 ms
+2026-12-30T21:03:31.206Z sfida3 {"fase":"partite","concluse":36,"totali":64,"attive":12} 1509816 ms
+2026-12-30T21:04:16.389Z sfida3 {"fase":"partite","concluse":50,"totali":64,"attive":12} 1555000 ms
+2026-12-30T21:04:47.078Z sfida3 {"fase":"partite","concluse":63,"totali":64,"attive":1} 1585688 ms
+2026-12-30T21:04:49.066Z sfida3 {"fase":"partite","concluse":64,"totali":64,"attive":0} 1587677 ms
+2026-12-30T21:04:49.330Z Decisioni 3 1587941 ms
+D C D33 16 { copertura: true, errore: true, punti: false, nuova: true } => C
+R R24 R34 13.5 { copertura: true, errore: false, punti: false, nuova: true } => R24
+ciclo 3 registra le decisioni e il riscontro di tutte le proposte 81584d3729f9e7e1168e091f258ebd710ac30e5a
+2026-12-30T21:04:50.966Z studio4 1589576 ms
+2026-12-30T21:05:22.542Z studio4 {"fase":"partite","concluse":5,"totali":80,"attive":12} 1621153 ms
+2026-12-30T21:05:55.840Z studio4 {"fase":"partite","concluse":17,"totali":80,"attive":12} 1654451 ms
+2026-12-30T21:06:28.146Z studio4 {"fase":"partite","concluse":30,"totali":80,"attive":12} 1686757 ms
+2026-12-30T21:06:58.890Z studio4 {"fase":"partite","concluse":42,"totali":80,"attive":12} 1717501 ms
+2026-12-30T21:07:30.872Z studio4 {"fase":"partite","concluse":60,"totali":80,"attive":12} 1749483 ms
+2026-12-30T21:08:01.176Z studio4 {"fase":"partite","concluse":73,"totali":80,"attive":7} 1779787 ms
+2026-12-30T21:08:13.303Z studio4 {"fase":"partite","concluse":80,"totali":80,"attive":0} 1791914 ms
+2026-12-30T21:08:13.594Z Scelte 4 1792205 ms
+ciclo 4 registra storie e previsioni prima delle rianalisi 93765bc27b60805f27c4f8ab05447c04b9f0b71e
+2026-12-30T21:08:20.020Z Rianalisi ciclo4/D 1798631 ms
+2026-12-30T21:08:52.685Z Rianalisi ciclo4/D {"fase":"figli","concluse":84,"totali":128} 1831296 ms
+2026-12-30T21:09:07.024Z Rianalisi ciclo4/D {"fase":"figli","concluse":128,"totali":128} 1845635 ms
+2026-12-30T21:09:07.043Z Rianalisi ciclo4/R 1845653 ms
+2026-12-30T21:09:40.288Z Rianalisi ciclo4/R {"fase":"figli","concluse":96,"totali":128} 1878899 ms
+2026-12-30T21:09:51.039Z Rianalisi ciclo4/R {"fase":"figli","concluse":128,"totali":128} 1889650 ms
+2026-12-30T21:09:51.068Z Ipotesi 4 1889679 ms
+ciclo 4 fissa memoria cumulativa e otto ipotesi prima di addestrare 03424c59c3fedc8cbe9d70c45334882cc46d17a4
+2026-12-30T21:09:52.198Z Aggiornamento D41 1890809 ms
+2026-12-30T21:09:56.709Z Aggiornamento R41 1895320 ms
+2026-12-30T21:10:01.284Z Aggiornamento D42 1899895 ms
+2026-12-30T21:10:05.754Z Aggiornamento R42 1904365 ms
+2026-12-30T21:10:10.207Z Aggiornamento D43 1908818 ms
+2026-12-30T21:10:14.655Z Aggiornamento R43 1913266 ms
+2026-12-30T21:10:19.114Z Aggiornamento D44 1917725 ms
+2026-12-30T21:10:23.642Z Aggiornamento R44 1922253 ms
+ciclo 4 congela le otto reti prima del controllo 76f9cbadbbdca5e965383533920e8700e440eb1f
+2026-12-30T21:10:30.129Z controllo4 1928740 ms
+2026-12-30T21:11:00.338Z controllo4 {"fase":"partite","concluse":2,"totali":24,"attive":12} 1958949 ms
+2026-12-30T21:11:31.530Z controllo4 {"fase":"partite","concluse":17,"totali":24,"attive":7} 1990141 ms
+2026-12-30T21:11:48.108Z controllo4 {"fase":"partite","concluse":24,"totali":24,"attive":0} 2006720 ms
+2026-12-30T21:11:48.255Z Trasferimento 4 2006867 ms
+ciclo 4 sceglie i minimi prima delle sfide 6ee292cfdc373b8b9e769be6d07d3e9f242d81d0
+2026-12-30T21:11:49.612Z sfida4 2008224 ms
+2026-12-30T21:12:19.709Z sfida4 {"fase":"partite","concluse":8,"totali":64,"attive":12} 2038321 ms
+2026-12-30T21:12:50.460Z sfida4 {"fase":"partite","concluse":21,"totali":64,"attive":12} 2069071 ms
+2026-12-30T21:13:26.373Z sfida4 {"fase":"partite","concluse":36,"totali":64,"attive":12} 2104985 ms
+2026-12-30T21:13:56.426Z sfida4 {"fase":"partite","concluse":49,"totali":64,"attive":12} 2135037 ms
+2026-12-30T21:14:30.751Z sfida4 {"fase":"partite","concluse":64,"totali":64,"attive":0} 2169363 ms
+2026-12-30T21:14:31.004Z Decisioni 4 2169616 ms
+D C D41 14.5 { copertura: true, errore: true, punti: false, nuova: true } => C
+R R24 R44 16 { copertura: true, errore: false, punti: false, nuova: true } => R24
+ciclo 4 registra le decisioni e il riscontro di tutte le proposte 410ab20f9d312f39aa782ecf119b60c261b57fd6
+2026-12-30T21:14:32.674Z studio5 2171286 ms
+2026-12-30T21:15:03.657Z studio5 {"fase":"partite","concluse":7,"totali":80,"attive":12} 2202269 ms
+2026-12-30T21:15:37.416Z studio5 {"fase":"partite","concluse":21,"totali":80,"attive":12} 2236028 ms
+2026-12-30T21:16:08.274Z studio5 {"fase":"partite","concluse":34,"totali":80,"attive":12} 2266887 ms
+2026-12-30T21:16:43.483Z studio5 {"fase":"partite","concluse":46,"totali":80,"attive":12} 2302095 ms
+2026-12-30T21:17:17.634Z studio5 {"fase":"partite","concluse":57,"totali":80,"attive":12} 2336247 ms
+2026-12-30T21:17:48.817Z studio5 {"fase":"partite","concluse":72,"totali":80,"attive":8} 2367430 ms
+2026-12-30T21:18:07.266Z studio5 {"fase":"partite","concluse":80,"totali":80,"attive":0} 2385878 ms
+2026-12-30T21:18:07.574Z Scelte 5 2386187 ms
+ciclo 5 registra storie e previsioni prima delle rianalisi 5a5550bc3a07d4d9db40d4709e4299ae2f18fa09
+2026-12-30T21:18:14.435Z Rianalisi ciclo5/D 2393048 ms
+2026-12-30T21:18:45.598Z Rianalisi ciclo5/D {"fase":"figli","concluse":84,"totali":128} 2424211 ms
+2026-12-30T21:19:01.302Z Rianalisi ciclo5/D {"fase":"figli","concluse":128,"totali":128} 2439915 ms
+2026-12-30T21:19:01.321Z Rianalisi ciclo5/R 2439935 ms
+2026-12-30T21:19:35.207Z Rianalisi ciclo5/R {"fase":"figli","concluse":96,"totali":128} 2473820 ms
+2026-12-30T21:19:45.031Z Rianalisi ciclo5/R {"fase":"figli","concluse":128,"totali":128} 2483643 ms
+2026-12-30T21:19:45.054Z Ipotesi 5 2483666 ms
+ciclo 5 fissa memoria cumulativa e otto ipotesi prima di addestrare 25f8e2e19c49d4144ac3198089a80ca5a2ae5f8d
+2026-12-30T21:19:46.225Z Aggiornamento D51 2484838 ms
+2026-12-30T21:19:50.790Z Aggiornamento R51 2489402 ms
+2026-12-30T21:19:55.348Z Aggiornamento D52 2493960 ms
+2026-12-30T21:19:59.866Z Aggiornamento R52 2498479 ms
+2026-12-30T21:20:04.398Z Aggiornamento D53 2503010 ms
+2026-12-30T21:20:08.964Z Aggiornamento R53 2507576 ms
+2026-12-30T21:20:13.477Z Aggiornamento D54 2512090 ms
+2026-12-30T21:20:18.012Z Aggiornamento R54 2516625 ms
+ciclo 5 congela le otto reti prima del controllo 8dc122f340d91b98bed738a87a85099352ebd6ac
+2026-12-30T21:20:23.915Z controllo5 2522527 ms
+2026-12-30T21:20:54.762Z controllo5 {"fase":"partite","concluse":5,"totali":24,"attive":12} 2553374 ms
+2026-12-30T21:21:25.783Z controllo5 {"fase":"partite","concluse":20,"totali":24,"attive":4} 2584396 ms
+2026-12-30T21:21:36.159Z controllo5 {"fase":"partite","concluse":24,"totali":24,"attive":0} 2594772 ms
+2026-12-30T21:21:36.299Z Trasferimento 5 2594912 ms
+ciclo 5 sceglie i minimi prima delle sfide bac3ef98eae67611e02a1d43575a2090c7ab8af4
+2026-12-30T21:21:37.634Z sfida5 2596247 ms
+2026-12-30T21:22:09.987Z sfida5 {"fase":"partite","concluse":7,"totali":64,"attive":12} 2628600 ms
+2026-12-30T21:22:42.033Z sfida5 {"fase":"partite","concluse":21,"totali":64,"attive":12} 2660647 ms
+2026-12-30T21:23:13.234Z sfida5 {"fase":"partite","concluse":29,"totali":64,"attive":12} 2691847 ms
+2026-12-30T21:23:45.202Z sfida5 {"fase":"partite","concluse":45,"totali":64,"attive":12} 2723816 ms
+2026-12-30T21:24:15.846Z sfida5 {"fase":"partite","concluse":55,"totali":64,"attive":9} 2754460 ms
+2026-12-30T21:24:37.193Z sfida5 {"fase":"partite","concluse":64,"totali":64,"attive":0} 2775807 ms
+2026-12-30T21:24:37.455Z Decisioni 5 2776069 ms
+D C D51 19.5 { copertura: true, errore: true, punti: true, nuova: true } => D51
+R R24 R53 16 { copertura: true, errore: false, punti: false, nuova: true } => R24
+ciclo 5 registra le decisioni e il riscontro di tutte le proposte 7a072bab9943d3c47485f1391b61916b65b21ff2
+2026-12-30T21:24:39.174Z studio6 2777788 ms
+2026-12-30T21:25:09.392Z studio6 {"fase":"partite","concluse":4,"totali":80,"attive":12} 2808006 ms
+2026-12-30T21:25:40.021Z studio6 {"fase":"partite","concluse":18,"totali":80,"attive":12} 2838635 ms
+2026-12-30T21:26:13.653Z studio6 {"fase":"partite","concluse":30,"totali":80,"attive":12} 2872266 ms
+2026-12-30T21:26:44.293Z studio6 {"fase":"partite","concluse":41,"totali":80,"attive":12} 2902906 ms
+2026-12-30T21:27:16.445Z studio6 {"fase":"partite","concluse":53,"totali":80,"attive":12} 2935058 ms
+2026-12-30T21:27:49.042Z studio6 {"fase":"partite","concluse":66,"totali":80,"attive":12} 2967656 ms
+2026-12-30T21:28:12.322Z studio6 {"fase":"partite","concluse":80,"totali":80,"attive":0} 2990936 ms
+2026-12-30T21:28:12.652Z Scelte 6 2991266 ms
+ciclo 6 registra storie e previsioni prima delle rianalisi b355a8efbae54d45751dd3cb9bc1069480c984e8
+2026-12-30T21:28:19.311Z Rianalisi ciclo6/D 2997925 ms
+2026-12-30T21:28:50.000Z Rianalisi ciclo6/D {"fase":"figli","concluse":84,"totali":128} 3028614 ms
+2026-12-30T21:29:04.425Z Rianalisi ciclo6/D {"fase":"figli","concluse":128,"totali":128} 3043039 ms
+2026-12-30T21:29:04.445Z Rianalisi ciclo6/R 3043059 ms
+2026-12-30T21:29:38.520Z Rianalisi ciclo6/R {"fase":"figli","concluse":96,"totali":128} 3077134 ms
+2026-12-30T21:29:47.804Z Rianalisi ciclo6/R {"fase":"figli","concluse":128,"totali":128} 3086418 ms
+2026-12-30T21:29:47.826Z Ipotesi 6 3086440 ms
+ciclo 6 fissa memoria cumulativa e otto ipotesi prima di addestrare 22f0e85ce2b01d54de0a0b0a3ba7f714f6ba120e
+2026-12-30T21:29:49.134Z Aggiornamento D61 3087748 ms
+2026-12-30T21:29:53.740Z Aggiornamento R61 3092354 ms
+2026-12-30T21:29:58.276Z Aggiornamento D62 3096890 ms
+2026-12-30T21:30:02.864Z Aggiornamento R62 3101479 ms
+2026-12-30T21:30:07.389Z Aggiornamento D63 3106003 ms
+2026-12-30T21:30:11.959Z Aggiornamento R63 3110573 ms
+2026-12-30T21:30:16.483Z Aggiornamento D64 3115097 ms
+2026-12-30T21:30:21.033Z Aggiornamento R64 3119647 ms
+ciclo 6 congela le otto reti prima del controllo 027ce65ee222404c61b73fc41bc93bcb7f81d3f3
+2026-12-30T21:30:26.637Z controllo6 3125251 ms
+2026-12-30T21:30:57.951Z controllo6 {"fase":"partite","concluse":8,"totali":24,"attive":12} 3156564 ms
+2026-12-30T21:31:29.062Z controllo6 {"fase":"partite","concluse":20,"totali":24,"attive":4} 3187676 ms
+2026-12-30T21:31:38.053Z controllo6 {"fase":"partite","concluse":24,"totali":24,"attive":0} 3196667 ms
+2026-12-30T21:31:38.199Z Trasferimento 6 3196813 ms
+ciclo 6 sceglie i minimi prima delle sfide da9d2caac7d67bc9aa85e689096d70abbb0c80ad
+2026-12-30T21:31:39.559Z sfida6 3198173 ms
+2026-12-30T21:32:17.530Z sfida6 {"fase":"partite","concluse":8,"totali":64,"attive":12} 3236144 ms
+2026-12-30T21:32:55.356Z sfida6 {"fase":"partite","concluse":22,"totali":64,"attive":12} 3273971 ms
+2026-12-30T21:33:25.495Z sfida6 {"fase":"partite","concluse":34,"totali":64,"attive":12} 3304109 ms
+2026-12-30T21:33:57.068Z sfida6 {"fase":"partite","concluse":48,"totali":64,"attive":12} 3335682 ms
+2026-12-30T21:34:38.823Z sfida6 {"fase":"partite","concluse":62,"totali":64,"attive":2} 3377437 ms
+2026-12-30T21:34:47.363Z sfida6 {"fase":"partite","concluse":64,"totali":64,"attive":0} 3385977 ms
+2026-12-30T21:34:47.583Z Decisioni 6 3386197 ms
+D D51 D61 13.5 { copertura: true, errore: true, punti: false, nuova: true } => D51
+R R24 R64 15.5 { copertura: true, errore: true, punti: false, nuova: true } => R24
+ciclo 6 registra le decisioni e il riscontro di tutte le proposte f1c4bfbd27a5a11d13d031f0803aee8201733b70
+2026-12-30T21:34:49.263Z Congelamento finale 3387877 ms
+congela i genitori definitivi e le coincidenze dei confronti e88ec76955118d6081a8d02bebffceffdca800fb
+2026-12-30T21:34:50.014Z Tempi isolati 3388628 ms
+2026-12-30T21:35:21.178Z Tempi isolati {"fase":"costo","concluse":170,"totali":180} 3419792 ms
+2026-12-30T21:35:23.216Z Tempi isolati {"fase":"costo","concluse":180,"totali":180} 3421830 ms
+2026-12-30T21:35:25.938Z finale 3424552 ms
+2026-12-30T21:36:04.180Z finale {"fase":"partite","concluse":12,"totali":300,"attive":12} 3462795 ms
+2026-12-30T21:36:34.467Z finale {"fase":"partite","concluse":25,"totali":300,"attive":12} 3493082 ms
+2026-12-30T21:37:12.122Z finale {"fase":"partite","concluse":37,"totali":300,"attive":12} 3530737 ms
+2026-12-30T21:37:42.879Z finale {"fase":"partite","concluse":49,"totali":300,"attive":12} 3561494 ms
+2026-12-30T21:38:13.983Z finale {"fase":"partite","concluse":62,"totali":300,"attive":12} 3592598 ms
+2026-12-30T21:38:44.793Z finale {"fase":"partite","concluse":76,"totali":300,"attive":12} 3623408 ms
+2026-12-30T21:39:15.015Z finale {"fase":"partite","concluse":85,"totali":300,"attive":12} 3653630 ms
+2026-12-30T21:39:47.147Z finale {"fase":"partite","concluse":102,"totali":300,"attive":12} 3685762 ms
+2026-12-30T21:40:18.697Z finale {"fase":"partite","concluse":112,"totali":300,"attive":12} 3717312 ms
+2026-12-30T21:40:52.133Z finale {"fase":"partite","concluse":123,"totali":300,"attive":12} 3750749 ms
+2026-12-30T21:41:23.988Z finale {"fase":"partite","concluse":134,"totali":300,"attive":12} 3782604 ms
+2026-12-30T21:42:00.903Z finale {"fase":"partite","concluse":146,"totali":300,"attive":12} 3819518 ms
+2026-12-30T21:42:31.286Z finale {"fase":"partite","concluse":159,"totali":300,"attive":12} 3849902 ms
+2026-12-30T21:43:01.775Z finale {"fase":"partite","concluse":174,"totali":300,"attive":12} 3880391 ms
+2026-12-30T21:43:11.776Z errore 3890392 ms
+2026-12-30T21:44:14.332Z Calendari e storico 3890393 ms
+2026-12-30T21:44:14.623Z studio1 3890684 ms
+2026-12-30T21:44:14.942Z Scelte 1 3891004 ms
+ciclo 1 registra storie e previsioni prima delle rianalisi e25e8259fd67521b71872cca1292da07afb1b2d9
+2026-12-30T21:44:18.464Z Rianalisi ciclo1/DR 3894525 ms
+2026-12-30T21:44:27.113Z Rianalisi ciclo1/DR {"fase":"figli","concluse":239,"totali":239} 3903175 ms
+2026-12-30T21:44:27.127Z Ipotesi 1 3903188 ms
+ciclo 1 fissa memoria cumulativa e otto ipotesi prima di addestrare 47fb191c6a40e6cc5c7ee3306ee81189ea56a97b
+2026-12-30T21:44:27.649Z Aggiornamento D11 3903710 ms
+2026-12-30T21:44:27.681Z Aggiornamento R11 3903743 ms
+2026-12-30T21:44:27.713Z Aggiornamento D12 3903774 ms
+2026-12-30T21:44:27.736Z Aggiornamento R12 3903798 ms
+2026-12-30T21:44:27.759Z Aggiornamento D13 3903821 ms
+2026-12-30T21:44:27.782Z Aggiornamento R13 3903844 ms
+2026-12-30T21:44:27.805Z Aggiornamento D14 3903866 ms
+2026-12-30T21:44:27.832Z Aggiornamento R14 3903893 ms
+ciclo 1 congela le otto reti prima del controllo fdb4f36edae8dafd2ad184491d72b56e940432fb
+2026-12-30T21:44:28.372Z controllo1 3904434 ms
+2026-12-30T21:44:28.673Z Trasferimento 1 3904735 ms
+ciclo 1 sceglie i minimi prima delle sfide 773890781308eea51c9e6baf9e993fbc2358f79a
+2026-12-30T21:44:29.426Z sfida1 3905488 ms
+2026-12-30T21:44:29.777Z Decisioni 1 3905838 ms
+D C D13 11.5 { copertura: true, errore: true, punti: false, nuova: true } => C
+R C R12 16 { copertura: true, errore: true, punti: false, nuova: true } => C
+ciclo 1 registra le decisioni e il riscontro di tutte le proposte a4a6ebe37774e2877cd12351951b99d5ebad93dc
+2026-12-30T21:44:31.198Z studio2 3907260 ms
+2026-12-30T21:44:31.502Z Scelte 2 3907563 ms
+ciclo 2 registra storie e previsioni prima delle rianalisi 8ab934074683d8bb870f8395b3e67e7a87bf7345
+2026-12-30T21:44:35.067Z Rianalisi ciclo2/DR 3911129 ms
+2026-12-30T21:44:44.849Z Rianalisi ciclo2/DR {"fase":"figli","concluse":243,"totali":243} 3920910 ms
+2026-12-30T21:44:44.862Z Ipotesi 2 3920924 ms
+ciclo 2 fissa memoria cumulativa e otto ipotesi prima di addestrare 21079b76f26c62959cf3dce0e29ea6dcad1ca7b6
+2026-12-30T21:44:45.475Z Aggiornamento D21 3921536 ms
+2026-12-30T21:44:45.524Z Aggiornamento R21 3921585 ms
+2026-12-30T21:44:45.578Z Aggiornamento D22 3921640 ms
+2026-12-30T21:44:45.626Z Aggiornamento R22 3921688 ms
+2026-12-30T21:44:45.669Z Aggiornamento D23 3921731 ms
+2026-12-30T21:44:45.707Z Aggiornamento R23 3921768 ms
+2026-12-30T21:44:45.743Z Aggiornamento D24 3921804 ms
+2026-12-30T21:44:45.779Z Aggiornamento R24 3921841 ms
+ciclo 2 congela le otto reti prima del controllo a9510abd324b9ade585d9e70610675f9cd528810
+2026-12-30T21:44:46.408Z controllo2 3922470 ms
+2026-12-30T21:44:46.688Z Trasferimento 2 3922749 ms
+ciclo 2 sceglie i minimi prima delle sfide ae9f3e68222531e18b7b45691578506335aeeaeb
+2026-12-30T21:44:47.407Z sfida2 3923468 ms
+2026-12-30T21:44:47.751Z Decisioni 2 3923812 ms
+D C D23 11.5 { copertura: true, errore: true, punti: false, nuova: true } => C
+R C R24 17 { copertura: true, errore: true, punti: true, nuova: true } => R24
+ciclo 2 registra le decisioni e il riscontro di tutte le proposte 1ee30c106e917c1aaf9e4514770ee076a50091ee
+2026-12-30T21:44:49.068Z studio3 3925129 ms
+2026-12-30T21:44:49.446Z Scelte 3 3925508 ms
+ciclo 3 registra storie e previsioni prima delle rianalisi e4a3f2efb325c58afbce687b5cd70398ccaf1688
+2026-12-30T21:44:55.998Z Rianalisi ciclo3/D 3932059 ms
+2026-12-30T21:45:01.294Z Rianalisi ciclo3/D {"fase":"figli","concluse":128,"totali":128} 3937356 ms
+2026-12-30T21:45:01.303Z Rianalisi ciclo3/R 3937364 ms
+2026-12-30T21:45:07.028Z Rianalisi ciclo3/R {"fase":"figli","concluse":128,"totali":128} 3943089 ms
+2026-12-30T21:45:07.038Z Ipotesi 3 3943099 ms
+ciclo 3 fissa memoria cumulativa e otto ipotesi prima di addestrare 1d69020b9a0a94cea1fe1fc8dba4fed9c6b8223f
+2026-12-30T21:45:07.754Z Aggiornamento D31 3943815 ms
+2026-12-30T21:45:07.817Z Aggiornamento R31 3943878 ms
+2026-12-30T21:45:07.899Z Aggiornamento D32 3943961 ms
+2026-12-30T21:45:07.960Z Aggiornamento R32 3944022 ms
+2026-12-30T21:45:08.041Z Aggiornamento D33 3944102 ms
+2026-12-30T21:45:08.106Z Aggiornamento R33 3944168 ms
+2026-12-30T21:45:08.195Z Aggiornamento D34 3944256 ms
+2026-12-30T21:45:08.255Z Aggiornamento R34 3944317 ms
+ciclo 3 congela le otto reti prima del controllo 60a5d126fcb64c1387ba5c7a8412c378d14f270c
+2026-12-30T21:45:08.969Z controllo3 3945031 ms
+2026-12-30T21:45:09.263Z Trasferimento 3 3945324 ms
+ciclo 3 sceglie i minimi prima delle sfide 5ea6ede2b2834675a6ae1b3c83eca3dc6aa1875c
+2026-12-30T21:45:10.210Z sfida3 3946271 ms
+2026-12-30T21:45:10.554Z Decisioni 3 3946615 ms
+D C D33 16 { copertura: true, errore: true, punti: false, nuova: true } => C
+R R24 R34 13.5 { copertura: true, errore: false, punti: false, nuova: true } => R24
+ciclo 3 registra le decisioni e il riscontro di tutte le proposte 81584d3729f9e7e1168e091f258ebd710ac30e5a
+2026-12-30T21:45:11.933Z studio4 3947994 ms
+2026-12-30T21:45:12.283Z Scelte 4 3948344 ms
+ciclo 4 registra storie e previsioni prima delle rianalisi 93765bc27b60805f27c4f8ab05447c04b9f0b71e
+2026-12-30T21:45:19.080Z Rianalisi ciclo4/D 3955142 ms
+2026-12-30T21:45:24.082Z Rianalisi ciclo4/D {"fase":"figli","concluse":128,"totali":128} 3960143 ms
+2026-12-30T21:45:24.090Z Rianalisi ciclo4/R 3960152 ms
+2026-12-30T21:45:28.771Z Rianalisi ciclo4/R {"fase":"figli","concluse":128,"totali":128} 3964833 ms
+2026-12-30T21:45:28.780Z Ipotesi 4 3964841 ms
+ciclo 4 fissa memoria cumulativa e otto ipotesi prima di addestrare 03424c59c3fedc8cbe9d70c45334882cc46d17a4
+2026-12-30T21:45:29.555Z Aggiornamento D41 3965617 ms
+2026-12-30T21:45:29.621Z Aggiornamento R41 3965683 ms
+2026-12-30T21:45:29.701Z Aggiornamento D42 3965762 ms
+2026-12-30T21:45:29.765Z Aggiornamento R42 3965827 ms
+2026-12-30T21:45:29.850Z Aggiornamento D43 3965912 ms
+2026-12-30T21:45:29.913Z Aggiornamento R43 3965974 ms
+2026-12-30T21:45:29.994Z Aggiornamento D44 3966056 ms
+2026-12-30T21:45:30.057Z Aggiornamento R44 3966119 ms
+ciclo 4 congela le otto reti prima del controllo 76f9cbadbbdca5e965383533920e8700e440eb1f
+2026-12-30T21:45:30.746Z controllo4 3966808 ms
+2026-12-30T21:45:31.059Z Trasferimento 4 3967120 ms
+ciclo 4 sceglie i minimi prima delle sfide 6ee292cfdc373b8b9e769be6d07d3e9f242d81d0
+2026-12-30T21:45:32.096Z sfida4 3968157 ms
+2026-12-30T21:45:32.424Z Decisioni 4 3968485 ms
+D C D41 14.5 { copertura: true, errore: true, punti: false, nuova: true } => C
+R R24 R44 16 { copertura: true, errore: false, punti: false, nuova: true } => R24
+ciclo 4 registra le decisioni e il riscontro di tutte le proposte 410ab20f9d312f39aa782ecf119b60c261b57fd6
+2026-12-30T21:45:33.678Z studio5 3969740 ms
+2026-12-30T21:45:34.036Z Scelte 5 3970098 ms
+ciclo 5 registra storie e previsioni prima delle rianalisi 5a5550bc3a07d4d9db40d4709e4299ae2f18fa09
+2026-12-30T21:45:40.438Z Rianalisi ciclo5/D 3976499 ms
+2026-12-30T21:45:45.232Z Rianalisi ciclo5/D {"fase":"figli","concluse":128,"totali":128} 3981294 ms
+2026-12-30T21:45:45.240Z Rianalisi ciclo5/R 3981302 ms
+2026-12-30T21:45:50.751Z Rianalisi ciclo5/R {"fase":"figli","concluse":128,"totali":128} 3986813 ms
+2026-12-30T21:45:50.760Z Ipotesi 5 3986822 ms
+ciclo 5 fissa memoria cumulativa e otto ipotesi prima di addestrare 25f8e2e19c49d4144ac3198089a80ca5a2ae5f8d
+2026-12-30T21:45:51.629Z Aggiornamento D51 3987691 ms
+2026-12-30T21:45:51.707Z Aggiornamento R51 3987769 ms
+2026-12-30T21:45:51.802Z Aggiornamento D52 3987863 ms
+2026-12-30T21:45:51.878Z Aggiornamento R52 3987940 ms
+2026-12-30T21:45:51.968Z Aggiornamento D53 3988029 ms
+2026-12-30T21:45:52.043Z Aggiornamento R53 3988104 ms
+2026-12-30T21:45:52.133Z Aggiornamento D54 3988195 ms
+2026-12-30T21:45:52.208Z Aggiornamento R54 3988270 ms
+ciclo 5 congela le otto reti prima del controllo 8dc122f340d91b98bed738a87a85099352ebd6ac
+2026-12-30T21:45:52.935Z controllo5 3988997 ms
+2026-12-30T21:45:53.249Z Trasferimento 5 3989311 ms
+ciclo 5 sceglie i minimi prima delle sfide bac3ef98eae67611e02a1d43575a2090c7ab8af4
+2026-12-30T21:45:54.250Z sfida5 3990312 ms
+2026-12-30T21:45:54.576Z Decisioni 5 3990638 ms
+D C D51 19.5 { copertura: true, errore: true, punti: true, nuova: true } => D51
+R R24 R53 16 { copertura: true, errore: false, punti: false, nuova: true } => R24
+ciclo 5 registra le decisioni e il riscontro di tutte le proposte 7a072bab9943d3c47485f1391b61916b65b21ff2
+2026-12-30T21:45:55.964Z studio6 3992025 ms
+2026-12-30T21:45:56.325Z Scelte 6 3992387 ms
+ciclo 6 registra storie e previsioni prima delle rianalisi b355a8efbae54d45751dd3cb9bc1069480c984e8
+2026-12-30T21:46:03.126Z Rianalisi ciclo6/D 3999187 ms
+2026-12-30T21:46:08.384Z Rianalisi ciclo6/D {"fase":"figli","concluse":128,"totali":128} 4004445 ms
+2026-12-30T21:46:08.392Z Rianalisi ciclo6/R 4004454 ms
+2026-12-30T21:46:13.372Z Rianalisi ciclo6/R {"fase":"figli","concluse":128,"totali":128} 4009433 ms
+2026-12-30T21:46:13.392Z Ipotesi 6 4009453 ms
+ciclo 6 fissa memoria cumulativa e otto ipotesi prima di addestrare 22f0e85ce2b01d54de0a0b0a3ba7f714f6ba120e
+2026-12-30T21:46:14.392Z Aggiornamento D61 4010454 ms
+2026-12-30T21:46:14.507Z Aggiornamento R61 4010569 ms
+2026-12-30T21:46:14.636Z Aggiornamento D62 4010698 ms
+2026-12-30T21:46:14.762Z Aggiornamento R62 4010824 ms
+2026-12-30T21:46:14.879Z Aggiornamento D63 4010941 ms
+2026-12-30T21:46:15.009Z Aggiornamento R63 4011070 ms
+2026-12-30T21:46:15.146Z Aggiornamento D64 4011207 ms
+2026-12-30T21:46:15.279Z Aggiornamento R64 4011341 ms
+ciclo 6 congela le otto reti prima del controllo 027ce65ee222404c61b73fc41bc93bcb7f81d3f3
+2026-12-30T21:46:16.030Z controllo6 4012092 ms
+2026-12-30T21:46:16.336Z Trasferimento 6 4012397 ms
+ciclo 6 sceglie i minimi prima delle sfide da9d2caac7d67bc9aa85e689096d70abbb0c80ad
+2026-12-30T21:46:17.368Z sfida6 4013429 ms
+2026-12-30T21:46:17.716Z Decisioni 6 4013778 ms
+D D51 D61 13.5 { copertura: true, errore: true, punti: false, nuova: true } => D51
+R R24 R64 15.5 { copertura: true, errore: true, punti: false, nuova: true } => R24
+ciclo 6 registra le decisioni e il riscontro di tutte le proposte f1c4bfbd27a5a11d13d031f0803aee8201733b70
+2026-12-30T21:46:19.114Z Congelamento finale 4015175 ms
+congela i genitori definitivi e le coincidenze dei confronti e88ec76955118d6081a8d02bebffceffdca800fb
+2026-12-30T21:46:19.577Z Tempi isolati 4015639 ms
+2026-12-30T21:46:25.883Z finale 4021945 ms
+2026-12-30T21:47:04.867Z finale {"fase":"partite","concluse":187,"totali":300,"attive":12} 4060928 ms
+2026-12-30T21:47:41.261Z finale {"fase":"partite","concluse":201,"totali":300,"attive":12} 4097323 ms
+2026-12-30T21:48:14.609Z finale {"fase":"partite","concluse":217,"totali":300,"attive":12} 4130672 ms
+2026-12-30T21:48:46.245Z finale {"fase":"partite","concluse":228,"totali":300,"attive":12} 4162306 ms
+2026-12-30T21:49:17.621Z finale {"fase":"partite","concluse":240,"totali":300,"attive":12} 4193682 ms
+2026-12-30T21:49:48.039Z finale {"fase":"partite","concluse":253,"totali":300,"attive":12} 4224101 ms
+2026-12-30T21:50:18.451Z finale {"fase":"partite","concluse":265,"totali":300,"attive":12} 4254513 ms
+2026-12-30T21:50:51.230Z finale {"fase":"partite","concluse":280,"totali":300,"attive":12} 4287293 ms
+2026-12-30T21:51:23.065Z finale {"fase":"partite","concluse":291,"totali":300,"attive":9} 4319127 ms
+2026-12-30T21:51:38.677Z finale {"fase":"partite","concluse":300,"totali":300,"attive":0} 4334738 ms
+2026-12-30T21:51:39.560Z Verdetto 4335622 ms
+Esito negativo, conservare C Vantaggio di D su R nel confronto finale
+2026-12-30T21:51:39.750Z conclusa 4335811 ms

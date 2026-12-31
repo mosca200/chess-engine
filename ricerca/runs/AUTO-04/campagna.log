@@ -1,0 +1,121 @@
+node ricerca/auto04/avvia.mjs
+2026-12-30T18:18:29.478Z Calendari e storico 1 ms
+2026-12-30T18:18:29.784Z studio1 307 ms
+2026-12-30T18:19:00.122Z studio1 {"fase":"partite","concluse":4,"totali":48,"attive":12} 30645 ms
+2026-12-30T18:19:32.812Z studio1 {"fase":"partite","concluse":15,"totali":48,"attive":12} 63335 ms
+2026-12-30T18:20:05.410Z studio1 {"fase":"partite","concluse":21,"totali":48,"attive":12} 95933 ms
+2026-12-30T18:20:36.930Z studio1 {"fase":"partite","concluse":33,"totali":48,"attive":12} 127453 ms
+2026-12-30T18:21:07.764Z studio1 {"fase":"partite","concluse":39,"totali":48,"attive":9} 158287 ms
+2026-12-30T18:21:41.243Z studio1 {"fase":"partite","concluse":47,"totali":48,"attive":1} 191765 ms
+2026-12-30T18:21:44.158Z studio1 {"fase":"partite","concluse":48,"totali":48,"attive":0} 194680 ms
+2026-12-30T18:21:44.447Z Diagnosi 1 194969 ms
+sceglie le quattro ipotesi della generazione 1 prima delle rianalisi a8b325154c4601810ba9c9d9e37e742a86166dd3
+2026-12-30T18:21:49.744Z Rianalisi 1 200267 ms
+2026-12-30T18:22:23.764Z Rianalisi 1 {"fase":"figli","concluse":84,"totali":352} 234287 ms
+2026-12-30T18:22:54.993Z Rianalisi 1 {"fase":"figli","concluse":168,"totali":352} 265515 ms
+2026-12-30T18:23:25.679Z Rianalisi 1 {"fase":"figli","concluse":252,"totali":352} 296202 ms
+2026-12-30T18:23:59.630Z Rianalisi 1 {"fase":"figli","concluse":348,"totali":352} 330152 ms
+2026-12-30T18:24:00.402Z Rianalisi 1 {"fase":"figli","concluse":352,"totali":352} 330924 ms
+2026-12-30T18:24:00.530Z Aggiornamento A11 331052 ms
+2026-12-30T18:24:09.137Z Aggiornamento R11 339659 ms
+2026-12-30T18:24:14.239Z Aggiornamento A12 344761 ms
+2026-12-30T18:24:19.247Z Aggiornamento R12 349769 ms
+congela le quattro reti prima della validazione 1 fcf14c6aeb1f1657712d073ee109eb3302de8f17
+2026-12-30T18:24:26.701Z verifica1 357224 ms
+2026-12-30T18:25:06.131Z verifica1 {"fase":"partite","concluse":2,"totali":96,"attive":12} 396653 ms
+2026-12-30T18:25:37.343Z verifica1 {"fase":"partite","concluse":10,"totali":96,"attive":12} 427866 ms
+2026-12-30T18:26:14.140Z verifica1 {"fase":"partite","concluse":17,"totali":96,"attive":12} 464667 ms
+2026-12-30T18:26:49.887Z verifica1 {"fase":"partite","concluse":21,"totali":96,"attive":12} 500418 ms
+2026-12-30T18:27:20.114Z verifica1 {"fase":"partite","concluse":30,"totali":96,"attive":12} 530645 ms
+2026-12-30T18:27:52.936Z verifica1 {"fase":"partite","concluse":37,"totali":96,"attive":12} 563471 ms
+2026-12-30T18:28:29.011Z verifica1 {"fase":"partite","concluse":46,"totali":96,"attive":12} 599546 ms
+2026-12-30T18:29:03.073Z verifica1 {"fase":"partite","concluse":53,"totali":96,"attive":12} 633611 ms
+2026-12-30T18:29:41.728Z verifica1 {"fase":"partite","concluse":63,"totali":96,"attive":12} 672266 ms
+2026-12-30T18:30:14.399Z verifica1 {"fase":"partite","concluse":70,"totali":96,"attive":12} 704940 ms
+2026-12-30T18:30:46.418Z verifica1 {"fase":"partite","concluse":79,"totali":96,"attive":12} 736963 ms
+2026-12-30T18:31:19.542Z verifica1 {"fase":"partite","concluse":91,"totali":96,"attive":5} 770087 ms
+2026-12-30T18:31:36.009Z verifica1 {"fase":"partite","concluse":96,"totali":96,"attive":0} 786554 ms
+2026-12-30T18:31:36.395Z Confronto e selezione 1 786940 ms
+G1 A11 R1 R12 [ [ 'A11', 12 ], [ 'R11', 7 ], [ 'A12', 7.5 ], [ 'R12', 9.5 ] ]
+2026-12-30T18:31:38.186Z studio2 788731 ms
+2026-12-30T18:32:08.920Z studio2 {"fase":"partite","concluse":8,"totali":48,"attive":12} 819468 ms
+2026-12-30T18:32:39.618Z studio2 {"fase":"partite","concluse":15,"totali":48,"attive":12} 850167 ms
+2026-12-30T18:33:13.883Z studio2 {"fase":"partite","concluse":28,"totali":48,"attive":12} 884435 ms
+2026-12-30T18:33:47.792Z studio2 {"fase":"partite","concluse":43,"totali":48,"attive":5} 918346 ms
+2026-12-30T18:34:18.116Z studio2 {"fase":"partite","concluse":48,"totali":48,"attive":0} 948671 ms
+2026-12-30T18:34:18.301Z Diagnosi 2 948856 ms
+sceglie le quattro ipotesi della generazione 2 prima delle rianalisi f4d53ba9b16577b57511bd9f2ceeb24c097d4535
+2026-12-30T18:34:23.029Z Rianalisi 2 953584 ms
+2026-12-30T18:34:54.789Z Rianalisi 2 {"fase":"figli","concluse":84,"totali":358} 985348 ms
+2026-12-30T18:35:28.877Z Rianalisi 2 {"fase":"figli","concluse":180,"totali":358} 1019436 ms
+2026-12-30T18:36:02.339Z Rianalisi 2 {"fase":"figli","concluse":276,"totali":358} 1052901 ms
+2026-12-30T18:36:30.878Z Rianalisi 2 {"fase":"figli","concluse":358,"totali":358} 1081440 ms
+2026-12-30T18:36:30.914Z Aggiornamento A21 1081476 ms
+2026-12-30T18:36:36.068Z Aggiornamento R21 1086630 ms
+2026-12-30T18:36:41.155Z Aggiornamento A22 1091717 ms
+2026-12-30T18:36:46.264Z Aggiornamento R22 1096827 ms
+congela le quattro reti prima della validazione 2 c7dff44c7ea98cc3961a7d6d1e0102fd110e9b0b
+2026-12-30T18:36:53.579Z verifica2 1104144 ms
+2026-12-30T18:37:26.520Z verifica2 {"fase":"partite","concluse":8,"totali":96,"attive":12} 1137086 ms
+2026-12-30T18:37:57.185Z verifica2 {"fase":"partite","concluse":21,"totali":96,"attive":12} 1167755 ms
+2026-12-30T18:38:34.306Z verifica2 {"fase":"partite","concluse":34,"totali":96,"attive":12} 1204876 ms
+2026-12-30T18:39:09.220Z verifica2 {"fase":"partite","concluse":47,"totali":96,"attive":12} 1239794 ms
+2026-12-30T18:39:40.432Z verifica2 {"fase":"partite","concluse":61,"totali":96,"attive":12} 1271006 ms
+2026-12-30T18:40:13.208Z verifica2 {"fase":"partite","concluse":74,"totali":96,"attive":12} 1303784 ms
+2026-12-30T18:40:45.381Z verifica2 {"fase":"partite","concluse":86,"totali":96,"attive":10} 1335957 ms
+2026-12-30T18:41:18.750Z verifica2 {"fase":"partite","concluse":96,"totali":96,"attive":0} 1369330 ms
+2026-12-30T18:41:19.075Z Confronto e selezione 2 1369655 ms
+G2 A21 R2 R21 [ [ 'A21', 11.5 ], [ 'R21', 13.5 ], [ 'A22', 11.5 ], [ 'R22', 11.5 ] ]
+2026-12-30T18:41:20.776Z Congelamento finale 1371356 ms
+congela G1 R1 G2 R2 e il calendario della prova separata 4591dbb3c9d8fa743469ab1eb4763340e5946f4a
+2026-12-30T18:41:22.907Z Tempi isolati 1373487 ms
+2026-12-30T18:41:53.718Z Tempi isolati {"fase":"costo","concluse":160,"totali":300} 1404301 ms
+2026-12-30T18:42:19.072Z Tempi isolati {"fase":"costo","concluse":300,"totali":300} 1429654 ms
+2026-12-30T18:42:23.767Z finale 1434350 ms
+2026-12-30T18:42:54.132Z finale {"fase":"partite","concluse":9,"totali":480,"attive":12} 1464717 ms
+2026-12-30T18:43:29.221Z finale {"fase":"partite","concluse":21,"totali":480,"attive":12} 1499806 ms
+2026-12-30T18:44:02.117Z finale {"fase":"partite","concluse":32,"totali":480,"attive":12} 1532703 ms
+2026-12-30T18:44:35.147Z finale {"fase":"partite","concluse":42,"totali":480,"attive":12} 1565733 ms
+2026-12-30T18:45:36.632Z finale {"fase":"partite","concluse":45,"totali":480,"attive":12} 1627219 ms
+2026-12-30T18:46:09.983Z finale {"fase":"partite","concluse":54,"totali":480,"attive":12} 1660572 ms
+2026-12-30T18:46:45.717Z finale {"fase":"partite","concluse":67,"totali":480,"attive":12} 1696306 ms
+2026-12-30T18:47:15.945Z finale {"fase":"partite","concluse":76,"totali":480,"attive":12} 1726536 ms
+2026-12-30T18:47:52.225Z finale {"fase":"partite","concluse":88,"totali":480,"attive":12} 1762816 ms
+2026-12-30T18:48:24.779Z finale {"fase":"partite","concluse":96,"totali":480,"attive":12} 1795371 ms
+2026-12-30T18:48:58.266Z finale {"fase":"partite","concluse":105,"totali":480,"attive":12} 1828860 ms
+2026-12-30T18:49:28.679Z finale {"fase":"partite","concluse":119,"totali":480,"attive":12} 1859274 ms
+2026-12-30T18:49:59.992Z finale {"fase":"partite","concluse":130,"totali":480,"attive":12} 1890588 ms
+2026-12-30T18:50:34.342Z finale {"fase":"partite","concluse":142,"totali":480,"attive":12} 1924938 ms
+2026-12-30T18:51:07.913Z finale {"fase":"partite","concluse":153,"totali":480,"attive":12} 1958511 ms
+2026-12-30T18:51:38.164Z finale {"fase":"partite","concluse":163,"totali":480,"attive":12} 1988761 ms
+2026-12-30T18:52:13.108Z finale {"fase":"partite","concluse":177,"totali":480,"attive":12} 2023707 ms
+2026-12-30T18:52:44.605Z finale {"fase":"partite","concluse":192,"totali":480,"attive":12} 2055204 ms
+2026-12-30T18:53:16.292Z finale {"fase":"partite","concluse":202,"totali":480,"attive":12} 2086893 ms
+2026-12-30T18:53:46.501Z finale {"fase":"partite","concluse":209,"totali":480,"attive":12} 2117103 ms
+2026-12-30T18:54:17.036Z finale {"fase":"partite","concluse":223,"totali":480,"attive":12} 2147637 ms
+2026-12-30T18:54:49.388Z finale {"fase":"partite","concluse":236,"totali":480,"attive":12} 2179990 ms
+2026-12-30T18:55:21.987Z finale {"fase":"partite","concluse":249,"totali":480,"attive":12} 2212591 ms
+2026-12-30T18:55:53.124Z finale {"fase":"partite","concluse":256,"totali":480,"attive":12} 2243728 ms
+2026-12-30T18:56:25.853Z finale {"fase":"partite","concluse":269,"totali":480,"attive":12} 2276459 ms
+2026-12-30T18:57:01.355Z finale {"fase":"partite","concluse":284,"totali":480,"attive":12} 2311962 ms
+2026-12-30T18:57:39.957Z finale {"fase":"partite","concluse":295,"totali":480,"attive":12} 2350565 ms
+2026-12-30T18:58:09.977Z finale {"fase":"partite","concluse":307,"totali":480,"attive":12} 2380585 ms
+2026-12-30T18:58:42.289Z finale {"fase":"partite","concluse":319,"totali":480,"attive":12} 2412898 ms
+2026-12-30T18:59:12.330Z finale {"fase":"partite","concluse":329,"totali":480,"attive":12} 2442940 ms
+2026-12-30T18:59:46.665Z finale {"fase":"partite","concluse":341,"totali":480,"attive":12} 2477276 ms
+2026-12-30T19:00:17.353Z finale {"fase":"partite","concluse":356,"totali":480,"attive":12} 2507966 ms
+2026-12-30T19:00:49.451Z finale {"fase":"partite","concluse":365,"totali":480,"attive":12} 2540063 ms
+2026-12-30T19:01:21.422Z finale {"fase":"partite","concluse":376,"totali":480,"attive":12} 2572036 ms
+2026-12-30T19:01:56.249Z finale {"fase":"partite","concluse":386,"totali":480,"attive":12} 2606863 ms
+2026-12-30T19:02:26.458Z finale {"fase":"partite","concluse":396,"totali":480,"attive":12} 2637074 ms
+2026-12-30T19:02:58.218Z finale {"fase":"partite","concluse":405,"totali":480,"attive":12} 2668833 ms
+2026-12-30T19:03:29.783Z finale {"fase":"partite","concluse":418,"totali":480,"attive":12} 2700400 ms
+2026-12-30T19:04:00.696Z finale {"fase":"partite","concluse":429,"totali":480,"attive":12} 2731316 ms
+2026-12-30T19:04:30.725Z finale {"fase":"partite","concluse":438,"totali":480,"attive":12} 2761345 ms
+2026-12-30T19:05:11.315Z finale {"fase":"partite","concluse":453,"totali":480,"attive":12} 2801936 ms
+2026-12-30T19:05:44.529Z finale {"fase":"partite","concluse":467,"totali":480,"attive":12} 2835149 ms
+2026-12-30T19:06:18.435Z finale {"fase":"partite","concluse":477,"totali":480,"attive":3} 2869057 ms
+2026-12-30T19:06:37.463Z finale {"fase":"partite","concluse":480,"totali":480,"attive":0} 2888085 ms
+2026-12-30T19:06:38.918Z Verdetto 2889540 ms
+Fermare la linea e conservare C Vantaggio sul caso da dimostrare
+2026-12-30T19:06:39.136Z conclusa 2889758 ms

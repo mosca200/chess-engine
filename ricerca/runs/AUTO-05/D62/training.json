@@ -1,0 +1,59 @@
+{
+  "ambiente": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "memoria": 25769148416,
+    "driver": "621.14",
+    "capability": [
+      8,
+      6
+    ],
+    "deterministico": true,
+    "tf32": false
+  },
+  "ingresso": "6e44d12d9447a1b820345ab746756826e25a6f5b5e1083621e153ed84a84b2a3",
+  "partenza": "21f6c9c26a61cf53f2942b7b8fcffe8e44db74b02c29ad5b224e3f688a8f8818",
+  "genitore": "21f6c9c26a61cf53f2942b7b8fcffe8e44db74b02c29ad5b224e3f688a8f8818",
+  "n": 8875,
+  "seme": 15642,
+  "passi": 120,
+  "lr": 0.001,
+  "regolarizzazione": 0.03,
+  "scala": 180,
+  "aggiornamenti": [
+    {
+      "passo": 40,
+      "perdita": 0.5004425048828125,
+      "sha256": "421e01dcfb175d49741184978f7836172d3466abdad0a47f907eedaa6a229181"
+    },
+    {
+      "passo": 80,
+      "perdita": 0.5004240870475769,
+      "sha256": "23cc081919a4a2df47aaccbeab4e87fe45be856b6220facc0802f7d61e406d96"
+    },
+    {
+      "passo": 120,
+      "perdita": 0.5004154443740845,
+      "sha256": "fd5ad71df7a2c34c71c65ee04b949223a4cda02b4269831947ac01bc5dbd06a0"
+    }
+  ],
+  "picco": 96230400,
+  "ns": 441103500,
+  "sha256": "fd5ad71df7a2c34c71c65ee04b949223a4cda02b4269831947ac01bc5dbd06a0",
+  "correzioni": "812bd6caedd7da8f58ee4543d5204e263cd13b47f4119139d193d5c7566a2e15",
+  "parita": {
+    "n": 8875,
+    "cambi": 8768,
+    "rispettoGenitore": 7956,
+    "massimo": 96,
+    "erroreMassimoCp": 0,
+    "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+    "cpp": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+    "sha256": "812bd6caedd7da8f58ee4543d5204e263cd13b47f4119139d193d5c7566a2e15",
+    "base": "6238e35df0284fd45bfd7ae4b755f066bc3a1034fad9c3fbf933f4272cd87a82",
+    "valutazioni": "5cacfe230d2fc76bd272b52160e7b693e8b3a0a8932f6343da301de7defc84b7"
+  }
+}

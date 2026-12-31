@@ -3,10 +3,23 @@
 #include "position/piece.hpp"
 #include "board.hpp"
 
+#include <array>
 #include <cstdlib>
 
 namespace chess {
 int evaluate(const Board& board);  // Centipedoni dal lato al tratto.
+
+// P03-01. Solo all'avvio, prima di creare la sessione e il thread di ricerca.
+void loadWeights(const char* path);
+void loadNetwork(const char* path);  // AUTO-01, dopo i pesi di C.
+
+struct WhiteFeatures {
+    int fixed = 0;
+    // Ordine del file Andrea-P03-01-v1. Ultimo termine in centipedoni al 100%.
+    enum Index { PawnRank, KnightCenter, BishopCenter, RookSeventh, KingHigh, KingLow, Passed, Count };
+    std::array<int, Count> terms{};
+};
+WhiteFeatures whiteFeatures(const Board& board);
 
 namespace detail {
 using position::kind;

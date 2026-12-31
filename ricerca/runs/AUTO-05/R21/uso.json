@@ -1,0 +1,25 @@
+{
+  "id": "1/21",
+  "firma": "ddf0aa3563be1de0c4978dc4f69434f0f2b88373795d082f82b6885940b47471",
+  "prima": "12f473b91647d8d382aa2108f0cdcbf5f21399d90d81ae37245b5bf576530fd7",
+  "dopo": "229ea698791c1e993150adc2e35fe37d52975f63514ac4cd9eac55c1f7a2c3bf",
+  "nodi": 262144,
+  "riuso": false,
+  "raw": {
+    "position": "position startpos moves e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5a4 g8f6 e1g1 f8e7 d2d3 d7d6 d3d4 b7b5 a4b3 c8g4 d4d5 c6d4 b1d2 c7c5",
+    "go": "go nodes 262144",
+    "timeoutMs": 120000,
+    "lines": [
+      "info depth 1 score cp -28 nodes 538 time 1 pv a2a3",
+      "info depth 2 score cp -42 nodes 1087 time 1 pv a2a3",
+      "info depth 3 score cp -42 nodes 20060 time 14 pv c2c3",
+      "info depth 4 score cp -23 nodes 25041 time 17 pv c2c3",
+      "info depth 5 score cp -24 nodes 46435 time 29 pv c2c3",
+      "info depth 6 score cp -37 nodes 217401 time 134 pv d5c6",
+      "info string pvs interrupted probe",
+      "info string total nodes 262144 qnodes 238964 time 164 tthits 11044 ttbytes 125829120 peakbytes 130494464 mode PVS probes 1269 researches 46 evaluations 215912 decisions 6 open 0 questions 0 interrupted 0",
+      "bestmove d5c6"
+    ],
+    "ns": 164680000
+  }
+}

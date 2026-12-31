@@ -1,0 +1,43 @@
+✔ Radici, colori, pesi e processi delle fasi a percorsi coincidenti o divergenti (49.7948ms)
+✔ la tredicesima partita parte alla prima chiusura, anche se le altre undici aspettano (9.0903ms)
+✔ nessuna simultaneità dichiarata se le ricerche sono tutte seriali (1.2694ms)
+✔ pausa e ripresa sugli stessi ID, senza alcuna chiusura duplicata (2.106ms)
+✔ un guasto sospende gli altri flussi senza esiti d’ufficio (1.6632ms)
+✔ un nodo del budget mancante o di troppo blocca il turno senza salvataggio (9.555ms)
+✔ nei libri con numero dispari di semimosse il primo turno è del Nero (7.3055ms)
+✔ pausa a metà partita, ripresa portatile e interruzione dopo l’ultima mossa (63.0941ms)
+✔ 40 partite sintetiche con ricalcolo offline, PGN e registri (437.2971ms)
+✔ 24 partite sintetiche con ricalcolo offline, PGN e registri (270.2015ms)
+✔ 64 partite sintetiche con ricalcolo offline, PGN e registri (649.9977ms)
+✔ 300 partite sintetiche con ricalcolo offline, PGN e registri (2794.2498ms)
+✔ salvataggio con rename transitoriamente negato, una sola risposta (54.1873ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1212.1748ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (21.023ms)
+✔ Filtro a due tratti, simmetria dei colori, arrocco e soglia esatta (22.3779ms)
+✔ Un figlio anche unanime impone la prima riserva libera solo al primo seme (2.9847ms)
+✔ I seguiti profondi e le posizioni scambiate rimangono esclusi (3.6148ms)
+✔ Famiglie in ordine ASCII, esclusioni, due giri e riserve distinte per famiglia (250.9847ms)
+✔ Dal figlio alla radice il valore cambia segno sia col Bianco sia col Nero (19.7663ms)
+✔ Un segno, una storia o una quota alterati invalidano la coppia (21.2978ms)
+✔ Solo due figli stabili a quota piena, anche a divario nullo (0.4802ms)
+✔ Verifica integrale e protezione di tutti i figli, poi studio prima della diagnosi (12.0007ms)
+✔ Fra partizioni sono esclusi anche cambi di contatori e scambi di colore (15.5595ms)
+✔ Ordine al Nero, scambio dei figli, correzioni nette e passaggi alla parità (2.3196ms)
+✔ Ripresa senza ripetere una ricerca e riuso interseme di C alla radice e sui figli (124.5623ms)
+✔ Il confronto P contro V giudica direttamente anche la terza mossa (8.5098ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (3694.4014ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (62.429ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (22.7392ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (14.7753ms)
+✔ Nessuna identità, provenienza, mossa o esito fra gli ingressi della coppia (8.9392ms)
+✔ Un solo cambio di segno col Nero, identità P + comune = V, scambio e deriva (0.8591ms)
+✔ Coppie di colonne, cancellazione e ricalcolo offline delle correzioni (7.1942ms)
+✔ Una pausa prima della prima coppia non avvia il processo Python (0.6249ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4519.9006

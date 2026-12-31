@@ -1,0 +1,188 @@
+{
+  "seme": 17011,
+  "firme": {
+    "C": {
+      "eseguibile": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "base": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "seme": null
+    },
+    "P": {
+      "eseguibile": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "base": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "pesi": "f11965a2477df92201a2201792730e3ca2fd9de9a2ac7a4da0791e5dc7413de5",
+      "seme": 17011
+    },
+    "V": {
+      "eseguibile": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "base": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "pesi": "4e19fa1318d7f81b5710604df89b98459de04d0be9d4b6f83baae9d371732f79",
+      "seme": 17011
+    }
+  },
+  "n": 1760,
+  "concordi": 916,
+  "due": 582,
+  "tre": 262,
+  "figli": 1950,
+  "terminali": 6,
+  "bilancio": {
+    "P-C": {
+      "cambi": 631,
+      "guadagni": 31,
+      "regressioni": 39,
+      "neutri": 498,
+      "incerti": 63,
+      "saldo": -8,
+      "classi": {
+        "invariata": 1129,
+        "dimostrata": 6,
+        "stima": 70,
+        "neutra": 492,
+        "incerta": 63
+      }
+    },
+    "V-C": {
+      "cambi": 685,
+      "guadagni": 30,
+      "regressioni": 40,
+      "neutri": 530,
+      "incerti": 85,
+      "saldo": -10,
+      "classi": {
+        "invariata": 1075,
+        "dimostrata": 3,
+        "stima": 70,
+        "neutra": 527,
+        "incerta": 85
+      }
+    },
+    "P-V": {
+      "cambi": 634,
+      "guadagni": 38,
+      "regressioni": 39,
+      "neutri": 493,
+      "incerti": 64,
+      "saldo": -1,
+      "classi": {
+        "invariata": 1126,
+        "dimostrata": 5,
+        "stima": 77,
+        "neutra": 488,
+        "incerta": 64
+      }
+    }
+  },
+  "famiglie": {
+    "englishopening": {
+      "n": 800,
+      "concordi": 417,
+      "due": 257,
+      "tre": 126,
+      "figli": 892,
+      "terminali": 3,
+      "bilancio": {
+        "P-C": {
+          "cambi": 289,
+          "guadagni": 12,
+          "regressioni": 19,
+          "neutri": 232,
+          "incerti": 26,
+          "saldo": -7,
+          "classi": {
+            "invariata": 511,
+            "dimostrata": 3,
+            "stima": 31,
+            "neutra": 229,
+            "incerta": 26
+          }
+        },
+        "V-C": {
+          "cambi": 310,
+          "guadagni": 14,
+          "regressioni": 11,
+          "neutri": 248,
+          "incerti": 37,
+          "saldo": 3,
+          "classi": {
+            "invariata": 490,
+            "dimostrata": 2,
+            "stima": 25,
+            "neutra": 246,
+            "incerta": 37
+          }
+        },
+        "P-V": {
+          "cambi": 293,
+          "guadagni": 7,
+          "regressioni": 19,
+          "neutri": 236,
+          "incerti": 31,
+          "saldo": -12,
+          "classi": {
+            "invariata": 507,
+            "dimostrata": 3,
+            "stima": 26,
+            "neutra": 233,
+            "incerta": 31
+          }
+        }
+      }
+    },
+    "frenchdefense": {
+      "n": 960,
+      "concordi": 499,
+      "due": 325,
+      "tre": 136,
+      "figli": 1058,
+      "terminali": 3,
+      "bilancio": {
+        "P-C": {
+          "cambi": 342,
+          "guadagni": 19,
+          "regressioni": 20,
+          "neutri": 266,
+          "incerti": 37,
+          "saldo": -1,
+          "classi": {
+            "invariata": 618,
+            "dimostrata": 3,
+            "stima": 39,
+            "neutra": 263,
+            "incerta": 37
+          }
+        },
+        "V-C": {
+          "cambi": 375,
+          "guadagni": 16,
+          "regressioni": 29,
+          "neutri": 282,
+          "incerti": 48,
+          "saldo": -13,
+          "classi": {
+            "invariata": 585,
+            "dimostrata": 1,
+            "stima": 45,
+            "neutra": 281,
+            "incerta": 48
+          }
+        },
+        "P-V": {
+          "cambi": 341,
+          "guadagni": 31,
+          "regressioni": 20,
+          "neutri": 257,
+          "incerti": 33,
+          "saldo": 11,
+          "classi": {
+            "invariata": 619,
+            "dimostrata": 2,
+            "stima": 51,
+            "neutra": 255,
+            "incerta": 33
+          }
+        }
+      }
+    }
+  }
+}

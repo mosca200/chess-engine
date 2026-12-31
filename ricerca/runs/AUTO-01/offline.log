@@ -1,0 +1,28 @@
+git rev-parse HEAD
+251c0c0eff2ffdd64ac6c49afc9aa8637e37a855
+git status -sb
+## esperimenti/auto-01...origin/esperimenti/auto-01
+Test-Path ricerca/build
+False
+2026-12-30T13:25:56.5431658+01:00
+node ricerca/auto01/avvia.mjs verifica
+2026-12-30T12:26:24.574Z Ricostruzione delle 480 partite S/S
+Storico S/S 40 4836
+Storico S/S 160 18355
+Storico S/S 280 32798
+Storico S/S 400 45597
+2026-12-30T12:28:35.841Z G1
+2026-12-30T12:28:36.027Z Sviluppo G1 contro C
+2026-12-30T12:29:15.867Z Scelta delle radici e rianalisi G1
+2026-12-30T12:29:48.123Z Aggiornamenti indipendenti da G1
+2026-12-30T12:29:48.482Z Confronto delle decisioni dopo il congelamento
+2026-12-30T12:29:52.447Z Verifica delle famiglie e delle riserve
+2026-12-30T12:29:54.453Z Costo isolato
+2026-12-30T12:29:58.566Z Finale G2 contro G1, C e R
+Candidato G2 false evidenza per la selezione false G0 disponibile
+G1 69.5 54.296875 [ 47.265625, 60.9375 ]
+C 58 45.3125 [ 38.671875, 51.953125 ]
+R 68 53.125 [ 48.828125, 57.8125 ]
+Verifica offline completata
+2026-12-30T13:32:11.1059731+01:00
+## esperimenti/auto-01...origin/esperimenti/auto-01

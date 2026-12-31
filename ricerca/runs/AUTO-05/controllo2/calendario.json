@@ -1,0 +1,864 @@
+{
+  "calendario": [
+    {
+      "fase": "controllo2",
+      "apertura": 1,
+      "famiglia": "englishopening",
+      "eco": "A28",
+      "fonte": "a.tsv:438",
+      "nome": "English Opening: King's English Variation, Four Knights Variation, Quiet Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b2c3",
+        "c6e7"
+      ],
+      "mosse": [
+        "c2c4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "e2e3",
+        "f8b4",
+        "d1c2",
+        "b4c3",
+        "b2c3",
+        "c6e7"
+      ],
+      "fen": "r1bqk2r/ppppnppp/5n2/4p3/2P5/2P1PN2/P1QP1PPP/R1B1KB1R w KQkq - 1 7",
+      "chiave": "r1b1kb1r/p1qp1ppp/2p1pn2/2p5/4P3/5N2/PPPPNPPP/R1BQK2R b KQkq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 2,
+      "famiglia": "frenchdefense",
+      "eco": "C11",
+      "fonte": "c.tsv:115",
+      "nome": "French Defense: Steinitz Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "e2c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e6",
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "a7a6",
+        "g1f3",
+        "g8f6",
+        "e4e5",
+        "f6d7",
+        "c3e2",
+        "b8c6",
+        "e2c3"
+      ],
+      "fen": "r1bqkb1r/1ppn1ppp/p1n1p3/3pP3/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 4 7",
+      "chiave": "r1bqkb1r/1ppn1ppp/p1n1p3/3pP3/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 3,
+      "famiglia": "italiangame",
+      "eco": "C54",
+      "fonte": "c.tsv:929",
+      "nome": "Italian Game: Classical Variation, Giuoco Pianissimo",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4d5",
+        "d8d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "f8c5",
+        "e1g1",
+        "g8f6",
+        "d2d3",
+        "e8g8",
+        "c2c3",
+        "d7d5",
+        "e4d5",
+        "d8d5"
+      ],
+      "fen": "r1b2rk1/ppp2ppp/2n2n2/2bqp3/2B5/2PP1N2/PP3PPP/RNBQ1RK1 w - - 0 8",
+      "chiave": "1kr1qbnr/ppp3pp/2n1pp2/5b2/3PQB2/2N2N2/PPP2PPP/1KR2B1R b - -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 4,
+      "famiglia": "kingsgambit",
+      "eco": "C30",
+      "fonte": "c.tsv:388",
+      "nome": "King's Gambit Declined: Panteldakis Countergambit, Pawn Sacrifice Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g8f6",
+        "c2c4"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "d1h5",
+        "g7g6",
+        "f5g6",
+        "d8e7",
+        "e1d1",
+        "g8f6",
+        "c2c4"
+      ],
+      "fen": "rnb1kb1r/ppppq2p/5nP1/7Q/2P2p2/8/PP1P2PP/RNBK1BNR b kq - 0 7",
+      "chiave": "rnb1kb1r/ppppq2p/5nP1/7Q/2P2p2/8/PP1P2PP/RNBK1BNR b kq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 5,
+      "famiglia": "kingsgambit",
+      "eco": "C30",
+      "fonte": "c.tsv:391",
+      "nome": "King's Gambit Declined: Panteldakis Countergambit, Symmetrical Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "d3b5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "g1f3",
+        "d7d5",
+        "d2d4",
+        "f8d6",
+        "f1d3",
+        "b8c6",
+        "d3b5"
+      ],
+      "fen": "r1bqk1nr/ppp3pp/2nb4/1B1p1P2/3P1p2/5N2/PPP3PP/RNBQK2R b KQkq - 4 7",
+      "chiave": "r1bqk1nr/ppp3pp/2nb4/1B1p1P2/3P1p2/5N2/PPP3PP/RNBQK2R b KQkq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 6,
+      "famiglia": "frenchdefense",
+      "eco": "C02",
+      "fonte": "c.tsv:61",
+      "nome": "French Defense: Advance Variation, Milner-Barry Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f8d6",
+        "e1g1"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e6",
+        "d2d4",
+        "d7d5",
+        "e4e5",
+        "c7c5",
+        "c2c3",
+        "b8c6",
+        "g1f3",
+        "d8b6",
+        "f1d3",
+        "f8d6",
+        "e1g1"
+      ],
+      "fen": "r1b1k1nr/pp3ppp/1qnbp3/2ppP3/3P4/2PB1N2/PP3PPP/RNBQ1RK1 b kq - 6 7",
+      "chiave": "r1b1k1nr/pp3ppp/1qnbp3/2ppP3/3P4/2PB1N2/PP3PPP/RNBQ1RK1 b kq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 7,
+      "famiglia": "italiangame",
+      "eco": "C56",
+      "fonte": "c.tsv:969",
+      "nome": "Italian Game: Scotch Gambit, Max Lange Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c1d2",
+        "f8e7"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "g8f6",
+        "d2d4",
+        "e5d4",
+        "e4e5",
+        "d7d5",
+        "c4b5",
+        "f6e4",
+        "c1d2",
+        "f8e7"
+      ],
+      "fen": "r1bqk2r/ppp1bppp/2n5/1B1pP3/3pn3/5N2/PPPB1PPP/RN1QK2R w KQkq - 4 8",
+      "chiave": "r1bqk2r/ppp1bppp/2n5/1B1pP3/3pn3/5N2/PPPB1PPP/RN1QK2R w KQkq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 8,
+      "famiglia": "englishopening",
+      "eco": "A25",
+      "fonte": "a.tsv:424",
+      "nome": "English Opening: King's English Variation, Reversed Closed Sicilian",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e8g8",
+        "e1g1"
+      ],
+      "mosse": [
+        "c2c4",
+        "e7e5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "b8c6",
+        "b1c3",
+        "f8b4",
+        "e2e4",
+        "d7d6",
+        "g1e2",
+        "e8g8",
+        "e1g1"
+      ],
+      "fen": "r1bq1rk1/ppp2ppp/2np1n2/4p3/1bP1P3/2N3P1/PP1PNPBP/R1BQ1RK1 b - - 3 7",
+      "chiave": "1kr1qb1r/pbpnp1pp/1p3n2/3p1pB1/3P4/2N1PN2/PPP2PPP/1KR1QB1R w - -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 9,
+      "famiglia": "italiangame",
+      "eco": "C52",
+      "fonte": "c.tsv:891",
+      "nome": "Italian Game: Evans Gambit, Leonhardt Countergambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c4b3",
+        "d7d6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "f8c5",
+        "b2b4",
+        "c5b4",
+        "c2c3",
+        "b4a5",
+        "d2d4",
+        "b7b5",
+        "c4b3",
+        "d7d6"
+      ],
+      "fen": "r1bqk1nr/p1p2ppp/2np4/bp2p3/3PP3/1BP2N2/P4PPP/RNBQK2R w KQkq - 0 8",
+      "chiave": "r1bqk1nr/p1p2ppp/2np4/bp2p3/3PP3/1BP2N2/P4PPP/RNBQK2R w KQkq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 10,
+      "famiglia": "kingsgambit",
+      "eco": "C33",
+      "fonte": "c.tsv:433",
+      "nome": "King's Gambit Accepted: Bishop's Gambit, Chigorin's Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g8f6",
+        "c2c4"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "e5f4",
+        "f1c4",
+        "d8h4",
+        "e1f1",
+        "d7d5",
+        "c4d5",
+        "g7g5",
+        "g2g3",
+        "g8f6",
+        "c2c4"
+      ],
+      "fen": "rnb1kb1r/ppp2p1p/5n2/3B2p1/2P1Pp1q/6P1/PP1P3P/RNBQ1KNR b kq - 0 7",
+      "chiave": "rnb1kb1r/ppp2p1p/5n2/3B2p1/2P1Pp1q/6P1/PP1P3P/RNBQ1KNR b kq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 11,
+      "famiglia": "englishopening",
+      "eco": "A14",
+      "fonte": "a.tsv:359",
+      "nome": "English Opening: Agincourt Defense, Neo-Catalan Declined, Early b3",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "b8c6"
+      ],
+      "mosse": [
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "f8e7",
+        "b2b3",
+        "c7c5",
+        "b1c3",
+        "b8c6"
+      ],
+      "fen": "r1bqk2r/pp2bppp/2n1pn2/2pp4/2P5/1PN2NP1/P2PPPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/p2pppbp/1pn2np1/2p5/2PP4/2N1PN2/PP2BPPP/R1BQK2R b KQkq -"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 12,
+      "famiglia": "frenchdefense",
+      "eco": "C12",
+      "fonte": "c.tsv:128",
+      "nome": "French Defense: McCutcheon Variation, Dr. Olland Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "f1b5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e6",
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "f8b4",
+        "e4e5",
+        "h7h6",
+        "g5c1",
+        "b8c6",
+        "f1b5"
+      ],
+      "fen": "r1bqk2r/ppp2pp1/2n1pn1p/1B1pP3/1b1P4/2N5/PPP2PPP/R1BQK1NR b KQkq - 3 7",
+      "chiave": "r1bqk1nr/ppp2ppp/2n5/1B1p4/1b1Pp3/2N1PN1P/PPP2PP1/R1BQK2R w KQkq -"
+    }
+  ],
+  "sostituzioni": [],
+  "intersezioni": 0,
+  "precedenti": {
+    "numero": 17773,
+    "sha256": "abf08a8b26150ed9f6ce66bc6c1854fc621024f675cb5824710a350e63374316"
+  },
+  "radici": {
+    "numero": 12,
+    "sha256": "f07246855ad33dfab235ea3bf02fd524f422b14793bba142bf039f78099e4616"
+  },
+  "partite": [
+    {
+      "fase": "controllo2",
+      "apertura": 1,
+      "famiglia": "englishopening",
+      "eco": "A28",
+      "fonte": "a.tsv:438",
+      "nome": "English Opening: King's English Variation, Four Knights Variation, Quiet Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b2c3",
+        "c6e7"
+      ],
+      "mosse": [
+        "c2c4",
+        "e7e5",
+        "b1c3",
+        "g8f6",
+        "g1f3",
+        "b8c6",
+        "e2e3",
+        "f8b4",
+        "d1c2",
+        "b4c3",
+        "b2c3",
+        "c6e7"
+      ],
+      "fen": "r1bqk2r/ppppnppp/5n2/4p3/2P5/2P1PN2/P1QP1PPP/R1B1KB1R w KQkq - 1 7",
+      "chiave": "r1b1kb1r/p1qp1ppp/2p1pn2/2p5/4P3/5N2/PPPPNPPP/R1BQK2R b KQkq -",
+      "id": 1,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 2,
+      "famiglia": "frenchdefense",
+      "eco": "C11",
+      "fonte": "c.tsv:115",
+      "nome": "French Defense: Steinitz Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "e2c3"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e6",
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "a7a6",
+        "g1f3",
+        "g8f6",
+        "e4e5",
+        "f6d7",
+        "c3e2",
+        "b8c6",
+        "e2c3"
+      ],
+      "fen": "r1bqkb1r/1ppn1ppp/p1n1p3/3pP3/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 4 7",
+      "chiave": "r1bqkb1r/1ppn1ppp/p1n1p3/3pP3/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq -",
+      "id": 2,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 3,
+      "famiglia": "italiangame",
+      "eco": "C54",
+      "fonte": "c.tsv:929",
+      "nome": "Italian Game: Classical Variation, Giuoco Pianissimo",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e4d5",
+        "d8d5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "f8c5",
+        "e1g1",
+        "g8f6",
+        "d2d3",
+        "e8g8",
+        "c2c3",
+        "d7d5",
+        "e4d5",
+        "d8d5"
+      ],
+      "fen": "r1b2rk1/ppp2ppp/2n2n2/2bqp3/2B5/2PP1N2/PP3PPP/RNBQ1RK1 w - - 0 8",
+      "chiave": "1kr1qbnr/ppp3pp/2n1pp2/5b2/3PQB2/2N2N2/PPP2PPP/1KR2B1R b - -",
+      "id": 3,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 4,
+      "famiglia": "kingsgambit",
+      "eco": "C30",
+      "fonte": "c.tsv:388",
+      "nome": "King's Gambit Declined: Panteldakis Countergambit, Pawn Sacrifice Line",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g8f6",
+        "c2c4"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "d1h5",
+        "g7g6",
+        "f5g6",
+        "d8e7",
+        "e1d1",
+        "g8f6",
+        "c2c4"
+      ],
+      "fen": "rnb1kb1r/ppppq2p/5nP1/7Q/2P2p2/8/PP1P2PP/RNBK1BNR b kq - 0 7",
+      "chiave": "rnb1kb1r/ppppq2p/5nP1/7Q/2P2p2/8/PP1P2PP/RNBK1BNR b kq -",
+      "id": 4,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 5,
+      "famiglia": "kingsgambit",
+      "eco": "C30",
+      "fonte": "c.tsv:391",
+      "nome": "King's Gambit Declined: Panteldakis Countergambit, Symmetrical Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "d3b5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "f7f5",
+        "e4f5",
+        "e5f4",
+        "g1f3",
+        "d7d5",
+        "d2d4",
+        "f8d6",
+        "f1d3",
+        "b8c6",
+        "d3b5"
+      ],
+      "fen": "r1bqk1nr/ppp3pp/2nb4/1B1p1P2/3P1p2/5N2/PPP3PP/RNBQK2R b KQkq - 4 7",
+      "chiave": "r1bqk1nr/ppp3pp/2nb4/1B1p1P2/3P1p2/5N2/PPP3PP/RNBQK2R b KQkq -",
+      "id": 5,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 6,
+      "famiglia": "frenchdefense",
+      "eco": "C02",
+      "fonte": "c.tsv:61",
+      "nome": "French Defense: Advance Variation, Milner-Barry Gambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "f8d6",
+        "e1g1"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e6",
+        "d2d4",
+        "d7d5",
+        "e4e5",
+        "c7c5",
+        "c2c3",
+        "b8c6",
+        "g1f3",
+        "d8b6",
+        "f1d3",
+        "f8d6",
+        "e1g1"
+      ],
+      "fen": "r1b1k1nr/pp3ppp/1qnbp3/2ppP3/3P4/2PB1N2/PP3PPP/RNBQ1RK1 b kq - 6 7",
+      "chiave": "r1b1k1nr/pp3ppp/1qnbp3/2ppP3/3P4/2PB1N2/PP3PPP/RNBQ1RK1 b kq -",
+      "id": 6,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 7,
+      "famiglia": "italiangame",
+      "eco": "C56",
+      "fonte": "c.tsv:969",
+      "nome": "Italian Game: Scotch Gambit, Max Lange Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c1d2",
+        "f8e7"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "g8f6",
+        "d2d4",
+        "e5d4",
+        "e4e5",
+        "d7d5",
+        "c4b5",
+        "f6e4",
+        "c1d2",
+        "f8e7"
+      ],
+      "fen": "r1bqk2r/ppp1bppp/2n5/1B1pP3/3pn3/5N2/PPPB1PPP/RN1QK2R w KQkq - 4 8",
+      "chiave": "r1bqk2r/ppp1bppp/2n5/1B1pP3/3pn3/5N2/PPPB1PPP/RN1QK2R w KQkq -",
+      "id": 7,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 8,
+      "famiglia": "englishopening",
+      "eco": "A25",
+      "fonte": "a.tsv:424",
+      "nome": "English Opening: King's English Variation, Reversed Closed Sicilian",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "e8g8",
+        "e1g1"
+      ],
+      "mosse": [
+        "c2c4",
+        "e7e5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "b8c6",
+        "b1c3",
+        "f8b4",
+        "e2e4",
+        "d7d6",
+        "g1e2",
+        "e8g8",
+        "e1g1"
+      ],
+      "fen": "r1bq1rk1/ppp2ppp/2np1n2/4p3/1bP1P3/2N3P1/PP1PNPBP/R1BQ1RK1 b - - 3 7",
+      "chiave": "1kr1qb1r/pbpnp1pp/1p3n2/3p1pB1/3P4/2N1PN2/PPP2PPP/1KR1QB1R w - -",
+      "id": 8,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 9,
+      "famiglia": "italiangame",
+      "eco": "C52",
+      "fonte": "c.tsv:891",
+      "nome": "Italian Game: Evans Gambit, Leonhardt Countergambit",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "c4b3",
+        "d7d6"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "g1f3",
+        "b8c6",
+        "f1c4",
+        "f8c5",
+        "b2b4",
+        "c5b4",
+        "c2c3",
+        "b4a5",
+        "d2d4",
+        "b7b5",
+        "c4b3",
+        "d7d6"
+      ],
+      "fen": "r1bqk1nr/p1p2ppp/2np4/bp2p3/3PP3/1BP2N2/P4PPP/RNBQK2R w KQkq - 0 8",
+      "chiave": "r1bqk1nr/p1p2ppp/2np4/bp2p3/3PP3/1BP2N2/P4PPP/RNBQK2R w KQkq -",
+      "id": 9,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 10,
+      "famiglia": "kingsgambit",
+      "eco": "C33",
+      "fonte": "c.tsv:433",
+      "nome": "King's Gambit Accepted: Bishop's Gambit, Chigorin's Attack",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "g8f6",
+        "c2c4"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e5",
+        "f2f4",
+        "e5f4",
+        "f1c4",
+        "d8h4",
+        "e1f1",
+        "d7d5",
+        "c4d5",
+        "g7g5",
+        "g2g3",
+        "g8f6",
+        "c2c4"
+      ],
+      "fen": "rnb1kb1r/ppp2p1p/5n2/3B2p1/2P1Pp1q/6P1/PP1P3P/RNBQ1KNR b kq - 0 7",
+      "chiave": "rnb1kb1r/ppp2p1p/5n2/3B2p1/2P1Pp1q/6P1/PP1P3P/RNBQ1KNR b kq -",
+      "id": 10,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 11,
+      "famiglia": "englishopening",
+      "eco": "A14",
+      "fonte": "a.tsv:359",
+      "nome": "English Opening: Agincourt Defense, Neo-Catalan Declined, Early b3",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b1c3",
+        "b8c6"
+      ],
+      "mosse": [
+        "c2c4",
+        "e7e6",
+        "g1f3",
+        "d7d5",
+        "g2g3",
+        "g8f6",
+        "f1g2",
+        "f8e7",
+        "b2b3",
+        "c7c5",
+        "b1c3",
+        "b8c6"
+      ],
+      "fen": "r1bqk2r/pp2bppp/2n1pn2/2pp4/2P5/1PN2NP1/P2PPPBP/R1BQK2R w KQkq - 2 7",
+      "chiave": "r1bqk2r/p2pppbp/1pn2np1/2p5/2PP4/2N1PN2/PP2BPPP/R1BQK2R b KQkq -",
+      "id": 11,
+      "bianco": "C",
+      "nero": "C"
+    },
+    {
+      "fase": "controllo2",
+      "apertura": 12,
+      "famiglia": "frenchdefense",
+      "eco": "C12",
+      "fonte": "c.tsv:128",
+      "nome": "French Defense: McCutcheon Variation, Dr. Olland Variation",
+      "indici": [
+        0,
+        0
+      ],
+      "aggiunte": [
+        "b8c6",
+        "f1b5"
+      ],
+      "mosse": [
+        "e2e4",
+        "e7e6",
+        "d2d4",
+        "d7d5",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "f8b4",
+        "e4e5",
+        "h7h6",
+        "g5c1",
+        "b8c6",
+        "f1b5"
+      ],
+      "fen": "r1bqk2r/ppp2pp1/2n1pn1p/1B1pP3/1b1P4/2N5/PPP2PPP/R1BQK1NR b KQkq - 3 7",
+      "chiave": "r1bqk1nr/ppp2ppp/2n5/1B1p4/1b1Pp3/2N1PN1P/PPP2PP1/R1BQK2R w KQkq -",
+      "id": 12,
+      "bianco": "C",
+      "nero": "C"
+    }
+  ],
+  "ruoli": {
+    "D": {
+      "a": "C",
+      "b": "C",
+      "inizio": 0,
+      "fine": 12,
+      "fonte": "D",
+      "inversa": false
+    },
+    "R": {
+      "a": "C",
+      "b": "C",
+      "inizio": 0,
+      "fine": 12,
+      "fonte": "D",
+      "inversa": false
+    }
+  }
+}

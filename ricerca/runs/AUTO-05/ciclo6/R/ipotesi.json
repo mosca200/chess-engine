@@ -1,0 +1,720 @@
+{
+  "percorso": "R",
+  "ciclo": 6,
+  "seme": 15620,
+  "origini": [
+    {
+      "ciclo": 1,
+      "genitore": "C",
+      "soglie": {
+        "divario": 0.02343817969437334,
+        "oscillazione": 8
+      },
+      "ordinarie": 1243,
+      "figli": 256,
+      "ritenute": 1447
+    },
+    {
+      "ciclo": 2,
+      "genitore": "C",
+      "soglie": {
+        "divario": 0.020824176080441403,
+        "oscillazione": 7
+      },
+      "ordinarie": 1280,
+      "figli": 256,
+      "ritenute": 1484
+    },
+    {
+      "ciclo": 3,
+      "genitore": "R24",
+      "soglie": {
+        "divario": 0.026820044825302092,
+        "oscillazione": 7
+      },
+      "ordinarie": 1280,
+      "figli": 256,
+      "ritenute": 1491
+    },
+    {
+      "ciclo": 4,
+      "genitore": "R24",
+      "soglie": {
+        "divario": 0.02886856916038638,
+        "oscillazione": 7
+      },
+      "ordinarie": 1231,
+      "figli": 256,
+      "ritenute": 1436
+    },
+    {
+      "ciclo": 5,
+      "genitore": "R24",
+      "soglie": {
+        "divario": 0.023573694589860306,
+        "oscillazione": 7
+      },
+      "ordinarie": 1280,
+      "figli": 256,
+      "ritenute": 1486
+    },
+    {
+      "ciclo": 6,
+      "genitore": "R24",
+      "soglie": {
+        "divario": 0.02948402416595007,
+        "oscillazione": 6
+      },
+      "ordinarie": 1280,
+      "figli": 256,
+      "ritenute": 1480
+    }
+  ],
+  "duplicati": 306,
+  "riscontri": [
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R31",
+    "R32",
+    "R33",
+    "R34",
+    "R41",
+    "R42",
+    "R43",
+    "R44",
+    "R51",
+    "R52",
+    "R53",
+    "R54"
+  ],
+  "previsione": "Riduzione relativa della media dei due errori quadratici rispetto al genitore sulle nuove partite di controllo.",
+  "previsioni": [
+    {
+      "gruppo": 4,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.0008680271421980279,
+      "appreso": 0,
+      "previsione": 0.0008680271421980279,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0008680271421980279
+    },
+    {
+      "gruppo": 1,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.0016873105656200968,
+      "appreso": 0,
+      "previsione": 0.0016873105656200968,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0016873105656200968
+    },
+    {
+      "gruppo": 1,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.001033295999905154,
+      "appreso": 0,
+      "previsione": 0.001033295999905154,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.001033295999905154
+    },
+    {
+      "gruppo": 3,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.0032908658064069803,
+      "appreso": 0,
+      "previsione": 0.0032908658064069803,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0032908658064069803
+    },
+    {
+      "gruppo": 1,
+      "segnale": "misto",
+      "correzione": 0.1,
+      "anteprima": 0.0006366080326284923,
+      "appreso": 0,
+      "previsione": 0.0006366080326284923,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0006366080326284923
+    },
+    {
+      "gruppo": 3,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.0009521408712788738,
+      "appreso": 0,
+      "previsione": 0.0009521408712788738,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0009521408712788738
+    },
+    {
+      "gruppo": 1,
+      "segnale": "profondo",
+      "correzione": 0.25,
+      "anteprima": 0.0023504527231713824,
+      "appreso": 0,
+      "previsione": 0.0023504527231713824,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0023504527231713824
+    },
+    {
+      "gruppo": 0,
+      "segnale": "misto",
+      "correzione": 0.25,
+      "anteprima": 0.00145993950303465,
+      "appreso": 0,
+      "previsione": 0.00145993950303465,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.00145993950303465
+    },
+    {
+      "gruppo": 0,
+      "segnale": "misto",
+      "correzione": 0.1,
+      "anteprima": 0.0006181769053331346,
+      "appreso": 0,
+      "previsione": 0.0006181769053331346,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0006181769053331346
+    },
+    {
+      "gruppo": 2,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.0010864304519359565,
+      "appreso": 0,
+      "previsione": 0.0010864304519359565,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0010864304519359565
+    },
+    {
+      "gruppo": 2,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.003720194191039554,
+      "appreso": 0,
+      "previsione": 0.003720194191039554,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.003720194191039554
+    },
+    {
+      "gruppo": 3,
+      "segnale": "profondo",
+      "correzione": 0.5,
+      "anteprima": 0.004927027873338759,
+      "appreso": 0,
+      "previsione": 0.004927027873338759,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.004927027873338759
+    },
+    {
+      "gruppo": 0,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.0016449554477246198,
+      "appreso": 0,
+      "previsione": 0.0016449554477246198,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0016449554477246198
+    },
+    {
+      "gruppo": 0,
+      "segnale": "profondo",
+      "correzione": 0.25,
+      "anteprima": 0.0023690369675451175,
+      "appreso": 0,
+      "previsione": 0.0023690369675451175,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0023690369675451175
+    },
+    {
+      "gruppo": 4,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.0020311582579265303,
+      "appreso": 0,
+      "previsione": 0.0020311582579265303,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0020311582579265303
+    },
+    {
+      "gruppo": 2,
+      "segnale": "profondo",
+      "correzione": 0.25,
+      "anteprima": 0.0031026891845139905,
+      "appreso": 0,
+      "previsione": 0.0031026891845139905,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0031026891845139905
+    },
+    {
+      "gruppo": 4,
+      "segnale": "misto",
+      "correzione": 0.25,
+      "anteprima": 0.0016942648295150634,
+      "appreso": 0,
+      "previsione": 0.0016942648295150634,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0016942648295150634
+    },
+    {
+      "gruppo": 3,
+      "segnale": "misto",
+      "correzione": 0.1,
+      "anteprima": 0.0007613830878959154,
+      "appreso": 0,
+      "previsione": 0.0007613830878959154,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0007613830878959154
+    },
+    {
+      "gruppo": 3,
+      "segnale": "profondo",
+      "correzione": 0.25,
+      "anteprima": 0.00276097165178641,
+      "appreso": 0,
+      "previsione": 0.00276097165178641,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.00276097165178641
+    },
+    {
+      "gruppo": 2,
+      "segnale": "profondo",
+      "correzione": 0.5,
+      "anteprima": 0.005443864175454676,
+      "appreso": 0,
+      "previsione": 0.005443864175454676,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.005443864175454676
+    },
+    {
+      "gruppo": 0,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.0027528912047826075,
+      "appreso": 0,
+      "previsione": 0.0027528912047826075,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0027528912047826075
+    },
+    {
+      "gruppo": 2,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.0014048557985276088,
+      "appreso": 0,
+      "previsione": 0.0014048557985276088,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0014048557985276088
+    },
+    {
+      "gruppo": 1,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.002796025962135198,
+      "appreso": 0,
+      "previsione": 0.002796025962135198,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.002796025962135198
+    },
+    {
+      "gruppo": 1,
+      "segnale": "misto",
+      "correzione": 0.25,
+      "anteprima": 0.0014904101641638567,
+      "appreso": 0,
+      "previsione": 0.0014904101641638567,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0014904101641638567
+    },
+    {
+      "gruppo": 2,
+      "segnale": "misto",
+      "correzione": 0.25,
+      "anteprima": 0.002025294769469256,
+      "appreso": 0,
+      "previsione": 0.002025294769469256,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.002025294769469256
+    },
+    {
+      "gruppo": 0,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.0010351459206463336,
+      "appreso": 0,
+      "previsione": 0.0010351459206463336,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0010351459206463336
+    },
+    {
+      "gruppo": 4,
+      "segnale": "misto",
+      "correzione": 0.1,
+      "anteprima": 0.0007256217092915117,
+      "appreso": 0,
+      "previsione": 0.0007256217092915117,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0007256217092915117
+    },
+    {
+      "gruppo": 2,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.002498902306177225,
+      "appreso": 0,
+      "previsione": 0.002498902306177225,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.002498902306177225
+    },
+    {
+      "gruppo": 4,
+      "segnale": "seguito",
+      "correzione": 0.5,
+      "anteprima": 0.0037720505357909293,
+      "appreso": 0,
+      "previsione": 0.0037720505357909293,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0037720505357909293
+    },
+    {
+      "gruppo": 1,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.0007164411184213616,
+      "appreso": 0,
+      "previsione": 0.0007164411184213616,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0007164411184213616
+    },
+    {
+      "gruppo": 3,
+      "segnale": "misto",
+      "correzione": 0.25,
+      "anteprima": 0.0017793326641118937,
+      "appreso": 0,
+      "previsione": 0.0017793326641118937,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0017793326641118937
+    },
+    {
+      "gruppo": 0,
+      "segnale": "profondo",
+      "correzione": 0.5,
+      "anteprima": 0.004328337601273335,
+      "appreso": 0,
+      "previsione": 0.004328337601273335,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.004328337601273335
+    },
+    {
+      "gruppo": 2,
+      "segnale": "misto",
+      "correzione": 0.1,
+      "anteprima": 0.0008806203603033459,
+      "appreso": 0,
+      "previsione": 0.0008806203603033459,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0008806203603033459
+    },
+    {
+      "gruppo": 3,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.0012234624926135303,
+      "appreso": 0,
+      "previsione": 0.0012234624926135303,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0012234624926135303
+    },
+    {
+      "gruppo": 3,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.002227808417139592,
+      "appreso": 0,
+      "previsione": 0.002227808417139592,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.002227808417139592
+    },
+    {
+      "gruppo": 0,
+      "segnale": "seguito",
+      "correzione": 0.5,
+      "anteprima": 0.003106167528470278,
+      "appreso": 0,
+      "previsione": 0.003106167528470278,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.003106167528470278
+    },
+    {
+      "gruppo": 4,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.003160945292550752,
+      "appreso": 0,
+      "previsione": 0.003160945292550752,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.003160945292550752
+    },
+    {
+      "gruppo": 2,
+      "segnale": "seguito",
+      "correzione": 0.5,
+      "anteprima": 0.004534033276664985,
+      "appreso": 0,
+      "previsione": 0.004534033276664985,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.004534033276664985
+    },
+    {
+      "gruppo": 0,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.000693889586668592,
+      "appreso": 0,
+      "previsione": 0.000693889586668592,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.000693889586668592
+    },
+    {
+      "gruppo": 4,
+      "segnale": "profondo",
+      "correzione": 0.25,
+      "anteprima": 0.0026618857559275806,
+      "appreso": 0,
+      "previsione": 0.0026618857559275806,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0026618857559275806
+    },
+    {
+      "gruppo": 1,
+      "segnale": "seguito",
+      "correzione": 0.5,
+      "anteprima": 0.0031772896859887977,
+      "appreso": 0,
+      "previsione": 0.0031772896859887977,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0031772896859887977
+    },
+    {
+      "gruppo": 1,
+      "segnale": "profondo",
+      "correzione": 0.5,
+      "anteprima": 0.004282370216985365,
+      "appreso": 0,
+      "previsione": 0.004282370216985365,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.004282370216985365
+    },
+    {
+      "gruppo": 3,
+      "segnale": "seguito",
+      "correzione": 0.5,
+      "anteprima": 0.004101229097581667,
+      "appreso": 0,
+      "previsione": 0.004101229097581667,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.004101229097581667
+    },
+    {
+      "gruppo": 4,
+      "segnale": "profondo",
+      "correzione": 0.5,
+      "anteprima": 0.00478098474387217,
+      "appreso": 0,
+      "previsione": 0.00478098474387217,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.00478098474387217
+    },
+    {
+      "gruppo": 4,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.0011818167667846174,
+      "appreso": 0,
+      "previsione": 0.0011818167667846174,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0011818167667846174
+    }
+  ],
+  "proposte": [
+    {
+      "nome": "R61",
+      "semeTraining": 15641,
+      "gruppo": 4,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.0008680271421980279,
+      "appreso": 0,
+      "previsione": 0.0008680271421980279,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0008680271421980279,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.017320508075688773
+    },
+    {
+      "nome": "R62",
+      "semeTraining": 15642,
+      "gruppo": 1,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.0016873105656200968,
+      "appreso": 0,
+      "previsione": 0.0016873105656200968,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0016873105656200968,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.016583123951777
+    },
+    {
+      "nome": "R63",
+      "semeTraining": 15643,
+      "gruppo": 1,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.001033295999905154,
+      "appreso": 0,
+      "previsione": 0.001033295999905154,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.001033295999905154,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.01665833124895768
+    },
+    {
+      "nome": "R64",
+      "semeTraining": 15644,
+      "gruppo": 3,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.0032908658064069803,
+      "appreso": 0,
+      "previsione": 0.0032908658064069803,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0032908658064069803,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.017224655053784222
+    }
+  ],
+  "senzaRiscontro": [
+    {
+      "nome": "R61",
+      "semeTraining": 15641,
+      "gruppo": 4,
+      "segnale": "seguito",
+      "correzione": 0.1,
+      "anteprima": 0.0008680271421980279,
+      "appreso": 0,
+      "previsione": 0.0008680271421980279,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0008680271421980279,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.017320508075688773
+    },
+    {
+      "nome": "R62",
+      "semeTraining": 15642,
+      "gruppo": 1,
+      "segnale": "seguito",
+      "correzione": 0.25,
+      "anteprima": 0.0016873105656200968,
+      "appreso": 0,
+      "previsione": 0.0016873105656200968,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0016873105656200968,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.016583123951777
+    },
+    {
+      "nome": "R63",
+      "semeTraining": 15643,
+      "gruppo": 1,
+      "segnale": "profondo",
+      "correzione": 0.1,
+      "anteprima": 0.001033295999905154,
+      "appreso": 0,
+      "previsione": 0.001033295999905154,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.001033295999905154,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.01665833124895768
+    },
+    {
+      "nome": "R64",
+      "semeTraining": 15644,
+      "gruppo": 3,
+      "segnale": "misto",
+      "correzione": 0.5,
+      "anteprima": 0.0032908658064069803,
+      "appreso": 0,
+      "previsione": 0.0032908658064069803,
+      "incertezza": 0.017320508075688773,
+      "riscontroSfida": 0,
+      "merito": 0.0032908658064069803,
+      "motivo": "Uniforme",
+      "incertezzaCondizionata": 0.017224655053784222
+    }
+  ],
+  "diverse": 0,
+  "postiCambiati": 0
+}

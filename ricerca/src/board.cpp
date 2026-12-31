@@ -8,7 +8,12 @@ namespace chess {
 using namespace position;
 
 void Board::put(int sq, char p) {
-    state_.history.replace(sq, piece(sq), p);
+    const char old = piece(sq);
+    state_.history.replace(sq, old, p);
+    if (placements) {
+        if (old != '.') state_.accumulator.change<-1>(sq, old);
+        if (p != '.') state_.accumulator.change<1>(sq, p);
+    }
     state_.cells[sq] = p;
 }
 
@@ -16,6 +21,7 @@ void Board::updateKeys(bool resetHistory) {
     // La FEN conserva ogni doppia spinta. La chiave tiene conto solo di
     // quelle che consentono una cattura legale anche dopo aver verificato il re.
     const int epFile = state_.ep >= 0 && hasLegalEp(state_.ep) ? file(state_.ep) : -1;
+    state_.accumulator.epFile = epFile;
     state_.history.record(white(), state_.rights, epFile, resetHistory, past_.size());
 }
 
