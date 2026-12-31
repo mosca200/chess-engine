@@ -1,3 +1,11 @@
+# AUTO-09 · R34 contro A, C e l'alternanza casuale M
+
+**31 dicembre 2026. Nessuna candidatura. Si conserva C con PVS.** [Rapporto](runs/AUTO-09/RAPPORTO.md) · [Esito](runs/AUTO-09/esito.json) · [Controllo M](runs/AUTO-09/CONTROLLO.md) · [Verifiche](runs/AUTO-09/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-09` parte dal [mandato cd9e5fa](https://github.com/mosca200/chess-engine/commit/cd9e5fa9e40bd26c0086c860ca333ffcc6dde5dc) e incorpora AUTO-08 nella sola copia sperimentale. [Strategie, tabella e calendario](https://github.com/mosca200/chess-engine/commit/8cbbac0e814a65703d5c624f809d00456f8e71ee) registrati prima del gioco. Nessuna nuova ottimizzazione.
+- Nel confronto primario R34 ottiene 133/288 contro A (46,18%, intervallo descrittivo 43,40–48,96%). Supera C con 153/288 (53,13%) e resta sotto M con 133,5/288 (46,35%). Gli intervalli contro C e M includono il 50%. M è comparabile secondo i criteri aggregati, con uno scarto di +15,56 punti nella quota di A dal 61° turno proprio.
+- [Contro C a colori e radici uguali](runs/AUTO-09/DETTAGLIO.md), R34 e A giocano 138 sequenze identiche e registrano 235 esiti uguali in 288 coppie. A totalizza sei punti in più. Il torneo ha richiesto [2.839,304 secondi](runs/AUTO-09/tempi.json) su 7.200 con 1.728 partite, dodici flussi e nessuna anomalia. [29 test](runs/AUTO-09/test.log), [ricalcolo offline](runs/AUTO-09/offline.log) e [riscontro separato](runs/AUTO-09/riscontro.json). Motore e archivi precedenti invariati.
+
 # AUTO-08 · Mutazione e proposte nuove a parità di prove
 
 **31 dicembre 2026. Nessuna candidatura. Si conserva C con PVS.** [Rapporto](runs/AUTO-08/RAPPORTO.md) · [Esito](runs/AUTO-08/esito.json) · [Genealogia](runs/AUTO-08/DETTAGLIO.md) · [Verifiche](runs/AUTO-08/VERIFICHE.md)

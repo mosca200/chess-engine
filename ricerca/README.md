@@ -1,5 +1,19 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-09 · Verifica della regola R34 contro A, C e un controllo casuale
+
+[Rapporto](runs/AUTO-09/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-09/PIANO.md) · [Strategie](runs/AUTO-09/STRATEGIE.md) · [Aperture](runs/AUTO-09/APERTURE.md) · [Misure](runs/AUTO-09/MISURE.md) · [Famiglie e colori](runs/AUTO-09/DETTAGLIO.md) · [Tabella di M](runs/AUTO-09/CONTROLLO.md) · [Costi, PGN e registri](runs/AUTO-09/VERIFICHE.md) · [Codice](auto09)
+
+R34 usa l'allocatore A quando il contatore delle cinquanta mosse vale da zero a tre semimosse, C negli altri casi. In 288 partite per confronto ha ottenuto 133 punti contro A, 153 contro C e 133,5 contro M. Il controllo casuale M rispetta le tolleranze previste. Nessuna candidatura. Resta C con PVS.
+
+Dalla radice di `esperimenti/auto-09`, con Node 24 e chess.js del laboratorio, si può ricalcolare l'archivio senza motori. Per il secondo controllo e per le figure basta la libreria standard di Node.
+
+```powershell
+node ricerca/auto09/avvia.mjs verifica
+node ricerca/runs/AUTO-09/riscontro.mjs
+node ricerca/runs/AUTO-09/grafici.mjs
+```
+
 ## AUTO-08 · Strategie selezionate con i punti delle partite
 
 [Rapporto](runs/AUTO-08/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-08/PIANO.md) · [Grammatica](runs/AUTO-08/ALBERI.md) · [Genealogia e comportamento](runs/AUTO-08/DETTAGLIO.md) · [Calendari](runs/AUTO-08/APERTURE.md) · [Turni e credito](runs/AUTO-08/TURNI.md) · [Costi, PGN e registri](runs/AUTO-08/VERIFICHE.md) · [Codice](auto08)
