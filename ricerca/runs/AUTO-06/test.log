@@ -1,0 +1,23 @@
+✔ Storia da startpos, ordine del pool e seguito a quattro semimosse per entrambi i colori (19.0176ms)
+✔ Un turno alterato, mancante o ripetuto non può rientrare nel campione (32.9567ms)
+✔ La coppia identica dà un punto alla variante e conta solo le semimosse fuori libro (4.1166ms)
+✔ Il primo bivio identifica il modello di turno e tronca il confronto (3.326ms)
+✔ I contributi mantengono il peso di ciascun turno entro partita e famiglia (2.7608ms)
+✔ Un comune bersaglio di terzi non sostituisce la previsione del riferimento C (1.1196ms)
+✔ Nel confronto comune contare una sola volta le alternative condivise (1.0242ms)
+✔ Cambi in centesimi distinti anche a probabilità satura (0.2252ms)
+✔ salvataggio con rename transitoriamente negato, una sola risposta (63.2432ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1152.878ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (21.8189ms)
+✔ Soli prefissi di studio, con FEN, storia e orbita coerenti (15.103ms)
+✔ Costo riproducibile, disgiunto da altre famiglie e bilanciato 15 per gruppo (0.8597ms)
+✔ I vantaggi per famiglia rispetto al migliore fisso globale ricostruiscono il margine (1.5706ms)
+✔ Soglia stretta su 5920 casi, parità a zero fra modalità fisse e merito condiviso (40.9096ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1348.0902

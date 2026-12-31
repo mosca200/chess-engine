@@ -1,3 +1,94 @@
+# AUTO-06 breve · Dalla previsione alla mossa e alla scelta della ricerca
+
+**30 dicembre 2026. Si conserva C con PVS. Arresto prima dell'addestramento.** [Rapporto](runs/AUTO-06/RAPPORTO.md) · [Piano](runs/AUTO-06/PIANO.md) · [Impronte e verifiche](runs/AUTO-06/VERIFICHE.md) · [Archivio](runs/AUTO-06)
+
+- Il ramo `esperimenti/auto-06` parte dal [mandato 46aa31f](https://github.com/mosca200/chess-engine/commit/46aa31fe1f09d9788a52deae802578dc4186ef88) e incorpora AUTO-05 a `6b45599` solo nella copia sperimentale. Codice, criteri, semi e campioni congelati prima delle ricerche. Sorgenti dei motori e archivi precedenti invariati.
+- [Previsioni e mosse](runs/AUTO-06/DETTAGLIO.md). Su 2.285 storie cambiano 748 mosse. C stima 48 guadagni e 44 regressioni. L'88,4% della riduzione dell'errore medio riguarda mosse uguali. Sulle 372 storie di R24, D51 ottiene 8 guadagni e 8 regressioni. Le altre ricerche condividono un guadagno e una regressione, senza occasioni favorevoli sfuggite a D51.
+- [Scelta della ricerca](runs/AUTO-06/margine.json). Su 5.920 storie di studio, 5.632 accordi e 288 divergenze. Saldi contro PVS di −14 per AlphaBeta e +28 per SogliaConferma. Massimo retrospettivo +40, margine 12 sotto la soglia di 60. Nessun addestramento, verifica sulle famiglie riservate, costo isolato o torneo. Nessuna conclusione sulla forza in partita.
+- Un avvio, [990,903 secondi cumulati](runs/AUTO-06/tempi.json) su 2.400 e 23.944 ricerche nuove. Superati i [15 test](runs/AUTO-06/test.log), compresa la ripresa senza duplicati in presenza di errori di salvataggio. [Ricalcolo da copia pulita](runs/AUTO-06/offline.log) e [controllo indipendente](runs/AUTO-06/riscontro.json) conformi.
+
+# AUTO-05 · Esperienza cumulativa e scelta del genitore
+
+**30 dicembre 2026. Si conserva C. D supera R in questa prova.** [Rapporto](runs/AUTO-05/RAPPORTO.md) · [Esito](runs/AUTO-05/esito.json) · [Verifiche](runs/AUTO-05/riscontro.json) · [Comandi](runs/AUTO-05/comandi.md)
+
+[Mandato 33bd1c8](https://github.com/mosca200/chess-engine/blob/33bd1c8e05c1c9f0c5f7c6bdaad2fb4ec5856061/ORCHESTRATORE.md) · [Codice a8bf8b2](https://github.com/mosca200/chess-engine/commit/a8bf8b2c8ac7fbd2c4e8549a5febd5a15344ab98) · [Piano d297685](https://github.com/mosca200/chess-engine/commit/d297685ec508dc8038b1652b881d660549bc0dc4) · [Genitori e88ec76](https://github.com/mosca200/chess-engine/commit/e88ec76955118d6081a8d02bebffceffdca800fb) · [Archivio f3b716c](https://github.com/mosca200/chess-engine/commit/f3b716c5021af5b9bdf0d6dab71bfaebae06811d)
+
+- Il ramo `esperimenti/auto-05` incorpora AUTO-04 nella sola copia sperimentale. [Programma](auto05/avvia.mjs), [strategia](runs/AUTO-05/STRATEGIA.md), [piano](runs/AUTO-05/PIANO.md) e [archivio](runs/AUTO-05). Motori, politiche spente, mandato e archivi precedenti invariati.
+- Sei cicli completi per percorso, 48 reti sulla RTX 3090, 246.988 verifiche di parità. D ha individuato 60 rivali stimate migliori in 768 richieste, R ne ha individuate 25. D ha ridotto l'errore nel controllo con 21 proposte su 24, R con 12. Il riscontro precedente ha cambiato 15 combinazioni su 20 per D nei cicli dal secondo al sesto. Il [dettaglio](runs/AUTO-05/DETTAGLIO.md) include scelte senza riscontro e varianti scartate.
+- Un aggiornamento accettato per percorso, D51 al quinto ciclo e R24 al secondo. Nelle 300 partite finali D51–C 49% (39,5–58,5%), D51–R24 61,5% (51,5–71,5%) e R24–C 44% (34,5–53,5%). Il predecessore di D51 coincide con C. Intervalli descrittivi al 95% da 10.000 ricampionamenti comuni per famiglia. Costo isolato D51/C pari a 0,9074. Un solo percorso per metodo. Nessuna promozione o conclusione sulla forza a parità di tempo.
+- 1.204 partite effettive su 1.308 addebitate, 12 simultanee e 4.335,811 secondi cumulati. [Ripresa](runs/AUTO-05/ripresa/riscontro.json) dopo un blocco di Windows nel salvataggio della partita finale 182, con lo stesso comando, stessi ID e nessuna risposta confermata persa. Nessuna vittoria tecnica.
+- [31 test](runs/AUTO-05/test.log) superati. [Ricalcolo da copia pulita](runs/AUTO-05/offline.log) e [verifica indipendente](runs/AUTO-05/riscontro.mjs) di partite, rianalisi, decisioni, pesi e intervalli.
+
+# AUTO-04 · Due generazioni autonome e controlli casuali
+
+**30 dicembre 2026. Linea fermata, si conserva C. Vantaggio sul caso da dimostrare.** [Rapporto](runs/AUTO-04/RAPPORTO.md) · [Esito](runs/AUTO-04/esito.json) · [Verifiche](runs/AUTO-04/riscontro.json) · [Comandi](runs/AUTO-04/comandi.md)
+
+[Mandato b62414a](https://github.com/mosca200/chess-engine/blob/b62414a4cc57c4938518b9552c37588dc6b8e872/ORCHESTRATORE.md) · [Codice aaf9d1b](https://github.com/mosca200/chess-engine/commit/aaf9d1b2d3d9c60ef945fafed14ab9e32ae9714a) · [Piano 55c45cd](https://github.com/mosca200/chess-engine/commit/55c45cdbcc67d30f8a7c037762b6cd6d96dcfec0) · [Genealogia 4591dbb](https://github.com/mosca200/chess-engine/commit/4591dbb3c9d8fa743469ab1eb4763340e5946f4a) · [Archivio c47802c](https://github.com/mosca200/chess-engine/commit/c47802ca460f31e7e55c82280b8ff3dbe6525385)
+
+- Il ramo `esperimenti/auto-04` incorpora `a628bd6` solo nella copia sperimentale. [Ciclo unico](auto04/avvia.mjs), [diagnosi](auto04/diagnosi.mjs), [addestramento](auto04/rete.py), [archivio](runs/AUTO-04) e prove. Codice della ricerca, mandato e archivi precedenti invariati. Le politiche AUTO-02 e AUTO-03 restano spente.
+- 96 partite di studio, 192 di validazione e 480 finali. 12 simultanee, 91.845 turni, 2.889,758 secondi di campagna su 3.600. Nessuna vittoria tecnica o violazione di budget. 710 storie rianalizzate per 1.420 figli distinti nelle rispettive storie, uno terminale. Otto reti con 320 passi ciascuna sulla RTX 3090 e parità esatta sulle 13.756 valutazioni di addestramento.
+- La [selezione](runs/AUTO-04/genealogia.json) sceglie A11 e R12 nella prima generazione, A21 e R21 nella seconda. La regressione locale del 5,17% di G1 sul risultato nel gruppo 2 induce A22 a ridurre da 6 a 2 il peso dei giudizi profondi stabili. Solo R22 riduce l'errore previsto, ma perde la selezione in partita.
+- G2–C 45,31% (39,06–51,56%), G1–C 38,02% (28,65–47,92%), G2–G1 46,35% (39,58–52,60%). Rapporto di tempo isolato G2/C pari a 0,9002. G1–R1 49,48%, G2–R2 44,79%, media 47,14% (42,19–52,34%). Intervalli descrittivi al 95% da famiglie intere. Nessuna promozione o conclusione sulla forza a parità di tempo.
+- 22 test Node superati, compresi i campioni sintetici e la ripresa. [Ricalcolo da archivio Git](runs/AUTO-04/offline.log) e [controllo separato dei registri](runs/AUTO-04/riscontro.mjs) conformi.
+
+# AUTO-03 · Distribuzione del calcolo fra i turni
+
+**30 dicembre 2026. A resta candidato da confermare. C rimane il riferimento.** [Rapporto](runs/AUTO-03/RAPPORTO.md) · [Verifiche](runs/AUTO-03/riscontro.json) · [Comandi](runs/AUTO-03/comandi.md)
+
+[Mandato 5063c20](https://github.com/mosca200/chess-engine/blob/5063c20afdeb7f56a04bd11c8d4275d4845228e4/ORCHESTRATORE.md) · [Codice 35f23e1](https://github.com/mosca200/chess-engine/commit/35f23e13dd74d173131396f816d40121eda48f37) · [Piano 8e59888](https://github.com/mosca200/chess-engine/commit/8e59888fa86b74709d8f7ec4b88ed9704f7066b0) · [Modello e calendario 5a0c4da](https://github.com/mosca200/chess-engine/commit/5a0c4da7bc0b06da88e91ff3864738b531db4d59) · [Dati 4854a8b](https://github.com/mosca200/chess-engine/commit/4854a8bf0993b1425fb7b99d27311343f67baaaf)
+
+- `esperimenti/auto-03` incorpora `bcc8631` sul solo ramo sperimentale. [Politica C++20](src/engine/allocation.cpp), [ciclo riprendibile](auto03), test e [archivio](runs/AUTO-03). Mandato e archivi precedenti invariati. Priorità AUTO-02 spente.
+- 7.680 storie distinte da 480 partite S/S, 1.228 figli confrontati, 240 passi su RTX 3090, prezzo selezionato 32. Parità esatta in 48.342 decisioni. Calcolare e ignorare il consiglio costa il 5,35% in più nel campione a nodi uguali, inclusa la diagnostica.
+- [Torneo](runs/AUTO-03/esito.json) completato in un'unica campagna di 1.154,882 secondi, 192 partite su 48 radici di 12 famiglie, 12 simultanee. Nessuna anomalia su 21.677 turni. A reinveste 755.499.008 nodi in 2.882 estensioni, con 397 cambi di mossa oltre il limite ordinario.
+- A contro C ottiene 42 vittorie, 23 patte e 31 sconfitte, 55,73% (48,44–64,06%). A contro H ottiene 42 vittorie, 14 patte e 40 sconfitte, 51,04% (45,31–57,29%). Entrambi gli intervalli descrittivi al 95% includono il pareggio. Nessuna promozione o conclusione sulla forza a parità di tempo.
+- Superati 28 test Node e 14 programmi di test C++. [Ricalcolo da archivio Git](runs/AUTO-03/offline.log) e [controllo indipendente dei registri](runs/AUTO-03/riscontro.mjs) conformi.
+
+# AUTO-02 · Priorità di verifica dentro PVS
+
+**30 dicembre 2026. Chiusura al controllo preliminare, resta C.** [Mandato ae5817b](https://github.com/mosca200/chess-engine/blob/ae5817bd778af83cdb1a6cf4fa7b296382772160/ORCHESTRATORE.md) · [Codice cdc7678](https://github.com/mosca200/chess-engine/commit/cdc7678aa93a9e5e25e1f81b77961af0130d85f4) · [Piano cdc2f3a](https://github.com/mosca200/chess-engine/commit/cdc2f3a7626eace89787fefccded2d426f803e66) · [Dati eda5952](https://github.com/mosca200/chess-engine/commit/eda5952fbe8ad52ce5ff8e36469c863746466002) · [Rapporto](runs/AUTO-02/RAPPORTO.md)
+
+- `esperimenti/auto-02` incorpora `3268783` soltanto sul ramo sperimentale. [Ricerca C++](src/engine/selector.cpp), [ciclo riprendibile](auto02), [archivio](runs/AUTO-02), test e documentazione. Mandato e campagne precedenti intatti.
+- Dalle 480 partite S/S si ottengono 3.840 decisioni distinte. Sulle otto famiglie di apprendimento la migliore delle tre priorità fisse ha saldo +7, la scelta a posteriori +15. Le otto scelte nette aggiuntive valgono 0,270 per 100 contro una soglia di 1. Escluse le 880 decisioni riservate alla validazione.
+- [Esito automatico](runs/AUTO-02/esito.json) in 434,390 secondi, senza anomalie. Nessun addestramento sui dati della campagna. Le 192 partite di verifica, il confronto e il costo isolato restano inutilizzati. Nessuna promozione o modifica di `main`.
+- Superati 13 programmi di test C++, 28 test Node con prova sintetica CUDA, ricalcolo offline e [riscontro dai dialoghi UCI](runs/AUTO-02/riscontro.json). [Comandi](runs/AUTO-02/comandi.md). Nessun incarico successivo avviato.
+
+# AUTO-01 · Andrea sceglie cosa studiare
+
+**30 dicembre 2026. Due generazioni completate, nessuna candidatura o promozione.** [Mandato 5bf1fec](https://github.com/mosca200/chess-engine/blob/5bf1feceb490f67b6223cca3aea1800330b22917/ORCHESTRATORE.md) · [Piano 77a87b7](https://github.com/mosca200/chess-engine/commit/77a87b76a56a7386cdd8da4d6e462223ae627ede) · [Dati 251c0c0](https://github.com/mosca200/chess-engine/commit/251c0c0eff2ffdd64ac6c49afc9aa8637e37a855) · [Rapporto](runs/AUTO-01/RAPPORTO.md)
+
+`esperimenti/auto-01` incorpora `0fec750` solo sul ramo sperimentale. [Ciclo riprendibile](auto01), [inferenza incrementale](runs/AUTO-01/INFERENZA.md) e test, [archivi](runs/AUTO-01), guida e stato. Mandato, archivi precedenti e installazioni personali intatti. Nessuna modifica di `main`.
+
+- G0 è C, SHA-256 della Release e dei pesi conformi. G1 ha studiato 55.160 turni di 480 partite storiche S/S. Rete addestrata sulla RTX 3090, parità esatta PyTorch e C++ sui tre modelli.
+- 128 partite G1 contro C, 503 radici distinte di rianalisi e 384 partite finali. Dodici flussi reali in entrambe le fasi. Tra le fasi un errore Windows sul file di avanzamento ha richiesto la ripresa. Nessuna partita duplicata o anomalia di gioco.
+- G2 ottiene 69,5/128 contro G1 (54,30%), 58/128 contro C (45,31%) e 68/128 contro R (53,13%). Il costo isolato è inferiore del 7,92% rispetto a C. I tre intervalli descrittivi includono il 50%. Manca il superamento di C e non è dimostrato il vantaggio della selezione autonoma. G0 resta disponibile.
+- [Comandi e ripresa](runs/AUTO-01/comandi.md), [verdetto automatico](runs/AUTO-01/esito.json) e [secondo conteggio dai PGN](runs/AUTO-01/riscontro.json). Superati 23 test Node e 12 programmi C++. Nessun incarico successivo avviato.
+
+# P03-01-SEL · Selezione indipendente dei pesi di Andrea
+
+**30 dicembre 2026. Selezione positiva, in attesa di riesame.** [Mandato 2be2e19](https://github.com/mosca200/chess-engine/commit/2be2e19c640bdd3703d3e2646426f7797a98ade2) · [Congelamento 650d05d](https://github.com/mosca200/chess-engine/commit/650d05d4864c69e506d1472bcc43cbb82efde435) · [Rapporto](runs/P03-01-SEL/RAPPORTO.md) · [Comandi](runs/P03-01-SEL/comandi.md)
+
+Il ramo `esperimenti/p03-01-sel` incorpora il pilota 5911373 con merge 9709dc1. Sorgenti e pesi di Andrea invariati. [Strumenti](sel) e [archivio](runs/P03-01-SEL) dedicati alla sola selezione. Tutti i contatori della prova sono partiti da zero.
+
+- [Costo isolato](runs/P03-01-SEL/costo.json) sulle stesse 100 posizioni. Su 200 ricerche per versione S impiega 35,963 s e C 36,736 s. **+2,151%** rispetto alla stabile, entro il 10% ammesso.
+- [Calendario](runs/P03-01-SEL/calendario.json) di 320 coppie da 20 nuove famiglie. Zero collisioni con 114.175 orbite del pilota e con i prefissi delle altre linee. Le estensioni legali riguardano 260 delle 320 aperture pianificate.
+- Primo attraversamento alla **coppia 116**, LLR 2,959481 rispetto alla soglia 2,944439. Nelle 232 partite della decisione C totalizza 112 vittorie, 42 patte, 78 sconfitte e **133 punti (57,328%)**. Pentanomiale 11 / 10 / 50 / 24 / 21. Con il Bianco 79,5/116, con il Nero 53,5/116. Il punteggio supera il 50% in 14 famiglie su 20. La correlazione fra aperture limita l’interpretazione dei rischi nominali.
+- La [cronologia](runs/P03-01-SEL/sessione.json) mostra l’arrivo dell’ID 224 che consente di valutare in ordine le coppie dalla 112 alla 116. Già assegnate 125 coppie. Le 9 ulteriori, con 10 vittorie, una patta e 7 sconfitte per C, restano fuori dal calcolo. Nessuna assegnazione successiva.
+- [Controlli](runs/P03-01-SEL/controlli.json) su 250 partite in 818,78 secondi. Otto partite simultanee per 761,70 secondi. In 9 delle 30.456 ricerche fuori libro si è completato il massimo interno di 128 livelli prima del budget. Nessun incidente tecnico. [Prove controllate](runs/P03-01-SEL/prove.log) · [Ricalcolo offline](runs/P03-01-SEL/offline.log) · [Impronte](runs/P03-01-SEL/SHA256SUMS).
+
+La selezione riguarda il gruppo dei sette pesi al budget fissato. Nessun nuovo addestramento, stima Elo, promozione o altra serie.
+
+# P03-01 · Primo ciclo automatico di Andrea
+
+**30 dicembre 2026. Ciclo completato, segnale promettente in attesa di riesame.** [Mandato 8f9ffc4](https://github.com/mosca200/chess-engine/commit/8f9ffc4656f35a6d5c407089ca6cca68fcf8ab1a) · [Piano congelato 7f0a59d](https://github.com/mosca200/chess-engine/commit/7f0a59d4d07a82ab4b0f72fd729bbea778c87ed3) · [Rapporto](runs/P03-01/RAPPORTO.md) · [Comandi](runs/P03-01/comandi.md)
+
+Ramo isolato `esperimenti/p03-01`. Da radice `node ricerca/pilota/avvia.mjs` avvia o riprende la sessione e, dopo il completamento, mostra il rapporto. Una generazione e 1.000 ID unici chiusi in 55 minuti e 6 secondi, incluso il controllo di fine fase. Nessuna interruzione, sostituzione di apertura o partita supplementare.
+
+- Tutte le 480 partite iniziali hanno contribuito al [campione di addestramento](runs/P03-01/campione-1.json.gz) di 5.760 esempi. Rispetto a [S](runs/P03-01/S.pesi), [C](runs/P03-01/C.pesi) cambia avanzamento del pedone da 7 a 5, centralità del cavallo da 4 a 3 e dell’alfiere da 2 a 3, torre in settima da 14 a 17 e bonus dei passati dal 100% al 200%, il massimo ammesso. Invariati i coefficienti del re, −2 e 4.
+- Su 1.440 esempi delle 120 partite di [validazione](runs/P03-01/validazione.json), perdita logaritmica media per partita da 0,852712 a 0,843139. C era già congelato. Nessuna seconda ottimizzazione.
+- Nella [sfida indipendente](runs/P03-01/sfida.json), C ottiene 204 vittorie, 57 patte e 139 sconfitte, **232,5/400 (58,125%)**. Intervallo descrittivo al 95% da 54,75% a 61,75%, con 10.000 campioni di famiglie intere. C supera il 50% in 16 famiglie su 20. In 76 coppie su 200 ottiene più di un punto, in 88 esattamente uno e in 36 meno di uno.
+- [Registri e controlli](runs/P03-01/controlli.json) confermano otto partite in parallelo nelle tre fasi e 116.487 richieste di soli 262.144 nodi. Su 49 turni in 25 partite il motore ha completato il livello massimo interno 128 prima del budget, senza avvisi di sicurezza. Visite totali 30.525.114.825. Oltre le 200 semimosse sono proseguite 94 partite.
+- [Prove Release](runs/P03-01/prove.log), [caricamento dei pesi e parità](runs/P03-01/test-engine.log), [ricalcolo offline](runs/P03-01/offline.log) e [impronte](runs/P03-01/SHA256SUMS). Il risultato riguarda le aperture e il budget di questa prova. Nessuna promozione, stima Elo o modifica ai profili.
+
 # P04-05 · Andrea contro Stockfish 19 a forza limitata
 
 **29 dicembre 2026. Serie valida, vantaggio di Stockfish a questa impostazione. In attesa di riesame.** [Mandato 2797945](https://github.com/mosca200/chess-engine/blob/2797945d25f2c86ebe27b6d13909d0757cb687ae/ORCHESTRATORE.md) · [Preregistrazione 7e7acea](https://github.com/mosca200/chess-engine/commit/7e7aceac72db771e7529f659795a8281fd9513a3) · [Rapporto](runs/P04-05/RAPPORTO.md) · [Guida](README.md#p04-05--andrea-contro-stockfish-19-a-forza-limitata)

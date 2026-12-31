@@ -1,0 +1,60 @@
+{
+  "impronta": "ac1c1723f62d35685cd019498e532d2cb54208ebc939ccccc6a8b5fab44c7d38",
+  "ms": 1154882,
+  "limiteMs": 3600000,
+  "fasi": [
+    {
+      "nome": "Preparazione del campione S/S",
+      "inizioMs": 0,
+      "ms": 14808,
+      "utc": "2026-12-30T13:39:17.523Z"
+    },
+    {
+      "nome": "Tracce estese, prefissi e rianalisi",
+      "inizioMs": 14808,
+      "ms": 563591,
+      "utc": "2026-12-30T13:39:32.331Z"
+    },
+    {
+      "nome": "Apprendimento, validazione e parità",
+      "inizioMs": 578399,
+      "ms": 5018,
+      "utc": "2026-12-30T13:48:55.922Z"
+    },
+    {
+      "nome": "Aperture e congelamento",
+      "inizioMs": 583417,
+      "ms": 39283,
+      "utc": "2026-12-30T13:49:00.940Z"
+    },
+    {
+      "nome": "Costo isolato a nodi uguali",
+      "inizioMs": 622700,
+      "ms": 37769,
+      "utc": "2026-12-30T13:49:40.223Z"
+    },
+    {
+      "nome": "Torneo A contro C e H",
+      "inizioMs": 660469,
+      "ms": 494113,
+      "utc": "2026-12-30T13:50:17.992Z"
+    },
+    {
+      "nome": "Contabilità, ricampionamento e verdetto",
+      "inizioMs": 1154582,
+      "ms": 300,
+      "utc": "2026-12-30T13:58:32.105Z"
+    }
+  ],
+  "avvii": [
+    {
+      "utc": "2026-12-30T13:39:17.522Z",
+      "prima": 0
+    }
+  ],
+  "stato": "conclusa",
+  "utc": "2026-12-30T13:58:32.405Z",
+  "avanzamento": {
+    "fase": "torneo completo"
+  }
+}

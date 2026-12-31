@@ -1,0 +1,646 @@
+{
+  "impronta": "d86db184879444d1bf6bdb47046c9953a2a2d73235fe0805c7f0155aa4ab2d63",
+  "ms": 3890392,
+  "preparazioneMs": 45000,
+  "limiteMs": 7200000,
+  "fasi": [
+    {
+      "nome": "Calendari e storico",
+      "inizioMs": 45000,
+      "ms": 279,
+      "utc": "2026-12-30T20:39:06.399Z"
+    },
+    {
+      "nome": "studio1",
+      "inizioMs": 45279,
+      "ms": 104823,
+      "utc": "2026-12-30T20:39:06.676Z"
+    },
+    {
+      "nome": "Scelte 1",
+      "inizioMs": 150102,
+      "ms": 3712,
+      "utc": "2026-12-30T20:40:51.499Z"
+    },
+    {
+      "nome": "Rianalisi ciclo1/DR",
+      "inizioMs": 153814,
+      "ms": 87796,
+      "utc": "2026-12-30T20:40:55.211Z"
+    },
+    {
+      "nome": "Ipotesi 1",
+      "inizioMs": 241610,
+      "ms": 820,
+      "utc": "2026-12-30T20:42:23.006Z"
+    },
+    {
+      "nome": "Aggiornamento D11",
+      "inizioMs": 242430,
+      "ms": 4368,
+      "utc": "2026-12-30T20:42:23.827Z"
+    },
+    {
+      "nome": "Aggiornamento R11",
+      "inizioMs": 246798,
+      "ms": 4337,
+      "utc": "2026-12-30T20:42:28.194Z"
+    },
+    {
+      "nome": "Aggiornamento D12",
+      "inizioMs": 251135,
+      "ms": 4287,
+      "utc": "2026-12-30T20:42:32.531Z"
+    },
+    {
+      "nome": "Aggiornamento R12",
+      "inizioMs": 255422,
+      "ms": 4297,
+      "utc": "2026-12-30T20:42:36.818Z"
+    },
+    {
+      "nome": "Aggiornamento D13",
+      "inizioMs": 259719,
+      "ms": 4316,
+      "utc": "2026-12-30T20:42:41.115Z"
+    },
+    {
+      "nome": "Aggiornamento R13",
+      "inizioMs": 264035,
+      "ms": 4298,
+      "utc": "2026-12-30T20:42:45.431Z"
+    },
+    {
+      "nome": "Aggiornamento D14",
+      "inizioMs": 268333,
+      "ms": 4377,
+      "utc": "2026-12-30T20:42:49.729Z"
+    },
+    {
+      "nome": "Aggiornamento R14",
+      "inizioMs": 272710,
+      "ms": 5262,
+      "utc": "2026-12-30T20:42:54.107Z"
+    },
+    {
+      "nome": "controllo1",
+      "inizioMs": 277972,
+      "ms": 53056,
+      "utc": "2026-12-30T20:42:59.369Z"
+    },
+    {
+      "nome": "Trasferimento 1",
+      "inizioMs": 331028,
+      "ms": 1071,
+      "utc": "2026-12-30T20:43:52.423Z"
+    },
+    {
+      "nome": "sfida1",
+      "inizioMs": 332099,
+      "ms": 187186,
+      "utc": "2026-12-30T20:43:53.494Z"
+    },
+    {
+      "nome": "Decisioni 1",
+      "inizioMs": 519285,
+      "ms": 1861,
+      "utc": "2026-12-30T20:47:00.680Z"
+    },
+    {
+      "nome": "studio2",
+      "inizioMs": 521146,
+      "ms": 116063,
+      "utc": "2026-12-30T20:47:02.541Z"
+    },
+    {
+      "nome": "Scelte 2",
+      "inizioMs": 637209,
+      "ms": 4130,
+      "utc": "2026-12-30T20:48:58.604Z"
+    },
+    {
+      "nome": "Rianalisi ciclo2/DR",
+      "inizioMs": 641339,
+      "ms": 86674,
+      "utc": "2026-12-30T20:49:02.734Z"
+    },
+    {
+      "nome": "Ipotesi 2",
+      "inizioMs": 728013,
+      "ms": 898,
+      "utc": "2026-12-30T20:50:29.407Z"
+    },
+    {
+      "nome": "Aggiornamento D21",
+      "inizioMs": 728911,
+      "ms": 4353,
+      "utc": "2026-12-30T20:50:30.305Z"
+    },
+    {
+      "nome": "Aggiornamento R21",
+      "inizioMs": 733264,
+      "ms": 4312,
+      "utc": "2026-12-30T20:50:34.658Z"
+    },
+    {
+      "nome": "Aggiornamento D22",
+      "inizioMs": 737576,
+      "ms": 4328,
+      "utc": "2026-12-30T20:50:38.969Z"
+    },
+    {
+      "nome": "Aggiornamento R22",
+      "inizioMs": 741904,
+      "ms": 4294,
+      "utc": "2026-12-30T20:50:43.298Z"
+    },
+    {
+      "nome": "Aggiornamento D23",
+      "inizioMs": 746198,
+      "ms": 4446,
+      "utc": "2026-12-30T20:50:47.592Z"
+    },
+    {
+      "nome": "Aggiornamento R23",
+      "inizioMs": 750644,
+      "ms": 4362,
+      "utc": "2026-12-30T20:50:52.038Z"
+    },
+    {
+      "nome": "Aggiornamento D24",
+      "inizioMs": 755006,
+      "ms": 4340,
+      "utc": "2026-12-30T20:50:56.399Z"
+    },
+    {
+      "nome": "Aggiornamento R24",
+      "inizioMs": 759346,
+      "ms": 5230,
+      "utc": "2026-12-30T20:51:00.739Z"
+    },
+    {
+      "nome": "controllo2",
+      "inizioMs": 764576,
+      "ms": 42590,
+      "utc": "2026-12-30T20:51:05.970Z"
+    },
+    {
+      "nome": "Trasferimento 2",
+      "inizioMs": 807166,
+      "ms": 1056,
+      "utc": "2026-12-30T20:51:48.559Z"
+    },
+    {
+      "nome": "sfida2",
+      "inizioMs": 808222,
+      "ms": 171536,
+      "utc": "2026-12-30T20:51:49.615Z"
+    },
+    {
+      "nome": "Decisioni 2",
+      "inizioMs": 979758,
+      "ms": 1559,
+      "utc": "2026-12-30T20:54:41.151Z"
+    },
+    {
+      "nome": "studio3",
+      "inizioMs": 981317,
+      "ms": 230739,
+      "utc": "2026-12-30T20:54:42.709Z"
+    },
+    {
+      "nome": "Scelte 3",
+      "inizioMs": 1212056,
+      "ms": 6405,
+      "utc": "2026-12-30T20:58:33.447Z"
+    },
+    {
+      "nome": "Rianalisi ciclo3/D",
+      "inizioMs": 1218461,
+      "ms": 47432,
+      "utc": "2026-12-30T20:58:39.852Z"
+    },
+    {
+      "nome": "Rianalisi ciclo3/R",
+      "inizioMs": 1265893,
+      "ms": 43313,
+      "utc": "2026-12-30T20:59:27.284Z"
+    },
+    {
+      "nome": "Ipotesi 3",
+      "inizioMs": 1309206,
+      "ms": 1010,
+      "utc": "2026-12-30T21:00:10.597Z"
+    },
+    {
+      "nome": "Aggiornamento D31",
+      "inizioMs": 1310216,
+      "ms": 4632,
+      "utc": "2026-12-30T21:00:11.607Z"
+    },
+    {
+      "nome": "Aggiornamento R31",
+      "inizioMs": 1314848,
+      "ms": 4505,
+      "utc": "2026-12-30T21:00:16.238Z"
+    },
+    {
+      "nome": "Aggiornamento D32",
+      "inizioMs": 1319353,
+      "ms": 4478,
+      "utc": "2026-12-30T21:00:20.744Z"
+    },
+    {
+      "nome": "Aggiornamento R32",
+      "inizioMs": 1323831,
+      "ms": 4419,
+      "utc": "2026-12-30T21:00:25.222Z"
+    },
+    {
+      "nome": "Aggiornamento D33",
+      "inizioMs": 1328250,
+      "ms": 4420,
+      "utc": "2026-12-30T21:00:29.641Z"
+    },
+    {
+      "nome": "Aggiornamento R33",
+      "inizioMs": 1332670,
+      "ms": 4419,
+      "utc": "2026-12-30T21:00:34.061Z"
+    },
+    {
+      "nome": "Aggiornamento D34",
+      "inizioMs": 1337089,
+      "ms": 4373,
+      "utc": "2026-12-30T21:00:38.480Z"
+    },
+    {
+      "nome": "Aggiornamento R34",
+      "inizioMs": 1341462,
+      "ms": 5441,
+      "utc": "2026-12-30T21:00:42.852Z"
+    },
+    {
+      "nome": "controllo3",
+      "inizioMs": 1346903,
+      "ms": 70341,
+      "utc": "2026-12-30T21:00:48.294Z"
+    },
+    {
+      "nome": "Trasferimento 3",
+      "inizioMs": 1417244,
+      "ms": 1279,
+      "utc": "2026-12-30T21:01:58.635Z"
+    },
+    {
+      "nome": "sfida3",
+      "inizioMs": 1418523,
+      "ms": 169418,
+      "utc": "2026-12-30T21:01:59.914Z"
+    },
+    {
+      "nome": "Decisioni 3",
+      "inizioMs": 1587941,
+      "ms": 1635,
+      "utc": "2026-12-30T21:04:49.330Z"
+    },
+    {
+      "nome": "studio4",
+      "inizioMs": 1589576,
+      "ms": 202629,
+      "utc": "2026-12-30T21:04:50.966Z"
+    },
+    {
+      "nome": "Scelte 4",
+      "inizioMs": 1792205,
+      "ms": 6426,
+      "utc": "2026-12-30T21:08:13.594Z"
+    },
+    {
+      "nome": "Rianalisi ciclo4/D",
+      "inizioMs": 1798631,
+      "ms": 47022,
+      "utc": "2026-12-30T21:08:20.020Z"
+    },
+    {
+      "nome": "Rianalisi ciclo4/R",
+      "inizioMs": 1845653,
+      "ms": 44026,
+      "utc": "2026-12-30T21:09:07.043Z"
+    },
+    {
+      "nome": "Ipotesi 4",
+      "inizioMs": 1889679,
+      "ms": 1130,
+      "utc": "2026-12-30T21:09:51.068Z"
+    },
+    {
+      "nome": "Aggiornamento D41",
+      "inizioMs": 1890809,
+      "ms": 4511,
+      "utc": "2026-12-30T21:09:52.198Z"
+    },
+    {
+      "nome": "Aggiornamento R41",
+      "inizioMs": 1895320,
+      "ms": 4575,
+      "utc": "2026-12-30T21:09:56.709Z"
+    },
+    {
+      "nome": "Aggiornamento D42",
+      "inizioMs": 1899895,
+      "ms": 4470,
+      "utc": "2026-12-30T21:10:01.284Z"
+    },
+    {
+      "nome": "Aggiornamento R42",
+      "inizioMs": 1904365,
+      "ms": 4453,
+      "utc": "2026-12-30T21:10:05.754Z"
+    },
+    {
+      "nome": "Aggiornamento D43",
+      "inizioMs": 1908818,
+      "ms": 4448,
+      "utc": "2026-12-30T21:10:10.207Z"
+    },
+    {
+      "nome": "Aggiornamento R43",
+      "inizioMs": 1913266,
+      "ms": 4459,
+      "utc": "2026-12-30T21:10:14.655Z"
+    },
+    {
+      "nome": "Aggiornamento D44",
+      "inizioMs": 1917725,
+      "ms": 4528,
+      "utc": "2026-12-30T21:10:19.114Z"
+    },
+    {
+      "nome": "Aggiornamento R44",
+      "inizioMs": 1922253,
+      "ms": 6487,
+      "utc": "2026-12-30T21:10:23.642Z"
+    },
+    {
+      "nome": "controllo4",
+      "inizioMs": 1928740,
+      "ms": 78127,
+      "utc": "2026-12-30T21:10:30.129Z"
+    },
+    {
+      "nome": "Trasferimento 4",
+      "inizioMs": 2006867,
+      "ms": 1357,
+      "utc": "2026-12-30T21:11:48.255Z"
+    },
+    {
+      "nome": "sfida4",
+      "inizioMs": 2008224,
+      "ms": 161392,
+      "utc": "2026-12-30T21:11:49.612Z"
+    },
+    {
+      "nome": "Decisioni 4",
+      "inizioMs": 2169616,
+      "ms": 1670,
+      "utc": "2026-12-30T21:14:31.004Z"
+    },
+    {
+      "nome": "studio5",
+      "inizioMs": 2171286,
+      "ms": 214901,
+      "utc": "2026-12-30T21:14:32.674Z"
+    },
+    {
+      "nome": "Scelte 5",
+      "inizioMs": 2386187,
+      "ms": 6861,
+      "utc": "2026-12-30T21:18:07.574Z"
+    },
+    {
+      "nome": "Rianalisi ciclo5/D",
+      "inizioMs": 2393048,
+      "ms": 46887,
+      "utc": "2026-12-30T21:18:14.435Z"
+    },
+    {
+      "nome": "Rianalisi ciclo5/R",
+      "inizioMs": 2439935,
+      "ms": 43731,
+      "utc": "2026-12-30T21:19:01.321Z"
+    },
+    {
+      "nome": "Ipotesi 5",
+      "inizioMs": 2483666,
+      "ms": 1172,
+      "utc": "2026-12-30T21:19:45.054Z"
+    },
+    {
+      "nome": "Aggiornamento D51",
+      "inizioMs": 2484838,
+      "ms": 4564,
+      "utc": "2026-12-30T21:19:46.225Z"
+    },
+    {
+      "nome": "Aggiornamento R51",
+      "inizioMs": 2489402,
+      "ms": 4558,
+      "utc": "2026-12-30T21:19:50.790Z"
+    },
+    {
+      "nome": "Aggiornamento D52",
+      "inizioMs": 2493960,
+      "ms": 4519,
+      "utc": "2026-12-30T21:19:55.348Z"
+    },
+    {
+      "nome": "Aggiornamento R52",
+      "inizioMs": 2498479,
+      "ms": 4531,
+      "utc": "2026-12-30T21:19:59.866Z"
+    },
+    {
+      "nome": "Aggiornamento D53",
+      "inizioMs": 2503010,
+      "ms": 4566,
+      "utc": "2026-12-30T21:20:04.397Z"
+    },
+    {
+      "nome": "Aggiornamento R53",
+      "inizioMs": 2507576,
+      "ms": 4514,
+      "utc": "2026-12-30T21:20:08.964Z"
+    },
+    {
+      "nome": "Aggiornamento D54",
+      "inizioMs": 2512090,
+      "ms": 4535,
+      "utc": "2026-12-30T21:20:13.477Z"
+    },
+    {
+      "nome": "Aggiornamento R54",
+      "inizioMs": 2516625,
+      "ms": 5902,
+      "utc": "2026-12-30T21:20:18.012Z"
+    },
+    {
+      "nome": "controllo5",
+      "inizioMs": 2522527,
+      "ms": 72385,
+      "utc": "2026-12-30T21:20:23.915Z"
+    },
+    {
+      "nome": "Trasferimento 5",
+      "inizioMs": 2594912,
+      "ms": 1335,
+      "utc": "2026-12-30T21:21:36.299Z"
+    },
+    {
+      "nome": "sfida5",
+      "inizioMs": 2596247,
+      "ms": 179822,
+      "utc": "2026-12-30T21:21:37.634Z"
+    },
+    {
+      "nome": "Decisioni 5",
+      "inizioMs": 2776069,
+      "ms": 1719,
+      "utc": "2026-12-30T21:24:37.455Z"
+    },
+    {
+      "nome": "studio6",
+      "inizioMs": 2777788,
+      "ms": 213478,
+      "utc": "2026-12-30T21:24:39.174Z"
+    },
+    {
+      "nome": "Scelte 6",
+      "inizioMs": 2991266,
+      "ms": 6659,
+      "utc": "2026-12-30T21:28:12.652Z"
+    },
+    {
+      "nome": "Rianalisi ciclo6/D",
+      "inizioMs": 2997925,
+      "ms": 45134,
+      "utc": "2026-12-30T21:28:19.311Z"
+    },
+    {
+      "nome": "Rianalisi ciclo6/R",
+      "inizioMs": 3043059,
+      "ms": 43381,
+      "utc": "2026-12-30T21:29:04.445Z"
+    },
+    {
+      "nome": "Ipotesi 6",
+      "inizioMs": 3086440,
+      "ms": 1308,
+      "utc": "2026-12-30T21:29:47.826Z"
+    },
+    {
+      "nome": "Aggiornamento D61",
+      "inizioMs": 3087748,
+      "ms": 4606,
+      "utc": "2026-12-30T21:29:49.134Z"
+    },
+    {
+      "nome": "Aggiornamento R61",
+      "inizioMs": 3092354,
+      "ms": 4536,
+      "utc": "2026-12-30T21:29:53.740Z"
+    },
+    {
+      "nome": "Aggiornamento D62",
+      "inizioMs": 3096890,
+      "ms": 4589,
+      "utc": "2026-12-30T21:29:58.276Z"
+    },
+    {
+      "nome": "Aggiornamento R62",
+      "inizioMs": 3101479,
+      "ms": 4524,
+      "utc": "2026-12-30T21:30:02.864Z"
+    },
+    {
+      "nome": "Aggiornamento D63",
+      "inizioMs": 3106003,
+      "ms": 4570,
+      "utc": "2026-12-30T21:30:07.389Z"
+    },
+    {
+      "nome": "Aggiornamento R63",
+      "inizioMs": 3110573,
+      "ms": 4524,
+      "utc": "2026-12-30T21:30:11.959Z"
+    },
+    {
+      "nome": "Aggiornamento D64",
+      "inizioMs": 3115097,
+      "ms": 4550,
+      "utc": "2026-12-30T21:30:16.483Z"
+    },
+    {
+      "nome": "Aggiornamento R64",
+      "inizioMs": 3119647,
+      "ms": 5604,
+      "utc": "2026-12-30T21:30:21.033Z"
+    },
+    {
+      "nome": "controllo6",
+      "inizioMs": 3125251,
+      "ms": 71562,
+      "utc": "2026-12-30T21:30:26.637Z"
+    },
+    {
+      "nome": "Trasferimento 6",
+      "inizioMs": 3196813,
+      "ms": 1360,
+      "utc": "2026-12-30T21:31:38.199Z"
+    },
+    {
+      "nome": "sfida6",
+      "inizioMs": 3198173,
+      "ms": 188024,
+      "utc": "2026-12-30T21:31:39.559Z"
+    },
+    {
+      "nome": "Decisioni 6",
+      "inizioMs": 3386197,
+      "ms": 1680,
+      "utc": "2026-12-30T21:34:47.583Z"
+    },
+    {
+      "nome": "Congelamento finale",
+      "inizioMs": 3387877,
+      "ms": 751,
+      "utc": "2026-12-30T21:34:49.263Z"
+    },
+    {
+      "nome": "Tempi isolati",
+      "inizioMs": 3388628,
+      "ms": 35924,
+      "utc": "2026-12-30T21:34:50.014Z"
+    },
+    {
+      "nome": "finale",
+      "inizioMs": 3424552,
+      "ms": 465840,
+      "utc": "2026-12-30T21:35:25.938Z"
+    }
+  ],
+  "avvii": [
+    {
+      "utc": "2026-12-30T20:39:06.397Z",
+      "prima": 45000
+    }
+  ],
+  "stato": "errore",
+  "avanzamento": {
+    "fase": "partite",
+    "concluse": 176,
+    "totali": 300,
+    "attive": 12
+  },
+  "utc": "2026-12-30T21:43:11.776Z"
+}
