@@ -1,0 +1,129 @@
+{
+  "strategie": {
+    "R34": [
+      "stasi",
+      3,
+      "A",
+      "C"
+    ],
+    "C": "C",
+    "A": "A",
+    "M": {
+      "dominio": "AUTO-09/M/v1",
+      "seme": 19011,
+      "partite": 48,
+      "turni": 2749,
+      "A": 1992,
+      "C": 757,
+      "cambi": 478,
+      "righe": [
+        {
+          "fascia": "1",
+          "precedente": null,
+          "A": 45,
+          "C": 3
+        },
+        {
+          "fascia": "2-20",
+          "precedente": "A",
+          "A": 764,
+          "C": 64
+        },
+        {
+          "fascia": "2-20",
+          "precedente": "C",
+          "A": 55,
+          "C": 29
+        },
+        {
+          "fascia": "21-40",
+          "precedente": "A",
+          "A": 559,
+          "C": 97
+        },
+        {
+          "fascia": "21-40",
+          "precedente": "C",
+          "A": 93,
+          "C": 128
+        },
+        {
+          "fascia": "41-60",
+          "precedente": "A",
+          "A": 272,
+          "C": 68
+        },
+        {
+          "fascia": "41-60",
+          "precedente": "C",
+          "A": 57,
+          "C": 150
+        },
+        {
+          "fascia": "61+",
+          "precedente": "A",
+          "A": 123,
+          "C": 20
+        },
+        {
+          "fascia": "61+",
+          "precedente": "C",
+          "A": 24,
+          "C": 198
+        }
+      ]
+    }
+  },
+  "genealogia": [
+    {
+      "generazione": 1,
+      "percorso": "ER",
+      "seme": 18011,
+      "genitore": "A",
+      "ordine": 0,
+      "tipo": "genitore",
+      "id": "A",
+      "albero": "A"
+    },
+    {
+      "generazione": 2,
+      "percorso": "R",
+      "seme": 18032,
+      "genitore": "A",
+      "ordine": 4,
+      "tipo": "nuova",
+      "id": "R24",
+      "albero": [
+        "pedoni",
+        8,
+        "A",
+        [
+          "centro",
+          7,
+          [
+            "stasi",
+            0,
+            "S",
+            "C"
+          ],
+          "A"
+        ]
+      ]
+    },
+    {
+      "generazione": 3,
+      "percorso": "R",
+      "seme": 18033,
+      "genitore": "R24",
+      "ordine": 4,
+      "tipo": "nuova",
+      "id": "R34",
+      "albero": [
+        "stasi",
+        3,
+        "A",
+        "C"
+      ]
+    }
+  ]
+}
