@@ -1,0 +1,84 @@
+{
+  "ambiente": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3090",
+    "memoria": 25769148416,
+    "driver": "621.14",
+    "capability": [
+      8,
+      6
+    ],
+    "deterministico": true,
+    "tf32": false
+  },
+  "ingresso": "0c6efcb83613472949bcddd629123cbf61d971ca69276d58092fa01ab52df400",
+  "partenza": "3d86e91d92690102ab02434c185b6fbbe14d2739794c5db38e7a52cdbfd5151a",
+  "genitore": null,
+  "n": 1727,
+  "seme": 14141,
+  "passi": 320,
+  "lr": 0.0015,
+  "regolarizzazione": 0.02,
+  "scala": 180,
+  "aggiornamenti": [
+    {
+      "passo": 40,
+      "perdita": 0.5726310014724731,
+      "sha256": "a5eca72c8f842eff795c29ebd5b6f9506ec3042381f91469db7d567d5d39cbd2"
+    },
+    {
+      "passo": 80,
+      "perdita": 0.570331871509552,
+      "sha256": "dba0f46fcb4a1c3b9b4979bf073650be59cacd8e8b408b16cc168d0ae39981bc"
+    },
+    {
+      "passo": 120,
+      "perdita": 0.5692707300186157,
+      "sha256": "87315361cd17ca3e2a204cb0c4e41d931132ada424911036153246184daeec9a"
+    },
+    {
+      "passo": 160,
+      "perdita": 0.5685347318649292,
+      "sha256": "321e946d34ed5dce730c72ebd1c99305875bec99e384966e3904283b4efc701b"
+    },
+    {
+      "passo": 200,
+      "perdita": 0.5679835081100464,
+      "sha256": "d1bc666564a2de2f4071b8bb7d05aad3857d7985c12385b49e6d2fd9bf7e5fbf"
+    },
+    {
+      "passo": 240,
+      "perdita": 0.5674828290939331,
+      "sha256": "eaf38b4c0a78190c1cf4b4e4480f13f7f5be9368024dfac5a05cf2c01a2ae91b"
+    },
+    {
+      "passo": 280,
+      "perdita": 0.5671221017837524,
+      "sha256": "27b8cc8e8415896f18661967888346265618ac1526abbf5952bd96abe3615279"
+    },
+    {
+      "passo": 320,
+      "perdita": 0.5668323040008545,
+      "sha256": "27d2a5aa36d967085b1464eb361624faeb8f9ccb62b6d9a705e1810eef0e3b60"
+    }
+  ],
+  "picco": 72840704,
+  "ns": 1030633500,
+  "sha256": "27d2a5aa36d967085b1464eb361624faeb8f9ccb62b6d9a705e1810eef0e3b60",
+  "correzioni": "31e81308ec2e8fe13389cc325c0e703794255955db342410ac108b43606d766b",
+  "parita": {
+    "n": 1727,
+    "cambi": 1710,
+    "rispettoGenitore": 1710,
+    "massimo": 96,
+    "erroreMassimoCp": 0,
+    "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+    "cpp": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+    "sha256": "31e81308ec2e8fe13389cc325c0e703794255955db342410ac108b43606d766b",
+    "base": "228a11a720f7fab52216e1576af16eaf6ea0fc9d933d3a78d2f724c01c911668",
+    "valutazioni": "3dffa5d99921a20083d250bc2ca5ca07093406bd67e40a0b8ecb1f6758fff2b6"
+  }
+}

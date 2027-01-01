@@ -1,0 +1,1264 @@
+{
+  "diretto": {
+    "R34": {
+      "partite": 288,
+      "turni": 15869,
+      "A": 11482,
+      "C": 4387,
+      "transizioni": 15581,
+      "cambi": 2534,
+      "arresti": 7063,
+      "estensioni": 2918,
+      "sottoQuota": 7068,
+      "oltreQuota": 2918,
+      "limiteProfonditaPrimaDelTetto": 5,
+      "nodi": 4045770675,
+      "creditoIniziale": 0,
+      "creditoResiduo": 114192461,
+      "quotaA": 0.7235490579116517,
+      "frequenzaCambio": 0.16263397728002055,
+      "nodiPerTurno": 254948.05438275883,
+      "creditoMedioResiduo": 396501.60069444444
+    },
+    "M": {
+      "partite": 288,
+      "turni": 15879,
+      "A": 11611,
+      "C": 4268,
+      "transizioni": 15591,
+      "cambi": 2787,
+      "arresti": 7230,
+      "estensioni": 3003,
+      "sottoQuota": 7234,
+      "oltreQuota": 3003,
+      "limiteProfonditaPrimaDelTetto": 4,
+      "nodi": 4045702454,
+      "creditoIniziale": 0,
+      "creditoResiduo": 116882122,
+      "quotaA": 0.731217331066188,
+      "frequenzaCambio": 0.1787569751779873,
+      "nodiPerTurno": 254783.20133509667,
+      "creditoMedioResiduo": 405840.7013888889
+    },
+    "scarti": {
+      "quotaAPP": 0.7668273154536399,
+      "cambiPP": 1.6122997897966762,
+      "nodiPercento": -0.06466142605452957
+    },
+    "entroTolleranza": {
+      "quotaAPP": true,
+      "cambiPP": true,
+      "nodiPercento": true
+    },
+    "fasce": {
+      "1": {
+        "R34": {
+          "partite": 288,
+          "turni": 288,
+          "A": 274,
+          "C": 14,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 235,
+          "estensioni": 0,
+          "sottoQuota": 235,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 46807392,
+          "creditoIniziale": 0,
+          "creditoResiduo": 28690080,
+          "quotaA": 0.9513888888888888,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 162525.66666666666,
+          "creditoMedioResiduo": 99618.33333333333
+        },
+        "M": {
+          "partite": 288,
+          "turni": 288,
+          "A": 273,
+          "C": 15,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 231,
+          "estensioni": 0,
+          "sottoQuota": 231,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 47608078,
+          "creditoIniziale": 0,
+          "creditoResiduo": 27889394,
+          "quotaA": 0.9479166666666666,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 165305.82638888888,
+          "creditoMedioResiduo": 96838.17361111111
+        },
+        "scarti": {
+          "quotaAPP": -0.3472222222222222,
+          "cambiPP": null,
+          "nodiPercento": 1.7105973347115773
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": null,
+          "nodiPercento": true
+        }
+      },
+      "2-20": {
+        "R34": {
+          "partite": 288,
+          "turni": 5454,
+          "A": 4966,
+          "C": 488,
+          "transizioni": 5454,
+          "cambi": 595,
+          "arresti": 3208,
+          "estensioni": 1045,
+          "sottoQuota": 3208,
+          "oltreQuota": 1045,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1311603511,
+          "creditoIniziale": 28690080,
+          "creditoResiduo": 146819945,
+          "quotaA": 0.9105243857719105,
+          "frequenzaCambio": 0.1090942427576091,
+          "nodiPerTurno": 240484.69215254858,
+          "creditoMedioResiduo": 509791.47569444444
+        },
+        "M": {
+          "partite": 288,
+          "turni": 5453,
+          "A": 4871,
+          "C": 582,
+          "transizioni": 5453,
+          "cambi": 749,
+          "arresti": 3167,
+          "estensioni": 1046,
+          "sottoQuota": 3167,
+          "oltreQuota": 1046,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1314368165,
+          "creditoIniziale": 27889394,
+          "creditoResiduo": 142992461,
+          "quotaA": 0.8932697597652668,
+          "frequenzaCambio": 0.13735558408215662,
+          "nodiPerTurno": 241035.79039061067,
+          "creditoMedioResiduo": 496501.60069444444
+        },
+        "scarti": {
+          "quotaAPP": -1.7254626006643698,
+          "cambiPP": 2.8261341324547518,
+          "nodiPercento": 0.22916146268158402
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "21-40": {
+        "R34": {
+          "partite": 279,
+          "turni": 4900,
+          "A": 3657,
+          "C": 1243,
+          "transizioni": 4900,
+          "cambi": 1021,
+          "arresti": 2149,
+          "estensioni": 1082,
+          "sottoQuota": 2149,
+          "oltreQuota": 1082,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1301251239,
+          "creditoIniziale": 143753755,
+          "creditoResiduo": 127008116,
+          "quotaA": 0.7463265306122449,
+          "frequenzaCambio": 0.2083673469387755,
+          "nodiPerTurno": 265561.4773469388,
+          "creditoMedioResiduo": 455226.22222222225
+        },
+        "M": {
+          "partite": 279,
+          "turni": 4904,
+          "A": 3655,
+          "C": 1249,
+          "transizioni": 4904,
+          "cambi": 1055,
+          "arresti": 2176,
+          "estensioni": 1098,
+          "sottoQuota": 2176,
+          "oltreQuota": 1098,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1300760362,
+          "creditoIniziale": 139636952,
+          "creditoResiduo": 124430766,
+          "quotaA": 0.7453099510603589,
+          "frequenzaCambio": 0.2151305057096248,
+          "nodiPerTurno": 265244.7720228385,
+          "creditoMedioResiduo": 445988.40860215056
+        },
+        "scarti": {
+          "quotaAPP": -0.10165795518860073,
+          "cambiPP": 0.6763158770849286,
+          "nodiPercento": -0.11925875969070673
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "41-60": {
+        "R34": {
+          "partite": 204,
+          "turni": 3154,
+          "A": 1936,
+          "C": 1218,
+          "transizioni": 3154,
+          "cambi": 616,
+          "arresti": 1104,
+          "estensioni": 594,
+          "sottoQuota": 1104,
+          "oltreQuota": 594,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 838854742,
+          "creditoIniziale": 92935300,
+          "creditoResiduo": 80882734,
+          "quotaA": 0.6138237159162968,
+          "frequenzaCambio": 0.19530754597336716,
+          "nodiPerTurno": 265965.3589093215,
+          "creditoMedioResiduo": 396483.99019607843
+        },
+        "M": {
+          "partite": 205,
+          "turni": 3160,
+          "A": 1840,
+          "C": 1320,
+          "transizioni": 3160,
+          "cambi": 753,
+          "arresti": 1071,
+          "estensioni": 570,
+          "sottoQuota": 1071,
+          "oltreQuota": 570,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 840490411,
+          "creditoIniziale": 90996717,
+          "creditoResiduo": 78881346,
+          "quotaA": 0.5822784810126582,
+          "frequenzaCambio": 0.23829113924050632,
+          "nodiPerTurno": 265977.97816455696,
+          "creditoMedioResiduo": 384787.0536585366
+        },
+        "scarti": {
+          "quotaAPP": -3.1545234903638537,
+          "cambiPP": 4.298359326713918,
+          "nodiPercento": 0.0047446988161221155
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "61+": {
+        "R34": {
+          "partite": 105,
+          "turni": 2073,
+          "A": 649,
+          "C": 1424,
+          "transizioni": 2073,
+          "cambi": 302,
+          "arresti": 367,
+          "estensioni": 197,
+          "sottoQuota": 372,
+          "oltreQuota": 197,
+          "limiteProfonditaPrimaDelTetto": 5,
+          "nodi": 547253791,
+          "creditoIniziale": 41537968,
+          "creditoResiduo": 37708689,
+          "quotaA": 0.3130728412928124,
+          "frequenzaCambio": 0.1456825856246985,
+          "nodiPerTurno": 263991.2161119151,
+          "creditoMedioResiduo": 359130.3714285714
+        },
+        "M": {
+          "partite": 106,
+          "turni": 2074,
+          "A": 972,
+          "C": 1102,
+          "transizioni": 2074,
+          "cambi": 230,
+          "arresti": 585,
+          "estensioni": 289,
+          "sottoQuota": 589,
+          "oltreQuota": 289,
+          "limiteProfonditaPrimaDelTetto": 4,
+          "nodi": 542475438,
+          "creditoIniziale": 40266027,
+          "creditoResiduo": 41477245,
+          "quotaA": 0.4686595949855352,
+          "frequenzaCambio": 0.11089681774349083,
+          "nodiPerTurno": 261559.99903567985,
+          "creditoMedioResiduo": 391294.7641509434
+        },
+        "scarti": {
+          "quotaAPP": 15.558675369272285,
+          "cambiPP": -3.4785767881207668,
+          "nodiPercento": -0.9209462011813966
+        },
+        "entroTolleranza": {
+          "quotaAPP": false,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      }
+    }
+  },
+  "globale": {
+    "R34": {
+      "partite": 864,
+      "turni": 47513,
+      "A": 34293,
+      "C": 13220,
+      "transizioni": 46649,
+      "cambi": 7667,
+      "arresti": 21124,
+      "estensioni": 8716,
+      "sottoQuota": 21135,
+      "oltreQuota": 8716,
+      "limiteProfonditaPrimaDelTetto": 11,
+      "nodi": 12111759216,
+      "creditoIniziale": 0,
+      "creditoResiduo": 343488656,
+      "quotaA": 0.7217603603224381,
+      "frequenzaCambio": 0.16435507727925572,
+      "nodiPerTurno": 254914.6384357965,
+      "creditoMedioResiduo": 397556.31481481483
+    },
+    "M": {
+      "partite": 864,
+      "turni": 47704,
+      "A": 34838,
+      "C": 12866,
+      "transizioni": 46840,
+      "cambi": 8361,
+      "arresti": 21681,
+      "estensioni": 8991,
+      "sottoQuota": 21693,
+      "oltreQuota": 8991,
+      "limiteProfonditaPrimaDelTetto": 12,
+      "nodi": 12153730729,
+      "creditoIniziale": 0,
+      "creditoResiduo": 351586647,
+      "quotaA": 0.7302951534462518,
+      "frequenzaCambio": 0.1785012809564475,
+      "nodiPerTurno": 254773.8287984236,
+      "creditoMedioResiduo": 406928.9895833333
+    },
+    "scarti": {
+      "quotaAPP": 0.8534793123813817,
+      "cambiPP": 1.4146203677191762,
+      "nodiPercento": -0.055237956610471886
+    },
+    "entroTolleranza": {
+      "quotaAPP": true,
+      "cambiPP": true,
+      "nodiPercento": true
+    },
+    "fasce": {
+      "1": {
+        "R34": {
+          "partite": 864,
+          "turni": 864,
+          "A": 822,
+          "C": 42,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 705,
+          "estensioni": 0,
+          "sottoQuota": 705,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 140422176,
+          "creditoIniziale": 0,
+          "creditoResiduo": 86070240,
+          "quotaA": 0.9513888888888888,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 162525.66666666666,
+          "creditoMedioResiduo": 99618.33333333333
+        },
+        "M": {
+          "partite": 864,
+          "turni": 864,
+          "A": 819,
+          "C": 45,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 693,
+          "estensioni": 0,
+          "sottoQuota": 693,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 142824234,
+          "creditoIniziale": 0,
+          "creditoResiduo": 83668182,
+          "quotaA": 0.9479166666666666,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 165305.82638888888,
+          "creditoMedioResiduo": 96838.17361111111
+        },
+        "scarti": {
+          "quotaAPP": -0.3472222222222222,
+          "cambiPP": null,
+          "nodiPercento": 1.7105973347115773
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": null,
+          "nodiPercento": true
+        }
+      },
+      "2-20": {
+        "R34": {
+          "partite": 864,
+          "turni": 16357,
+          "A": 14888,
+          "C": 1469,
+          "transizioni": 16357,
+          "cambi": 1802,
+          "arresti": 9616,
+          "estensioni": 3134,
+          "sottoQuota": 9616,
+          "oltreQuota": 3134,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 3936263925,
+          "creditoIniziale": 86070240,
+          "creditoResiduo": 437695723,
+          "quotaA": 0.9101913553830164,
+          "frequenzaCambio": 0.11016690102096961,
+          "nodiPerTurno": 240647.05783456625,
+          "creditoMedioResiduo": 506592.27199074073
+        },
+        "M": {
+          "partite": 864,
+          "turni": 16351,
+          "A": 14608,
+          "C": 1743,
+          "transizioni": 16351,
+          "cambi": 2246,
+          "arresti": 9488,
+          "estensioni": 3109,
+          "sottoQuota": 9488,
+          "oltreQuota": 3109,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 3940184248,
+          "creditoIniziale": 83668182,
+          "creditoResiduo": 429800478,
+          "quotaA": 0.8934010152284264,
+          "frequenzaCambio": 0.13736162925814935,
+          "nodiPerTurno": 240975.12372331967,
+          "creditoMedioResiduo": 497454.25694444444
+        },
+        "scarti": {
+          "quotaAPP": -1.6790340154590049,
+          "cambiPP": 2.7194728237179735,
+          "nodiPercento": 0.136326573740604
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "21-40": {
+        "R34": {
+          "partite": 836,
+          "turni": 14740,
+          "A": 10971,
+          "C": 3769,
+          "transizioni": 14740,
+          "cambi": 3040,
+          "arresti": 6458,
+          "estensioni": 3267,
+          "sottoQuota": 6458,
+          "oltreQuota": 3267,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 3913587327,
+          "creditoIniziale": 427671555,
+          "creditoResiduo": 378086788,
+          "quotaA": 0.7443012211668928,
+          "frequenzaCambio": 0.2062415196743555,
+          "nodiPerTurno": 265507.95976933517,
+          "creditoMedioResiduo": 452256.9234449761
+        },
+        "M": {
+          "partite": 833,
+          "turni": 14642,
+          "A": 10898,
+          "C": 3744,
+          "transizioni": 14642,
+          "cambi": 3140,
+          "arresti": 6454,
+          "estensioni": 3297,
+          "sottoQuota": 6454,
+          "oltreQuota": 3297,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 3892225130,
+          "creditoIniziale": 418217171,
+          "creditoResiduo": 364304489,
+          "quotaA": 0.7442972271547603,
+          "frequenzaCambio": 0.21445157765332604,
+          "nodiPerTurno": 265826.0572326185,
+          "creditoMedioResiduo": 437340.32292917167
+        },
+        "scarti": {
+          "quotaAPP": -0.00039940121325300333,
+          "cambiPP": 0.8210057978970553,
+          "nodiPercento": 0.11980712878051009
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "41-60": {
+        "R34": {
+          "partite": 610,
+          "turni": 9370,
+          "A": 5626,
+          "C": 3744,
+          "transizioni": 9370,
+          "cambi": 1902,
+          "arresti": 3205,
+          "estensioni": 1724,
+          "sottoQuota": 3205,
+          "oltreQuota": 1724,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 2494173046,
+          "creditoIniziale": 280335834,
+          "creditoResiduo": 242452068,
+          "quotaA": 0.6004268943436499,
+          "frequenzaCambio": 0.20298826040554963,
+          "nodiPerTurno": 266187.09135538957,
+          "creditoMedioResiduo": 397462.406557377
+        },
+        "M": {
+          "partite": 611,
+          "turni": 9558,
+          "A": 5571,
+          "C": 3987,
+          "transizioni": 9558,
+          "cambi": 2235,
+          "arresti": 3274,
+          "estensioni": 1699,
+          "sottoQuota": 3274,
+          "oltreQuota": 1699,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 2530166076,
+          "creditoIniziale": 266894343,
+          "creditoResiduo": 242300619,
+          "quotaA": 0.5828625235404896,
+          "frequenzaCambio": 0.23383553044569994,
+          "nodiPerTurno": 264717.1035781544,
+          "creditoMedioResiduo": 396564.0245499182
+        },
+        "scarti": {
+          "quotaAPP": -1.7564370803160305,
+          "cambiPP": 3.084727004015031,
+          "nodiPercento": -0.55223856639709
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "61+": {
+        "R34": {
+          "partite": 307,
+          "turni": 6182,
+          "A": 1986,
+          "C": 4196,
+          "transizioni": 6182,
+          "cambi": 923,
+          "arresti": 1140,
+          "estensioni": 591,
+          "sottoQuota": 1151,
+          "oltreQuota": 591,
+          "limiteProfonditaPrimaDelTetto": 11,
+          "nodi": 1627312742,
+          "creditoIniziale": 121299440,
+          "creditoResiduo": 114560906,
+          "quotaA": 0.3212552571983177,
+          "frequenzaCambio": 0.1493044322225817,
+          "nodiPerTurno": 263234.024911032,
+          "creditoMedioResiduo": 373162.5602605863
+        },
+        "M": {
+          "partite": 316,
+          "turni": 6289,
+          "A": 2942,
+          "C": 3347,
+          "transizioni": 6289,
+          "cambi": 740,
+          "arresti": 1772,
+          "estensioni": 886,
+          "sottoQuota": 1784,
+          "oltreQuota": 886,
+          "limiteProfonditaPrimaDelTetto": 12,
+          "nodi": 1648331041,
+          "creditoIniziale": 128492097,
+          "creditoResiduo": 128784672,
+          "quotaA": 0.46780092224519,
+          "frequenzaCambio": 0.1176657656225155,
+          "nodiPerTurno": 262097.47829543648,
+          "creditoMedioResiduo": 407546.43037974683
+        },
+        "scarti": {
+          "quotaAPP": 14.654566504687232,
+          "cambiPP": -3.1638666600066188,
+          "nodiPercento": -0.4317628072509558
+        },
+        "entroTolleranza": {
+          "quotaAPP": false,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      }
+    }
+  },
+  "controA": {
+    "R34": {
+      "partite": 288,
+      "turni": 15886,
+      "A": 11443,
+      "C": 4443,
+      "transizioni": 15598,
+      "cambi": 2598,
+      "arresti": 7044,
+      "estensioni": 2905,
+      "sottoQuota": 7048,
+      "oltreQuota": 2905,
+      "limiteProfonditaPrimaDelTetto": 4,
+      "nodi": 4048076337,
+      "creditoIniziale": 0,
+      "creditoResiduo": 116343247,
+      "quotaA": 0.7203197784212514,
+      "frequenzaCambio": 0.16655981536094372,
+      "nodiPerTurno": 254820.36617147175,
+      "creditoMedioResiduo": 403969.6076388889
+    },
+    "M": {
+      "partite": 288,
+      "turni": 16048,
+      "A": 11722,
+      "C": 4326,
+      "transizioni": 15760,
+      "cambi": 2812,
+      "arresti": 7285,
+      "estensioni": 3033,
+      "sottoQuota": 7291,
+      "oltreQuota": 3033,
+      "limiteProfonditaPrimaDelTetto": 6,
+      "nodi": 4090093428,
+      "creditoIniziale": 0,
+      "creditoResiduo": 116793484,
+      "quotaA": 0.7304336989032901,
+      "frequenzaCambio": 0.1784263959390863,
+      "nodiPerTurno": 254866.24052841475,
+      "creditoMedioResiduo": 405532.93055555556
+    },
+    "scarti": {
+      "quotaAPP": 1.0113920482038714,
+      "cambiPP": 1.1866580578142583,
+      "nodiPercento": 0.018002625783902295
+    },
+    "entroTolleranza": {
+      "quotaAPP": true,
+      "cambiPP": true,
+      "nodiPercento": true
+    },
+    "fasce": {
+      "1": {
+        "R34": {
+          "partite": 288,
+          "turni": 288,
+          "A": 274,
+          "C": 14,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 235,
+          "estensioni": 0,
+          "sottoQuota": 235,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 46807392,
+          "creditoIniziale": 0,
+          "creditoResiduo": 28690080,
+          "quotaA": 0.9513888888888888,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 162525.66666666666,
+          "creditoMedioResiduo": 99618.33333333333
+        },
+        "M": {
+          "partite": 288,
+          "turni": 288,
+          "A": 273,
+          "C": 15,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 231,
+          "estensioni": 0,
+          "sottoQuota": 231,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 47608078,
+          "creditoIniziale": 0,
+          "creditoResiduo": 27889394,
+          "quotaA": 0.9479166666666666,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 165305.82638888888,
+          "creditoMedioResiduo": 96838.17361111111
+        },
+        "scarti": {
+          "quotaAPP": -0.3472222222222222,
+          "cambiPP": null,
+          "nodiPercento": 1.7105973347115773
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": null,
+          "nodiPercento": true
+        }
+      },
+      "2-20": {
+        "R34": {
+          "partite": 288,
+          "turni": 5454,
+          "A": 4945,
+          "C": 509,
+          "transizioni": 5454,
+          "cambi": 615,
+          "arresti": 3215,
+          "estensioni": 1041,
+          "sottoQuota": 3215,
+          "oltreQuota": 1041,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1309743696,
+          "creditoIniziale": 28690080,
+          "creditoResiduo": 148679760,
+          "quotaA": 0.9066740007334066,
+          "frequenzaCambio": 0.11276127612761276,
+          "nodiPerTurno": 240143.69196919692,
+          "creditoMedioResiduo": 516249.1666666667
+        },
+        "M": {
+          "partite": 288,
+          "turni": 5453,
+          "A": 4871,
+          "C": 582,
+          "transizioni": 5453,
+          "cambi": 749,
+          "arresti": 3174,
+          "estensioni": 1039,
+          "sottoQuota": 3174,
+          "oltreQuota": 1039,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1313363033,
+          "creditoIniziale": 27889394,
+          "creditoResiduo": 143997593,
+          "quotaA": 0.8932697597652668,
+          "frequenzaCambio": 0.13735558408215662,
+          "nodiPerTurno": 240851.46396479002,
+          "creditoMedioResiduo": 499991.6423611111
+        },
+        "scarti": {
+          "quotaAPP": -1.3404240968139849,
+          "cambiPP": 2.459430795454385,
+          "nodiPercento": 0.29472853931299164
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "21-40": {
+        "R34": {
+          "partite": 279,
+          "turni": 4955,
+          "A": 3691,
+          "C": 1264,
+          "transizioni": 4955,
+          "cambi": 1035,
+          "arresti": 2169,
+          "estensioni": 1083,
+          "sottoQuota": 2169,
+          "oltreQuota": 1083,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1311470367,
+          "creditoIniziale": 145497752,
+          "creditoResiduo": 132950905,
+          "quotaA": 0.7449041372351161,
+          "frequenzaCambio": 0.20887991927346114,
+          "nodiPerTurno": 264676.15882946516,
+          "creditoMedioResiduo": 476526.541218638
+        },
+        "M": {
+          "partite": 278,
+          "turni": 4911,
+          "A": 3654,
+          "C": 1257,
+          "transizioni": 4911,
+          "cambi": 1058,
+          "arresti": 2154,
+          "estensioni": 1103,
+          "sottoQuota": 2154,
+          "oltreQuota": 1103,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1306026910,
+          "creditoIniziale": 140310974,
+          "creditoResiduo": 121673248,
+          "quotaA": 0.7440439828955406,
+          "frequenzaCambio": 0.21543473834249643,
+          "nodiPerTurno": 265939.0979433924,
+          "creditoMedioResiduo": 437673.55395683454
+        },
+        "scarti": {
+          "quotaAPP": -0.08601543395754213,
+          "cambiPP": 0.6554819069035286,
+          "nodiPercento": 0.4771639121228627
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "41-60": {
+        "R34": {
+          "partite": 206,
+          "turni": 3156,
+          "A": 1915,
+          "C": 1241,
+          "transizioni": 3156,
+          "cambi": 645,
+          "arresti": 1066,
+          "estensioni": 598,
+          "sottoQuota": 1066,
+          "oltreQuota": 598,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 847068639,
+          "creditoIniziale": 99866770,
+          "creditoResiduo": 80124595,
+          "quotaA": 0.6067807351077313,
+          "frequenzaCambio": 0.20437262357414449,
+          "nodiPerTurno": 268399.4420152091,
+          "creditoMedioResiduo": 388954.3446601942
+        },
+        "M": {
+          "partite": 206,
+          "turni": 3266,
+          "A": 1900,
+          "C": 1366,
+          "transizioni": 3266,
+          "cambi": 752,
+          "arresti": 1118,
+          "estensioni": 579,
+          "sottoQuota": 1118,
+          "oltreQuota": 579,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 864195829,
+          "creditoIniziale": 90077858,
+          "creditoResiduo": 82044333,
+          "quotaA": 0.5817513778322106,
+          "frequenzaCambio": 0.23025107164727496,
+          "nodiPerTurno": 264603.7443355787,
+          "creditoMedioResiduo": 398273.46116504853
+        },
+        "scarti": {
+          "quotaAPP": -2.502935727552065,
+          "cambiPP": 2.5878448073130467,
+          "nodiPercento": -1.414197306496393
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "61+": {
+        "R34": {
+          "partite": 100,
+          "turni": 2033,
+          "A": 618,
+          "C": 1415,
+          "transizioni": 2033,
+          "cambi": 303,
+          "arresti": 359,
+          "estensioni": 183,
+          "sottoQuota": 363,
+          "oltreQuota": 183,
+          "limiteProfonditaPrimaDelTetto": 4,
+          "nodi": 532986243,
+          "creditoIniziale": 39501259,
+          "creditoResiduo": 39453768,
+          "quotaA": 0.30398425971470733,
+          "frequenzaCambio": 0.14904082636497787,
+          "nodiPerTurno": 262167.36005902605,
+          "creditoMedioResiduo": 394537.68
+        },
+        "M": {
+          "partite": 105,
+          "turni": 2130,
+          "A": 1024,
+          "C": 1106,
+          "transizioni": 2130,
+          "cambi": 253,
+          "arresti": 608,
+          "estensioni": 312,
+          "sottoQuota": 614,
+          "oltreQuota": 312,
+          "limiteProfonditaPrimaDelTetto": 6,
+          "nodi": 558899578,
+          "creditoIniziale": 45116383,
+          "creditoResiduo": 44583525,
+          "quotaA": 0.4807511737089202,
+          "frequenzaCambio": 0.1187793427230047,
+          "nodiPerTurno": 262394.1680751174,
+          "creditoMedioResiduo": 424605
+        },
+        "scarti": {
+          "quotaAPP": 17.676691399421287,
+          "cambiPP": -3.0261483641973173,
+          "nodiPercento": 0.08651268260100571
+        },
+        "entroTolleranza": {
+          "quotaAPP": false,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      }
+    }
+  },
+  "controC": {
+    "R34": {
+      "partite": 288,
+      "turni": 15758,
+      "A": 11368,
+      "C": 4390,
+      "transizioni": 15470,
+      "cambi": 2535,
+      "arresti": 7017,
+      "estensioni": 2893,
+      "sottoQuota": 7019,
+      "oltreQuota": 2893,
+      "limiteProfonditaPrimaDelTetto": 2,
+      "nodi": 4017912204,
+      "creditoIniziale": 0,
+      "creditoResiduo": 112952948,
+      "quotaA": 0.7214113466175911,
+      "frequenzaCambio": 0.1638655462184874,
+      "nodiPerTurno": 254976.02513009266,
+      "creditoMedioResiduo": 392197.7361111111
+    },
+    "M": {
+      "partite": 288,
+      "turni": 15777,
+      "A": 11505,
+      "C": 4272,
+      "transizioni": 15489,
+      "cambi": 2762,
+      "arresti": 7166,
+      "estensioni": 2955,
+      "sottoQuota": 7168,
+      "oltreQuota": 2955,
+      "limiteProfonditaPrimaDelTetto": 2,
+      "nodi": 4017934847,
+      "creditoIniziale": 0,
+      "creditoResiduo": 117911041,
+      "quotaA": 0.7292260886100019,
+      "frequenzaCambio": 0.17832009813415972,
+      "nodiPerTurno": 254670.39658997275,
+      "creditoMedioResiduo": 409413.33680555556
+    },
+    "scarti": {
+      "quotaAPP": 0.7814741992410836,
+      "cambiPP": 1.4454551915672331,
+      "nodiPercento": -0.11986559911425786
+    },
+    "entroTolleranza": {
+      "quotaAPP": true,
+      "cambiPP": true,
+      "nodiPercento": true
+    },
+    "fasce": {
+      "1": {
+        "R34": {
+          "partite": 288,
+          "turni": 288,
+          "A": 274,
+          "C": 14,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 235,
+          "estensioni": 0,
+          "sottoQuota": 235,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 46807392,
+          "creditoIniziale": 0,
+          "creditoResiduo": 28690080,
+          "quotaA": 0.9513888888888888,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 162525.66666666666,
+          "creditoMedioResiduo": 99618.33333333333
+        },
+        "M": {
+          "partite": 288,
+          "turni": 288,
+          "A": 273,
+          "C": 15,
+          "transizioni": 0,
+          "cambi": 0,
+          "arresti": 231,
+          "estensioni": 0,
+          "sottoQuota": 231,
+          "oltreQuota": 0,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 47608078,
+          "creditoIniziale": 0,
+          "creditoResiduo": 27889394,
+          "quotaA": 0.9479166666666666,
+          "frequenzaCambio": null,
+          "nodiPerTurno": 165305.82638888888,
+          "creditoMedioResiduo": 96838.17361111111
+        },
+        "scarti": {
+          "quotaAPP": -0.3472222222222222,
+          "cambiPP": null,
+          "nodiPercento": 1.7105973347115773
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": null,
+          "nodiPercento": true
+        }
+      },
+      "2-20": {
+        "R34": {
+          "partite": 288,
+          "turni": 5449,
+          "A": 4977,
+          "C": 472,
+          "transizioni": 5449,
+          "cambi": 592,
+          "arresti": 3193,
+          "estensioni": 1048,
+          "sottoQuota": 3193,
+          "oltreQuota": 1048,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1314916718,
+          "creditoIniziale": 28690080,
+          "creditoResiduo": 142196018,
+          "quotaA": 0.9133786015782712,
+          "frequenzaCambio": 0.10864378785098183,
+          "nodiPerTurno": 241313.40025692788,
+          "creditoMedioResiduo": 493736.1736111111
+        },
+        "M": {
+          "partite": 288,
+          "turni": 5445,
+          "A": 4866,
+          "C": 579,
+          "transizioni": 5445,
+          "cambi": 748,
+          "arresti": 3147,
+          "estensioni": 1024,
+          "sottoQuota": 3147,
+          "oltreQuota": 1024,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1312453050,
+          "creditoIniziale": 27889394,
+          "creditoResiduo": 142810424,
+          "quotaA": 0.89366391184573,
+          "frequenzaCambio": 0.13737373737373737,
+          "nodiPerTurno": 241038.20936639118,
+          "creditoMedioResiduo": 495869.52777777775
+        },
+        "scarti": {
+          "quotaAPP": -1.9714689732541215,
+          "cambiPP": 2.8729949522755542,
+          "nodiPercento": -0.11403879363669596
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "21-40": {
+        "R34": {
+          "partite": 278,
+          "turni": 4885,
+          "A": 3623,
+          "C": 1262,
+          "transizioni": 4885,
+          "cambi": 984,
+          "arresti": 2140,
+          "estensioni": 1102,
+          "sottoQuota": 2140,
+          "oltreQuota": 1102,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1300865721,
+          "creditoIniziale": 138420048,
+          "creditoResiduo": 118127767,
+          "quotaA": 0.7416581371545548,
+          "frequenzaCambio": 0.2014329580348004,
+          "nodiPerTurno": 266297.9981576254,
+          "creditoMedioResiduo": 424920.0251798561
+        },
+        "M": {
+          "partite": 276,
+          "turni": 4827,
+          "A": 3589,
+          "C": 1238,
+          "transizioni": 4827,
+          "cambi": 1027,
+          "arresti": 2124,
+          "estensioni": 1096,
+          "sottoQuota": 2124,
+          "oltreQuota": 1096,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 1285437858,
+          "creditoIniziale": 138269245,
+          "creditoResiduo": 118200475,
+          "quotaA": 0.743525999585664,
+          "frequenzaCambio": 0.21276154961673918,
+          "nodiPerTurno": 266301.60720944684,
+          "creditoMedioResiduo": 428262.59057971014
+        },
+        "scarti": {
+          "quotaAPP": 0.1867862431109214,
+          "cambiPP": 1.1328591581938765,
+          "nodiPercento": 0.0013552681005665427
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "41-60": {
+        "R34": {
+          "partite": 200,
+          "turni": 3060,
+          "A": 1775,
+          "C": 1285,
+          "transizioni": 3060,
+          "cambi": 641,
+          "arresti": 1035,
+          "estensioni": 532,
+          "sottoQuota": 1035,
+          "oltreQuota": 532,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 808249665,
+          "creditoIniziale": 87533764,
+          "creditoResiduo": 81444739,
+          "quotaA": 0.5800653594771242,
+          "frequenzaCambio": 0.20947712418300654,
+          "nodiPerTurno": 264133.8774509804,
+          "creditoMedioResiduo": 407223.695
+        },
+        "M": {
+          "partite": 200,
+          "turni": 3132,
+          "A": 1831,
+          "C": 1301,
+          "transizioni": 3132,
+          "cambi": 730,
+          "arresti": 1085,
+          "estensioni": 550,
+          "sottoQuota": 1085,
+          "oltreQuota": 550,
+          "limiteProfonditaPrimaDelTetto": 0,
+          "nodi": 825479836,
+          "creditoIniziale": 85819768,
+          "creditoResiduo": 81374940,
+          "quotaA": 0.584610472541507,
+          "frequenzaCambio": 0.2330779054916986,
+          "nodiPerTurno": 263563.16602809704,
+          "creditoMedioResiduo": 406874.7
+        },
+        "scarti": {
+          "quotaAPP": 0.45451130643828414,
+          "cambiPP": 2.360078130869206,
+          "nodiPercento": -0.21606899818795328
+        },
+        "entroTolleranza": {
+          "quotaAPP": true,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      },
+      "61+": {
+        "R34": {
+          "partite": 102,
+          "turni": 2076,
+          "A": 719,
+          "C": 1357,
+          "transizioni": 2076,
+          "cambi": 318,
+          "arresti": 414,
+          "estensioni": 211,
+          "sottoQuota": 416,
+          "oltreQuota": 211,
+          "limiteProfonditaPrimaDelTetto": 2,
+          "nodi": 547072708,
+          "creditoIniziale": 40260213,
+          "creditoResiduo": 37398449,
+          "quotaA": 0.34633911368015413,
+          "frequenzaCambio": 0.1531791907514451,
+          "nodiPerTurno": 263522.49903660885,
+          "creditoMedioResiduo": 366651.46078431373
+        },
+        "M": {
+          "partite": 105,
+          "turni": 2085,
+          "A": 946,
+          "C": 1139,
+          "transizioni": 2085,
+          "cambi": 257,
+          "arresti": 579,
+          "estensioni": 285,
+          "sottoQuota": 581,
+          "oltreQuota": 285,
+          "limiteProfonditaPrimaDelTetto": 2,
+          "nodi": 546956025,
+          "creditoIniziale": 43109687,
+          "creditoResiduo": 42723902,
+          "quotaA": 0.4537170263788969,
+          "frequenzaCambio": 0.12326139088729017,
+          "nodiPerTurno": 262329.02877697843,
+          "creditoMedioResiduo": 406894.30476190476
+        },
+        "scarti": {
+          "quotaAPP": 10.737791269874274,
+          "cambiPP": -2.9917799864154917,
+          "nodiPercento": -0.4528912195328899
+        },
+        "entroTolleranza": {
+          "quotaAPP": false,
+          "cambiPP": true,
+          "nodiPercento": true
+        }
+      }
+    }
+  },
+  "tolleranze": {
+    "quotaAPP": 5,
+    "cambiPP": 5,
+    "nodiPercento": 5
+  },
+  "comparabile": true
+}

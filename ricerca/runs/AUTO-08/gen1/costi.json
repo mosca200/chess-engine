@@ -1,0 +1,282 @@
+{
+  "partite": 240,
+  "totale": {
+    "turni": 27219,
+    "nodi": 7087715885,
+    "riusi": 8908,
+    "ricerche": 18311,
+    "nodiFisici": 4752537133,
+    "nsFisici": 4699595941700,
+    "nodiPerTurno": 260395.89569785813
+  },
+  "perStrategia": {
+    "A": {
+      "turni": 2608,
+      "nodi": 661978765,
+      "riusi": 0,
+      "ricerche": 2608,
+      "nodiFisici": 661978765,
+      "nsFisici": 696033926600,
+      "modalita": {
+        "A": {
+          "turni": 2608,
+          "nodi": 661978765,
+          "riusi": 0,
+          "ricerche": 2608,
+          "nodiFisici": 661978765,
+          "nsFisici": 696033926600,
+          "nodiPerTurno": 253826.21357361964,
+          "frequenza": 1
+        },
+        "C": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 21692787,
+      "piccoCredito": 1654077,
+      "estensioni": 706,
+      "risparmi": 1620,
+      "nodiPerTurno": 253826.21357361964
+    },
+    "C": {
+      "turni": 13608,
+      "nodi": 3567255552,
+      "riusi": 8908,
+      "ricerche": 4700,
+      "nodiFisici": 1232076800,
+      "nsFisici": 1203696041200,
+      "modalita": {
+        "A": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "C": {
+          "turni": 13608,
+          "nodi": 3567255552,
+          "riusi": 8908,
+          "ricerche": 4700,
+          "nodiFisici": 1232076800,
+          "nsFisici": 1203696041200,
+          "nodiPerTurno": 262144,
+          "frequenza": 1
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 0,
+      "piccoCredito": 0,
+      "estensioni": 0,
+      "risparmi": 0,
+      "nodiPerTurno": 262144
+    },
+    "ER11": {
+      "turni": 2494,
+      "nodi": 634276487,
+      "riusi": 0,
+      "ricerche": 2494,
+      "nodiFisici": 634276487,
+      "nsFisici": 649908371300,
+      "modalita": {
+        "A": {
+          "turni": 1687,
+          "nodi": 422726279,
+          "riusi": 0,
+          "ricerche": 1687,
+          "nodiFisici": 422726279,
+          "nsFisici": 414531794800,
+          "nodiPerTurno": 250578.70717249555,
+          "frequenza": 0.6764234161988774
+        },
+        "C": {
+          "turni": 807,
+          "nodi": 211550208,
+          "riusi": 0,
+          "ricerche": 807,
+          "nodiFisici": 211550208,
+          "nsFisici": 235376576500,
+          "nodiPerTurno": 262144,
+          "frequenza": 0.3235765838011227
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 57,
+      "creditoFinale": 19510649,
+      "piccoCredito": 1254269,
+      "estensioni": 451,
+      "risparmi": 1072,
+      "nodiPerTurno": 254320.96511627908
+    },
+    "ER12": {
+      "turni": 2829,
+      "nodi": 741605376,
+      "riusi": 0,
+      "ricerche": 2829,
+      "nodiFisici": 741605376,
+      "nsFisici": 727304710000,
+      "modalita": {
+        "A": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "C": {
+          "turni": 2709,
+          "nodi": 710148096,
+          "riusi": 0,
+          "ricerche": 2709,
+          "nodiFisici": 710148096,
+          "nsFisici": 691895368400,
+          "nodiPerTurno": 262144,
+          "frequenza": 0.9575821845174973
+        },
+        "S": {
+          "turni": 120,
+          "nodi": 31457280,
+          "riusi": 0,
+          "ricerche": 120,
+          "nodiFisici": 31457280,
+          "nsFisici": 35409341600,
+          "nodiPerTurno": 262144,
+          "frequenza": 0.042417815482502653
+        }
+      },
+      "cambi": 30,
+      "creditoFinale": 0,
+      "piccoCredito": 0,
+      "estensioni": 0,
+      "risparmi": 0,
+      "nodiPerTurno": 262144
+    },
+    "ER13": {
+      "turni": 2840,
+      "nodi": 738110745,
+      "riusi": 0,
+      "ricerche": 2840,
+      "nodiFisici": 738110745,
+      "nsFisici": 721378464700,
+      "modalita": {
+        "A": {
+          "turni": 55,
+          "nodi": 8039705,
+          "riusi": 0,
+          "ricerche": 55,
+          "nodiFisici": 8039705,
+          "nsFisici": 10357134000,
+          "nodiPerTurno": 146176.45454545456,
+          "frequenza": 0.01936619718309859
+        },
+        "C": {
+          "turni": 2785,
+          "nodi": 730071040,
+          "riusi": 0,
+          "ricerche": 2785,
+          "nodiFisici": 730071040,
+          "nsFisici": 711021330700,
+          "nodiPerTurno": 262144,
+          "frequenza": 0.9806338028169014
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 48,
+      "creditoFinale": 6378215,
+      "piccoCredito": 196367,
+      "estensioni": 0,
+      "risparmi": 48,
+      "nodiPerTurno": 259898.14964788733
+    },
+    "ER14": {
+      "turni": 2840,
+      "nodi": 744488960,
+      "riusi": 0,
+      "ricerche": 2840,
+      "nodiFisici": 744488960,
+      "nsFisici": 701274427900,
+      "modalita": {
+        "A": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "C": {
+          "turni": 2840,
+          "nodi": 744488960,
+          "riusi": 0,
+          "ricerche": 2840,
+          "nodiFisici": 744488960,
+          "nsFisici": 701274427900,
+          "nodiPerTurno": 262144,
+          "frequenza": 1
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 0,
+      "piccoCredito": 0,
+      "estensioni": 0,
+      "risparmi": 0,
+      "nodiPerTurno": 262144
+    }
+  },
+  "anomalie": 0
+}

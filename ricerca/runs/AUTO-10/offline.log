@@ -1,0 +1,20 @@
+Commit 33e6fda4d0023a8b55aa29be5eb49d39b980cfb5
+Node v24.19.0
+Copia pulita senza ricerca/build, chess.js dal progetto
+node ricerca/auto10/avvia.mjs verifica
+Provenienza, controllo B e parità C++20
+Input verificati 5330 [
+  [ 5317, 13, 0 ],
+  [ 3770, 113, 1447 ],
+  [ 2264, 241, 2825 ],
+  [ 1462, 302, 3566 ]
+]
+Esclusioni e calendario
+Radici e riserve 144 144
+Torneo
+Verifica flussi e costi
+Confronti e decisione
+Ricalcolo offline conforme piano completato Questa prova non dimostra un vantaggio dei segnali di A
+Al termine copia pulita, tempo in ms 576304
+node ricerca/runs/AUTO-10/riscontro.mjs
+Riscontro indipendente identico a riscontro.json, replica nella copia di sviluppo

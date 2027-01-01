@@ -1,0 +1,49 @@
+{
+  "semePrimario": 17011,
+  "candidato": false,
+  "verdetto": "Nessuna candidatura, conservare C",
+  "risultati": [
+    {
+      "seme": 17011,
+      "prove": {
+        "C": {
+          "n": 96,
+          "vinte": 33,
+          "patte": 18,
+          "perse": 45,
+          "punti": 42,
+          "percentuale": 43.75,
+          "ic": [
+            34.895833333333336,
+            53.125
+          ],
+          "includePareggio": true
+        },
+        "V": {
+          "n": 96,
+          "vinte": 32,
+          "patte": 21,
+          "perse": 43,
+          "punti": 42.5,
+          "percentuale": 44.270833333333336,
+          "ic": [
+            35.9375,
+            53.125
+          ],
+          "includePareggio": true
+        }
+      },
+      "minimo": {
+        "percentuale": 43.75,
+        "ic": [
+          33.854166666666664,
+          48.958333333333336
+        ],
+        "includePareggio": false
+      },
+      "regolare": true,
+      "superaEntrambi": false
+    }
+  ],
+  "ripetutoInEntrambe": null
+}

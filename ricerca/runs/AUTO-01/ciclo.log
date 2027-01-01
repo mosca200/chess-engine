@@ -1,0 +1,162 @@
+2026-12-30T11:48:59.537Z Ricostruzione delle 480 partite S/S
+Storico S/S 40 4836
+Storico S/S 160 18355
+Storico S/S 280 32798
+Storico S/S 400 45597
+2026-12-30T11:51:11.603Z G1
+GPU G1 ef77f40bd62fc4beec639b6c2d9018df8819c53ca95b8feb8f3cfad2fa97355e 7417652100 253237760
+2026-12-30T11:51:24.089Z Sviluppo G1 contro C
+2026-12-30T11:51:25.048Z {"fase":"sviluppo","concluse":0,"totali":128,"attive":12}
+2026-12-30T11:51:57.935Z {"fase":"sviluppo","concluse":8,"totali":128,"attive":12}
+2026-12-30T11:52:26.593Z {"fase":"sviluppo","concluse":16,"totali":128,"attive":12}
+2026-12-30T11:52:41.040Z {"fase":"sviluppo","concluse":24,"totali":128,"attive":12}
+2026-12-30T11:53:03.178Z {"fase":"sviluppo","concluse":32,"totali":128,"attive":12}
+2026-12-30T11:53:21.662Z {"fase":"sviluppo","concluse":40,"totali":128,"attive":12}
+2026-12-30T11:53:49.482Z {"fase":"sviluppo","concluse":48,"totali":128,"attive":12}
+2026-12-30T11:54:01.804Z {"fase":"sviluppo","concluse":56,"totali":128,"attive":12}
+2026-12-30T11:54:27.845Z {"fase":"sviluppo","concluse":64,"totali":128,"attive":12}
+2026-12-30T11:54:51.097Z {"fase":"sviluppo","concluse":72,"totali":128,"attive":12}
+2026-12-30T11:55:15.666Z {"fase":"sviluppo","concluse":80,"totali":128,"attive":12}
+2026-12-30T11:55:41.771Z {"fase":"sviluppo","concluse":88,"totali":128,"attive":12}
+2026-12-30T11:55:59.606Z {"fase":"sviluppo","concluse":96,"totali":128,"attive":12}
+2026-12-30T11:56:19.586Z {"fase":"sviluppo","concluse":104,"totali":128,"attive":12}
+2026-12-30T11:56:43.964Z {"fase":"sviluppo","concluse":112,"totali":128,"attive":12}
+2026-12-30T11:57:00.701Z {"fase":"sviluppo","concluse":120,"totali":128,"attive":8}
+2026-12-30T11:57:33.099Z {"fase":"sviluppo","concluse":128,"totali":128,"attive":0}
+2026-12-30T11:58:14.769Z Scelta delle radici e rianalisi G1
+[Diagnosi sintetica, percorsi locali omessi]
+EPERM Windows in renameSync, da progresso.json.tmp a progresso.json (aggiorna, fase).
+Uscita 1 dopo l'archiviazione delle 128 partite. Ripresa con lo stesso comando.
+2026-12-30T11:58:31.099Z Ricostruzione delle 480 partite S/S
+2026-12-30T11:58:31.154Z G1
+2026-12-30T11:58:31.346Z Sviluppo G1 contro C
+2026-12-30T11:59:12.522Z Scelta delle radici e rianalisi G1
+rianalisi 20 / 1006
+rianalisi 40 / 1006
+rianalisi 60 / 1006
+rianalisi 80 / 1006
+rianalisi 100 / 1006
+rianalisi 120 / 1006
+rianalisi 140 / 1006
+rianalisi 160 / 1006
+rianalisi 180 / 1006
+rianalisi 200 / 1006
+rianalisi 220 / 1006
+rianalisi 240 / 1006
+rianalisi 260 / 1006
+rianalisi 280 / 1006
+rianalisi 300 / 1006
+rianalisi 320 / 1006
+rianalisi 340 / 1006
+rianalisi 360 / 1006
+rianalisi 380 / 1006
+rianalisi 400 / 1006
+rianalisi 420 / 1006
+rianalisi 440 / 1006
+rianalisi 460 / 1006
+rianalisi 480 / 1006
+rianalisi 500 / 1006
+rianalisi 520 / 1006
+rianalisi 540 / 1006
+rianalisi 560 / 1006
+rianalisi 580 / 1006
+rianalisi 600 / 1006
+rianalisi 620 / 1006
+rianalisi 640 / 1006
+rianalisi 660 / 1006
+rianalisi 680 / 1006
+rianalisi 700 / 1006
+rianalisi 720 / 1006
+rianalisi 740 / 1006
+rianalisi 760 / 1006
+rianalisi 780 / 1006
+rianalisi 800 / 1006
+rianalisi 820 / 1006
+rianalisi 840 / 1006
+rianalisi 860 / 1006
+rianalisi 880 / 1006
+rianalisi 900 / 1006
+rianalisi 920 / 1006
+rianalisi 940 / 1006
+rianalisi 960 / 1006
+rianalisi 980 / 1006
+rianalisi 1000 / 1006
+rianalisi 1006 / 1006
+2026-12-30T12:02:15.502Z Aggiornamenti indipendenti da G1
+GPU G2 58508a175f0e0431f3b36406385ef4edc7d1fb81b941e200250268d2f67710e9 1404056300 246940160
+GPU R a617497e280461574b4ece9faa318cb06d61660c04d1193dc1c75904a61d3b25 1414521600 246940160
+2026-12-30T12:02:28.241Z Confronto delle decisioni dopo il congelamento
+decisioni-G2 20 / 256
+decisioni-G2 40 / 256
+decisioni-G2 60 / 256
+decisioni-G2 80 / 256
+decisioni-G2 100 / 256
+decisioni-G2 120 / 256
+decisioni-G2 140 / 256
+decisioni-G2 160 / 256
+decisioni-G2 180 / 256
+decisioni-G2 200 / 256
+decisioni-G2 220 / 256
+decisioni-G2 240 / 256
+decisioni-G2 256 / 256
+2026-12-30T12:02:40.165Z Verifica delle famiglie e delle riserve
+2026-12-30T12:02:42.103Z Costo isolato
+Costo isolato 100 / 400
+Costo isolato 200 / 400
+Costo isolato 300 / 400
+Costo isolato 400 / 400
+2026-12-30T12:03:59.590Z Finale G2 contro G1, C e R
+2026-12-30T12:04:00.948Z {"fase":"finale","concluse":0,"totali":384,"attive":12}
+2026-12-30T12:04:36.635Z {"fase":"finale","concluse":8,"totali":384,"attive":12}
+2026-12-30T12:05:05.517Z {"fase":"finale","concluse":16,"totali":384,"attive":12}
+2026-12-30T12:05:22.674Z {"fase":"finale","concluse":24,"totali":384,"attive":12}
+2026-12-30T12:05:51.684Z {"fase":"finale","concluse":32,"totali":384,"attive":12}
+2026-12-30T12:06:12.305Z {"fase":"finale","concluse":40,"totali":384,"attive":12}
+2026-12-30T12:06:34.116Z {"fase":"finale","concluse":48,"totali":384,"attive":12}
+2026-12-30T12:07:01.050Z {"fase":"finale","concluse":56,"totali":384,"attive":12}
+2026-12-30T12:07:26.177Z {"fase":"finale","concluse":64,"totali":384,"attive":12}
+2026-12-30T12:07:48.609Z {"fase":"finale","concluse":72,"totali":384,"attive":12}
+2026-12-30T12:08:15.836Z {"fase":"finale","concluse":80,"totali":384,"attive":12}
+2026-12-30T12:08:43.762Z {"fase":"finale","concluse":88,"totali":384,"attive":12}
+2026-12-30T12:09:09.194Z {"fase":"finale","concluse":96,"totali":384,"attive":12}
+2026-12-30T12:09:26.962Z {"fase":"finale","concluse":104,"totali":384,"attive":12}
+2026-12-30T12:09:48.778Z {"fase":"finale","concluse":112,"totali":384,"attive":12}
+2026-12-30T12:10:17.826Z {"fase":"finale","concluse":120,"totali":384,"attive":12}
+2026-12-30T12:10:37.298Z {"fase":"finale","concluse":128,"totali":384,"attive":12}
+2026-12-30T12:11:03.852Z {"fase":"finale","concluse":136,"totali":384,"attive":12}
+2026-12-30T12:11:34.668Z {"fase":"finale","concluse":144,"totali":384,"attive":12}
+2026-12-30T12:11:59.794Z {"fase":"finale","concluse":152,"totali":384,"attive":12}
+2026-12-30T12:12:20.489Z {"fase":"finale","concluse":160,"totali":384,"attive":12}
+2026-12-30T12:12:49.135Z {"fase":"finale","concluse":168,"totali":384,"attive":12}
+2026-12-30T12:13:14.434Z {"fase":"finale","concluse":176,"totali":384,"attive":12}
+2026-12-30T12:13:35.467Z {"fase":"finale","concluse":184,"totali":384,"attive":12}
+2026-12-30T12:14:08.429Z {"fase":"finale","concluse":192,"totali":384,"attive":12}
+2026-12-30T12:14:31.970Z {"fase":"finale","concluse":200,"totali":384,"attive":12}
+2026-12-30T12:15:01.402Z {"fase":"finale","concluse":208,"totali":384,"attive":12}
+2026-12-30T12:15:19.762Z {"fase":"finale","concluse":216,"totali":384,"attive":12}
+2026-12-30T12:15:49.153Z {"fase":"finale","concluse":224,"totali":384,"attive":12}
+2026-12-30T12:16:19.373Z {"fase":"finale","concluse":232,"totali":384,"attive":12}
+2026-12-30T12:16:36.742Z {"fase":"finale","concluse":240,"totali":384,"attive":12}
+2026-12-30T12:17:02.936Z {"fase":"finale","concluse":248,"totali":384,"attive":12}
+2026-12-30T12:17:21.612Z {"fase":"finale","concluse":256,"totali":384,"attive":12}
+2026-12-30T12:17:48.391Z {"fase":"finale","concluse":264,"totali":384,"attive":12}
+2026-12-30T12:18:14.353Z {"fase":"finale","concluse":272,"totali":384,"attive":12}
+2026-12-30T12:18:33.220Z {"fase":"finale","concluse":280,"totali":384,"attive":12}
+2026-12-30T12:18:47.849Z {"fase":"finale","concluse":288,"totali":384,"attive":12}
+2026-12-30T12:19:13.905Z {"fase":"finale","concluse":296,"totali":384,"attive":12}
+2026-12-30T12:19:33.060Z {"fase":"finale","concluse":304,"totali":384,"attive":12}
+2026-12-30T12:19:57.372Z {"fase":"finale","concluse":312,"totali":384,"attive":12}
+2026-12-30T12:20:17.849Z {"fase":"finale","concluse":320,"totali":384,"attive":12}
+2026-12-30T12:20:31.898Z {"fase":"finale","concluse":328,"totali":384,"attive":12}
+2026-12-30T12:20:55.482Z {"fase":"finale","concluse":336,"totali":384,"attive":12}
+2026-12-30T12:21:21.172Z {"fase":"finale","concluse":344,"totali":384,"attive":12}
+2026-12-30T12:21:39.711Z {"fase":"finale","concluse":352,"totali":384,"attive":12}
+2026-12-30T12:21:56.625Z {"fase":"finale","concluse":360,"totali":384,"attive":12}
+2026-12-30T12:22:20.853Z {"fase":"finale","concluse":368,"totali":384,"attive":12}
+2026-12-30T12:22:44.939Z {"fase":"finale","concluse":376,"totali":384,"attive":8}
+2026-12-30T12:23:14.871Z {"fase":"finale","concluse":384,"totali":384,"attive":0}
+Candidato G2 false evidenza per la selezione false G0 disponibile
+G1 69.5 54.296875 [ 47.265625, 60.9375 ]
+C 58 45.3125 [ 38.671875, 51.953125 ]
+R 68 53.125 [ 48.828125, 57.8125 ]
+2026-12-30T12:25:25.291Z Concluso

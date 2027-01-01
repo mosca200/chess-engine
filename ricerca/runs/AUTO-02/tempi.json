@@ -1,0 +1,36 @@
+{
+  "impronta": "11d39058f632476160436f2997fc4ec9dd33e8df3dca5378642c9e5e292ef297",
+  "ms": 434390,
+  "limiteMs": 3600000,
+  "fasi": [
+    {
+      "nome": "Preparazione del campione S/S",
+      "inizioMs": 0,
+      "ms": 7456,
+      "utc": "2026-12-30T13:00:08.955Z"
+    },
+    {
+      "nome": "Sviluppo e rianalisi",
+      "inizioMs": 7456,
+      "ms": 426916,
+      "utc": "2026-12-30T13:00:16.411Z"
+    },
+    {
+      "nome": "Verifica del margine",
+      "inizioMs": 434372,
+      "ms": 18,
+      "utc": "2026-12-30T13:07:23.327Z"
+    }
+  ],
+  "avvii": [
+    {
+      "utc": "2026-12-30T13:00:08.954Z",
+      "prima": 0
+    }
+  ],
+  "stato": "conclusa",
+  "utc": "2026-12-30T13:07:23.345Z",
+  "avanzamento": {
+    "fase": "arresto prima del modello"
+  }
+}

@@ -1,0 +1,39 @@
+✔ Radici e riserve legali, distinte e assenti da ogni prefisso e dallo storico (1935.8512ms)
+✔ Famiglie disgiunte, fasi e riserve in sei cicli e nella finale (17.6642ms)
+✔ Esclusioni storiche comprensive delle riserve e delle rianalisi di AUTO-04 (271.017ms)
+✔ Una collisione simmetrica impone la prima riserva libera (3.0378ms)
+✔ Riserve assegnate una sola volta e nessuna modifica del calendario prefissato (7.2615ms)
+✔ errori bilanciati per partita e famiglia, minimo del controllo e spareggio per nome (42.8427ms)
+✔ filtri stretti su punti ed errore, esclusione dei pesi di un antenato (13.3788ms)
+✔ nessuna finale fra identici, riuso nella stessa direzione e a colori logici invertiti (70.5455ms)
+✔ quattro confronti appaiati, intervalli comuni, soglie e indipendenza dei due criteri (80.3032ms)
+✔ 60 storie comuni a uno, due, tre o quattro modelli con posti e precedenze bilanciati (1.0241ms)
+✔ Radici, colori, pesi e processi delle fasi a percorsi coincidenti o divergenti (42.8457ms)
+✔ la tredicesima partita parte alla prima chiusura, anche se le altre undici aspettano (7.3385ms)
+✔ nessuna simultaneità dichiarata se le ricerche sono tutte seriali (1.5292ms)
+✔ pausa e ripresa sugli stessi ID, senza alcuna chiusura duplicata (1.7466ms)
+✔ un guasto sospende gli altri flussi senza esiti d’ufficio (1.5287ms)
+✔ un nodo del budget mancante o di troppo blocca il turno senza salvataggio (8.4456ms)
+✔ nei libri con numero dispari di semimosse il primo turno è del Nero (7.7452ms)
+✔ pausa a metà partita, ripresa portatile e interruzione dopo l’ultima mossa (59.552ms)
+✔ 40 partite sintetiche con ricalcolo offline, PGN e registri (431.7403ms)
+✔ 24 partite sintetiche con ricalcolo offline, PGN e registri (249.8175ms)
+✔ 64 partite sintetiche con ricalcolo offline, PGN e registri (630.3357ms)
+✔ 300 partite sintetiche con ricalcolo offline, PGN e registri (2781.4203ms)
+✔ Coincidenze per contenuto dei pesi, sfida inversa e contabilità dei due percorsi (10.1688ms)
+✔ Pausa ordinata, ricostruzione e rifiuto di un piano o una memoria diversi (39.8191ms)
+✔ Rifiuta input fuori dominio prima della misura (6.5911ms)
+✔ CUDA, sospensione, ripresa esatta, genitore quantizzato e parità C++ (16022.2459ms)
+✔ a dati, pesi e semi identici il riscontro precedente cambia le proposte di D (117.0388ms)
+✔ le rianalisi passate orientano D e lasciano il sorteggio uniforme di R invariato (25.942ms)
+✔ dopo un rifiuto si rivedono le vecchie partite, con massa uguale e senza duplicati (20.4362ms)
+✔ la rivale non eredita il risultato e si distinguono i genitori delle stime (55.9298ms)
+✔ una rivale trasposta non sposta una posizione di verifica in un altro incontro (19.429ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16168.4923

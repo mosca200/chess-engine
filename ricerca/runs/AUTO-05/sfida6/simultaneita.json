@@ -1,0 +1,62 @@
+{
+  "contesto": {
+    "impronta": "d86db184879444d1bf6bdb47046c9953a2a2d73235fe0805c7f0155aa4ab2d63",
+    "calendario": "5010a132c5cbef4e07c8c0070d4277410ad00b38d4a6a0c44bda23290041369f",
+    "numero": 64,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "base": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "eseguibili": {
+      "D51": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "D61": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R24": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R64": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": {
+      "D51": "21f6c9c26a61cf53f2942b7b8fcffe8e44db74b02c29ad5b224e3f688a8f8818",
+      "D61": "2ddf2c0362efa4a7eca7f927e56777723d38f6c24479acfa5c2df39bed19eb72",
+      "R24": "399c926239712170657fcf46385b90ca8656d1b338559569cb6a32e9a5705675",
+      "R64": "9acc90bc759e91199c44e487dcf04faaf51156becde1af6a1d0e9a595aa43fcb"
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 52,
+  "riusi": 0,
+  "ricerche": 7631,
+  "partite": 64,
+  "turni": 7631,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "D51 / D61": 32,
+    "R24 / R64": 32
+  },
+  "nsDodici": 90949410000,
+  "nsFinestra": 186375817300,
+  "finestreNulle": 0,
+  "intervalloFineInizioNs": {
+    "osservazioni": 52,
+    "mediana": 40547100,
+    "massimo": 218280000
+  }
+}

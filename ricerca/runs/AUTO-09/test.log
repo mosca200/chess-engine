@@ -1,0 +1,37 @@
+✔ salvataggio con rename transitoriamente negato, una sola risposta (56.2651ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1335.6178ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (23.5304ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (3841.0641ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (63.3814ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (23.2186ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (15.6426ms)
+✔ dodici partite, salvataggio prima della chiusura, ripresa in altra cartella e dodici riusi (571.0363ms)
+✔ Calendario attivo, trasposizione, simmetria e continuazioni fino alla FEN finale (17.0254ms)
+✔ Sei giri per 24 famiglie e sei riserve ciascuna, senza collisioni o selezione sui risultati (6361.2722ms)
+✔ Un gruppo incompleto blocca il calendario senza consumare famiglie inedite (1796.8432ms)
+✔ sei blocchi bilanciati indipendenti dai risultati e tre prefissi per ciascuno dei 288 flussi (209.358ms)
+✔ salvataggio transitorio, trasferimento della pausa, saldi e ripresa M senza duplicati (248.8853ms)
+✔ due avversari simultanei, riuso di M solo dopo il salvataggio della fonte (10.0187ms)
+✔ interprete congelato e due motori su storia sintetica, M e R34 prima di ogni turno (1392.1089ms)
+✔ sei serie complete, conteggi per colore, prefissi contro C e divergenze disgiunte (171.5934ms)
+✔ ricampionamento per famiglia comune, minimo dentro ciascuna estrazione e pareggio escluso dalla candidatura (218.9651ms)
+✔ candidatura distinta dall’incertezza, subordinata ai controlli e a tutti e tre i risultati (322.3301ms)
+✔ la tolleranza include entrambi gli estremi anche con denominatori diversi (0.5976ms)
+✔ solo il confronto diretto decide la comparabilità e un controllo lontano sospende il giudizio (184.0734ms)
+✔ fasce per turno di arrivo, saldo riportato, scelte di A e consumo effettivo (95.3548ms)
+✔ campagna incompleta, colori duplicati, storico incoerente o righe UCI alterate bloccano le misure (271.4258ms)
+✔ R34 sceglie A da 0 a 3 incluse, altrimenti C, per entrambi i colori e saldi diversi (11.8007ms)
+✔ interprete C++ di AUTO-08 e controllo JS concordano anche con dodici richieste (62.2439ms)
+✔ la selezione richiede continuità del percorso, identità dell’albero e origine nuova (4.3336ms)
+✔ in gen3 entrano solo i turni propri in ordine, una coppia per apertura, senza esiti (8.3876ms)
+✔ il turno di arrivo decide la fascia, la partita nuova azzera la memoria (0.9098ms)
+✔ vettori di riferimento, soglia esatta, esclusione delle coordinate impossibili (1.7271ms)
+✔ 288 flussi distinti, stessi prefissi e ripresa esatta anche invertendo l’ordine (182.0583ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8345.9942

@@ -1,0 +1,156 @@
+{
+  "impronta": "d7280420e913d58e58db3478bcdd37c729cf8ff8901e1c682c307c04d11d0552",
+  "ms": 2889758,
+  "limiteMs": 3600000,
+  "fasi": [
+    {
+      "nome": "Calendari e storico",
+      "inizioMs": 1,
+      "ms": 306,
+      "utc": "2026-12-30T18:18:29.478Z"
+    },
+    {
+      "nome": "studio1",
+      "inizioMs": 307,
+      "ms": 194662,
+      "utc": "2026-12-30T18:18:29.784Z"
+    },
+    {
+      "nome": "Diagnosi 1",
+      "inizioMs": 194969,
+      "ms": 5297,
+      "utc": "2026-12-30T18:21:44.447Z"
+    },
+    {
+      "nome": "Rianalisi 1",
+      "inizioMs": 200266,
+      "ms": 130786,
+      "utc": "2026-12-30T18:21:49.744Z"
+    },
+    {
+      "nome": "Aggiornamento A11",
+      "inizioMs": 331052,
+      "ms": 8607,
+      "utc": "2026-12-30T18:24:00.530Z"
+    },
+    {
+      "nome": "Aggiornamento R11",
+      "inizioMs": 339659,
+      "ms": 5102,
+      "utc": "2026-12-30T18:24:09.137Z"
+    },
+    {
+      "nome": "Aggiornamento A12",
+      "inizioMs": 344761,
+      "ms": 5008,
+      "utc": "2026-12-30T18:24:14.239Z"
+    },
+    {
+      "nome": "Aggiornamento R12",
+      "inizioMs": 349769,
+      "ms": 7454,
+      "utc": "2026-12-30T18:24:19.247Z"
+    },
+    {
+      "nome": "verifica1",
+      "inizioMs": 357223,
+      "ms": 429717,
+      "utc": "2026-12-30T18:24:26.701Z"
+    },
+    {
+      "nome": "Confronto e selezione 1",
+      "inizioMs": 786940,
+      "ms": 1791,
+      "utc": "2026-12-30T18:31:36.395Z"
+    },
+    {
+      "nome": "studio2",
+      "inizioMs": 788731,
+      "ms": 160125,
+      "utc": "2026-12-30T18:31:38.186Z"
+    },
+    {
+      "nome": "Diagnosi 2",
+      "inizioMs": 948856,
+      "ms": 4728,
+      "utc": "2026-12-30T18:34:18.301Z"
+    },
+    {
+      "nome": "Rianalisi 2",
+      "inizioMs": 953584,
+      "ms": 127892,
+      "utc": "2026-12-30T18:34:23.029Z"
+    },
+    {
+      "nome": "Aggiornamento A21",
+      "inizioMs": 1081476,
+      "ms": 5154,
+      "utc": "2026-12-30T18:36:30.914Z"
+    },
+    {
+      "nome": "Aggiornamento R21",
+      "inizioMs": 1086630,
+      "ms": 5087,
+      "utc": "2026-12-30T18:36:36.068Z"
+    },
+    {
+      "nome": "Aggiornamento A22",
+      "inizioMs": 1091717,
+      "ms": 5110,
+      "utc": "2026-12-30T18:36:41.155Z"
+    },
+    {
+      "nome": "Aggiornamento R22",
+      "inizioMs": 1096827,
+      "ms": 7317,
+      "utc": "2026-12-30T18:36:46.264Z"
+    },
+    {
+      "nome": "verifica2",
+      "inizioMs": 1104144,
+      "ms": 265511,
+      "utc": "2026-12-30T18:36:53.579Z"
+    },
+    {
+      "nome": "Confronto e selezione 2",
+      "inizioMs": 1369655,
+      "ms": 1701,
+      "utc": "2026-12-30T18:41:19.075Z"
+    },
+    {
+      "nome": "Congelamento finale",
+      "inizioMs": 1371356,
+      "ms": 2131,
+      "utc": "2026-12-30T18:41:20.776Z"
+    },
+    {
+      "nome": "Tempi isolati",
+      "inizioMs": 1373487,
+      "ms": 60863,
+      "utc": "2026-12-30T18:41:22.907Z"
+    },
+    {
+      "nome": "finale",
+      "inizioMs": 1434350,
+      "ms": 1455190,
+      "utc": "2026-12-30T18:42:23.767Z"
+    },
+    {
+      "nome": "Verdetto",
+      "inizioMs": 2889540,
+      "ms": 218,
+      "utc": "2026-12-30T19:06:38.918Z"
+    }
+  ],
+  "avvii": [
+    {
+      "utc": "2026-12-30T18:18:29.477Z",
+      "prima": 0
+    }
+  ],
+  "stato": "conclusa",
+  "avanzamento": {
+    "fase": "Verdetto"
+  },
+  "utc": "2026-12-30T19:06:39.136Z"
+}

@@ -1,0 +1,40 @@
+✔ salvataggio con rename transitoriamente negato, una sola risposta (52.3491ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1363.7274ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (25.5654ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (6525.9892ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (120.519ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (40.3646ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (16.1462ms)
+✔ sei blocchi bilanciati indipendenti dai risultati e due prefissi per ciascuno dei 576 flussi (335.5092ms)
+✔ salvataggio transitorio, trasferimento della pausa, saldi e ripresa B senza duplicati (217.6267ms)
+✔ due avversari simultanei, riuso di B solo dopo il salvataggio della fonte (15.7395ms)
+✔ un salvataggio sincronizzato ma senza rinomina prolunga il prefisso una sola volta (911.7507ms)
+✔ parità C++20 e cinque processi UCI, inclusa la stessa azione da modelli diversi (8362.5029ms)
+✔ 48 titolari e 48 riserve di studio, legali e distinte per orbita anche dai prefissi (602.5128ms)
+✔ ordine riproducibile, nuova permutazione con un seme diverso (3963.1185ms)
+✔ verifica respinge storia illegale, riserva alterata, famiglia di validazione e radice ripetuta (2299.4866ms)
+✔ ANDREA03 riscritto byte per byte, architettura, prezzo e valori limitati (9.0843ms)
+✔ solo ingressi x di studio utili, ordine conservato anche per duplicati (1.1577ms)
+✔ firma ordinata per punto poi fascia, un byte per azione (8.1119ms)
+✔ riproduzione dalle sole modifiche e ripresa con i genitori riletti dal registro (71.6433ms)
+✔ rifiuto di un clone del campione e di un vicino di una proposta già accettata (33.7035ms)
+✔ tentativi finiti, diagnosi serializzabile se i parametri cambiano ma le azioni restano uguali (16.4704ms)
+✔ le sei uscite e le scelte del figlio caricato dal C++20 coincidono ai confini del credito (167.2712ms)
+✔ configurazione riproducibile, derivazione dei semi e percorsi relativi (8.9705ms)
+✔ ordine congelato prima dei vincitori, uscenti distinti, condivisi e ulteriori identità (12322.2564ms)
+✔ diversità su storie comuni prima della prima mossa diversa (1.7262ms)
+✔ nessun finalista a ciclo incompleto (1.7485ms)
+✔ genealogia E e R, unico vincitore iniziale e quattro figli a ogni passo (9.0722ms)
+✔ due avversari e due colori per radice con una sola serie fisica per modello (11.7086ms)
+✔ somma dei punti con patte e colori invertiti, spareggio già fissato senza risultati (1.5037ms)
+✔ uscente rivalutato senza punti ereditati, proposte identiche fra percorsi condivise per SHA (4.1506ms)
+✔ nessuna selezione con risultati mancanti, duplicati o calendario alterato (2.2997ms)
+✔ ripresa sintetica con processi invertiti, stessi modelli e classifiche e nessuna partita ripetuta (178.228ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12689.7976

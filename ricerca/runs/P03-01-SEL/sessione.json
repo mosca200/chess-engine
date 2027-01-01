@@ -1,0 +1,3771 @@
+{
+  "impronta": "175e92bc4edb8118add7f6e8f1c03836db76975d6d70fa2be2a46598d98f1407",
+  "commit": "650d05d4864c69e506d1472bcc43cbb82efde435",
+  "inizio": "2026-12-30T10:12:14.941Z",
+  "fase": "controlli",
+  "coda": {
+    "assegnate": 125,
+    "attive": {},
+    "chiusura": {
+      "utc": "2026-12-30T10:26:30.440Z",
+      "id": 224,
+      "assegnate": 125,
+      "prefisso": 116
+    },
+    "concluse": 250,
+    "esito": {
+      "stop": true,
+      "esito": "positiva",
+      "prefisso": 116,
+      "llr": 2.9594811277688877,
+      "conteggi": [
+        11,
+        10,
+        50,
+        24,
+        21
+      ]
+    },
+    "eventi": [
+      {
+        "tipo": "assegna",
+        "coppia": 1,
+        "flusso": 1,
+        "utc": "2026-12-30T10:13:45.705Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 2,
+        "flusso": 2,
+        "utc": "2026-12-30T10:13:45.711Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 3,
+        "flusso": 3,
+        "utc": "2026-12-30T10:13:45.717Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 4,
+        "flusso": 4,
+        "utc": "2026-12-30T10:13:45.723Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 5,
+        "flusso": 5,
+        "utc": "2026-12-30T10:13:45.729Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 6,
+        "flusso": 6,
+        "utc": "2026-12-30T10:13:45.735Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 7,
+        "flusso": 7,
+        "utc": "2026-12-30T10:13:45.741Z"
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 8,
+        "flusso": 8,
+        "utc": "2026-12-30T10:13:45.747Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 3,
+        "flusso": 2,
+        "utc": "2026-12-30T10:13:58.340Z",
+        "result": "1-0",
+        "digest": "868b9aa27a04253270b832646b21b13a9b5774fb3646e70046ae49707e9a82f4",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 9,
+        "flusso": 5,
+        "utc": "2026-12-30T10:14:06.018Z",
+        "result": "1-0",
+        "digest": "fd9a13433e168f511c919f124757d1eb7b0bbe32a64178bf47d35b547ee20fa9",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 1,
+        "flusso": 1,
+        "utc": "2026-12-30T10:14:07.291Z",
+        "result": "1/2-1/2",
+        "digest": "27dedb86440ce21d938d942e805e7747952a40018a58eb212e4897a8e762f832",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 13,
+        "flusso": 7,
+        "utc": "2026-12-30T10:14:07.933Z",
+        "result": "1-0",
+        "digest": "f50c8892303ac34b4c26ac44f236dbf61f2b8632ac437ab6c45b736f0a3a815c",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 15,
+        "flusso": 8,
+        "utc": "2026-12-30T10:14:10.279Z",
+        "result": "1-0",
+        "digest": "36a1b3b2353584dd66abc0130b6de03bacd887ae885c9efc1de8d218dbe4e60b",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 11,
+        "flusso": 6,
+        "utc": "2026-12-30T10:14:10.916Z",
+        "result": "0-1",
+        "digest": "2bf083f9a539791b4e74695c55dadfa35f9567ebf5e0f3e6f2a158d9a14d7d69",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 5,
+        "flusso": 3,
+        "utc": "2026-12-30T10:14:13.409Z",
+        "result": "1-0",
+        "digest": "145cd80b1762af9d97aca4b60b114e8cc1ef8d04f19681176b862b5bf9d2ea8f",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 4,
+        "flusso": 2,
+        "utc": "2026-12-30T10:14:18.098Z",
+        "result": "1-0",
+        "digest": "0969d48af958ce54182d6422df273bf094e802f7233fc0c4ce46af0186c473d0",
+        "prefisso": 0,
+        "llr": 0,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 9,
+        "flusso": 2,
+        "utc": "2026-12-30T10:14:18.100Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 2,
+        "flusso": 1,
+        "utc": "2026-12-30T10:14:21.767Z",
+        "result": "1-0",
+        "digest": "d37dcf281bdf8858aea475e76f501243abe358ee6902ec53a251167a1c9125ec",
+        "prefisso": 2,
+        "llr": -0.1799614734382815,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 10,
+        "flusso": 1,
+        "utc": "2026-12-30T10:14:21.770Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 14,
+        "flusso": 7,
+        "utc": "2026-12-30T10:14:25.499Z",
+        "result": "0-1",
+        "digest": "31576aba25e86792f268b3d16870f294d048e2ba27b8525ff679475b23d5c8d8",
+        "prefisso": 2,
+        "llr": -0.1799614734382815,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 11,
+        "flusso": 7,
+        "utc": "2026-12-30T10:14:25.501Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 12,
+        "flusso": 6,
+        "utc": "2026-12-30T10:14:28.962Z",
+        "result": "0-1",
+        "digest": "e91e16b4e4ada687046e622359338bd240650a0c8f69d15c3c59f899766dd388",
+        "prefisso": 2,
+        "llr": -0.1799614734382815,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 12,
+        "flusso": 6,
+        "utc": "2026-12-30T10:14:28.964Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 10,
+        "flusso": 5,
+        "utc": "2026-12-30T10:14:30.506Z",
+        "result": "0-1",
+        "digest": "01e1f7e3cb202eb090626ff1166d3f2b0614a71cb035440937e6bbf6e81db13b",
+        "prefisso": 2,
+        "llr": -0.1799614734382815,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 13,
+        "flusso": 5,
+        "utc": "2026-12-30T10:14:30.507Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 6,
+        "flusso": 3,
+        "utc": "2026-12-30T10:14:32.605Z",
+        "result": "1-0",
+        "digest": "165a981b6528df0d0ee7b98d5ecf6b9a882ea4cbc3b5576e15532f378704626c",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 14,
+        "flusso": 3,
+        "utc": "2026-12-30T10:14:32.607Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 16,
+        "flusso": 8,
+        "utc": "2026-12-30T10:14:34.300Z",
+        "result": "0-1",
+        "digest": "9d66f3f344e5560d967a6126b0a8253f8fc1e2bc02c3e9d80cfc04c08dafa039",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 15,
+        "flusso": 8,
+        "utc": "2026-12-30T10:14:34.301Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 19,
+        "flusso": 1,
+        "utc": "2026-12-30T10:14:44.871Z",
+        "result": "1-0",
+        "digest": "cfa3829a17ad937f3b5fddb3204abe7ed8a9212ce8c67b62e9c07e9688c672d0",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 27,
+        "flusso": 3,
+        "utc": "2026-12-30T10:14:48.352Z",
+        "result": "0-1",
+        "digest": "1437f0480fc0d90785a26b5fd165ab13f73f84eb9eeb841473ead2aba50648a8",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 17,
+        "flusso": 2,
+        "utc": "2026-12-30T10:14:52.878Z",
+        "result": "1-0",
+        "digest": "7da305b8f76dc2eecfbd5799b92862e4b6328e82baaa94a1b9434954049fa50c",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 21,
+        "flusso": 7,
+        "utc": "2026-12-30T10:14:54.871Z",
+        "result": "1-0",
+        "digest": "69dcc6c0adb728ff0f011766cab58834308eb5cc12ce21b5afc9d1cc2971dff0",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 25,
+        "flusso": 5,
+        "utc": "2026-12-30T10:14:55.244Z",
+        "result": "1-0",
+        "digest": "23618c0bc4524e7128187e58db2089c01d3c47cbdbbb80dddbb45934f3d82008",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 29,
+        "flusso": 8,
+        "utc": "2026-12-30T10:14:55.800Z",
+        "result": "1-0",
+        "digest": "0d380a72c64d4f8c18788500d22d256a58c9afd51f1efc8d790ff1524cb59794",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 23,
+        "flusso": 6,
+        "utc": "2026-12-30T10:14:59.156Z",
+        "result": "0-1",
+        "digest": "659ac59be4eeb0e3a714be6cba8285857afaa155c9b8cd138525339ba23d1aba",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 7,
+        "flusso": 4,
+        "utc": "2026-12-30T10:15:04.956Z",
+        "result": "1/2-1/2",
+        "digest": "4ad0b293a700a1de4d0eabf430b6c5dbfc0a95ec20a450fab40d248b1033c6f8",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 28,
+        "flusso": 3,
+        "utc": "2026-12-30T10:15:10.772Z",
+        "result": "0-1",
+        "digest": "9156d06e97e24fe78bd47fb5165421aba3920dd8f18c5052c2018a4bf07632ab",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 16,
+        "flusso": 3,
+        "utc": "2026-12-30T10:15:10.774Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 22,
+        "flusso": 7,
+        "utc": "2026-12-30T10:15:16.990Z",
+        "result": "1-0",
+        "digest": "ddc8bcb302af520de2c914ec494a2b3dccc3596e061f42d180c752b53197cb59",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 17,
+        "flusso": 7,
+        "utc": "2026-12-30T10:15:16.993Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 20,
+        "flusso": 1,
+        "utc": "2026-12-30T10:15:21.679Z",
+        "result": "1/2-1/2",
+        "digest": "eac6534cfa7c01351b408ee262af6e1c6b2218412a003618c0f2b7d984e7f852",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 18,
+        "flusso": 1,
+        "utc": "2026-12-30T10:15:21.681Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 24,
+        "flusso": 6,
+        "utc": "2026-12-30T10:15:24.480Z",
+        "result": "1-0",
+        "digest": "98996cce24fa946d29f9cb58a2c5321d0e4468ace5140d388aae7e9ee6fb8f02",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 19,
+        "flusso": 6,
+        "utc": "2026-12-30T10:15:24.482Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 18,
+        "flusso": 2,
+        "utc": "2026-12-30T10:15:25.335Z",
+        "result": "1-0",
+        "digest": "b0257808d63353a30a4c11a995569c68bd7f3845d26783abceb399bcb27e68d2",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 20,
+        "flusso": 2,
+        "utc": "2026-12-30T10:15:25.337Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 30,
+        "flusso": 8,
+        "utc": "2026-12-30T10:15:26.201Z",
+        "result": "1-0",
+        "digest": "a5ec682fc5a384358108c96c080468693232c8a45ced62f4d32b25243d3de640",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 21,
+        "flusso": 8,
+        "utc": "2026-12-30T10:15:26.203Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 31,
+        "flusso": 3,
+        "utc": "2026-12-30T10:15:34.244Z",
+        "result": "0-1",
+        "digest": "62687d8d8e38ace6e1e9dff97db7c307eb1e79e22ea630776cb742e9ba1fd34c",
+        "prefisso": 3,
+        "llr": -0.26983119967610764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 8,
+        "flusso": 4,
+        "utc": "2026-12-30T10:15:40.330Z",
+        "result": "0-1",
+        "digest": "1c6c88804e49e2d16cc8da800ff67502c7b2c4f52f6cb90603d4f9259a807a5b",
+        "prefisso": 12,
+        "llr": 0.43940267731442006,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 22,
+        "flusso": 4,
+        "utc": "2026-12-30T10:15:40.333Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 26,
+        "flusso": 5,
+        "utc": "2026-12-30T10:15:41.064Z",
+        "result": "1/2-1/2",
+        "digest": "dc088519d1bd61b3313884704101b69ed3739fe245e336dbb0f3d309c5b01dac",
+        "prefisso": 15,
+        "llr": 0.6097665693657821,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 23,
+        "flusso": 5,
+        "utc": "2026-12-30T10:15:41.066Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 37,
+        "flusso": 6,
+        "utc": "2026-12-30T10:15:48.251Z",
+        "result": "1-0",
+        "digest": "25de36b5d4d5894d2afc834981a68fb42f783533f09e8632b8a5445251544721",
+        "prefisso": 15,
+        "llr": 0.6097665693657821,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 39,
+        "flusso": 2,
+        "utc": "2026-12-30T10:15:55.241Z",
+        "result": "1-0",
+        "digest": "338f266c7b704a8c63cdf3f30c2216fe9974df8f1309a945fedcf6bd1469222d",
+        "prefisso": 15,
+        "llr": 0.6097665693657821,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 35,
+        "flusso": 1,
+        "utc": "2026-12-30T10:15:56.089Z",
+        "result": "1-0",
+        "digest": "7a8e61d15b359cd28679b029f7c1e0e1f52cb22854dd7310d3366ee69fccfc97",
+        "prefisso": 15,
+        "llr": 0.6097665693657821,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 45,
+        "flusso": 5,
+        "utc": "2026-12-30T10:15:56.658Z",
+        "result": "1-0",
+        "digest": "c8678e0a1a66fcd2234635c487b11f10b793fd7e9f3dbd63df647ff4dc9783c0",
+        "prefisso": 15,
+        "llr": 0.6097665693657821,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 32,
+        "flusso": 3,
+        "utc": "2026-12-30T10:15:57.495Z",
+        "result": "0-1",
+        "digest": "c18d6c18566a6e9f2482ea39c818411a9df242480f9659aabfdd19ceb2ce61d1",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 24,
+        "flusso": 3,
+        "utc": "2026-12-30T10:15:57.497Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 43,
+        "flusso": 4,
+        "utc": "2026-12-30T10:15:58.677Z",
+        "result": "0-1",
+        "digest": "19256c8d92591f5dff9fb787c3168a0f6beae1335dde6f276055dcb3be038ebd",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 41,
+        "flusso": 8,
+        "utc": "2026-12-30T10:15:58.938Z",
+        "result": "1-0",
+        "digest": "12733279fed405505c637b58beca780d571f0226cc24a3d197f6e8f2cabc2926",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 33,
+        "flusso": 7,
+        "utc": "2026-12-30T10:16:10.497Z",
+        "result": "1/2-1/2",
+        "digest": "01a8f0d18be09e2692051619a6d2818887608c2e630bad28af704409b8771d2e",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 46,
+        "flusso": 5,
+        "utc": "2026-12-30T10:16:16.998Z",
+        "result": "1-0",
+        "digest": "9fb3cf0dbca1a45bc2a2e3d0df8ad82e0627358dfd3abd9ab9a847bde8dad81f",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 25,
+        "flusso": 5,
+        "utc": "2026-12-30T10:16:17.001Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 47,
+        "flusso": 3,
+        "utc": "2026-12-30T10:16:18.066Z",
+        "result": "0-1",
+        "digest": "130e3f0417d8109dc84b0c153dbe2541b36410608eba9b302860d46683f4e896",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 36,
+        "flusso": 1,
+        "utc": "2026-12-30T10:16:19.255Z",
+        "result": "1-0",
+        "digest": "aa3dbb130294d0ad3fe703036da3c441aa0ea967e6587748ee281b6cef122af3",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 26,
+        "flusso": 1,
+        "utc": "2026-12-30T10:16:19.258Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 42,
+        "flusso": 8,
+        "utc": "2026-12-30T10:16:19.759Z",
+        "result": "1-0",
+        "digest": "a9f9aea416cd9a9d98b65a3f73ef0bcf1e7ffd61dabc26535269ce10755d8bee",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 27,
+        "flusso": 8,
+        "utc": "2026-12-30T10:16:19.761Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 38,
+        "flusso": 6,
+        "utc": "2026-12-30T10:16:21.092Z",
+        "result": "1-0",
+        "digest": "b0b223bcc959113a6ad476e88e9e761d4a7348dbed6b420c631e974b0efc9586",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 28,
+        "flusso": 6,
+        "utc": "2026-12-30T10:16:21.094Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 40,
+        "flusso": 2,
+        "utc": "2026-12-30T10:16:21.857Z",
+        "result": "1-0",
+        "digest": "bd289d645fdd3b5cc1f1d376fe0969237e7ad93bd7d1bdf9292bdad71a8f9e03",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 29,
+        "flusso": 2,
+        "utc": "2026-12-30T10:16:21.859Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 44,
+        "flusso": 4,
+        "utc": "2026-12-30T10:16:23.958Z",
+        "result": "1-0",
+        "digest": "47d0ed7866c2c13cd819d15e2489fb640fb954d290f4655376caf5f3d41c0934",
+        "prefisso": 16,
+        "llr": 0.6404716544957736,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 30,
+        "flusso": 4,
+        "utc": "2026-12-30T10:16:23.960Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 34,
+        "flusso": 7,
+        "utc": "2026-12-30T10:16:27.525Z",
+        "result": "1/2-1/2",
+        "digest": "4f1cb8f6292e4b50dd69211222f1727212f896a09025fcd51e3935d7bfdac34a",
+        "prefisso": 23,
+        "llr": 0.3325082066969184,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 31,
+        "flusso": 7,
+        "utc": "2026-12-30T10:16:27.527Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 49,
+        "flusso": 5,
+        "utc": "2026-12-30T10:16:28.723Z",
+        "result": "1-0",
+        "digest": "0ac7adc14c8e3c1b6535c78c0f0a177f576e986513d7426bdb3ac8f688787033",
+        "prefisso": 23,
+        "llr": 0.3325082066969184,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 57,
+        "flusso": 2,
+        "utc": "2026-12-30T10:16:34.728Z",
+        "result": "1-0",
+        "digest": "bf0e1e9839d455c7b92ca4b67ec37e0a8e3ef5bfe8f2b5342bc1338939d9a712",
+        "prefisso": 23,
+        "llr": 0.3325082066969184,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 53,
+        "flusso": 8,
+        "utc": "2026-12-30T10:16:35.763Z",
+        "result": "1-0",
+        "digest": "03d9fcc247e691697bfc0455fe9a3a0a7adf537848ead2be0287e3fc68661ba3",
+        "prefisso": 23,
+        "llr": 0.3325082066969184,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 55,
+        "flusso": 6,
+        "utc": "2026-12-30T10:16:36.316Z",
+        "result": "0-1",
+        "digest": "e2decf3272a6fcd7da5cea584752511eabe8e4f76d646c2e24f267eba5ffaa14",
+        "prefisso": 23,
+        "llr": 0.3325082066969184,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 48,
+        "flusso": 3,
+        "utc": "2026-12-30T10:16:41.660Z",
+        "result": "1-0",
+        "digest": "4ad1305b264700c2fd53b79b597e7d6dac92fd72a9ec52c1e94458ede36be801",
+        "prefisso": 24,
+        "llr": -0.011258890291082735,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 32,
+        "flusso": 3,
+        "utc": "2026-12-30T10:16:41.662Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 58,
+        "flusso": 2,
+        "utc": "2026-12-30T10:16:45.796Z",
+        "result": "0-1",
+        "digest": "6f16aff64a211607683d13345c7439c034342594c4c1a937f87fb404ed762b20",
+        "prefisso": 24,
+        "llr": -0.011258890291082735,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 33,
+        "flusso": 2,
+        "utc": "2026-12-30T10:16:45.798Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 51,
+        "flusso": 1,
+        "utc": "2026-12-30T10:16:46.927Z",
+        "result": "1-0",
+        "digest": "d00eafd168e664c39e78effe133dac4dac97000575503ae6021782b35e0a6350",
+        "prefisso": 24,
+        "llr": -0.011258890291082735,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 61,
+        "flusso": 7,
+        "utc": "2026-12-30T10:16:50.537Z",
+        "result": "1-0",
+        "digest": "3e5ecf1600646e3e6495decf39a7039fd0404ea8861530a65a3e0f68460cdcfe",
+        "prefisso": 24,
+        "llr": -0.011258890291082735,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 56,
+        "flusso": 6,
+        "utc": "2026-12-30T10:16:50.573Z",
+        "result": "0-1",
+        "digest": "ce654a40df8c3343f1caea666fa19ace7d7ff9149e9494a981f0772f457af90c",
+        "prefisso": 24,
+        "llr": -0.011258890291082735,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 34,
+        "flusso": 6,
+        "utc": "2026-12-30T10:16:50.575Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 54,
+        "flusso": 8,
+        "utc": "2026-12-30T10:16:51.538Z",
+        "result": "1-0",
+        "digest": "7ec095ea24b6e1602d29570eea718dbb1475e9cf504c7f2624f71553f3159381",
+        "prefisso": 24,
+        "llr": -0.011258890291082735,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 35,
+        "flusso": 8,
+        "utc": "2026-12-30T10:16:51.540Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 50,
+        "flusso": 5,
+        "utc": "2026-12-30T10:16:52.232Z",
+        "result": "0-1",
+        "digest": "9b0a54d1aafea82683b823f25a102ee122c887308d7c607480e5a0da61c7335d",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 36,
+        "flusso": 5,
+        "utc": "2026-12-30T10:16:52.234Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 62,
+        "flusso": 7,
+        "utc": "2026-12-30T10:17:02.754Z",
+        "result": "1/2-1/2",
+        "digest": "b5d636aa8bcf77e64e3b1aa41d42efd26e610d83cbce8b7d841a44860073fd32",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 37,
+        "flusso": 7,
+        "utc": "2026-12-30T10:17:02.757Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 65,
+        "flusso": 2,
+        "utc": "2026-12-30T10:17:06.418Z",
+        "result": "1/2-1/2",
+        "digest": "5fd906117307edeaf9ac5d55a20d885f73b6cdee1b892083a9315143b17095c5",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 69,
+        "flusso": 8,
+        "utc": "2026-12-30T10:17:07.079Z",
+        "result": "1/2-1/2",
+        "digest": "615667967a196d882092bb013fd26eaa3ba3082d4e5cd3a8a79f74a16d0cd6d6",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 63,
+        "flusso": 3,
+        "utc": "2026-12-30T10:17:08.463Z",
+        "result": "1/2-1/2",
+        "digest": "29846e0d6e872b62f84b1caaf273672e323af4e6b6267366c467878f607452ac",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 59,
+        "flusso": 4,
+        "utc": "2026-12-30T10:17:12.883Z",
+        "result": "1/2-1/2",
+        "digest": "1b5b233a90fe7b25b5b0bf692d07ebe93fc5c5fcdf32d011a2ed8b88e095fcd2",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 71,
+        "flusso": 5,
+        "utc": "2026-12-30T10:17:13.986Z",
+        "result": "1-0",
+        "digest": "c0ba4be9b3e35007f156e660013fa37c886e0b290a4e37ec05d3c9796988c4ca",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 67,
+        "flusso": 6,
+        "utc": "2026-12-30T10:17:15.070Z",
+        "result": "1-0",
+        "digest": "8d758473c8b316395682618278e2a619f223a25436789250c9ff96f7aca0b52d",
+        "prefisso": 25,
+        "llr": 0.24792748269031173,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 52,
+        "flusso": 1,
+        "utc": "2026-12-30T10:17:21.385Z",
+        "result": "0-1",
+        "digest": "428a90af1cc8d48e12e141f23394aeb086d98f6a823ac0037bbaf12254ccc365",
+        "prefisso": 29,
+        "llr": 0.6924536622137761,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 38,
+        "flusso": 1,
+        "utc": "2026-12-30T10:17:21.387Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 68,
+        "flusso": 6,
+        "utc": "2026-12-30T10:17:28.149Z",
+        "result": "1-0",
+        "digest": "6d898a75c25b38e3ca52c1bf652304b2cf3f33864abab9a970d2ecfbf9abff6d",
+        "prefisso": 29,
+        "llr": 0.6924536622137761,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 39,
+        "flusso": 6,
+        "utc": "2026-12-30T10:17:28.151Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 60,
+        "flusso": 4,
+        "utc": "2026-12-30T10:17:28.675Z",
+        "result": "0-1",
+        "digest": "b97944268d870315d71a65b97a734c3d7462881cf585ebbf79917bdb6caf4663",
+        "prefisso": 31,
+        "llr": 0.9238508023905372,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 40,
+        "flusso": 4,
+        "utc": "2026-12-30T10:17:28.678Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 64,
+        "flusso": 3,
+        "utc": "2026-12-30T10:17:30.944Z",
+        "result": "0-1",
+        "digest": "8a8daa5fcee7e7f7dc882175b5f741525dc5a17dfab6136aca9de6503ebf1430",
+        "prefisso": 32,
+        "llr": 1.0376940136700104,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 41,
+        "flusso": 3,
+        "utc": "2026-12-30T10:17:30.946Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 73,
+        "flusso": 7,
+        "utc": "2026-12-30T10:17:38.093Z",
+        "result": "0-1",
+        "digest": "45e6ea6873d177e1858aed03948808c72f3ddbe889d776c5382da9beb7490141",
+        "prefisso": 32,
+        "llr": 1.0376940136700104,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 75,
+        "flusso": 1,
+        "utc": "2026-12-30T10:17:42.226Z",
+        "result": "0-1",
+        "digest": "56bbdb2197d5387d0ba265c80a1f87d43efdf0f056a20aa631f8701b91a432c2",
+        "prefisso": 32,
+        "llr": 1.0376940136700104,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 70,
+        "flusso": 8,
+        "utc": "2026-12-30T10:17:46.016Z",
+        "result": "1/2-1/2",
+        "digest": "f5436630ffac5c89fa053f7a8f7c516533625de4165c3d7e052ecb8e05f2ac61",
+        "prefisso": 32,
+        "llr": 1.0376940136700104,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 42,
+        "flusso": 8,
+        "utc": "2026-12-30T10:17:46.019Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 66,
+        "flusso": 2,
+        "utc": "2026-12-30T10:17:46.191Z",
+        "result": "0-1",
+        "digest": "330d97adf31c71b9cd31bbf63162020fe6acd5b59836632ae98c6644e762ab23",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 43,
+        "flusso": 2,
+        "utc": "2026-12-30T10:17:46.194Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 79,
+        "flusso": 4,
+        "utc": "2026-12-30T10:17:47.240Z",
+        "result": "1/2-1/2",
+        "digest": "b48f17d09af7de101af780843c7b6c380de25dbbc3c2bec440fbf9125d4c9c7c",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 81,
+        "flusso": 3,
+        "utc": "2026-12-30T10:17:49.548Z",
+        "result": "1-0",
+        "digest": "502f45ccd766b27dd3782fc45cbd0ca47caf423310d5820633b1e6d089f41840",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 77,
+        "flusso": 6,
+        "utc": "2026-12-30T10:17:50.990Z",
+        "result": "0-1",
+        "digest": "af97d60822f779c5a2c736fbc46e7decfee951510636887c3621fcf260100b8e",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 80,
+        "flusso": 4,
+        "utc": "2026-12-30T10:17:58.592Z",
+        "result": "1-0",
+        "digest": "20ac8cfc03987409c0b613251dbffb85cb9b3919c7f9c672d792f3831fee812a",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 44,
+        "flusso": 4,
+        "utc": "2026-12-30T10:17:58.595Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 83,
+        "flusso": 8,
+        "utc": "2026-12-30T10:18:04.184Z",
+        "result": "1/2-1/2",
+        "digest": "0988021f8a716ab0af88488d5268d6aaf44fd98dbc780ad1adbcc9f3d03553b8",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 78,
+        "flusso": 6,
+        "utc": "2026-12-30T10:18:07.756Z",
+        "result": "1-0",
+        "digest": "14a5337da34979179add1b7e8b7b51796c98e33fa0fdc02497982085e1cf7e4e",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 45,
+        "flusso": 6,
+        "utc": "2026-12-30T10:18:07.758Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 82,
+        "flusso": 3,
+        "utc": "2026-12-30T10:18:09.042Z",
+        "result": "1/2-1/2",
+        "digest": "63ecc46d2cb30c7fb2d30ded2aa52d11b2253e6a3c45cb4064766fcd0188e658",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 46,
+        "flusso": 3,
+        "utc": "2026-12-30T10:18:09.045Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 76,
+        "flusso": 1,
+        "utc": "2026-12-30T10:18:09.258Z",
+        "result": "0-1",
+        "digest": "395d25bf02f87a0e6e00c59df62236bb34c6000d1eab57e5c708f9657560ded2",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 47,
+        "flusso": 1,
+        "utc": "2026-12-30T10:18:09.260Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 74,
+        "flusso": 7,
+        "utc": "2026-12-30T10:18:09.682Z",
+        "result": "0-1",
+        "digest": "24396d3f2fafafaaa73e70c2231a3e4b44f855f763ba09cf2068c4862794444e",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 48,
+        "flusso": 7,
+        "utc": "2026-12-30T10:18:09.684Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 87,
+        "flusso": 4,
+        "utc": "2026-12-30T10:18:17.413Z",
+        "result": "0-1",
+        "digest": "57926ad0794ab8c5d032e4a9b258306e3c1d8b71ae81cdf276974e43aca3c962",
+        "prefisso": 35,
+        "llr": 1.2000783887225426,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 72,
+        "flusso": 5,
+        "utc": "2026-12-30T10:18:21.174Z",
+        "result": "1/2-1/2",
+        "digest": "532991cef382ff8ecd9601b68e0ed06529535217175f428aa3f0a0459029f665",
+        "prefisso": 41,
+        "llr": 1.0127447352962777,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 49,
+        "flusso": 5,
+        "utc": "2026-12-30T10:18:21.177Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 88,
+        "flusso": 4,
+        "utc": "2026-12-30T10:18:25.197Z",
+        "result": "1/2-1/2",
+        "digest": "68321f73b069ce8a55e885bbd1d476aabd8170bf80f90784ee34292bcc87a4d2",
+        "prefisso": 41,
+        "llr": 1.0127447352962777,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 50,
+        "flusso": 4,
+        "utc": "2026-12-30T10:18:25.199Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 84,
+        "flusso": 8,
+        "utc": "2026-12-30T10:18:25.785Z",
+        "result": "1-0",
+        "digest": "5cc7298a88cb5445fbe99a3ad0805981bc742a9e0b04b5292df703da3c8a9cd5",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 51,
+        "flusso": 8,
+        "utc": "2026-12-30T10:18:25.787Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 95,
+        "flusso": 7,
+        "utc": "2026-12-30T10:18:30.826Z",
+        "result": "1-0",
+        "digest": "67ee4be21b92d3a5a4fb2bde2607fd2cf5369d28fefc879ed5da94910b09173a",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 91,
+        "flusso": 3,
+        "utc": "2026-12-30T10:18:31.645Z",
+        "result": "1-0",
+        "digest": "580ecc4f529ac5403bf14c9221854a3f6bf4b221f4bccdd94cbf97167b5d595d",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 89,
+        "flusso": 6,
+        "utc": "2026-12-30T10:18:31.866Z",
+        "result": "1-0",
+        "digest": "361268fd1003379be0e90035db9fd51e4ae7b79683025c6c99198315e27e8cd9",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 93,
+        "flusso": 1,
+        "utc": "2026-12-30T10:18:33.174Z",
+        "result": "1/2-1/2",
+        "digest": "92eff96c247a155d0bf39e15184c14a0b003aff7dcfb8b7e5a9001e336aa54d0",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 90,
+        "flusso": 6,
+        "utc": "2026-12-30T10:18:44.053Z",
+        "result": "1-0",
+        "digest": "a8379fea15b3c5a4d2811d42a817390ed8dde44af6914463115cf63d9d8dac75",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 52,
+        "flusso": 6,
+        "utc": "2026-12-30T10:18:44.055Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 85,
+        "flusso": 2,
+        "utc": "2026-12-30T10:18:44.389Z",
+        "result": "1-0",
+        "digest": "e66bbf389977d2c494ebeb669b724fb4b813776167b9e592dcce7a0e72b302fc",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 97,
+        "flusso": 5,
+        "utc": "2026-12-30T10:18:48.357Z",
+        "result": "1-0",
+        "digest": "01a6c3112e1fe68cc8b918854acf6276847249e9e576658200c95369f48bbf8a",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 92,
+        "flusso": 3,
+        "utc": "2026-12-30T10:18:51.528Z",
+        "result": "1-0",
+        "digest": "9dc92693cd972bd2b806c031c747ded6ca4456a7a15e605056563d4b948af876",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 53,
+        "flusso": 3,
+        "utc": "2026-12-30T10:18:51.530Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 101,
+        "flusso": 8,
+        "utc": "2026-12-30T10:18:54.274Z",
+        "result": "1/2-1/2",
+        "digest": "b49718b8712c116202ea43357a0f91a42c9f26c86a4572dcdacff242b935ea6a",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 99,
+        "flusso": 4,
+        "utc": "2026-12-30T10:18:56.879Z",
+        "result": "1-0",
+        "digest": "dbd8673636bbe3d23e108128fa019187ce92877a3a7bb7cce4034c5a037d9ca1",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 96,
+        "flusso": 7,
+        "utc": "2026-12-30T10:18:59.194Z",
+        "result": "0-1",
+        "digest": "c415de501ddd19f1c1d89df49fbe1f900e11a418502b66a56a26e3637981c8b3",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 54,
+        "flusso": 7,
+        "utc": "2026-12-30T10:18:59.197Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 94,
+        "flusso": 1,
+        "utc": "2026-12-30T10:19:00.366Z",
+        "result": "1/2-1/2",
+        "digest": "113a4e9e64ed41ed928252f319b36eb732784b05d2cce7d1cb46b2412e2b902f",
+        "prefisso": 42,
+        "llr": 0.8785892875993525,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 55,
+        "flusso": 1,
+        "utc": "2026-12-30T10:19:00.368Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 86,
+        "flusso": 2,
+        "utc": "2026-12-30T10:19:01.080Z",
+        "result": "1-0",
+        "digest": "e88989fc2c2e5f78b4fdf419df0102b068284542f0c970a34417bf06c32a8642",
+        "prefisso": 48,
+        "llr": 0.9972670866642516,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 56,
+        "flusso": 2,
+        "utc": "2026-12-30T10:19:01.083Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 105,
+        "flusso": 3,
+        "utc": "2026-12-30T10:19:02.553Z",
+        "result": "0-1",
+        "digest": "7f6b761b17cc877dd59525aa5274678dd73a8ef4f6df8a5a913d3d433647c164",
+        "prefisso": 48,
+        "llr": 0.9972670866642516,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 103,
+        "flusso": 6,
+        "utc": "2026-12-30T10:19:07.389Z",
+        "result": "0-1",
+        "digest": "f39a537cb57cf63e5be75f91e76388414bbc13e1500dd2f2c4c5e2447129856a",
+        "prefisso": 48,
+        "llr": 0.9972670866642516,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 102,
+        "flusso": 8,
+        "utc": "2026-12-30T10:19:11.987Z",
+        "result": "0-1",
+        "digest": "ff56f26d2e842d7d8d83d97228f29a3818b0a9dd79dda4494deb6c3af0044390",
+        "prefisso": 48,
+        "llr": 0.9972670866642516,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 57,
+        "flusso": 8,
+        "utc": "2026-12-30T10:19:11.989Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 98,
+        "flusso": 5,
+        "utc": "2026-12-30T10:19:14.133Z",
+        "result": "1-0",
+        "digest": "3c3410d3b7b1878d91b85b053a1813881f2c2361f8fd1befae9c859a239cfd99",
+        "prefisso": 49,
+        "llr": 1.005577300311094,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 58,
+        "flusso": 5,
+        "utc": "2026-12-30T10:19:14.135Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 100,
+        "flusso": 4,
+        "utc": "2026-12-30T10:19:15.434Z",
+        "result": "1-0",
+        "digest": "bdaa149bf17d6798b85e221bab531e3776687924d6e5a5d04bd947a7e20a6e9f",
+        "prefisso": 51,
+        "llr": 1.149810133512208,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 59,
+        "flusso": 4,
+        "utc": "2026-12-30T10:19:15.436Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 109,
+        "flusso": 1,
+        "utc": "2026-12-30T10:19:23.069Z",
+        "result": "1-0",
+        "digest": "6715b6862dea4f3d5b1aa3be7f77daff6a257c576291cabd06ad1f0a11e68ae1",
+        "prefisso": 51,
+        "llr": 1.149810133512208,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 106,
+        "flusso": 3,
+        "utc": "2026-12-30T10:19:23.875Z",
+        "result": "1-0",
+        "digest": "03d69090b096d2a213f735a65bfc215229ae22f2b52837b51bc98a64a835ea18",
+        "prefisso": 51,
+        "llr": 1.149810133512208,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 60,
+        "flusso": 3,
+        "utc": "2026-12-30T10:19:23.877Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 104,
+        "flusso": 6,
+        "utc": "2026-12-30T10:19:33.964Z",
+        "result": "1-0",
+        "digest": "ce18888c450f4929d3a4777d5ca1903a1b4376f440e9c7b2b9a92b17aab31015",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 61,
+        "flusso": 6,
+        "utc": "2026-12-30T10:19:33.966Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 119,
+        "flusso": 3,
+        "utc": "2026-12-30T10:19:37.358Z",
+        "result": "1/2-1/2",
+        "digest": "1bac9307c8ba0189b7e977f40206d17de1b323a2b8ec49ebc7ca79f3875c89ba",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 107,
+        "flusso": 7,
+        "utc": "2026-12-30T10:19:38.304Z",
+        "result": "1-0",
+        "digest": "ec7d99ee008ae158a81a26e2dfd6bd794d9852f4be107e04ed2a556839be2d16",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 113,
+        "flusso": 8,
+        "utc": "2026-12-30T10:19:39.411Z",
+        "result": "1-0",
+        "digest": "b43bcbce7250cba817c22fe11c239f3a2d58e81dc457d3e1937a3d5655f7b2b3",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 121,
+        "flusso": 6,
+        "utc": "2026-12-30T10:19:44.722Z",
+        "result": "0-1",
+        "digest": "bea1d3d0270d0bf9689ec26bb9c71bcae2ca253e7d3e83d23144d778799f140c",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 117,
+        "flusso": 4,
+        "utc": "2026-12-30T10:19:44.781Z",
+        "result": "1-0",
+        "digest": "89c7ccd66c93a6611e94e4b04e2338031e50aaeab38921fb026842ead5c869ee",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 120,
+        "flusso": 3,
+        "utc": "2026-12-30T10:19:48.821Z",
+        "result": "0-1",
+        "digest": "dddcbb311050db66026ef6a7bfc30b5088d8ff352cb5069aa7e88ad999200f1d",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 62,
+        "flusso": 3,
+        "utc": "2026-12-30T10:19:48.824Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 111,
+        "flusso": 2,
+        "utc": "2026-12-30T10:19:55.504Z",
+        "result": "1/2-1/2",
+        "digest": "b1f855f261d6961146ef6c17e6c0b26211efaaedb14ef70b6e20867f4b1d9a8a",
+        "prefisso": 53,
+        "llr": 0.47132303151986193,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 108,
+        "flusso": 7,
+        "utc": "2026-12-30T10:19:58.715Z",
+        "result": "1/2-1/2",
+        "digest": "639a9003e46b131985dd4e874b60760fa015488fc84883075de5fd4fe07b7a13",
+        "prefisso": 54,
+        "llr": 0.597805504487162,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 63,
+        "flusso": 7,
+        "utc": "2026-12-30T10:19:58.717Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 114,
+        "flusso": 8,
+        "utc": "2026-12-30T10:20:05.540Z",
+        "result": "1-0",
+        "digest": "cf1e85d7f99dac3c16235106513527b61cda3a2a7a8ba00d4574e1a013d9ba18",
+        "prefisso": 54,
+        "llr": 0.597805504487162,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 64,
+        "flusso": 8,
+        "utc": "2026-12-30T10:20:05.543Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 122,
+        "flusso": 6,
+        "utc": "2026-12-30T10:20:10.481Z",
+        "result": "1/2-1/2",
+        "digest": "8489ecbfd3fedd19c4d7f30e5602bbe3eb55330f02257c7d2cbfccb7f044ab16",
+        "prefisso": 54,
+        "llr": 0.597805504487162,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 65,
+        "flusso": 6,
+        "utc": "2026-12-30T10:20:10.484Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 115,
+        "flusso": 5,
+        "utc": "2026-12-30T10:20:11.639Z",
+        "result": "1/2-1/2",
+        "digest": "21575bf86c255ffb0b6d7674eb238d62e3adabb5878caa6443f63be8614cea17",
+        "prefisso": 54,
+        "llr": 0.597805504487162,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 110,
+        "flusso": 1,
+        "utc": "2026-12-30T10:20:13.467Z",
+        "result": "1/2-1/2",
+        "digest": "56f9ed143141e0f48a87674c4c755b0616602fce9498050bcc93e56024b2b915",
+        "prefisso": 55,
+        "llr": 0.7240978665768943,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 66,
+        "flusso": 1,
+        "utc": "2026-12-30T10:20:13.470Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 123,
+        "flusso": 3,
+        "utc": "2026-12-30T10:20:13.790Z",
+        "result": "1-0",
+        "digest": "7e2aaaf253e568a2cab102948a67e0fb7ead3d4306691b589b486cfacc5167ea",
+        "prefisso": 55,
+        "llr": 0.7240978665768943,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 127,
+        "flusso": 8,
+        "utc": "2026-12-30T10:20:15.304Z",
+        "result": "0-1",
+        "digest": "f523b8204f98a293da9974063557bc4d7667a15f136915811e652f92a6e16fed",
+        "prefisso": 55,
+        "llr": 0.7240978665768943,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 118,
+        "flusso": 4,
+        "utc": "2026-12-30T10:20:17.428Z",
+        "result": "0-1",
+        "digest": "03c3410a2fd45f861f7fdd66dffff1254a068d601b1cdda3975fc7e8f59a2417",
+        "prefisso": 55,
+        "llr": 0.7240978665768943,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 67,
+        "flusso": 4,
+        "utc": "2026-12-30T10:20:17.430Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 112,
+        "flusso": 2,
+        "utc": "2026-12-30T10:20:17.501Z",
+        "result": "1-0",
+        "digest": "cc41e59c603c863b352b3f171cf2a597f29cc96433c1e69cbe0eeac0eda17413",
+        "prefisso": 57,
+        "llr": 0.5768288026330929,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 68,
+        "flusso": 2,
+        "utc": "2026-12-30T10:20:17.504Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 129,
+        "flusso": 6,
+        "utc": "2026-12-30T10:20:28.585Z",
+        "result": "0-1",
+        "digest": "5adae2cd9f311e802202af83ae493cd912a283f872047e4dc2a010a6d9e8657a",
+        "prefisso": 57,
+        "llr": 0.5768288026330929,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 128,
+        "flusso": 8,
+        "utc": "2026-12-30T10:20:32.998Z",
+        "result": "0-1",
+        "digest": "2c91a413e6ecf9670a44f24de349ae2ce599c4b5f3db515f925f76852c82c11d",
+        "prefisso": 57,
+        "llr": 0.5768288026330929,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 69,
+        "flusso": 8,
+        "utc": "2026-12-30T10:20:33.001Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 124,
+        "flusso": 3,
+        "utc": "2026-12-30T10:20:34.830Z",
+        "result": "1/2-1/2",
+        "digest": "194f006d2ad6784e9bd58c243076af45706a4a33e92091a0cd7ca831c93f2383",
+        "prefisso": 57,
+        "llr": 0.5768288026330929,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 70,
+        "flusso": 3,
+        "utc": "2026-12-30T10:20:34.832Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 135,
+        "flusso": 2,
+        "utc": "2026-12-30T10:20:40.734Z",
+        "result": "1/2-1/2",
+        "digest": "d70f53c27ff46e627fb08a1d935985467ac813f0256f624921701e1ebcbafc11",
+        "prefisso": 57,
+        "llr": 0.5768288026330929,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 116,
+        "flusso": 5,
+        "utc": "2026-12-30T10:20:40.856Z",
+        "result": "1/2-1/2",
+        "digest": "540b8ae8390d23b46be16ae4d2d55eda0dee68962fbb3de7d1dbcf01df3fe7df",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 71,
+        "flusso": 5,
+        "utc": "2026-12-30T10:20:40.859Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 125,
+        "flusso": 7,
+        "utc": "2026-12-30T10:20:46.461Z",
+        "result": "1/2-1/2",
+        "digest": "0d0ecdf8f2502028d0d4686f2f9c0d9657ef90fc2ab4b5a74dd4f7a6574b2a25",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 139,
+        "flusso": 3,
+        "utc": "2026-12-30T10:20:54.618Z",
+        "result": "1-0",
+        "digest": "c5ba905b67672a8cccbedc57fae6154ecad4885304965770d122dfcb34e7eff2",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 133,
+        "flusso": 4,
+        "utc": "2026-12-30T10:20:59.080Z",
+        "result": "1-0",
+        "digest": "c5275ff2000436a0dab74d56f1b41a7ac41d8cf09e72619565305ce556dd20d0",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 137,
+        "flusso": 8,
+        "utc": "2026-12-30T10:21:05.265Z",
+        "result": "1-0",
+        "digest": "89748973aa097a85b8ff50e28d8df3f3bc0610036bcb3da5dc212bcb90c6fbd9",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 136,
+        "flusso": 2,
+        "utc": "2026-12-30T10:21:05.937Z",
+        "result": "0-1",
+        "digest": "6e535788943a1b3f999ce697a2c368be4f4ec908b0b9f04c23f1ec5ba1318a30",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 72,
+        "flusso": 2,
+        "utc": "2026-12-30T10:21:05.940Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 141,
+        "flusso": 5,
+        "utc": "2026-12-30T10:21:08.836Z",
+        "result": "0-1",
+        "digest": "775361f9459e0191dbd7fb0586a267593bc9c6127273c9d273dc759dbb4e8527",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 131,
+        "flusso": 1,
+        "utc": "2026-12-30T10:21:11.671Z",
+        "result": "1/2-1/2",
+        "digest": "01b85ec119ec105f7c9e9c4fb31243bbd941e085323d6e398727ac02d76a6d7f",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 140,
+        "flusso": 3,
+        "utc": "2026-12-30T10:21:18.787Z",
+        "result": "0-1",
+        "digest": "e156c7ee9cd1f90b7d1ff6ca616a02292035567b8bcc47b9e8cc459e53b19142",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 73,
+        "flusso": 3,
+        "utc": "2026-12-30T10:21:18.789Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 134,
+        "flusso": 4,
+        "utc": "2026-12-30T10:21:19.933Z",
+        "result": "0-1",
+        "digest": "a966e192d3c0618b99e80144a2bd4d3a40744e65b7544e302404c09bb74f6041",
+        "prefisso": 62,
+        "llr": 0.9290888253421743,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 74,
+        "flusso": 4,
+        "utc": "2026-12-30T10:21:19.935Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 126,
+        "flusso": 7,
+        "utc": "2026-12-30T10:21:21.088Z",
+        "result": "0-1",
+        "digest": "b90a8e0dddfac49b3e774414e853a20bff7a4513e45093ed78f1e6b5c32eb3b2",
+        "prefisso": 64,
+        "llr": 1.0615502766158162,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 75,
+        "flusso": 7,
+        "utc": "2026-12-30T10:21:21.091Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 132,
+        "flusso": 1,
+        "utc": "2026-12-30T10:21:24.673Z",
+        "result": "1-0",
+        "digest": "ae7673b03c6d5a514213dfaf2c29daaa68244d9c89f5768792cf2311ba5fb5f5",
+        "prefisso": 64,
+        "llr": 1.0615502766158162,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 76,
+        "flusso": 1,
+        "utc": "2026-12-30T10:21:24.676Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 143,
+        "flusso": 2,
+        "utc": "2026-12-30T10:21:25.328Z",
+        "result": "1/2-1/2",
+        "digest": "59f271def233fbb64173d3069deb79665ae4f90d103089b9b9684410988a7bf1",
+        "prefisso": 64,
+        "llr": 1.0615502766158162,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 130,
+        "flusso": 6,
+        "utc": "2026-12-30T10:21:25.721Z",
+        "result": "1/2-1/2",
+        "digest": "c4cec4955275ad4e275c72eac0bad5a2985540bc0b7112611c2c19d3c48da297",
+        "prefisso": 68,
+        "llr": 1.1328915600811595,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 77,
+        "flusso": 6,
+        "utc": "2026-12-30T10:21:25.723Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 138,
+        "flusso": 8,
+        "utc": "2026-12-30T10:21:35.903Z",
+        "result": "0-1",
+        "digest": "18265a5279a0a9602d1d105c57cb72b3634ae64d63d74d20f6121a5a39dc8ba3",
+        "prefisso": 70,
+        "llr": 1.572733538475551,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 78,
+        "flusso": 8,
+        "utc": "2026-12-30T10:21:35.907Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 145,
+        "flusso": 3,
+        "utc": "2026-12-30T10:21:36.275Z",
+        "result": "0-1",
+        "digest": "165f3f38d2c730f19223513fbf118fa38e8f67aeb46495dbb4dfbb196a90b202",
+        "prefisso": 70,
+        "llr": 1.572733538475551,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 151,
+        "flusso": 1,
+        "utc": "2026-12-30T10:21:36.544Z",
+        "result": "1-0",
+        "digest": "4bcabe1ac4a6d1fcd362c34ae20121c368273b63e26f821c5594e503d2799d4a",
+        "prefisso": 70,
+        "llr": 1.572733538475551,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 149,
+        "flusso": 7,
+        "utc": "2026-12-30T10:21:38.069Z",
+        "result": "1-0",
+        "digest": "09267f88a1dbd43f9d13974fba46fb27b39786b56340831c4165e93f2f983431",
+        "prefisso": 70,
+        "llr": 1.572733538475551,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 147,
+        "flusso": 4,
+        "utc": "2026-12-30T10:21:41.288Z",
+        "result": "1-0",
+        "digest": "213c82ccc35beb7f188c90ac9a0b433cc3429d5bbc8fb20f7e937fd39ce829be",
+        "prefisso": 70,
+        "llr": 1.572733538475551,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 142,
+        "flusso": 5,
+        "utc": "2026-12-30T10:21:41.729Z",
+        "result": "1-0",
+        "digest": "3f5beb4a2e69c88cc4066bc21ed43e87c5a02846f7252043212fa99de0be3343",
+        "prefisso": 71,
+        "llr": 1.2584418969044908,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 79,
+        "flusso": 5,
+        "utc": "2026-12-30T10:21:41.731Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 144,
+        "flusso": 2,
+        "utc": "2026-12-30T10:21:44.120Z",
+        "result": "1-0",
+        "digest": "df5834cdd2556764240a799d54e520eea6479b4eddaa495ff9ea2e365d22bc2b",
+        "prefisso": 72,
+        "llr": 1.1273182634132208,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 80,
+        "flusso": 2,
+        "utc": "2026-12-30T10:21:44.124Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 146,
+        "flusso": 3,
+        "utc": "2026-12-30T10:21:44.424Z",
+        "result": "1-0",
+        "digest": "53ab0592700313701ca77600894f8b35b11f286ff2b4bb7b7cd67c797a3fb34f",
+        "prefisso": 73,
+        "llr": 0.8351443264165809,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 81,
+        "flusso": 3,
+        "utc": "2026-12-30T10:21:44.426Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 155,
+        "flusso": 8,
+        "utc": "2026-12-30T10:21:44.682Z",
+        "result": "1-0",
+        "digest": "be4110272469cad481294b1fc366b2a783fd32de850b6a99fe8c3b5220ef24f4",
+        "prefisso": 73,
+        "llr": 0.8351443264165809,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 152,
+        "flusso": 1,
+        "utc": "2026-12-30T10:21:49.813Z",
+        "result": "1-0",
+        "digest": "8a3ce4b3350e41d707352efc8ffa0e92264218e008b986d36facb8f98b9a5167",
+        "prefisso": 73,
+        "llr": 0.8351443264165809,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 82,
+        "flusso": 1,
+        "utc": "2026-12-30T10:21:49.815Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 150,
+        "flusso": 7,
+        "utc": "2026-12-30T10:21:53.247Z",
+        "result": "1/2-1/2",
+        "digest": "61765505bdf4e452f080b9be2aaf2bbcfa19a554a15fd17f72d81630acc44419",
+        "prefisso": 73,
+        "llr": 0.8351443264165809,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 83,
+        "flusso": 7,
+        "utc": "2026-12-30T10:21:53.250Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 148,
+        "flusso": 4,
+        "utc": "2026-12-30T10:21:53.918Z",
+        "result": "1-0",
+        "digest": "6bf39ff4b0f4333feaf6ef5696cf244c5a2d6112a3eb674fb6745386319137ec",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 84,
+        "flusso": 4,
+        "utc": "2026-12-30T10:21:53.921Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 159,
+        "flusso": 2,
+        "utc": "2026-12-30T10:22:00.727Z",
+        "result": "1-0",
+        "digest": "82c71c7aa18f8e986e9e3f187d588d62f114976d1e06072e89059f5786a8a249",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 156,
+        "flusso": 8,
+        "utc": "2026-12-30T10:22:03.321Z",
+        "result": "0-1",
+        "digest": "77d93a79e1bbe5addeb3694d7a7af72f63d9abf452879842139d7882321e91ea",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 85,
+        "flusso": 8,
+        "utc": "2026-12-30T10:22:03.323Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 153,
+        "flusso": 6,
+        "utc": "2026-12-30T10:22:05.508Z",
+        "result": "1-0",
+        "digest": "8e214ae52f642a8ffd4918cc3b9d43099ff806dc111774979b3014fa90ec64a1",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 163,
+        "flusso": 1,
+        "utc": "2026-12-30T10:22:15.615Z",
+        "result": "1-0",
+        "digest": "6f1990c7a9a2915dbcfc4a3a8a59f8c388012cd76ad7cc49acbf71a340dbf474",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 165,
+        "flusso": 7,
+        "utc": "2026-12-30T10:22:16.997Z",
+        "result": "1-0",
+        "digest": "31e7b6e186c2ce890081a5489d80d4aed317030d7d6ea5a683cb8f79346fa83b",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 160,
+        "flusso": 2,
+        "utc": "2026-12-30T10:22:20.260Z",
+        "result": "0-1",
+        "digest": "c17578b43ef6db888505802d322f63c0b2bd4c789c616a2c4033072555cbf564",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 86,
+        "flusso": 2,
+        "utc": "2026-12-30T10:22:20.262Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 161,
+        "flusso": 3,
+        "utc": "2026-12-30T10:22:20.812Z",
+        "result": "1-0",
+        "digest": "216f55ad39739a6a147fc0ee48e04b7ea997427cbb4ace3cf997940cfda2f6a4",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 157,
+        "flusso": 5,
+        "utc": "2026-12-30T10:22:21.311Z",
+        "result": "1-0",
+        "digest": "285da5a0243f9ce1d3ba2e8d4d104c91ddc9b9a1facb3c92a9e46601f3647177",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 169,
+        "flusso": 8,
+        "utc": "2026-12-30T10:22:22.449Z",
+        "result": "1-0",
+        "digest": "4e18ba5aa998849b5826ae182009b07b8745647604060f2f95554c7271b84d27",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 167,
+        "flusso": 4,
+        "utc": "2026-12-30T10:22:23.471Z",
+        "result": "1-0",
+        "digest": "15558bbbed25d76e2e0fb0edb5c614f4cf1d6a841214619e200aaf6516869188",
+        "prefisso": 76,
+        "llr": 0.9548867983544779,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 154,
+        "flusso": 6,
+        "utc": "2026-12-30T10:22:31.648Z",
+        "result": "1/2-1/2",
+        "digest": "45eefadfc55016daadb185f153fe2d3d08951bb64602421ff72ba8d0f5d72083",
+        "prefisso": 78,
+        "llr": 1.288802682447019,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 87,
+        "flusso": 6,
+        "utc": "2026-12-30T10:22:31.651Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 162,
+        "flusso": 3,
+        "utc": "2026-12-30T10:22:33.648Z",
+        "result": "1-0",
+        "digest": "4dcd0e68035b7760350389340dd6cfe667401df44a94a13324e7a046f191ae8b",
+        "prefisso": 78,
+        "llr": 1.288802682447019,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 88,
+        "flusso": 3,
+        "utc": "2026-12-30T10:22:33.650Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 164,
+        "flusso": 1,
+        "utc": "2026-12-30T10:22:34.662Z",
+        "result": "1-0",
+        "digest": "3efa411087833771c421c73d6219914264226b94a2d208e937f042229294ebc7",
+        "prefisso": 78,
+        "llr": 1.288802682447019,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 89,
+        "flusso": 1,
+        "utc": "2026-12-30T10:22:34.664Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 166,
+        "flusso": 7,
+        "utc": "2026-12-30T10:22:35.872Z",
+        "result": "0-1",
+        "digest": "0f3f9163f29288c530e19401177db08e522a37fbf40be889c1c8f16f7fa5316f",
+        "prefisso": 78,
+        "llr": 1.288802682447019,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 90,
+        "flusso": 7,
+        "utc": "2026-12-30T10:22:35.875Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 158,
+        "flusso": 5,
+        "utc": "2026-12-30T10:22:37.410Z",
+        "result": "1-0",
+        "digest": "f7f5309dcb4b1de6905d2b6562bcefe41b3919044cbe4a70c8eec9c861fb37f9",
+        "prefisso": 83,
+        "llr": 1.7253161422048204,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 91,
+        "flusso": 5,
+        "utc": "2026-12-30T10:22:37.413Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 170,
+        "flusso": 8,
+        "utc": "2026-12-30T10:22:39.079Z",
+        "result": "0-1",
+        "digest": "52b7e470f21445047011c6d80265442eada63c179709200e099b441635402710",
+        "prefisso": 83,
+        "llr": 1.7253161422048204,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 92,
+        "flusso": 8,
+        "utc": "2026-12-30T10:22:39.082Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 168,
+        "flusso": 4,
+        "utc": "2026-12-30T10:22:45.934Z",
+        "result": "1-0",
+        "digest": "9e471a82de24c01efbc81e98b30f08b0616b40737f646298f9151011603b3b2d",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 93,
+        "flusso": 4,
+        "utc": "2026-12-30T10:22:45.936Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 173,
+        "flusso": 6,
+        "utc": "2026-12-30T10:22:50.891Z",
+        "result": "0-1",
+        "digest": "5fa3948c26e519dd27dcd892b33f823340929497b68dbd4dc929a4a28f9de144",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 171,
+        "flusso": 2,
+        "utc": "2026-12-30T10:22:57.988Z",
+        "result": "0-1",
+        "digest": "2a52d4c6376a2c51d9c53ae3ef5007ef00f9c01737c6a50eb22e4da6ae0b9afa",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 181,
+        "flusso": 5,
+        "utc": "2026-12-30T10:22:58.327Z",
+        "result": "1-0",
+        "digest": "6a0603149a91d57d54471482c728e00763cf7dbec9408fe14bc17e9fc66adb49",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 179,
+        "flusso": 7,
+        "utc": "2026-12-30T10:22:58.981Z",
+        "result": "1-0",
+        "digest": "c88417a509384dde91d8f558957492ff64d994f79adc6a128891894ef0c5edf3",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 175,
+        "flusso": 3,
+        "utc": "2026-12-30T10:22:59.308Z",
+        "result": "1-0",
+        "digest": "e977de7b90084d85836a7c6156f00d9b63226e64016dc4e086d8c5ae2edb43a0",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 177,
+        "flusso": 1,
+        "utc": "2026-12-30T10:23:01.635Z",
+        "result": "1-0",
+        "digest": "4130bea834a8162b5bfdd7964d9fe924471f28484b8a7b99a80983a3b2c0c03d",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 174,
+        "flusso": 6,
+        "utc": "2026-12-30T10:23:04.224Z",
+        "result": "0-1",
+        "digest": "24472f05130e20fe906f6ebe89a965825653eaef598a1ecb81fc2d573effc279",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 94,
+        "flusso": 6,
+        "utc": "2026-12-30T10:23:04.227Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 185,
+        "flusso": 4,
+        "utc": "2026-12-30T10:23:06.719Z",
+        "result": "1-0",
+        "digest": "5a2b3f29831bc4befc82b7629fd4c7136f36c0e40d00cd6334f635fc59d88cfb",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 176,
+        "flusso": 3,
+        "utc": "2026-12-30T10:23:13.253Z",
+        "result": "1-0",
+        "digest": "b38f414d7530c5523a43664512e56233b0377d329b5c1c2be593d4f0ae76dad4",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 95,
+        "flusso": 3,
+        "utc": "2026-12-30T10:23:13.255Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 183,
+        "flusso": 8,
+        "utc": "2026-12-30T10:23:14.526Z",
+        "result": "0-1",
+        "digest": "0e397158bbf7a75c1d8cbc1dd871879ba1557aa1e8977a1d061121f1cdbff589",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 180,
+        "flusso": 7,
+        "utc": "2026-12-30T10:23:17.801Z",
+        "result": "1-0",
+        "digest": "30312b615cccbba24a3e0f5f0c1fff9f5992dac39a1d893358d0e06b62e173ee",
+        "prefisso": 85,
+        "llr": 1.9362721093646915,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 96,
+        "flusso": 7,
+        "utc": "2026-12-30T10:23:17.803Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 172,
+        "flusso": 2,
+        "utc": "2026-12-30T10:23:18.714Z",
+        "result": "0-1",
+        "digest": "f5caa32cf5ca7c899f3e39b147403c3bbdb4f843014a89512358c43f43729ff2",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 97,
+        "flusso": 2,
+        "utc": "2026-12-30T10:23:18.716Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 187,
+        "flusso": 6,
+        "utc": "2026-12-30T10:23:22.776Z",
+        "result": "0-1",
+        "digest": "9d00e4732d95b7e176d1ce8945d2b2838261c2a662958b512311a4ae548d4e33",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 182,
+        "flusso": 5,
+        "utc": "2026-12-30T10:23:24.766Z",
+        "result": "1-0",
+        "digest": "28a3fbcbe5271203be78ca90e65c8ce5e7c7588bd356da71a71835cc66977b44",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 98,
+        "flusso": 5,
+        "utc": "2026-12-30T10:23:24.769Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 186,
+        "flusso": 4,
+        "utc": "2026-12-30T10:23:26.247Z",
+        "result": "1-0",
+        "digest": "7f967a9f895e0ea29e92530641f9dba6cb544df8cd37117fecd528ef88558d43",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 99,
+        "flusso": 4,
+        "utc": "2026-12-30T10:23:26.250Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 189,
+        "flusso": 3,
+        "utc": "2026-12-30T10:23:30.591Z",
+        "result": "0-1",
+        "digest": "c11fd61f5ac17ce3505f8ec201e99922ccf1f1972d961d5b0b1f80adf875b63d",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 191,
+        "flusso": 7,
+        "utc": "2026-12-30T10:23:33.851Z",
+        "result": "1/2-1/2",
+        "digest": "08326058971907dc7bdb00a66d96fb4da9be67c72f0760487fa09c252292cd8d",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 193,
+        "flusso": 2,
+        "utc": "2026-12-30T10:23:34.191Z",
+        "result": "1-0",
+        "digest": "f6206aaac52a8d849314077bba713b9530eba651b595af925e97f9dcc2b0e2d4",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 184,
+        "flusso": 8,
+        "utc": "2026-12-30T10:23:34.924Z",
+        "result": "0-1",
+        "digest": "69740ea622f7558521ab5a45a0bbbe09d42d2684e33e09af5558b08f2748a837",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 100,
+        "flusso": 8,
+        "utc": "2026-12-30T10:23:34.927Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 188,
+        "flusso": 6,
+        "utc": "2026-12-30T10:23:35.349Z",
+        "result": "0-1",
+        "digest": "f36ace6f9aea61c51b42eb34534189bbda523c3389d02143609ac015ecd356c9",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 101,
+        "flusso": 6,
+        "utc": "2026-12-30T10:23:35.352Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 195,
+        "flusso": 5,
+        "utc": "2026-12-30T10:23:36.428Z",
+        "result": "1-0",
+        "digest": "7cadf9158caf68b1d019c9c8abcc15ade355edbafa03db7efdc95a7dcab754c0",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 197,
+        "flusso": 4,
+        "utc": "2026-12-30T10:23:47.638Z",
+        "result": "1/2-1/2",
+        "digest": "1fa7a6a4a166c3890a05c792135cb29ec1e74f2f650919f1ee385171fa0fd68f",
+        "prefisso": 88,
+        "llr": 1.9728304098529914,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 178,
+        "flusso": 1,
+        "utc": "2026-12-30T10:23:48.150Z",
+        "result": "0-1",
+        "digest": "8446884b66fd058649ccf462d3cb8b86ccf993590bb697772bf3bc6387d7d528",
+        "prefisso": 94,
+        "llr": 2.2409919638202322,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 102,
+        "flusso": 1,
+        "utc": "2026-12-30T10:23:48.153Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 194,
+        "flusso": 2,
+        "utc": "2026-12-30T10:23:49.021Z",
+        "result": "1/2-1/2",
+        "digest": "de36f66f18c53ef22cabb369b356e2945a248df8987bec97aade242ea9cf2e8f",
+        "prefisso": 94,
+        "llr": 2.2409919638202322,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 103,
+        "flusso": 2,
+        "utc": "2026-12-30T10:23:49.024Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 201,
+        "flusso": 6,
+        "utc": "2026-12-30T10:23:50.270Z",
+        "result": "1-0",
+        "digest": "fcc05656180d8c5205fcebd6ce3d5da7056cb17eeb9f25ccf66edb10d573c509",
+        "prefisso": 94,
+        "llr": 2.2409919638202322,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 190,
+        "flusso": 3,
+        "utc": "2026-12-30T10:23:50.859Z",
+        "result": "1-0",
+        "digest": "b584ce5969371ce8308afd0cad31fe3a9f04c60ba24ca81559bad562134d5cab",
+        "prefisso": 95,
+        "llr": 1.9169859123027044,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 104,
+        "flusso": 3,
+        "utc": "2026-12-30T10:23:50.862Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 192,
+        "flusso": 7,
+        "utc": "2026-12-30T10:23:53.334Z",
+        "result": "1-0",
+        "digest": "a41ef75b2174c04e4e25cfa0329b146e74bc06d0924030d15c9b22cb2f5937d6",
+        "prefisso": 97,
+        "llr": 1.9060912898331204,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 105,
+        "flusso": 7,
+        "utc": "2026-12-30T10:23:53.337Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 196,
+        "flusso": 5,
+        "utc": "2026-12-30T10:23:59.890Z",
+        "result": "1-0",
+        "digest": "6ee5fcba3e87f150836edda5c9b2106814b0b6ff87913a5dbc3df2bd0844d574",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 106,
+        "flusso": 5,
+        "utc": "2026-12-30T10:23:59.893Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 199,
+        "flusso": 8,
+        "utc": "2026-12-30T10:24:01.049Z",
+        "result": "1-0",
+        "digest": "080c84b70e4af666b208d71f83314ebd0297717b21dc4d32ac1e67d0aa085771",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 203,
+        "flusso": 1,
+        "utc": "2026-12-30T10:24:08.092Z",
+        "result": "1-0",
+        "digest": "3904579c7bd3c79a65b70118958290582419870234ffd746a3ab440297549a7e",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 205,
+        "flusso": 2,
+        "utc": "2026-12-30T10:24:20.976Z",
+        "result": "0-1",
+        "digest": "7b44c65d053fec185e6405b2b768e1f2e9d821ea4d9a2ba35b4fe341401c0e93",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 209,
+        "flusso": 7,
+        "utc": "2026-12-30T10:24:21.536Z",
+        "result": "1-0",
+        "digest": "56a9534eea4b6c9821e297f702c2c6ad16812083919a04bff290d00469c961fc",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 204,
+        "flusso": 1,
+        "utc": "2026-12-30T10:24:23.294Z",
+        "result": "1-0",
+        "digest": "926f6edb6f360ac8e49ba22a50d6445a18767959012b0dfe2646d07164a2adc0",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 107,
+        "flusso": 1,
+        "utc": "2026-12-30T10:24:23.296Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 202,
+        "flusso": 6,
+        "utc": "2026-12-30T10:24:23.312Z",
+        "result": "1/2-1/2",
+        "digest": "d896baeba8842b479e925a066173c37f4f0feb808807fc305a07b70845428709",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 108,
+        "flusso": 6,
+        "utc": "2026-12-30T10:24:23.315Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 207,
+        "flusso": 3,
+        "utc": "2026-12-30T10:24:25.030Z",
+        "result": "0-1",
+        "digest": "47033cdb682d7fc6d2036e7cc9385d1fb77c8c935510a9b49ff0fe81d07cd84a",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 211,
+        "flusso": 5,
+        "utc": "2026-12-30T10:24:28.075Z",
+        "result": "1-0",
+        "digest": "f68ecd8950f829cc9fce345c2a8aef09f249abd6dada915f83d07974da43521e",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 206,
+        "flusso": 2,
+        "utc": "2026-12-30T10:24:32.829Z",
+        "result": "0-1",
+        "digest": "6507eb232cc2afc3692f0d912f5e38dd6c0a6bda5f8e880ad21964d8387e1213",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 109,
+        "flusso": 2,
+        "utc": "2026-12-30T10:24:32.832Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 213,
+        "flusso": 1,
+        "utc": "2026-12-30T10:24:34.016Z",
+        "result": "1-0",
+        "digest": "c1fa47fb209c2baf427fa19427675764e2c33bae72a0535c236dedcce5dec0f4",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 200,
+        "flusso": 8,
+        "utc": "2026-12-30T10:24:34.820Z",
+        "result": "0-1",
+        "digest": "d23b3ba4cb77b77553c5f1f700782674a18c027e131007934c29510d94dad523",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 110,
+        "flusso": 8,
+        "utc": "2026-12-30T10:24:34.823Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 215,
+        "flusso": 6,
+        "utc": "2026-12-30T10:24:37.271Z",
+        "result": "1-0",
+        "digest": "0dd15de625b8b87ab319d56172b36643e13381ae87f9d5cad8bc4345796f6033",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 210,
+        "flusso": 7,
+        "utc": "2026-12-30T10:24:43.106Z",
+        "result": "0-1",
+        "digest": "0fcda622319f2fb6a9323d3f01f5dd39c54871ea300c60e62d56c078afce24a1",
+        "prefisso": 98,
+        "llr": 1.9146779029777978,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 111,
+        "flusso": 7,
+        "utc": "2026-12-30T10:24:43.109Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 198,
+        "flusso": 4,
+        "utc": "2026-12-30T10:24:49.642Z",
+        "result": "0-1",
+        "digest": "a42fa8713eca4dc385b38cbf96e3412631d9b2d23d10cb7ace2eb86bd8f616d2",
+        "prefisso": 103,
+        "llr": 2.3906602221991875,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 112,
+        "flusso": 4,
+        "utc": "2026-12-30T10:24:49.645Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 217,
+        "flusso": 2,
+        "utc": "2026-12-30T10:24:50.068Z",
+        "result": "1-0",
+        "digest": "bc9460b213432b6a4fd1233c29cf3765a7a627708f556e90e5d2ba4399ea8f27",
+        "prefisso": 103,
+        "llr": 2.3906602221991875,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 208,
+        "flusso": 3,
+        "utc": "2026-12-30T10:24:51.821Z",
+        "result": "1-0",
+        "digest": "cbe6ca7e85a8cbe8037cf53bce4ef092a041020e8569d3c64bddceda0dc1ec0f",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 113,
+        "flusso": 3,
+        "utc": "2026-12-30T10:24:51.823Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 219,
+        "flusso": 8,
+        "utc": "2026-12-30T10:24:53.159Z",
+        "result": "1-0",
+        "digest": "345c64898481473920fbc1fdc082aab110b73f2ab71facce58d8c124d2205268",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 216,
+        "flusso": 6,
+        "utc": "2026-12-30T10:25:04.734Z",
+        "result": "0-1",
+        "digest": "1aaee5330aa648ff943366e1a7053a193724d253b414e9cd31efab5e1d71e3ba",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 114,
+        "flusso": 6,
+        "utc": "2026-12-30T10:25:04.737Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 214,
+        "flusso": 1,
+        "utc": "2026-12-30T10:25:06.223Z",
+        "result": "1-0",
+        "digest": "e01e90380e7501db401877e07a54eb8e4784cda60d55fc62cc531eb37e605f65",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 115,
+        "flusso": 1,
+        "utc": "2026-12-30T10:25:06.226Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 221,
+        "flusso": 7,
+        "utc": "2026-12-30T10:25:09.736Z",
+        "result": "1-0",
+        "digest": "5ca98444bb4ac1bccc8bc50ebd897a10d07f938b191f11fdd70eb6c57a24e618",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 218,
+        "flusso": 2,
+        "utc": "2026-12-30T10:25:20.442Z",
+        "result": "0-1",
+        "digest": "a8824fa04d9721e98e82b75377c36396644e4eff6d189ec66431aa354acb6b3e",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 116,
+        "flusso": 2,
+        "utc": "2026-12-30T10:25:20.445Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 220,
+        "flusso": 8,
+        "utc": "2026-12-30T10:25:20.787Z",
+        "result": "1-0",
+        "digest": "138efcf30a5fc0d589df625f5fad24a4b58dcf63aa2043f4ea616b6111d3889e",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 117,
+        "flusso": 8,
+        "utc": "2026-12-30T10:25:20.790Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 227,
+        "flusso": 6,
+        "utc": "2026-12-30T10:25:23.003Z",
+        "result": "1-0",
+        "digest": "637dae6541ea5be99d3193b1285a2604f33f073f7f43a4bb56e4dc385ac90543",
+        "prefisso": 105,
+        "llr": 2.2766676740472764,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 212,
+        "flusso": 5,
+        "utc": "2026-12-30T10:25:27.926Z",
+        "result": "1/2-1/2",
+        "digest": "21d5cf70ddba3e150130ed5ddf742999b839fe8f92e2606673e9bd50cfacdbf3",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 118,
+        "flusso": 5,
+        "utc": "2026-12-30T10:25:27.929Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 229,
+        "flusso": 1,
+        "utc": "2026-12-30T10:25:28.105Z",
+        "result": "1-0",
+        "digest": "49d9d386bc79d4b829b4ffac0edd642c48b71d6458c2259acab199597a0af418",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 225,
+        "flusso": 3,
+        "utc": "2026-12-30T10:25:37.170Z",
+        "result": "1/2-1/2",
+        "digest": "44101940b66e76620c8418e90d344d56e7dec4da894cf6a1513b5ed55e9fbc39",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 231,
+        "flusso": 2,
+        "utc": "2026-12-30T10:25:46.127Z",
+        "result": "1-0",
+        "digest": "06ad560f6af23173075628437812c2c6d791ccb4808ab78cd4cbb36f63a82a96",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 228,
+        "flusso": 6,
+        "utc": "2026-12-30T10:25:46.833Z",
+        "result": "1-0",
+        "digest": "bb0b216a472499842b9b8727019fbb550a0e0931635dc6e70ee4db5d588e000f",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 119,
+        "flusso": 6,
+        "utc": "2026-12-30T10:25:46.837Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 233,
+        "flusso": 8,
+        "utc": "2026-12-30T10:25:47.553Z",
+        "result": "1-0",
+        "digest": "e73013ed79ed390f0e6aa684cbe50150f2e0775470b4871d456ec9eab97679d2",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 235,
+        "flusso": 5,
+        "utc": "2026-12-30T10:25:49.083Z",
+        "result": "0-1",
+        "digest": "868f415800ca832d50cc1893d31138e352c308962e3007ef81dab48c5afae994",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 232,
+        "flusso": 2,
+        "utc": "2026-12-30T10:25:55.665Z",
+        "result": "0-1",
+        "digest": "0f054a2b7c66fd2e9ed3604ff48e75789151ad7edce3acd1a184c637473f9f70",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 120,
+        "flusso": 2,
+        "utc": "2026-12-30T10:25:55.668Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 223,
+        "flusso": 4,
+        "utc": "2026-12-30T10:25:57.655Z",
+        "result": "0-1",
+        "digest": "6eb98b634ff438a09fd26a9f94635f5d900ff457787a4ec819ba58c47031efed",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 236,
+        "flusso": 5,
+        "utc": "2026-12-30T10:26:01.520Z",
+        "result": "1-0",
+        "digest": "c2dc950e4141342362a13fa61369eac63211e6cff59e48db76ffad6fef5fd86d",
+        "prefisso": 110,
+        "llr": 2.817704799492312,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 121,
+        "flusso": 5,
+        "utc": "2026-12-30T10:26:01.523Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 222,
+        "flusso": 7,
+        "utc": "2026-12-30T10:26:03.698Z",
+        "result": "1/2-1/2",
+        "digest": "521006ec5d7586f669ca2a82089b4f6070c26915b66302b9516c76b2ae8cdfaa",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 122,
+        "flusso": 7,
+        "utc": "2026-12-30T10:26:03.702Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 230,
+        "flusso": 1,
+        "utc": "2026-12-30T10:26:04.377Z",
+        "result": "1-0",
+        "digest": "d096963ad5fc0f328969e5eff04d8edd466f2f9b1291976d774754f826546f0a",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 123,
+        "flusso": 1,
+        "utc": "2026-12-30T10:26:04.380Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 237,
+        "flusso": 6,
+        "utc": "2026-12-30T10:26:05.530Z",
+        "result": "0-1",
+        "digest": "6e38519d0e29183b480c364429111f9fa40442c421074ce615e65ad63f49dc1b",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 226,
+        "flusso": 3,
+        "utc": "2026-12-30T10:26:17.159Z",
+        "result": "0-1",
+        "digest": "569b645954eb01edeaf605ece7dae0bd632004615c459981acfa1d946b80f202",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 124,
+        "flusso": 3,
+        "utc": "2026-12-30T10:26:17.162Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 241,
+        "flusso": 5,
+        "utc": "2026-12-30T10:26:17.911Z",
+        "result": "1-0",
+        "digest": "f1bfff1803916525eed5189579d593f8067c069aa9d1a3109486c9b6cd48c4d3",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 234,
+        "flusso": 8,
+        "utc": "2026-12-30T10:26:18.329Z",
+        "result": "1-0",
+        "digest": "5c4e0c065a2113df6c1eef7bf9bd1ccea604ec2a1e3c95114afc0e2512c51fa1",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "assegna",
+        "coppia": 125,
+        "flusso": 8,
+        "utc": "2026-12-30T10:26:18.332Z"
+      },
+      {
+        "tipo": "conclusa",
+        "id": 245,
+        "flusso": 1,
+        "utc": "2026-12-30T10:26:20.540Z",
+        "result": "0-1",
+        "digest": "66628d068cd1e4a30f5eb27c4d33c87efb1c345bcb6a00868f81bb5ab2e13e61",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 239,
+        "flusso": 2,
+        "utc": "2026-12-30T10:26:28.251Z",
+        "result": "1-0",
+        "digest": "86a020e7dcfb542eef7c68741772e58a56ace72d930059e67d9a8169fe898144",
+        "prefisso": 111,
+        "llr": 2.933738589080925,
+        "stop": false
+      },
+      {
+        "tipo": "conclusa",
+        "id": 224,
+        "flusso": 4,
+        "utc": "2026-12-30T10:26:30.440Z",
+        "result": "1-0",
+        "digest": "e6ec890d705e7c9a2e7825f2150f52145fe8eb132a92bd1feb6bea5b946d467b",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 238,
+        "flusso": 6,
+        "utc": "2026-12-30T10:26:35.528Z",
+        "result": "1-0",
+        "digest": "e0cac3e68f5a66e4a45318caa39b8bc5b4e739f088496461c5517da2a1883667",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 247,
+        "flusso": 3,
+        "utc": "2026-12-30T10:26:36.684Z",
+        "result": "1-0",
+        "digest": "4bd39a613d6a432a86842c2cad13ab3c63bad720430bef4a5f219f70413960c5",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 249,
+        "flusso": 8,
+        "utc": "2026-12-30T10:26:40.263Z",
+        "result": "1-0",
+        "digest": "3496f42b5192439915b190c8cb3fc63040e4c4ff445b8e2fab73f23a6623015e",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 246,
+        "flusso": 1,
+        "utc": "2026-12-30T10:26:43.067Z",
+        "result": "0-1",
+        "digest": "a61c973fd456b424e25c6821ca9c36e659f453e38eb5b51b97379a6794605719",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 242,
+        "flusso": 5,
+        "utc": "2026-12-30T10:26:43.802Z",
+        "result": "0-1",
+        "digest": "e75345b55352debde2b0e69e7524958cefa81a56bac19c4e94745173709dede1",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 243,
+        "flusso": 7,
+        "utc": "2026-12-30T10:26:48.154Z",
+        "result": "1/2-1/2",
+        "digest": "9f38e159f641c01d368907000c527dfbeafd39c252371c01a3b108781ebeb982",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 248,
+        "flusso": 3,
+        "utc": "2026-12-30T10:26:50.762Z",
+        "result": "0-1",
+        "digest": "1910528cb748c0d6765fa50ea564c7d26d682d4ad3f83922d53821270c025241",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 240,
+        "flusso": 2,
+        "utc": "2026-12-30T10:26:51.575Z",
+        "result": "1-0",
+        "digest": "cbbf8e8cbbe12d46a9b9be24ff481c01014aa2f861e1aac7a2b082fe31377f4d",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 250,
+        "flusso": 8,
+        "utc": "2026-12-30T10:27:00.954Z",
+        "result": "0-1",
+        "digest": "a7820169de9e7b3f9fcabd7c4e5cf6a899f8354b965976b7fe4cf586b0add32d",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      },
+      {
+        "tipo": "conclusa",
+        "id": 244,
+        "flusso": 7,
+        "utc": "2026-12-30T10:27:24.540Z",
+        "result": "0-1",
+        "digest": "53e33541515c4d39c6281dc0be892327601d10e2deb07d20b58df8de59a6476b",
+        "prefisso": 116,
+        "llr": 2.9594811277688877,
+        "stop": true
+      }
+    ]
+  },
+  "processi": [
+    [
+      {
+        "S": {
+          "versione": "S",
+          "pid": 19700,
+          "avvioUTC": "2026-12-30T10:13:37.9389713Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 3368,
+          "avvioUTC": "2026-12-30T10:13:37.9448153Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 13472,
+          "avvioUTC": "2026-12-30T10:13:37.9502536Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 5168,
+          "avvioUTC": "2026-12-30T10:13:37.9566875Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 8976,
+          "avvioUTC": "2026-12-30T10:13:37.9637178Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 12484,
+          "avvioUTC": "2026-12-30T10:13:37.9725540Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 12984,
+          "avvioUTC": "2026-12-30T10:13:37.9822338Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 14436,
+          "avvioUTC": "2026-12-30T10:13:37.9927685Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 13612,
+          "avvioUTC": "2026-12-30T10:13:38.0041028Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 12852,
+          "avvioUTC": "2026-12-30T10:13:38.0162058Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 20244,
+          "avvioUTC": "2026-12-30T10:13:38.0283885Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 12936,
+          "avvioUTC": "2026-12-30T10:13:38.0392823Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 14940,
+          "avvioUTC": "2026-12-30T10:13:38.0499543Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 14796,
+          "avvioUTC": "2026-12-30T10:13:38.0613056Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      },
+      {
+        "S": {
+          "versione": "S",
+          "pid": 17912,
+          "avvioUTC": "2026-12-30T10:13:38.0714999Z",
+          "file": "S.exe",
+          "sha256": "b9fc12f37cdbe3392c579e6a9ebb936462d8a60b72508d91f892a9d90ddd314e",
+          "argomenti": [],
+          "pesi": null,
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        },
+        "C": {
+          "versione": "C",
+          "pid": 16664,
+          "avvioUTC": "2026-12-30T10:13:38.0831680Z",
+          "file": "C.exe",
+          "sha256": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+          "argomenti": [
+            "--weights",
+            "ricerca/runs/P03-01/C.pesi"
+          ],
+          "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+          "uci": "Ricerca 0.1",
+          "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+          "percorsoVerificato": true
+        }
+      }
+    ]
+  ],
+  "interruzioni": [],
+  "costoSHA256": "01c955e99475b3ba2f9b5471f9143d387a36e1efad722e09865368da34c61c8c",
+  "fine": "2026-12-30T10:27:24.554Z"
+}

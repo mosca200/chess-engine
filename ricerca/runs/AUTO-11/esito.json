@@ -1,0 +1,73 @@
+{
+  "impronta": "3eaa4a0b87b88985ace2f117b4ffae854d7372323ded48afbf8f57384652130e",
+  "completo": true,
+  "stato": "ciclo completo",
+  "generazioni": [
+    {
+      "generazione": 1,
+      "partite": 256,
+      "condivise": 256,
+      "vincitori": {
+        "E": "G13",
+        "R": "G13"
+      },
+      "turni": 25733,
+      "nodi": 6596111687,
+      "riusi": 10180,
+      "ricerche": 15553,
+      "nodiFisici": 4014830689,
+      "nsFisici": 4628702915600,
+      "nodiPerTurno": 256328.9040143007,
+      "anomalie": 0
+    },
+    {
+      "generazione": 2,
+      "partite": 576,
+      "condivise": 64,
+      "vincitori": {
+        "E": "E22",
+        "R": "R22"
+      },
+      "turni": 62464,
+      "nodi": 15978045867,
+      "riusi": 29122,
+      "ricerche": 33342,
+      "nodiFisici": 8569797432,
+      "nsFisici": 9935227488800,
+      "nodiPerTurno": 255796.072409708,
+      "anomalie": 0
+    },
+    {
+      "generazione": 3,
+      "partite": 640,
+      "condivise": 0,
+      "vincitori": {
+        "E": "E22",
+        "R": "R32"
+      },
+      "turni": 70983,
+      "nodi": 18215721969,
+      "riusi": 34478,
+      "ricerche": 36505,
+      "nodiFisici": 9456760834,
+      "nsFisici": 11092124315000,
+      "nodiPerTurno": 256620.90879506362,
+      "anomalie": 0
+    }
+  ],
+  "totali": {
+    "partite": 1472,
+    "condivise": 320,
+    "turni": 159180,
+    "nodi": 40789879523,
+    "riusi": 73780,
+    "ricerche": 85400,
+    "nodiFisici": 22041388955,
+    "anomalie": 0
+  },
+  "vincitori": {
+    "E": "E22",
+    "R": "R32"
+  },
+  "testFinale": false
+}

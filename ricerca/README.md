@@ -1,8 +1,191 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-11 · Evoluzione autonoma dell’allocatore
+
+[Rapporto](runs/AUTO-11/RAPPORTO.md) · [Finalisti](runs/AUTO-11/finalisti.json) · [Uso e interfaccia](runs/AUTO-11/INTERFACCIA.md) · [Piano e test](runs/AUTO-11/PIANO.md) · [Mutazioni](runs/AUTO-11/POLITICHE.md) · [Aperture](runs/AUTO-11/APERTURE.md) · [Selezione](runs/AUTO-11/SELEZIONE.md) · [Classifiche](runs/AUTO-11/DETTAGLIO.md) · [Archivio](runs/AUTO-11/VERIFICHE.md) · [Codice](auto11)
+
+Il componente genera, filtra e seleziona modelli ANDREA03. E muta il vincitore precedente e ha confermato [E22](runs/AUTO-11/modelli/E22.txt). R genera sempre dal modello iniziale e ha selezionato [R32](runs/AUTO-11/modelli/R32.txt). Entrambi rivalutano il proprio uscente da zero punti. Le 1.472 partite sono di sviluppo. Nessun test finale o promozione.
+
+Dalla radice del ramo `esperimenti/auto-11`, il primo comando ricostruisce il ciclo con Node 24 e chess.js del laboratorio senza eseguibili. Il secondo verifica il solo archivio con Node. Per cambiare modello iniziale e semi in un profilo separato usare la [configurazione](runs/AUTO-11/INTERFACCIA.md).
+
+```powershell
+node ricerca/auto11/avvia.mjs verifica
+node ricerca/runs/AUTO-11/riscontro.mjs
+```
+
+## AUTO-10 · Quanto valgono i segnali della ricerca in corso?
+
+[Rapporto](runs/AUTO-10/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-10/PIANO.md) · [Costruzione di B](runs/AUTO-10/STRATEGIE.md) · [Aperture](runs/AUTO-10/APERTURE.md) · [Misure](runs/AUTO-10/MISURE.md) · [Colori, famiglie e credito](runs/AUTO-10/DETTAGLIO.md) · [Costi, PGN e registri](runs/AUTO-10/VERIFICHE.md) · [Codice](auto10)
+
+A sceglie quanto calcolare dai segnali del turno corrente. B dispone dello stesso credito e usa segnali campionati da altre posizioni. Su 576 partite dirette A ottiene **299 punti (51,91%, intervallo descrittivo 49,31–54,43%)**. Entrambe le repliche di B rispettano le tolleranze di spesa. Contro C a quota fissa A ottiene il 52,26% e B il 52,95%. La flessibilità può essere utile. Il contributo dei segnali rimane incerto. C-PVS resta il riferimento.
+
+Dalla radice di `esperimenti/auto-10` si può ricalcolare l’archivio senza eseguibili. Il primo comando usa Node 24 e chess.js del laboratorio. I tre successivi richiedono solo Node.
+
+```powershell
+node ricerca/auto10/avvia.mjs verifica
+node ricerca/runs/AUTO-10/riscontro.mjs
+node ricerca/runs/AUTO-10/dettaglio.mjs
+node ricerca/runs/AUTO-10/grafici.mjs
+```
+
+## AUTO-09 · Verifica della regola R34 contro A, C e un controllo casuale
+
+[Rapporto](runs/AUTO-09/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-09/PIANO.md) · [Strategie](runs/AUTO-09/STRATEGIE.md) · [Aperture](runs/AUTO-09/APERTURE.md) · [Misure](runs/AUTO-09/MISURE.md) · [Famiglie e colori](runs/AUTO-09/DETTAGLIO.md) · [Tabella di M](runs/AUTO-09/CONTROLLO.md) · [Costi, PGN e registri](runs/AUTO-09/VERIFICHE.md) · [Codice](auto09)
+
+R34 usa l'allocatore A quando il contatore delle cinquanta mosse vale da zero a tre semimosse, C negli altri casi. In 288 partite per confronto ha ottenuto 133 punti contro A, 153 contro C e 133,5 contro M. Il controllo casuale M rispetta le tolleranze previste. Nessuna candidatura. Resta C con PVS.
+
+Dalla radice di `esperimenti/auto-09`, con Node 24 e chess.js del laboratorio, si può ricalcolare l'archivio senza motori. Per il secondo controllo e per le figure basta la libreria standard di Node.
+
+```powershell
+node ricerca/auto09/avvia.mjs verifica
+node ricerca/runs/AUTO-09/riscontro.mjs
+node ricerca/runs/AUTO-09/grafici.mjs
+```
+
+## AUTO-08 · Strategie selezionate con i punti delle partite
+
+[Rapporto](runs/AUTO-08/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-08/PIANO.md) · [Grammatica](runs/AUTO-08/ALBERI.md) · [Genealogia e comportamento](runs/AUTO-08/DETTAGLIO.md) · [Calendari](runs/AUTO-08/APERTURE.md) · [Turni e credito](runs/AUTO-08/TURNI.md) · [Costi, PGN e registri](runs/AUTO-08/VERIFICHE.md) · [Codice](auto08)
+
+Andrea seleziona per punti alberi che scelgono fra PVS fisso, SogliaConferma e PVS con allocatore. Nella prova separata la strategia evoluta E ha ottenuto 40,5/96 contro R, selezionata tra proposte nuove e il proprio genitore. Contro C ha ottenuto 48/96. Nessuna candidatura. Resta C con PVS.
+
+I [due alberi finali](runs/AUTO-08/finalisti.json) sono dati caricabili dall'interprete. Per ricalcolare la campagna dalla radice di `esperimenti/auto-08` servono Node 24 e chess.js del laboratorio. Il secondo comando usa solo la libreria standard di Node.
+
+```powershell
+node ricerca/auto08/avvia.mjs verifica
+node ricerca/runs/AUTO-08/riscontro.mjs
+```
+
+## AUTO-07 · Apprendere la preferenza fra due mosse
+
+[Rapporto](runs/AUTO-07/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-07/PIANO.md) · [Dati](runs/AUTO-07/DATI.md) · [Reti](runs/AUTO-07/RETI.md) · [Tabelle per famiglia](runs/AUTO-07/DETTAGLIO.md) · [Pesi, PGN e registri](runs/AUTO-07/VERIFICHE.md) · [Codice](auto07)
+
+P ha imparato il divario fra due figli e V i loro valori individuali. Nella prova primaria P ha ottenuto 42/96 contro C e 42,5/96 contro V. In nessuno dei tre semi ha superato entrambi gli avversari. Si conserva C con PVS.
+
+Per il ricalcolo offline dalla radice di `esperimenti/auto-07` servono Node 24 e chess.js del progetto. Il secondo controllo usa solo i moduli standard Node.
+
+```powershell
+node ricerca/auto07/avvia.mjs verifica
+node ricerca/runs/AUTO-07/riscontro.mjs
+```
+
+## AUTO-06 breve · Previsioni, mosse e scelta della ricerca
+
+[Rapporto](runs/AUTO-06/RAPPORTO.md) · [Piano e comando](runs/AUTO-06/PIANO.md) · [Diagnosi per ciclo](runs/AUTO-06/DETTAGLIO.md) · [Margine per famiglia](runs/AUTO-06/margine.json) · [Costi e verifiche](runs/AUTO-06/VERIFICHE.md) · [Codice](auto06)
+
+Nei sei controlli di AUTO-05 l'88,4% della riduzione dell'errore medio si ottiene senza cambiare la mossa. Il saldo dei cambi secondo C è +4 su 2.285 storie. Nello studio separato delle tre ricerche, il massimo retrospettivo supera SogliaConferma di 12 scelte nette su 5.920. La soglia di 60 ferma l'esperimento prima dell'addestramento. Resta il riferimento C con PVS.
+
+Per il ricalcolo offline dalla radice di `esperimenti/auto-06` si usano Node 24 e chess.js del progetto. Il secondo controllo richiede solo i moduli standard Node.
+
+```powershell
+node ricerca/auto06/avvia.mjs verifica
+node ricerca/runs/AUTO-06/riscontro.mjs
+```
+
+## AUTO-05 · Sei cicli con memoria cumulativa
+
+[Rapporto](runs/AUTO-05/RAPPORTO.md) · [Piano](runs/AUTO-05/PIANO.md) · [Genealogia](runs/AUTO-05/genealogia.json) · [48 proposte](runs/AUTO-05/DETTAGLIO.md) · [Finale in PGN](runs/AUTO-05/finale/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-05/comandi.md) · [Codice](auto05)
+
+Sul ramo `esperimenti/auto-05` Andrea ha accettato un aggiornamento per percorso. D51 ha ottenuto 49/100 contro C e 61,5/100 contro R24. È soddisfatto il criterio separato per il vantaggio su R in questa prova. D non raggiunge le soglie per la candidatura. Si conserva C con PVS e `--weights ricerca/runs/P03-01/C.pesi`.
+
+Per ricalcolare i risultati dalla radice con Node 24 e chess.js del progetto eseguire i comandi seguenti. Il secondo controlla i registri e i pesi con i soli moduli standard Node.
+
+```powershell
+node ricerca/auto05/avvia.mjs verifica
+node ricerca/runs/AUTO-05/riscontro.mjs
+```
+
+## AUTO-04 · Due generazioni autonome a quota fissa
+
+[Rapporto](runs/AUTO-04/RAPPORTO.md) · [Piano](runs/AUTO-04/PIANO.md) · [Genealogia](runs/AUTO-04/genealogia.json) · [Finale in PGN](runs/AUTO-04/finale/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-04/comandi.md) · [Codice](auto04)
+
+Il ciclo di `esperimenti/auto-04` si ferma dopo 768 partite. G2 ottiene 43,5/96 contro C e 44,5/96 contro G1. La media contro le proposte casuali selezionate nelle due generazioni è 47,14%. Nessuna promozione. Si conserva C con PVS e `--weights ricerca/runs/P03-01/C.pesi`. La politica A di AUTO-03 rimane archiviata separatamente.
+
+Per ricalcolare la consegna da registri e pesi, dalla radice con Node 24 e chess.js del progetto eseguire
+
+```powershell
+node ricerca/auto04/avvia.mjs verifica
+node ricerca/runs/AUTO-04/riscontro.mjs
+```
+
+## AUTO-03 · Come distribuire i nodi fra i turni
+
+[Rapporto](runs/AUTO-03/RAPPORTO.md) · [Piano](runs/AUTO-03/PIANO.md) · [Partite PGN](runs/AUTO-03/partite/partite.pgn.gz) · [Comandi e ripristino](runs/AUTO-03/comandi.md) · [Codice](auto03)
+
+Il ramo `esperimenti/auto-03` conserva A come candidato da confermare. Andrea ha ottenuto 53,5/96 contro C e 49/96 contro la regola di stabilità H. Entrambi gli intervalli al 95% includono il pareggio. Rimane in uso C con PVS e `--weights ricerca/runs/P03-01/C.pesi`. La politica sperimentale richiede il banco che conserva i saldi individuali.
+
+Per ricalcolare la campagna e controllare i registri senza eseguire i motori, dalla radice con Node 24 e chess.js del progetto eseguire
+
+```powershell
+node ricerca/auto03/avvia.mjs verifica
+node ricerca/runs/AUTO-03/riscontro.mjs
+```
+
+
+## AUTO-02 · Quale variante approfondire
+
+[Rapporto](runs/AUTO-02/RAPPORTO.md) · [Piano](runs/AUTO-02/PIANO.md) · [Comandi e ripristino](runs/AUTO-02/comandi.md) · [Codice](auto02)
+
+La campagna sul ramo `esperimenti/auto-02` si è conclusa al controllo preliminare. Sulle 2.960 decisioni di apprendimento la scelta a posteriori guadagna 0,270 scelte nette ogni 100 rispetto alla migliore priorità fissa. La soglia era 1. Resta in uso C con `--weights ricerca/runs/P03-01/C.pesi` e PVS. Nessun modello addestrato sui dati della campagna e nessuna partita della verifica finale avviata.
+
+Per ricalcolare il risultato dalla radice con Node 24 e chess.js del progetto bastano gli archivi del ramo.
+
+```powershell
+node ricerca/auto02/avvia.mjs verifica
+node ricerca/runs/AUTO-02/riscontro.mjs
+```
+
+
+## AUTO-01 · Due generazioni di autoapprendimento
+
+[Rapporto](runs/AUTO-01/RAPPORTO.md) · [Piano](runs/AUTO-01/PIANO.md) · [Comandi e ripresa](runs/AUTO-01/comandi.md) · [Laboratorio](auto01) · [Modelli e impronte](runs/AUTO-01/modelli.json)
+
+La campagna sul ramo `esperimenti/auto-01` è conclusa. G2 ha superato il 50% contro G1 ed è rimasta sotto il 50% contro C. G0 rimane disponibile. Per verificarla dalla radice dopo aver ripristinato chess.js con il lock del progetto, servono Node 24 e i file del ramo. Non occorrono motori, Python o GPU.
+
+```powershell
+node ricerca/auto01/avvia.mjs verifica
+node ricerca/runs/AUTO-01/riscontro.mjs
+```
+
+Il comando unico `node ricerca/auto01/avvia.mjs` effettua la campagna o la riprende dalla semimossa salvata. Sulla consegna conclusa mostra il verdetto. I modelli per il gioco sono autonomi da PyTorch. Dopo la compilazione, `ricerca\build\motore.exe --weights ricerca/runs/P03-01/C.pesi` ripristina C senza rete. L'opzione aggiuntiva `--net ricerca/runs/AUTO-01/G2/rete.bin` abilita G2 solo per quel processo. Si può indicare allo stesso modo la rete di G1 o R. Senza argomenti si torna ai pesi base. Nessun aggiornamento automatico delle installazioni personali.
+
+## Uso del motore
+
 [Stato](STATO.md) · [Rapporto architetturale R01](runs/20261224T104958708Z-R01/RAPPORTO.md) · [Risultati](runs/20261224T104958708Z-R01/finale/derivati/risultati.md) · [Quiescenza](runs/20261224T104958708Z-R01/finale/derivati/profilo.md)
 
 Per giocare su Windows x64 basta `ricerca/build/motore.exe`. Il programma legge e scrive righe UCI. Operano un solo thread di calcolo e una tabella delle trasposizioni (TT) da 120 MiB. AlphaBeta è la modalità iniziale, PVS il riferimento e SogliaConferma senza riuso il controllo sperimentale.
+
+## P03-01-SEL · Selezione indipendente dei pesi di Andrea
+
+[Rapporto](runs/P03-01-SEL/RAPPORTO.md) · [Piano](runs/P03-01-SEL/PIANO.md) · [Aperture](runs/P03-01-SEL/APERTURE.md) · [Costo](runs/P03-01-SEL/COSTO.md) · [Comandi e ripresa](runs/P03-01-SEL/comandi.md)
+
+Il ramo `esperimenti/p03-01-sel` conserva la stabile e il candidato del pilota con le rispettive impronte. Dalla radice con Node 24.19.0 e chess.js 1.4.0, `node ricerca/sel/avvia.mjs` avvia o riprende la sessione preparata al commit di congelamento. A consegna avvenuta legge il rapporto senza avviare altre ricerche.
+
+Per ricalcolare il primo attraversamento partendo dai PGN e poi controllare tutto l’archivio senza eseguibili, usare
+
+```powershell
+node ricerca/sel/avvia.mjs pgn
+node ricerca/sel/avvia.mjs verifica
+```
+
+Dopo la misura isolata del costo, la selezione usa otto flussi indipendenti a 262.144 nodi per mossa. Il banco prende le coppie in ordine di calendario e blocca nuove assegnazioni alla prima soglia sul prefisso completo. Ogni flusso termina la propria coppia. Le partite eccedenti restano archiviate e separate dalla decisione.
+
+Per riprodurre lo storico P03-01 usare il [checkout del pilota](https://github.com/mosca200/chess-engine/tree/591137377cafbe327f837578e6be278737a27a27). Il relativo manifesto include il mandato precedente.
+
+## P03-01 · Autoapprendimento a nodi fissi
+
+[Rapporto](runs/P03-01/RAPPORTO.md) · [Piano](runs/P03-01/PIANO.md) · [Metodo](runs/P03-01/APPRENDIMENTO.md) · [Comandi e verifica](runs/P03-01/comandi.md)
+
+Il ramo `esperimenti/p03-01` contiene una singola generazione. Dalla radice del progetto, per avviare o riprendere la sessione preparata, eseguire
+
+```powershell
+node ricerca/pilota/avvia.mjs
+```
+
+Con la sessione completa il comando visualizza il rapporto senza giocare. Per verificare l’archivio in un clone con chess.js 1.4.0, usare `node ricerca/pilota/avvia.mjs verifica`. Questa modalità non richiede binari. I registri contengono la storia UCI completa, compresa l’apertura. Le prove e il ricalcolo offline sono documentati in [offline.log](runs/P03-01/offline.log).
+
+Il pilota usa otto partite simultanee a 262.144 nodi per mossa. Le prime 480 partite tra copie della stabile alimentano l’addestratore. Dopo il congelamento dei pesi, 120 partite separate misurano la perdita di validazione. Le 400 della sfida mettono a confronto il candidato e la stabile su 200 aperture a colori scambiati. Il banco si ferma dopo questa generazione.
+
+Nel solo eseguibile sperimentale, il comando PowerShell `& .\ricerca\build\motore.exe --weights .\ricerca\runs\P03-01\C.pesi` carica i coefficienti appresi una volta all’avvio. Senza argomenti restano attivi quelli di base. La modalità separata `--features` legge FEN da standard input per verificare i punteggi usati nell’apprendimento. I profili di gioco e la stabile rimangono invariati.
 
 ## Compilare e verificare
 

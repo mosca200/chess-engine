@@ -1,0 +1,25 @@
+{
+  "id": "41/31",
+  "firma": "a68822305f9bf8cbd759ce43adeb2895ada0c25788e095083ceaa82033e4722c",
+  "prima": "30c3000083241ba47118e4fa79ba74f62b8930084555da7073358df41858dfbf",
+  "dopo": "74372695a1a6c4a888cb15441a39bc463ce279fbf38ef5bcf9f88ca2400680af",
+  "nodi": 262144,
+  "riuso": false,
+  "raw": {
+    "position": "position startpos moves d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 d1c2 b8c6 g1f3 e8g8 e2e3 b7b6 g2g3 a7a5 a2a3 b4d6 c3b5 h7h5 f1d3 a8a6 b5d6 c7d6 c4c5 a6a8 c5d6 f6e8 f3e5 c8b7 d3h7 g8h8",
+    "go": "go nodes 262144",
+    "timeoutMs": 120000,
+    "lines": [
+      "info depth 1 score cp 135 nodes 354 time 1 pv e5c6",
+      "info depth 2 score cp 135 nodes 502 time 1 pv e5c6",
+      "info depth 3 score cp 88 nodes 3418 time 3 pv h7e4",
+      "info depth 4 score cp 88 nodes 12068 time 9 pv h7e4",
+      "info depth 5 score cp 88 nodes 70414 time 40 pv h7e4",
+      "info depth 6 score cp 88 nodes 241290 time 155 pv h7e4",
+      "info string pvs interrupted probe",
+      "info string total nodes 262144 qnodes 200446 time 169 tthits 26975 ttbytes 125829120 peakbytes 130588672 mode PVS probes 1686 researches 20 evaluations 171064 decisions 6 open 0 questions 0 interrupted 0",
+      "bestmove h7e4"
+    ],
+    "ns": 169431200
+  }
+}
