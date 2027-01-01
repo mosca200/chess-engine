@@ -1,0 +1,3156 @@
+{
+  "riepilogo": {
+    "A": {
+      "n": 32,
+      "sequenzeIdentiche": 17,
+      "esitiUguali": 25,
+      "miglioriE": 2,
+      "peggioriE": 5,
+      "puntiE": 17,
+      "puntiR": 20,
+      "prime": {
+        "azione": 30,
+        "saldoDopo": 30,
+        "saldoPrima": 27,
+        "mossa": 15
+      },
+      "creditoUguale": {
+        "turni": 384,
+        "azioniDiverse": 30,
+        "mosseDiverse": 3
+      },
+      "creditoDiverso": {
+        "turni": 913,
+        "azioniDiverse": 175,
+        "mosseDiverse": 12
+      },
+      "pp": -9.375
+    },
+    "C": {
+      "n": 32,
+      "sequenzeIdentiche": 17,
+      "esitiUguali": 25,
+      "miglioriE": 3,
+      "peggioriE": 4,
+      "puntiE": 20,
+      "puntiR": 20,
+      "prime": {
+        "azione": 30,
+        "saldoDopo": 30,
+        "saldoPrima": 25,
+        "mossa": 15
+      },
+      "creditoUguale": {
+        "turni": 367,
+        "azioniDiverse": 30,
+        "mosseDiverse": 5
+      },
+      "creditoDiverso": {
+        "turni": 679,
+        "azioniDiverse": 112,
+        "mosseDiverse": 10
+      },
+      "pp": 0
+    },
+    "totale": {
+      "n": 64,
+      "sequenzeIdentiche": 34,
+      "esitiUguali": 50,
+      "miglioriE": 5,
+      "peggioriE": 9,
+      "puntiE": 37,
+      "puntiR": 40,
+      "prime": {
+        "azione": 60,
+        "saldoDopo": 60,
+        "saldoPrima": 52,
+        "mossa": 30
+      },
+      "creditoUguale": {
+        "turni": 751,
+        "azioniDiverse": 60,
+        "mosseDiverse": 8
+      },
+      "creditoDiverso": {
+        "turni": 1592,
+        "azioniDiverse": 287,
+        "mosseDiverse": 22
+      },
+      "pp": -4.6875
+    }
+  },
+  "dettagli": {
+    "A": [
+      {
+        "idE": 1,
+        "idR": 449,
+        "apertura": 1,
+        "famiglia": "nimzoindiandefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 3,
+            "ply": 15,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 3,
+            "ply": 15,
+            "E": 120846,
+            "R": 536115,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 4,
+            "ply": 17,
+            "E": 120846,
+            "R": 536115,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 3,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 41,
+          "azioniDiverse": 6,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 17,
+        "idR": 465,
+        "apertura": 1,
+        "famiglia": "nimzoindiandefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 5,
+            "ply": 20,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 5,
+            "ply": 20,
+            "E": 51466,
+            "R": 493977,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 6,
+            "ply": 22,
+            "E": 51466,
+            "R": 493977,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 5,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 39,
+          "azioniDiverse": 8,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 2,
+        "idR": 450,
+        "apertura": 2,
+        "famiglia": "ruylopez",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 6,
+            "ply": 23,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 6,
+            "ply": 23,
+            "E": 184217,
+            "R": 595627,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 7,
+            "ply": 25,
+            "E": 184217,
+            "R": 595627,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 6,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 18,
+        "idR": 466,
+        "apertura": 2,
+        "famiglia": "ruylopez",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": null,
+          "saldoDopo": null,
+          "saldoPrima": null,
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 15,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 3,
+        "idR": 451,
+        "apertura": 3,
+        "famiglia": "dutchdefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 14,
+            "ply": 41,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 14,
+            "ply": 41,
+            "E": 102504,
+            "R": 471070,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 15,
+            "ply": 43,
+            "E": 102504,
+            "R": 471070,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 14,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 34,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 19,
+        "idR": 467,
+        "apertura": 3,
+        "famiglia": "dutchdefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 18,
+            "ply": 50,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 18,
+            "ply": 50,
+            "E": 552601,
+            "R": 646075,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 19,
+            "ply": 52,
+            "E": 552601,
+            "R": 646075,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 42,
+            "ply": 98,
+            "E": "d1f3",
+            "R": "f8a8",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 18,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 24,
+          "azioniDiverse": 7,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 4,
+        "idR": 452,
+        "apertura": 4,
+        "famiglia": "siciliandefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 9,
+            "ply": 31,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 9,
+            "ply": 31,
+            "E": 115153,
+            "R": 515662,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 10,
+            "ply": 33,
+            "E": 115153,
+            "R": 515662,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 47,
+            "ply": 107,
+            "E": "c3d4",
+            "R": "b3c2",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 38,
+          "azioniDiverse": 4,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 20,
+        "idR": 468,
+        "apertura": 4,
+        "famiglia": "siciliandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 0
+        },
+        "scarto": 0.5,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 22,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 22,
+            "E": 412507,
+            "R": 607991,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 24,
+            "E": 412507,
+            "R": 607991,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 5,
+            "ply": 24,
+            "E": "d6e5",
+            "R": "c6c5",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 1,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 5,
+        "idR": 453,
+        "apertura": 5,
+        "famiglia": "kingsindiandefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 26,
+            "ply": 65,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 26,
+            "ply": 65,
+            "E": 435403,
+            "R": 494029,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 27,
+            "ply": 67,
+            "E": 435403,
+            "R": 494029,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 40,
+            "ply": 93,
+            "E": "g6g3",
+            "R": "a2g2",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 26,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 14,
+          "azioniDiverse": 3,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 21,
+        "idR": 469,
+        "apertura": 5,
+        "famiglia": "kingsindiandefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 8,
+            "ply": 30,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 8,
+            "ply": 30,
+            "E": 423002,
+            "R": 858598,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 9,
+            "ply": 32,
+            "E": 423002,
+            "R": 858598,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 8,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 39,
+          "azioniDiverse": 6,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 6,
+        "idR": 454,
+        "apertura": 6,
+        "famiglia": "carokanndefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 1
+        },
+        "scarto": -0.5,
+        "prime": {
+          "azione": {
+            "turno": 12,
+            "ply": 37,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 12,
+            "ply": 37,
+            "E": 409776,
+            "R": 735972,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 12,
+            "ply": 37,
+            "E": "b2b3",
+            "R": "c3b5",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 12,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 22,
+        "idR": 470,
+        "apertura": 6,
+        "famiglia": "carokanndefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0.5
+        },
+        "scarto": -0.5,
+        "prime": {
+          "azione": {
+            "turno": 27,
+            "ply": 66,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 27,
+            "ply": 66,
+            "E": 358732,
+            "R": 799248,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 28,
+            "ply": 68,
+            "E": 358732,
+            "R": 799248,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 67,
+            "ply": 146,
+            "E": "b3d1",
+            "R": "d5d8",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 27,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 40,
+          "azioniDiverse": 7,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 7,
+        "idR": 455,
+        "apertura": 7,
+        "famiglia": "scotchgame",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 1
+        },
+        "scarto": -1,
+        "prime": {
+          "azione": {
+            "turno": 8,
+            "ply": 29,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 8,
+            "ply": 29,
+            "E": 251703,
+            "R": 659983,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 8,
+            "ply": 29,
+            "E": "h2h4",
+            "R": "e1g1",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 8,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 23,
+        "idR": 471,
+        "apertura": 7,
+        "famiglia": "scotchgame",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 9,
+            "ply": 30,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 9,
+            "ply": 30,
+            "E": 239246,
+            "R": 636078,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 10,
+            "ply": 32,
+            "E": 239246,
+            "R": 636078,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 33,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 8,
+        "idR": 456,
+        "apertura": 8,
+        "famiglia": "queensgambit",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 17,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 17,
+            "E": 187249,
+            "R": 617290,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 19,
+            "E": 187249,
+            "R": 617290,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 76,
+            "ply": 161,
+            "E": "d4d3",
+            "R": "d4c4",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 72,
+          "azioniDiverse": 18,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 24,
+        "idR": 472,
+        "apertura": 8,
+        "famiglia": "queensgambit",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 18,
+            "ply": 46,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 18,
+            "ply": 46,
+            "E": 724862,
+            "R": 1050325,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 19,
+            "ply": 48,
+            "E": 724862,
+            "R": 1050325,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 26,
+            "ply": 62,
+            "E": "e8d8",
+            "R": "e8e7",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 18,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 8,
+          "azioniDiverse": 3,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 9,
+        "idR": 457,
+        "apertura": 9,
+        "famiglia": "siciliandefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 21,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 21,
+            "E": 11659,
+            "R": 439291,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 23,
+            "E": 11659,
+            "R": 439291,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 64,
+          "azioniDiverse": 10,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 25,
+        "idR": 473,
+        "apertura": 9,
+        "famiglia": "siciliandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 0.5
+        },
+        "scarto": 0.5,
+        "prime": {
+          "azione": {
+            "turno": 11,
+            "ply": 36,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 11,
+            "ply": 36,
+            "E": 317886,
+            "R": 698124,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 12,
+            "ply": 38,
+            "E": 317886,
+            "R": 698124,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 18,
+            "ply": 50,
+            "E": "f8g8",
+            "R": "f8f5",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 11,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 7,
+          "azioniDiverse": 2,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 10,
+        "idR": 458,
+        "apertura": 10,
+        "famiglia": "ruylopez",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": null,
+          "saldoDopo": null,
+          "saldoPrima": null,
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 33,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 26,
+        "idR": 474,
+        "apertura": 10,
+        "famiglia": "ruylopez",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 12,
+            "ply": 32,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 12,
+            "ply": 32,
+            "E": 354675,
+            "R": 766920,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 13,
+            "ply": 34,
+            "E": 354675,
+            "R": 766920,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 12,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 20,
+          "azioniDiverse": 2,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 11,
+        "idR": 459,
+        "apertura": 11,
+        "famiglia": "nimzoindiandefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 9,
+            "ply": 29,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 9,
+            "ply": 29,
+            "E": 29372,
+            "R": 440520,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 10,
+            "ply": 31,
+            "E": 29372,
+            "R": 440520,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 126,
+          "azioniDiverse": 38,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 27,
+        "idR": 475,
+        "apertura": 11,
+        "famiglia": "nimzoindiandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 28,
+            "ply": 66,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 28,
+            "ply": 66,
+            "E": 843242,
+            "R": 909787,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 29,
+            "ply": 68,
+            "E": 843242,
+            "R": 909787,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 78,
+            "ply": 166,
+            "E": "h1h3",
+            "R": "h1f1",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 28,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 50,
+          "azioniDiverse": 12,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 12,
+        "idR": 460,
+        "apertura": 12,
+        "famiglia": "carokanndefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 10,
+            "ply": 31,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 10,
+            "ply": 31,
+            "E": 457494,
+            "R": 844637,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 11,
+            "ply": 33,
+            "E": 457494,
+            "R": 844637,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 10,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 25,
+          "azioniDiverse": 4,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 28,
+        "idR": 476,
+        "apertura": 12,
+        "famiglia": "carokanndefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 13,
+            "ply": 38,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 13,
+            "ply": 38,
+            "E": 537566,
+            "R": 722011,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 14,
+            "ply": 40,
+            "E": 537566,
+            "R": 722011,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 13,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 76,
+          "azioniDiverse": 13,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 13,
+        "idR": 461,
+        "apertura": 13,
+        "famiglia": "queensgambit",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 7,
+            "ply": 21,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 7,
+            "ply": 21,
+            "E": 162719,
+            "R": 566538,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 8,
+            "ply": 23,
+            "E": 162719,
+            "R": 566538,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 7,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 55,
+          "azioniDiverse": 7,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 29,
+        "idR": 477,
+        "apertura": 13,
+        "famiglia": "queensgambit",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 18,
+            "ply": 44,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 18,
+            "ply": 44,
+            "E": 886874,
+            "R": 940732,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 19,
+            "ply": 46,
+            "E": 886874,
+            "R": 940732,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 43,
+            "ply": 94,
+            "E": "d5e4",
+            "R": "d4e6",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 18,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 25,
+          "azioniDiverse": 8,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 14,
+        "idR": 462,
+        "apertura": 14,
+        "famiglia": "dutchdefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 1
+        },
+        "scarto": -1,
+        "prime": {
+          "azione": {
+            "turno": 3,
+            "ply": 15,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 3,
+            "ply": 15,
+            "E": 311637,
+            "R": 505806,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 4,
+            "ply": 17,
+            "E": 311637,
+            "R": 505806,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 5,
+            "ply": 19,
+            "E": "f1b5",
+            "R": "c3b5",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 3,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 2,
+          "azioniDiverse": 2,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 30,
+        "idR": 478,
+        "apertura": 14,
+        "famiglia": "dutchdefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 13,
+            "ply": 34,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 13,
+            "ply": 34,
+            "E": 31221,
+            "R": 478954,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 14,
+            "ply": 36,
+            "E": 31221,
+            "R": 478954,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 13,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 26,
+          "azioniDiverse": 2,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 15,
+        "idR": 463,
+        "apertura": 15,
+        "famiglia": "kingsindiandefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 17,
+            "ply": 45,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 17,
+            "ply": 45,
+            "E": 338114,
+            "R": 531571,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 18,
+            "ply": 47,
+            "E": 338114,
+            "R": 531571,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 19,
+            "ply": 49,
+            "E": "f3g5",
+            "R": "f3d2",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 17,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 2,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 31,
+        "idR": 479,
+        "apertura": 15,
+        "famiglia": "kingsindiandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 1
+        },
+        "scarto": -1,
+        "prime": {
+          "azione": {
+            "turno": 5,
+            "ply": 20,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 5,
+            "ply": 20,
+            "E": 173426,
+            "R": 620674,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 5,
+            "ply": 20,
+            "E": "f7f6",
+            "R": "c7c5",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 5,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 16,
+        "idR": 464,
+        "apertura": 16,
+        "famiglia": "scotchgame",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 21,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 21,
+            "E": 371290,
+            "R": 549253,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 23,
+            "E": 371290,
+            "R": 549253,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 20,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 32,
+        "idR": 480,
+        "apertura": 16,
+        "famiglia": "scotchgame",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 11,
+            "ply": 34,
+            "E": 2,
+            "R": 1,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 11,
+            "ply": 34,
+            "E": 607894,
+            "R": 870038,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 12,
+            "ply": 36,
+            "E": 607894,
+            "R": 870038,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 11,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 23,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      }
+    ],
+    "C": [
+      {
+        "idE": 33,
+        "idR": 481,
+        "apertura": 1,
+        "famiglia": "nimzoindiandefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 3,
+            "ply": 15,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 3,
+            "ply": 15,
+            "E": 120846,
+            "R": 536115,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 4,
+            "ply": 17,
+            "E": 120846,
+            "R": 536115,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 3,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 41,
+          "azioniDiverse": 6,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 49,
+        "idR": 497,
+        "apertura": 1,
+        "famiglia": "nimzoindiandefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 5,
+            "ply": 20,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 5,
+            "ply": 20,
+            "E": 51466,
+            "R": 493977,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 6,
+            "ply": 22,
+            "E": 51466,
+            "R": 493977,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 5,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 39,
+          "azioniDiverse": 8,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 34,
+        "idR": 482,
+        "apertura": 2,
+        "famiglia": "ruylopez",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 6,
+            "ply": 23,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 6,
+            "ply": 23,
+            "E": 184217,
+            "R": 595627,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 7,
+            "ply": 25,
+            "E": 184217,
+            "R": 595627,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 6,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 50,
+        "idR": 498,
+        "apertura": 2,
+        "famiglia": "ruylopez",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": null,
+          "saldoDopo": null,
+          "saldoPrima": null,
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 15,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 35,
+        "idR": 483,
+        "apertura": 3,
+        "famiglia": "dutchdefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 14,
+            "ply": 41,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 14,
+            "ply": 41,
+            "E": 102504,
+            "R": 471070,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 15,
+            "ply": 43,
+            "E": 102504,
+            "R": 471070,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 14,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 28,
+          "azioniDiverse": 4,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 51,
+        "idR": 499,
+        "apertura": 3,
+        "famiglia": "dutchdefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 22,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 22,
+            "E": 368498,
+            "R": 564778,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 24,
+            "E": 368498,
+            "R": 564778,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 14,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 36,
+        "idR": 484,
+        "apertura": 4,
+        "famiglia": "siciliandefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 17,
+            "ply": 47,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 17,
+            "ply": 47,
+            "E": 197174,
+            "R": 629484,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 17,
+            "ply": 47,
+            "E": "h1h4",
+            "R": "h5g6",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 17,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 52,
+        "idR": 500,
+        "apertura": 4,
+        "famiglia": "siciliandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 0
+        },
+        "scarto": 0.5,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 22,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 22,
+            "E": 412507,
+            "R": 607991,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 24,
+            "E": 412507,
+            "R": 607991,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 5,
+            "ply": 24,
+            "E": "d6e5",
+            "R": "c6c5",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 1,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 37,
+        "idR": 485,
+        "apertura": 5,
+        "famiglia": "kingsindiandefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 25,
+            "ply": 63,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 25,
+            "ply": 63,
+            "E": 891592,
+            "R": 1244546,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 26,
+            "ply": 65,
+            "E": 891592,
+            "R": 1244546,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 25,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 34,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 53,
+        "idR": 501,
+        "apertura": 5,
+        "famiglia": "kingsindiandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 8,
+            "ply": 30,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 8,
+            "ply": 30,
+            "E": 423002,
+            "R": 858598,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 9,
+            "ply": 32,
+            "E": 423002,
+            "R": 858598,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 39,
+            "ply": 92,
+            "E": "e6e3",
+            "R": "e6e2",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 8,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 31,
+          "azioniDiverse": 6,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 38,
+        "idR": 486,
+        "apertura": 6,
+        "famiglia": "carokanndefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0.5
+        },
+        "scarto": -0.5,
+        "prime": {
+          "azione": {
+            "turno": 12,
+            "ply": 37,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 12,
+            "ply": 37,
+            "E": 409776,
+            "R": 735972,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 12,
+            "ply": 37,
+            "E": "b2b3",
+            "R": "c3b5",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 12,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 54,
+        "idR": 502,
+        "apertura": 6,
+        "famiglia": "carokanndefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 18,
+            "ply": 48,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 18,
+            "ply": 48,
+            "E": 593141,
+            "R": 677508,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 19,
+            "ply": 50,
+            "E": 593141,
+            "R": 677508,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 74,
+            "ply": 160,
+            "E": "g8h7",
+            "R": "f5f4",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 18,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 56,
+          "azioniDiverse": 7,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 39,
+        "idR": 487,
+        "apertura": 7,
+        "famiglia": "scotchgame",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0.5
+        },
+        "scarto": -0.5,
+        "prime": {
+          "azione": {
+            "turno": 8,
+            "ply": 29,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 8,
+            "ply": 29,
+            "E": 251703,
+            "R": 659983,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 8,
+            "ply": 29,
+            "E": "h2h4",
+            "R": "e1g1",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 8,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 55,
+        "idR": 503,
+        "apertura": 7,
+        "famiglia": "scotchgame",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 9,
+            "ply": 30,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 9,
+            "ply": 30,
+            "E": 239246,
+            "R": 673141,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 9,
+            "ply": 30,
+            "E": "f5d3",
+            "R": "a8b8",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 40,
+        "idR": 488,
+        "apertura": 8,
+        "famiglia": "queensgambit",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 17,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 17,
+            "E": 187249,
+            "R": 617290,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 19,
+            "E": 187249,
+            "R": 617290,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 67,
+          "azioniDiverse": 10,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 56,
+        "idR": 504,
+        "apertura": 8,
+        "famiglia": "queensgambit",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 18,
+            "ply": 46,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 18,
+            "ply": 46,
+            "E": 724862,
+            "R": 1050325,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 19,
+            "ply": 48,
+            "E": 724862,
+            "R": 1050325,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 26,
+            "ply": 62,
+            "E": "e8d8",
+            "R": "e8e7",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 18,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 8,
+          "azioniDiverse": 3,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 41,
+        "idR": 489,
+        "apertura": 9,
+        "famiglia": "siciliandefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 0.5
+        },
+        "scarto": 0.5,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 21,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 21,
+            "E": 11659,
+            "R": 439291,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 23,
+            "E": 11659,
+            "R": 439291,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 40,
+            "ply": 93,
+            "E": "b4c4",
+            "R": "b4a3",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 36,
+          "azioniDiverse": 5,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 57,
+        "idR": 505,
+        "apertura": 9,
+        "famiglia": "siciliandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 0
+        },
+        "scarto": 1,
+        "prime": {
+          "azione": {
+            "turno": 11,
+            "ply": 36,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 11,
+            "ply": 36,
+            "E": 317886,
+            "R": 698124,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 12,
+            "ply": 38,
+            "E": 317886,
+            "R": 698124,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 18,
+            "ply": 50,
+            "E": "f8g8",
+            "R": "f8f5",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 11,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 7,
+          "azioniDiverse": 2,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 42,
+        "idR": 490,
+        "apertura": 10,
+        "famiglia": "ruylopez",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 38,
+            "ply": 83,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 38,
+            "ply": 83,
+            "E": 355096,
+            "R": 699284,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 39,
+            "ply": 85,
+            "E": 355096,
+            "R": 699284,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 38,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 9,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 58,
+        "idR": 506,
+        "apertura": 10,
+        "famiglia": "ruylopez",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 12,
+            "ply": 32,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 12,
+            "ply": 32,
+            "E": 354675,
+            "R": 766920,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 13,
+            "ply": 34,
+            "E": 354675,
+            "R": 766920,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 12,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 20,
+          "azioniDiverse": 2,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 43,
+        "idR": 491,
+        "apertura": 11,
+        "famiglia": "nimzoindiandefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 9,
+            "ply": 29,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 9,
+            "ply": 29,
+            "E": 29372,
+            "R": 440520,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 10,
+            "ply": 31,
+            "E": 29372,
+            "R": 440520,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 9,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 24,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 59,
+        "idR": 507,
+        "apertura": 11,
+        "famiglia": "nimzoindiandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 11,
+            "ply": 32,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 11,
+            "ply": 32,
+            "E": 603192,
+            "R": 992238,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 12,
+            "ply": 34,
+            "E": 603192,
+            "R": 992238,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 21,
+            "ply": 52,
+            "E": "h7h6",
+            "R": "d7d6",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 11,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 10,
+          "azioniDiverse": 2,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 44,
+        "idR": 492,
+        "apertura": 12,
+        "famiglia": "carokanndefense",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 10,
+            "ply": 31,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 10,
+            "ply": 31,
+            "E": 457494,
+            "R": 844637,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 11,
+            "ply": 33,
+            "E": 457494,
+            "R": 844637,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 10,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 35,
+          "azioniDiverse": 3,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 60,
+        "idR": 508,
+        "apertura": 12,
+        "famiglia": "carokanndefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 16,
+            "ply": 44,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 16,
+            "ply": 44,
+            "E": 419899,
+            "R": 807561,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 17,
+            "ply": 46,
+            "E": 419899,
+            "R": 807561,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 16,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 51,
+          "azioniDiverse": 13,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 45,
+        "idR": 493,
+        "apertura": 13,
+        "famiglia": "queensgambit",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 7,
+            "ply": 21,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 7,
+            "ply": 21,
+            "E": 162719,
+            "R": 566538,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 8,
+            "ply": 23,
+            "E": 162719,
+            "R": 566538,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 60,
+            "ply": 127,
+            "E": "f4e6",
+            "R": "f4d3",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 7,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 53,
+          "azioniDiverse": 11,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 61,
+        "idR": 509,
+        "apertura": 13,
+        "famiglia": "queensgambit",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 18,
+            "ply": 44,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 18,
+            "ply": 44,
+            "E": 886874,
+            "R": 940732,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 19,
+            "ply": 46,
+            "E": 886874,
+            "R": 940732,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 18,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 29,
+          "azioniDiverse": 10,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 46,
+        "idR": 494,
+        "apertura": 14,
+        "famiglia": "dutchdefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 0.5,
+          "R": 1
+        },
+        "scarto": -0.5,
+        "prime": {
+          "azione": {
+            "turno": 3,
+            "ply": 15,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 3,
+            "ply": 15,
+            "E": 311637,
+            "R": 505806,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 4,
+            "ply": 17,
+            "E": 311637,
+            "R": 505806,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 8,
+            "ply": 25,
+            "E": "c2c4",
+            "R": "d1d2",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 3,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 5,
+          "azioniDiverse": 3,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 62,
+        "idR": 510,
+        "apertura": 14,
+        "famiglia": "dutchdefense",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": null,
+          "saldoDopo": null,
+          "saldoPrima": null,
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 25,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 47,
+        "idR": 495,
+        "apertura": 15,
+        "famiglia": "kingsindiandefense",
+        "colore": "bianco",
+        "uguali": false,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 13,
+            "ply": 37,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 13,
+            "ply": 37,
+            "E": 550883,
+            "R": 614603,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 14,
+            "ply": 39,
+            "E": 550883,
+            "R": 614603,
+            "stessoCredito": false
+          },
+          "mossa": {
+            "turno": 30,
+            "ply": 71,
+            "E": "f1e2",
+            "R": "f1e1",
+            "stessoCredito": false
+          }
+        },
+        "creditoUguale": {
+          "turni": 13,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 17,
+          "azioniDiverse": 2,
+          "mosseDiverse": 1
+        }
+      },
+      {
+        "idE": 63,
+        "idR": 511,
+        "apertura": 15,
+        "famiglia": "kingsindiandefense",
+        "colore": "nero",
+        "uguali": false,
+        "punti": {
+          "E": 0,
+          "R": 0.5
+        },
+        "scarto": -0.5,
+        "prime": {
+          "azione": {
+            "turno": 5,
+            "ply": 20,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 5,
+            "ply": 20,
+            "E": 173426,
+            "R": 620674,
+            "stessoCredito": true
+          },
+          "saldoPrima": null,
+          "mossa": {
+            "turno": 5,
+            "ply": 20,
+            "E": "f7f6",
+            "R": "c7c5",
+            "stessoCredito": true
+          }
+        },
+        "creditoUguale": {
+          "turni": 5,
+          "azioniDiverse": 1,
+          "mosseDiverse": 1
+        },
+        "creditoDiverso": {
+          "turni": 0,
+          "azioniDiverse": 0,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 48,
+        "idR": 496,
+        "apertura": 16,
+        "famiglia": "scotchgame",
+        "colore": "bianco",
+        "uguali": true,
+        "punti": {
+          "E": 1,
+          "R": 1
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 4,
+            "ply": 21,
+            "E": 1,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 4,
+            "ply": 21,
+            "E": 371290,
+            "R": 549253,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 5,
+            "ply": 23,
+            "E": 371290,
+            "R": 549253,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 4,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 20,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        }
+      },
+      {
+        "idE": 64,
+        "idR": 512,
+        "apertura": 16,
+        "famiglia": "scotchgame",
+        "colore": "nero",
+        "uguali": true,
+        "punti": {
+          "E": 0.5,
+          "R": 0.5
+        },
+        "scarto": 0,
+        "prime": {
+          "azione": {
+            "turno": 11,
+            "ply": 34,
+            "E": 2,
+            "R": 0,
+            "stessoCredito": true
+          },
+          "saldoDopo": {
+            "turno": 11,
+            "ply": 34,
+            "E": 7321,
+            "R": 419914,
+            "stessoCredito": true
+          },
+          "saldoPrima": {
+            "turno": 12,
+            "ply": 36,
+            "E": 7321,
+            "R": 419914,
+            "stessoCredito": false
+          },
+          "mossa": null
+        },
+        "creditoUguale": {
+          "turni": 11,
+          "azioniDiverse": 1,
+          "mosseDiverse": 0
+        },
+        "creditoDiverso": {
+          "turni": 35,
+          "azioniDiverse": 2,
+          "mosseDiverse": 0
+        }
+      }
+    ]
+  }
+}
