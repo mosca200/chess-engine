@@ -1,0 +1,222 @@
+{
+  "schema": "andrea.auto13.addestramento",
+  "versione": 1,
+  "fase": "iniziale",
+  "piano": {
+    "schema": "andrea.auto13.rete",
+    "versione": 1,
+    "dimensioni": [
+      782,
+      32,
+      3
+    ],
+    "classi": [
+      "W",
+      "D",
+      "L"
+    ],
+    "attivazione": "ReLU",
+    "perdita": "entropia incrociata in nat",
+    "peso": "inverso delle righe di partita, media unitaria per fonte",
+    "ottimizzatore": "AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "decadimento": 0.01,
+    "lotto": 4096,
+    "lr": 0.003,
+    "epoche": 6,
+    "selezione": "prima epoca a minima perdita di validazione",
+    "semi": {
+      "N0": 23011,
+      "L": 23012,
+      "ordine": 23031,
+      "umani": 23051,
+      "esperienza": 23052
+    },
+    "passi": 128,
+    "propri": 512,
+    "lrAggiornamento": 0.00035,
+    "fasce": 10,
+    "dispositivo": "cuda:0",
+    "deterministico": true,
+    "tf32": false
+  },
+  "ambiente": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 3090"
+  },
+  "train": {
+    "sha256": "a6c87c1bb54925198324c8cd6a029a71a139c21a86501e09aaef375a65d5739b",
+    "righe": 7125737,
+    "partite": 881072,
+    "etichette": [
+      3327686,
+      512246,
+      3285805
+    ]
+  },
+  "val": {
+    "sha256": "7e6ee93961b7e169d9d7f00cfe094c42fc9cb9edde69dec9ea774ac33560acc1",
+    "righe": 350587,
+    "partite": 48851,
+    "etichette": [
+      162394,
+      26801,
+      161392
+    ]
+  },
+  "modelli": {
+    "N0": {
+      "partenza": "f0c2e76063a09a3585298f26741905141267e4c20b721df57bb2994e14c48991",
+      "sha256": "5fc085391ee81bcc6e5cbd4f2f185b9e5b66e171e5bfa1a593d0c5cf2db229ba",
+      "epoca": 6,
+      "perditaVal": 0.687325713605043,
+      "lotti": 10440,
+      "righe": 42754422,
+      "cronologia": [
+        {
+          "epoca": 1,
+          "perditaVal": 0.69786409783423,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "879ccb24135db05f56a7ea8762b57941523d4520537fffa6bd77a472b3e41eab",
+          "seme": 23032,
+          "sha256Ordine": "35b61c1d5e3e8d70ce2e093e5f530f119a211b1f7132b874e6032fabe61b2478",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 2,
+          "perditaVal": 0.6935756632496756,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "be3a7b9ea83aecf099c0cb5b1a88d6368f5b3a7465a74f4098abf1a86135c6bf",
+          "seme": 23033,
+          "sha256Ordine": "f2dba554e0db8de0a9c7b0a1f0e031ec990e803856d29a348bea4f75612ee8cb",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 3,
+          "perditaVal": 0.691240078804294,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "798e01a33d7076860c43552d7c33ba5d4bb1e54035e754c1f092bc864bbc0722",
+          "seme": 23034,
+          "sha256Ordine": "9b5ed54e6b1bcc3104e0d73f10d2f8309081946307f261f11a0ab4b422a45518",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 4,
+          "perditaVal": 0.6895213585128285,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "80395fb62f8eb75881829692e0cf462482f96c9f86ba84ba929f1b46ba33b1af",
+          "seme": 23035,
+          "sha256Ordine": "17225d4291a1a9f95a285845a777420bbd7f34f71f10e72d8a333523f58eaa74",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 5,
+          "perditaVal": 0.688708725101141,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "9db0a93569d0cfa2eb4a27f934f451f4c24f409daec22c954f761abeca953ef2",
+          "seme": 23036,
+          "sha256Ordine": "00185717055b9364a15b36f9c11f7f95c391ca0ca84687cd36da033ffdd67b5a",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 6,
+          "perditaVal": 0.687325713605043,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "5fc085391ee81bcc6e5cbd4f2f185b9e5b66e171e5bfa1a593d0c5cf2db229ba",
+          "seme": 23037,
+          "sha256Ordine": "e39fe1c1b65ff5966cdbde7817aa5b98bd417eb9ca7ca4dab6886833d56c8490",
+          "righeDistinte": 7125737
+        }
+      ]
+    },
+    "L": {
+      "partenza": "db7e498cfb8d72252d3fac83329b76cae981a0d035ab4785313c3daa021b0c2f",
+      "sha256": "0b9e5b139f75622c3998150fd1622eb08e6c552c1901f8f094def07d3ea1f21b",
+      "epoca": 5,
+      "perditaVal": 0.7106515758578453,
+      "lotti": 10440,
+      "righe": 42754422,
+      "cronologia": [
+        {
+          "epoca": 1,
+          "perditaVal": 0.7214298139541843,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "0825f542bdee66ef37ab339faf7c0d6ca0a5ed76af8d96a5fe46fb204f59a399",
+          "seme": 23032,
+          "sha256Ordine": "35b61c1d5e3e8d70ce2e093e5f530f119a211b1f7132b874e6032fabe61b2478",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 2,
+          "perditaVal": 0.7135375067371713,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "f8b02b6dec3581cf7801b9faa60e127e158a5f638f4066a71f16f5c43e100533",
+          "seme": 23033,
+          "sha256Ordine": "f2dba554e0db8de0a9c7b0a1f0e031ec990e803856d29a348bea4f75612ee8cb",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 3,
+          "perditaVal": 0.7116756180792461,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "0c8e865ea55ff90bfd4d15298754e532301f0515ab1f4c52d8ad1c0af01477cf",
+          "seme": 23034,
+          "sha256Ordine": "9b5ed54e6b1bcc3104e0d73f10d2f8309081946307f261f11a0ab4b422a45518",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 4,
+          "perditaVal": 0.711053342194327,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "caea19cbd66aa207765c2b6efdb983397e292bda0c403564a52db414a18d7880",
+          "seme": 23035,
+          "sha256Ordine": "17225d4291a1a9f95a285845a777420bbd7f34f71f10e72d8a333523f58eaa74",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 5,
+          "perditaVal": 0.7106515758578453,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "0b9e5b139f75622c3998150fd1622eb08e6c552c1901f8f094def07d3ea1f21b",
+          "seme": 23036,
+          "sha256Ordine": "00185717055b9364a15b36f9c11f7f95c391ca0ca84687cd36da033ffdd67b5a",
+          "righeDistinte": 7125737
+        },
+        {
+          "epoca": 6,
+          "perditaVal": 0.7106591160897143,
+          "righe": 7125737,
+          "lotti": 1740,
+          "sha256": "2a183cbbd109d893296c921944e3c397792d6aace6d1234de80bdc014c4a9422",
+          "seme": 23037,
+          "sha256Ordine": "e39fe1c1b65ff5966cdbde7817aa5b98bd417eb9ca7ca4dab6886833d56c8490",
+          "righeDistinte": 7125737
+        }
+      ]
+    }
+  },
+  "frequenze": [
+    0.47763292897726195,
+    0.044656963335451445,
+    0.4777101076869279
+  ],
+  "origine": "casuale"
+}
