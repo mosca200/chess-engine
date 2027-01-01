@@ -1,0 +1,56 @@
+{
+  "partite": 96,
+  "orbiteUmane": 6928940,
+  "orbiteAutonome": 10645,
+  "self": {
+    "partite": 96,
+    "righe": 11492,
+    "orbite": 10645,
+    "WDL": [
+      3936,
+      3648,
+      3908
+    ]
+  },
+  "esclusiPerProtezione": 0,
+  "esclusiPerValidazione": 8,
+  "esclusiPerTest": 8,
+  "libro": {
+    "righe": 1100,
+    "protette": 0,
+    "train": 865,
+    "val": 24,
+    "test": 187,
+    "self": 0
+  },
+  "radice": {
+    "righe": 96,
+    "protette": 0,
+    "train": 58,
+    "val": 0,
+    "test": 0,
+    "self": 0
+  },
+  "seguito": {
+    "righe": 11412,
+    "protette": 0,
+    "train": 191,
+    "val": 8,
+    "test": 8,
+    "self": 0
+  },
+  "fine": {
+    "righe": 96,
+    "protette": 0,
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "self": 0
+  },
+  "esiti": {
+    "1-0": 40,
+    "1/2-1/2": 23,
+    "0-1": 33
+  },
+  "sha256": "3d2a9dbad96d5524bb95e9e1e4395b1346fcc24e5916db5d23b5d332a74cbdf8"
+}
