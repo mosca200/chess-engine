@@ -1,0 +1,98 @@
+{
+  "contesto": {
+    "impronta": "3eaa4a0b87b88985ace2f117b4ffae854d7372323ded48afbf8f57384652130e",
+    "calendario": "3ed20a0cff6185db507aab90cac2608192e84c65eb6d29b81943ec14738f0dc0",
+    "numero": 256,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "collaudo": false,
+    "eseguibili": {
+      "A": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "G11": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "G12": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "G13": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "G14": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": {
+      "A": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+      "C": null,
+      "G11": "70d98a17a54f5149f8a16489682a25d9affca36d0ab7ade5eb8df3d68e56c4d4",
+      "G12": "ecce2f3564055892b3d5c2273e00d07dd990c01e0b91fd567f7e22b46d1fea75",
+      "G13": "de77900d35f913ee8ddbda0f39183ac03c75b0528d3d994e6de6bb15709df3b7",
+      "G14": "26df3a641e16538ada251b04dfb1b204a2f9e8cbfed80dfa3828d44fdc533e0d"
+    },
+    "strategie": {
+      "G11": {
+        "sha256": "70d98a17a54f5149f8a16489682a25d9affca36d0ab7ade5eb8df3d68e56c4d4",
+        "firma": "28224c96f8f4d1d172a2153cd1cf180c36e2d22a8fd0df3dc2cebe9cf3697e47"
+      },
+      "G12": {
+        "sha256": "ecce2f3564055892b3d5c2273e00d07dd990c01e0b91fd567f7e22b46d1fea75",
+        "firma": "b24f06d663c2fbfa9268855f53fd0c50d46da3b17391daf5e590fa9e24987c0a"
+      },
+      "G13": {
+        "sha256": "de77900d35f913ee8ddbda0f39183ac03c75b0528d3d994e6de6bb15709df3b7",
+        "firma": "4236d766b6489036d33c7ba6f4c391154075468fa019bee9bd8d4e489dfc27c7"
+      },
+      "G14": {
+        "sha256": "26df3a641e16538ada251b04dfb1b204a2f9e8cbfed80dfa3828d44fdc533e0d",
+        "firma": "ad01a6ee37f78cbba2d24b2ec5193ff1297b5950f9bd3ec771483036745244f7"
+      },
+      "A": {
+        "sha256": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+        "firma": "df83f71ce20ee48b27556666ffbf3f18a1ad4bb4681952de15a6be49bbc45680"
+      },
+      "C": {
+        "sha256": null
+      }
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 244,
+  "riusi": 10180,
+  "ricerche": 15553,
+  "partite": 256,
+  "turni": 25733,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "A / G11": 32,
+    "C / G11": 32,
+    "A / G12": 32,
+    "C / G12": 32,
+    "A / G13": 32,
+    "C / G13": 32,
+    "A / G14": 32,
+    "C / G14": 32
+  },
+  "nsDodici": 191220441200,
+  "nsFinestra": 428682232900,
+  "finestreNulle": 2,
+  "intervalloFineInizioNs": {
+    "osservazioni": 244,
+    "mediana": 35770100,
+    "massimo": 73901200
+  }
+}
