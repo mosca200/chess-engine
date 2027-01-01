@@ -1,0 +1,1525 @@
+{
+  "schema": "andrea.auto13.previsione",
+  "versione": 1,
+  "test": {
+    "sha256": "aabf9c3d92f7197c409d0a65bbd3b4bc7c03472e48a62f0b56a8719ce04832eb",
+    "righe": 356658,
+    "partite": 49314,
+    "etichette": [
+      166128,
+      26630,
+      163900
+    ]
+  },
+  "modelli": {
+    "base": {
+      "perdita": 0.846673246237853,
+      "brier": 0.5423994158690543,
+      "accuratezza": 0.47736950967270975,
+      "ece": 0.0003405980139083742,
+      "eceClasse": [
+        0.0005067579103889887,
+        0.0008473559248452814,
+        0.0003405980139083742
+      ],
+      "fasce": [
+        {
+          "fascia": 0,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 1,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 2,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 3,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 4,
+          "righe": 356658,
+          "frazione": 1.0,
+          "stimata": 0.4777101076858362,
+          "osservata": 0.4773695096719284
+        },
+        {
+          "fascia": 5,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 6,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 7,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 8,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 9,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        }
+      ],
+      "fasceClasse": {
+        "W": [
+          {
+            "fascia": 0,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 1,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 2,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 3,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 4,
+            "righe": 356658,
+            "frazione": 1.0,
+            "stimata": 0.47763292897665754,
+            "osservata": 0.47712617106626937
+          },
+          {
+            "fascia": 5,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 6,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 7,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 8,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 9,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          }
+        ],
+        "D": [
+          {
+            "fascia": 0,
+            "righe": 356658,
+            "frazione": 1.0,
+            "stimata": 0.04465696333532321,
+            "osservata": 0.04550431926016709
+          },
+          {
+            "fascia": 1,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 2,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 3,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 4,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 5,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 6,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 7,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 8,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 9,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          }
+        ],
+        "L": [
+          {
+            "fascia": 0,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 1,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 2,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 3,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 4,
+            "righe": 356658,
+            "frazione": 1.0,
+            "stimata": 0.4777101076858362,
+            "osservata": 0.4773695096719284
+          },
+          {
+            "fascia": 5,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 6,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 7,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 8,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 9,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          }
+        ]
+      }
+    },
+    "L": {
+      "sha256": "0b9e5b139f75622c3998150fd1622eb08e6c552c1901f8f094def07d3ea1f21b",
+      "perdita": 0.7100946912149497,
+      "brier": 0.4390720926878151,
+      "accuratezza": 0.6539627315086237,
+      "ece": 0.01295734265538757,
+      "eceClasse": [
+        0.011956590202525442,
+        0.0020015023323144998,
+        0.013917999575906465
+      ],
+      "fasce": [
+        {
+          "fascia": 0,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 1,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 2,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 3,
+          "righe": 2019,
+          "frazione": 0.0029292908675271167,
+          "stimata": 0.3792975605399126,
+          "osservata": 0.3495998899069908
+        },
+        {
+          "fascia": 4,
+          "righe": 43922,
+          "frazione": 0.11743183301382557,
+          "stimata": 0.4839805472093272,
+          "osservata": 0.4870094631289279
+        },
+        {
+          "fascia": 5,
+          "righe": 122573,
+          "frazione": 0.3663925890350436,
+          "stimata": 0.5466276559339585,
+          "osservata": 0.5554059866000672
+        },
+        {
+          "fascia": 6,
+          "righe": 77132,
+          "frazione": 0.22051678803649996,
+          "stimata": 0.6451940195721032,
+          "osservata": 0.6643153397507204
+        },
+        {
+          "fascia": 7,
+          "righe": 48435,
+          "frazione": 0.13079216625928072,
+          "stimata": 0.7464744392631112,
+          "osservata": 0.7673426007569824
+        },
+        {
+          "fascia": 8,
+          "righe": 35296,
+          "frazione": 0.09184758932461348,
+          "stimata": 0.8479235674287741,
+          "osservata": 0.8672110617343385
+        },
+        {
+          "fascia": 9,
+          "righe": 27281,
+          "frazione": 0.07008974346320958,
+          "stimata": 0.9463030503746609,
+          "osservata": 0.9380155456677713
+        }
+      ],
+      "fasceClasse": {
+        "W": [
+          {
+            "fascia": 0,
+            "righe": 23882,
+            "frazione": 0.05660679614311683,
+            "stimata": 0.04677329283043243,
+            "osservata": 0.05345989922813681
+          },
+          {
+            "fascia": 1,
+            "righe": 23532,
+            "frazione": 0.05883393894976464,
+            "stimata": 0.15211487882342464,
+            "osservata": 0.14704845029117894
+          },
+          {
+            "fascia": 2,
+            "righe": 31558,
+            "frazione": 0.08375752106042701,
+            "stimata": 0.2535332455150567,
+            "osservata": 0.2464467625989621
+          },
+          {
+            "fascia": 3,
+            "righe": 47798,
+            "frazione": 0.1357902456138092,
+            "stimata": 0.3541905432950403,
+            "osservata": 0.3382952984536898
+          },
+          {
+            "fascia": 4,
+            "righe": 74486,
+            "frazione": 0.22953604299322167,
+            "stimata": 0.4564020277133883,
+            "osservata": 0.44969852703031743
+          },
+          {
+            "fascia": 5,
+            "righe": 62070,
+            "frazione": 0.18373021351103833,
+            "stimata": 0.5469379880054591,
+            "osservata": 0.5500754943483847
+          },
+          {
+            "fascia": 6,
+            "righe": 38849,
+            "frazione": 0.10979642990899427,
+            "stimata": 0.6448596766312572,
+            "osservata": 0.6651531595270361
+          },
+          {
+            "fascia": 7,
+            "righe": 23722,
+            "frazione": 0.06300722840642548,
+            "stimata": 0.7464508128863987,
+            "osservata": 0.786412102889758
+          },
+          {
+            "fascia": 8,
+            "righe": 17333,
+            "frazione": 0.04470141476221931,
+            "stimata": 0.8479588451442733,
+            "osservata": 0.8830489190512483
+          },
+          {
+            "fascia": 9,
+            "righe": 13428,
+            "frazione": 0.034240168650983234,
+            "stimata": 0.947107512732625,
+            "osservata": 0.9499787506076449
+          }
+        ],
+        "D": [
+          {
+            "fascia": 0,
+            "righe": 302309,
+            "frazione": 0.9114229627231587,
+            "stimata": 0.034290886133387856,
+            "osservata": 0.03332681810146649
+          },
+          {
+            "fascia": 1,
+            "righe": 39806,
+            "frazione": 0.06752556274393641,
+            "stimata": 0.13922106946948481,
+            "osservata": 0.13408463510768873
+          },
+          {
+            "fascia": 2,
+            "righe": 12454,
+            "frazione": 0.01812647326458759,
+            "stimata": 0.2386633846589606,
+            "osservata": 0.2709815438449822
+          },
+          {
+            "fascia": 3,
+            "righe": 2037,
+            "frazione": 0.0028490671753342136,
+            "stimata": 0.33053063149363976,
+            "osservata": 0.39583004610901107
+          },
+          {
+            "fascia": 4,
+            "righe": 52,
+            "frazione": 7.593409298308738e-05,
+            "stimata": 0.41528281086418706,
+            "osservata": 0.46968923434729937
+          },
+          {
+            "fascia": 5,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 6,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 7,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 8,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          },
+          {
+            "fascia": 9,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          }
+        ],
+        "L": [
+          {
+            "fascia": 0,
+            "righe": 23609,
+            "frazione": 0.05471094570799723,
+            "stimata": 0.04618646036658263,
+            "osservata": 0.03021016393546856
+          },
+          {
+            "fascia": 1,
+            "righe": 22769,
+            "frazione": 0.05584630966378359,
+            "stimata": 0.1518440971184163,
+            "osservata": 0.1118010151814157
+          },
+          {
+            "fascia": 2,
+            "righe": 30753,
+            "frazione": 0.07925416088971282,
+            "stimata": 0.2542567940691264,
+            "osservata": 0.22030786684037912
+          },
+          {
+            "fascia": 3,
+            "righe": 49401,
+            "frazione": 0.13769867609122163,
+            "stimata": 0.3547722594949453,
+            "osservata": 0.3428354551675846
+          },
+          {
+            "fascia": 4,
+            "righe": 74811,
+            "frazione": 0.22832648676830208,
+            "stimata": 0.4552803546064977,
+            "osservata": 0.45857147404394205
+          },
+          {
+            "fascia": 5,
+            "righe": 60503,
+            "frazione": 0.18266237552397702,
+            "stimata": 0.5463155096718897,
+            "osservata": 0.5607676407268167
+          },
+          {
+            "fascia": 6,
+            "righe": 38283,
+            "frazione": 0.11072035812749298,
+            "stimata": 0.6455255725213626,
+            "osservata": 0.663484511329564
+          },
+          {
+            "fascia": 7,
+            "righe": 24713,
+            "frazione": 0.0677849378528648,
+            "stimata": 0.746496400373593,
+            "osservata": 0.7496171810025632
+          },
+          {
+            "fascia": 8,
+            "righe": 17963,
+            "frazione": 0.047146174562410714,
+            "stimata": 0.8478901190351454,
+            "osservata": 0.85219447480146
+          },
+          {
+            "fascia": 9,
+            "righe": 13853,
+            "frazione": 0.03584957481223736,
+            "stimata": 0.9455347029963885,
+            "osservata": 0.926589408624492
+          }
+        ]
+      }
+    },
+    "N0": {
+      "sha256": "5fc085391ee81bcc6e5cbd4f2f185b9e5b66e171e5bfa1a593d0c5cf2db229ba",
+      "perdita": 0.6881275823661211,
+      "brier": 0.42351402516628245,
+      "accuratezza": 0.6670303546801395,
+      "ece": 0.006453304497617592,
+      "eceClasse": [
+        0.010630657608976598,
+        0.0027526794466327126,
+        0.007394759235823426
+      ],
+      "fasce": [
+        {
+          "fascia": 0,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 1,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 2,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 3,
+          "righe": 1308,
+          "frazione": 0.001998795382653004,
+          "stimata": 0.3795263140044845,
+          "osservata": 0.36644316824126266
+        },
+        {
+          "fascia": 4,
+          "righe": 33614,
+          "frazione": 0.09268216295538206,
+          "stimata": 0.4866535473813549,
+          "osservata": 0.4767776373206669
+        },
+        {
+          "fascia": 5,
+          "righe": 109155,
+          "frazione": 0.33120952769254736,
+          "stimata": 0.5479657341476071,
+          "osservata": 0.5444599538715847
+        },
+        {
+          "fascia": 6,
+          "righe": 75489,
+          "frazione": 0.22052540607029253,
+          "stimata": 0.6459684453254909,
+          "osservata": 0.651754550246467
+        },
+        {
+          "fascia": 7,
+          "righe": 51767,
+          "frazione": 0.14280076212735143,
+          "stimata": 0.7467827580925349,
+          "osservata": 0.7578160023711746
+        },
+        {
+          "fascia": 8,
+          "righe": 42457,
+          "frazione": 0.10818886831110358,
+          "stimata": 0.8486471848210417,
+          "osservata": 0.8587468493846349
+        },
+        {
+          "fascia": 9,
+          "righe": 42868,
+          "frazione": 0.10259447746067005,
+          "stimata": 0.9487185988135008,
+          "osservata": 0.944756637771377
+        }
+      ],
+      "fasceClasse": {
+        "W": [
+          {
+            "fascia": 0,
+            "righe": 33402,
+            "frazione": 0.0724433994222824,
+            "stimata": 0.04174637479171893,
+            "osservata": 0.04258579222023318
+          },
+          {
+            "fascia": 1,
+            "righe": 23289,
+            "frazione": 0.05952058619054451,
+            "stimata": 0.15167983649366945,
+            "osservata": 0.14688022418368657
+          },
+          {
+            "fascia": 2,
+            "righe": 28688,
+            "frazione": 0.08036434599026845,
+            "stimata": 0.25322579934565825,
+            "osservata": 0.2335444408781578
+          },
+          {
+            "fascia": 3,
+            "righe": 42717,
+            "frazione": 0.12763871921534117,
+            "stimata": 0.35433703820023066,
+            "osservata": 0.3405591738605725
+          },
+          {
+            "fascia": 4,
+            "righe": 63916,
+            "frazione": 0.2004589952528869,
+            "stimata": 0.4564281702593329,
+            "osservata": 0.4433999553006516
+          },
+          {
+            "fascia": 5,
+            "righe": 54447,
+            "frazione": 0.16402006397326188,
+            "stimata": 0.5473915587446527,
+            "osservata": 0.5319135532273529
+          },
+          {
+            "fascia": 6,
+            "righe": 38461,
+            "frazione": 0.11142635752862182,
+            "stimata": 0.6459458208227424,
+            "osservata": 0.6421925864054887
+          },
+          {
+            "fascia": 7,
+            "righe": 26528,
+            "frazione": 0.07252929256835691,
+            "stimata": 0.7464969278653526,
+            "osservata": 0.7524995056839712
+          },
+          {
+            "fascia": 8,
+            "righe": 21314,
+            "frazione": 0.05427692934794586,
+            "stimata": 0.8486827885145738,
+            "osservata": 0.8593725179985477
+          },
+          {
+            "fascia": 9,
+            "righe": 23896,
+            "frazione": 0.0573213105104902,
+            "stimata": 0.9510212970663975,
+            "osservata": 0.9447444139003572
+          }
+        ],
+        "D": [
+          {
+            "fascia": 0,
+            "righe": 311091,
+            "frazione": 0.9265322775867786,
+            "stimata": 0.03077155137920123,
+            "osservata": 0.03353121159786641
+          },
+          {
+            "fascia": 1,
+            "righe": 28929,
+            "frazione": 0.04934178422686229,
+            "stimata": 0.1377879815111088,
+            "osservata": 0.1385149360961879
+          },
+          {
+            "fascia": 2,
+            "righe": 9149,
+            "frazione": 0.013872248894763775,
+            "stimata": 0.24138360518760213,
+            "osservata": 0.2429147409816416
+          },
+          {
+            "fascia": 3,
+            "righe": 3852,
+            "frazione": 0.0054010631882149334,
+            "stimata": 0.3433395300159709,
+            "osservata": 0.3248824708440373
+          },
+          {
+            "fascia": 4,
+            "righe": 2041,
+            "frazione": 0.002768495570064958,
+            "stimata": 0.44571718411365024,
+            "osservata": 0.4445972251379891
+          },
+          {
+            "fascia": 5,
+            "righe": 1056,
+            "frazione": 0.0013867592845578471,
+            "stimata": 0.5443306266746172,
+            "osservata": 0.547284029362046
+          },
+          {
+            "fascia": 6,
+            "righe": 464,
+            "frazione": 0.0006032255056885717,
+            "stimata": 0.6416210540301202,
+            "osservata": 0.690578641358671
+          },
+          {
+            "fascia": 7,
+            "righe": 73,
+            "frazione": 9.070568837582164e-05,
+            "stimata": 0.727845015887763,
+            "osservata": 0.7461434598124004
+          },
+          {
+            "fascia": 8,
+            "righe": 3,
+            "frazione": 3.4400546932454542e-06,
+            "stimata": 0.8315711326210908,
+            "osservata": 1.0
+          },
+          {
+            "fascia": 9,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          }
+        ],
+        "L": [
+          {
+            "fascia": 0,
+            "righe": 39153,
+            "frazione": 0.08594681847098531,
+            "stimata": 0.036412649185409166,
+            "osservata": 0.038512457641157134
+          },
+          {
+            "fascia": 1,
+            "righe": 23599,
+            "frazione": 0.060126528818111105,
+            "stimata": 0.15176764832219633,
+            "osservata": 0.14467832877981324
+          },
+          {
+            "fascia": 2,
+            "righe": 30382,
+            "frazione": 0.08293435200385696,
+            "stimata": 0.2536758990035626,
+            "osservata": 0.2505523618516086
+          },
+          {
+            "fascia": 3,
+            "righe": 44019,
+            "frazione": 0.1279728611136515,
+            "stimata": 0.35351408152462527,
+            "osservata": 0.35719253282964275
+          },
+          {
+            "fascia": 4,
+            "righe": 64011,
+            "frazione": 0.19935848239342302,
+            "stimata": 0.455775176313023,
+            "osservata": 0.46241158981528296
+          },
+          {
+            "fascia": 5,
+            "righe": 53652,
+            "frazione": 0.16580270443470055,
+            "stimata": 0.5485641399801421,
+            "osservata": 0.5568478406097195
+          },
+          {
+            "fascia": 6,
+            "righe": 36564,
+            "frazione": 0.1084958230359731,
+            "stimata": 0.6460158519731516,
+            "osservata": 0.6613589303090573
+          },
+          {
+            "fascia": 7,
+            "righe": 25166,
+            "frazione": 0.07018076387062556,
+            "stimata": 0.7471026295769139,
+            "osservata": 0.763325496545308
+          },
+          {
+            "fascia": 8,
+            "righe": 21140,
+            "frazione": 0.05390849890847732,
+            "stimata": 0.848612427470137,
+            "osservata": 0.8581078909567873
+          },
+          {
+            "fascia": 9,
+            "righe": 18972,
+            "frazione": 0.045273166950195454,
+            "stimata": 0.9458031040410237,
+            "osservata": 0.9447721146720507
+          }
+        ]
+      }
+    },
+    "N": {
+      "sha256": "11f909292c1f87156b9ffa95e6699661a1457210d25c91172f6a5a2be1c82ee1",
+      "perdita": 0.6910000768240648,
+      "brier": 0.42433053916634894,
+      "accuratezza": 0.6674824453438118,
+      "ece": 0.008488910011348294,
+      "eceClasse": [
+        0.010596310562564186,
+        0.017174715205015886,
+        0.0071648971682434235
+      ],
+      "fasce": [
+        {
+          "fascia": 0,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 1,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 2,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 3,
+          "righe": 2194,
+          "frazione": 0.0035743184886828177,
+          "stimata": 0.37778964470687326,
+          "osservata": 0.412805650831426
+        },
+        {
+          "fascia": 4,
+          "righe": 36954,
+          "frazione": 0.09501342769794958,
+          "stimata": 0.4801226829870569,
+          "osservata": 0.4823399011317334
+        },
+        {
+          "fascia": 5,
+          "righe": 112812,
+          "frazione": 0.3461852640091875,
+          "stimata": 0.5444774642399393,
+          "osservata": 0.5501612119923889
+        },
+        {
+          "fascia": 6,
+          "righe": 72851,
+          "frazione": 0.21091240861234548,
+          "stimata": 0.6460562888775029,
+          "osservata": 0.6576729374981537
+        },
+        {
+          "fascia": 7,
+          "righe": 50368,
+          "frazione": 0.13848016761899382,
+          "stimata": 0.7470867755523048,
+          "osservata": 0.7625308605328545
+        },
+        {
+          "fascia": 8,
+          "righe": 41727,
+          "frazione": 0.10746752551620899,
+          "stimata": 0.8490281740928793,
+          "osservata": 0.8611566320107691
+        },
+        {
+          "fascia": 9,
+          "righe": 39752,
+          "frazione": 0.09836688805663198,
+          "stimata": 0.9470723919586632,
+          "osservata": 0.9440912438431488
+        }
+      ],
+      "fasceClasse": {
+        "W": [
+          {
+            "fascia": 0,
+            "righe": 39521,
+            "frazione": 0.08650667955842128,
+            "stimata": 0.040005384825259484,
+            "osservata": 0.0547567094896091
+          },
+          {
+            "fascia": 1,
+            "righe": 25670,
+            "frazione": 0.06559223999389771,
+            "stimata": 0.15147714263858697,
+            "osservata": 0.1709214086450263
+          },
+          {
+            "fascia": 2,
+            "righe": 31622,
+            "frazione": 0.08804121374911468,
+            "stimata": 0.2530906794486517,
+            "osservata": 0.2640333863087183
+          },
+          {
+            "fascia": 3,
+            "righe": 45367,
+            "frazione": 0.13505581260652463,
+            "stimata": 0.35390047214262504,
+            "osservata": 0.3614316387380981
+          },
+          {
+            "fascia": 4,
+            "righe": 57769,
+            "frazione": 0.17647415878697847,
+            "stimata": 0.45034289926011023,
+            "osservata": 0.45394289727192
+          },
+          {
+            "fascia": 5,
+            "righe": 57086,
+            "frazione": 0.1781325196703092,
+            "stimata": 0.5411753542633916,
+            "osservata": 0.5464165072613056
+          },
+          {
+            "fascia": 6,
+            "righe": 34714,
+            "frazione": 0.10082878364643265,
+            "stimata": 0.6462187344900768,
+            "osservata": 0.6630644137196097
+          },
+          {
+            "fascia": 7,
+            "righe": 23917,
+            "frazione": 0.0655576001729203,
+            "stimata": 0.7469837463669472,
+            "osservata": 0.7699973777135619
+          },
+          {
+            "fascia": 8,
+            "righe": 19968,
+            "frazione": 0.051710739562152296,
+            "stimata": 0.8488586491410709,
+            "osservata": 0.8707600830898331
+          },
+          {
+            "fascia": 9,
+            "righe": 21024,
+            "frazione": 0.05210025225324874,
+            "stimata": 0.9494771833558946,
+            "osservata": 0.9464910381154833
+          }
+        ],
+        "D": [
+          {
+            "fascia": 0,
+            "righe": 286451,
+            "frazione": 0.8779571662169471,
+            "stimata": 0.04203716120436508,
+            "osservata": 0.030576333312907267
+          },
+          {
+            "fascia": 1,
+            "righe": 41146,
+            "frazione": 0.07780960621905936,
+            "stimata": 0.13745074632112075,
+            "osservata": 0.09964943314757238
+          },
+          {
+            "fascia": 2,
+            "righe": 14320,
+            "frazione": 0.023222243111517885,
+            "stimata": 0.24263637682511088,
+            "osservata": 0.1725419205156773
+          },
+          {
+            "fascia": 3,
+            "righe": 6575,
+            "frazione": 0.00984683216488778,
+            "stimata": 0.34270330918847425,
+            "osservata": 0.25492888712843925
+          },
+          {
+            "fascia": 4,
+            "righe": 3418,
+            "frazione": 0.004808475860674987,
+            "stimata": 0.44389527627127323,
+            "osservata": 0.29774722763386263
+          },
+          {
+            "fascia": 5,
+            "righe": 2267,
+            "frazione": 0.0031003194525000173,
+            "stimata": 0.5465594133333352,
+            "osservata": 0.3854123239575878
+          },
+          {
+            "fascia": 6,
+            "righe": 1519,
+            "frazione": 0.0020164482847574517,
+            "stimata": 0.6460220854475001,
+            "osservata": 0.4829399758383977
+          },
+          {
+            "fascia": 7,
+            "righe": 812,
+            "frazione": 0.0010576025418081308,
+            "stimata": 0.74352548104475,
+            "osservata": 0.6164770815136822
+          },
+          {
+            "fascia": 8,
+            "righe": 149,
+            "frazione": 0.0001805819258067549,
+            "stimata": 0.8269732045645687,
+            "osservata": 0.7516015175523698
+          },
+          {
+            "fascia": 9,
+            "righe": 1,
+            "frazione": 7.242220406834774e-07,
+            "stimata": 0.9137115268711904,
+            "osservata": 1.0
+          }
+        ],
+        "L": [
+          {
+            "fascia": 0,
+            "righe": 41587,
+            "frazione": 0.09167811950213055,
+            "stimata": 0.0355439960369901,
+            "osservata": 0.041490378646087706
+          },
+          {
+            "fascia": 1,
+            "righe": 23634,
+            "frazione": 0.05999337281305409,
+            "stimata": 0.15153569438603579,
+            "osservata": 0.15514621699084247
+          },
+          {
+            "fascia": 2,
+            "righe": 29768,
+            "frazione": 0.08179155775466082,
+            "stimata": 0.25332178610580514,
+            "osservata": 0.25447277951447167
+          },
+          {
+            "fascia": 3,
+            "righe": 42768,
+            "frazione": 0.12440464081821828,
+            "stimata": 0.3535193287201731,
+            "osservata": 0.36223562445006774
+          },
+          {
+            "fascia": 4,
+            "righe": 62848,
+            "frazione": 0.1954056270305406,
+            "stimata": 0.45364709417391,
+            "osservata": 0.46144652671438796
+          },
+          {
+            "fascia": 5,
+            "righe": 53459,
+            "frazione": 0.16495242488635278,
+            "stimata": 0.5480042900110739,
+            "osservata": 0.5573016215519766
+          },
+          {
+            "fascia": 6,
+            "righe": 36618,
+            "frazione": 0.1080671766811482,
+            "stimata": 0.6459053621616253,
+            "osservata": 0.6559029642787275
+          },
+          {
+            "fascia": 7,
+            "righe": 25639,
+            "frazione": 0.07186496490427138,
+            "stimata": 0.7472331720651921,
+            "osservata": 0.7578690604398257
+          },
+          {
+            "fascia": 8,
+            "righe": 21610,
+            "frazione": 0.055576204028263236,
+            "stimata": 0.8492575706434007,
+            "osservata": 0.8525770988737408
+          },
+          {
+            "fascia": 9,
+            "righe": 18727,
+            "frazione": 0.04626591158136009,
+            "stimata": 0.9443648677044046,
+            "osservata": 0.9413879494948577
+          }
+        ]
+      }
+    },
+    "H": {
+      "sha256": "1f0ebf092203877c6d996999d15938a96bc742ec2d36d88c351d5e686a5333ac",
+      "perdita": 0.6863582028632695,
+      "brier": 0.42205307851141177,
+      "accuratezza": 0.669148148148098,
+      "ece": 0.006205739458353859,
+      "eceClasse": [
+        0.006165521596826611,
+        0.0015977610269842868,
+        0.005383487207803106
+      ],
+      "fasce": [
+        {
+          "fascia": 0,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 1,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 2,
+          "righe": 0,
+          "frazione": 0.0,
+          "stimata": null,
+          "osservata": null
+        },
+        {
+          "fascia": 3,
+          "righe": 1422,
+          "frazione": 0.0021815786634020386,
+          "stimata": 0.37816243064992494,
+          "osservata": 0.3490149660591564
+        },
+        {
+          "fascia": 4,
+          "righe": 36570,
+          "frazione": 0.10160268939071349,
+          "stimata": 0.4857487824856166,
+          "osservata": 0.4815368121534121
+        },
+        {
+          "fascia": 5,
+          "righe": 107884,
+          "frazione": 0.3264283621709882,
+          "stimata": 0.547656207052529,
+          "osservata": 0.5484625687129457
+        },
+        {
+          "fascia": 6,
+          "righe": 73989,
+          "frazione": 0.21620984479579497,
+          "stimata": 0.6458876853589326,
+          "osservata": 0.6558050941249568
+        },
+        {
+          "fascia": 7,
+          "righe": 50733,
+          "frazione": 0.14065260169369753,
+          "stimata": 0.7468147341216111,
+          "osservata": 0.7594866900463352
+        },
+        {
+          "fascia": 8,
+          "righe": 42201,
+          "frazione": 0.10773183423521053,
+          "stimata": 0.8488265349564221,
+          "osservata": 0.8584489930936069
+        },
+        {
+          "fascia": 9,
+          "righe": 43859,
+          "frazione": 0.10519308905019319,
+          "stimata": 0.9489002198161925,
+          "osservata": 0.944263459911215
+        }
+      ],
+      "fasceClasse": {
+        "W": [
+          {
+            "fascia": 0,
+            "righe": 35977,
+            "frazione": 0.07899734168547576,
+            "stimata": 0.041279442998993096,
+            "osservata": 0.04759280082247632
+          },
+          {
+            "fascia": 1,
+            "righe": 24886,
+            "frazione": 0.06415381724235966,
+            "stimata": 0.15170544279253118,
+            "osservata": 0.157836289805198
+          },
+          {
+            "fascia": 2,
+            "righe": 31128,
+            "frazione": 0.0871685079068104,
+            "stimata": 0.2534626131660001,
+            "osservata": 0.2510956838388297
+          },
+          {
+            "fascia": 3,
+            "righe": 45135,
+            "frazione": 0.13447964152422093,
+            "stimata": 0.35380385071639786,
+            "osservata": 0.35154749059709384
+          },
+          {
+            "fascia": 4,
+            "righe": 65411,
+            "frazione": 0.20532484182285254,
+            "stimata": 0.4557290351269419,
+            "osservata": 0.4554818438970156
+          },
+          {
+            "fascia": 5,
+            "righe": 51595,
+            "frazione": 0.15500318659023063,
+            "stimata": 0.5472865952247882,
+            "osservata": 0.5504432168841851
+          },
+          {
+            "fascia": 6,
+            "righe": 35153,
+            "frazione": 0.10202993261956066,
+            "stimata": 0.6457316782207371,
+            "osservata": 0.6604544595917299
+          },
+          {
+            "fascia": 7,
+            "righe": 24076,
+            "frazione": 0.06599035570427358,
+            "stimata": 0.7466088085422082,
+            "osservata": 0.7693601680087317
+          },
+          {
+            "fascia": 8,
+            "righe": 19955,
+            "frazione": 0.050945791965787565,
+            "stimata": 0.8488366976438976,
+            "osservata": 0.8670726926397739
+          },
+          {
+            "fascia": 9,
+            "righe": 23342,
+            "frazione": 0.055906582938428144,
+            "stimata": 0.951511662608602,
+            "osservata": 0.9463049974718353
+          }
+        ],
+        "D": [
+          {
+            "fascia": 0,
+            "righe": 308216,
+            "frazione": 0.9208082438141465,
+            "stimata": 0.034436815649776346,
+            "osservata": 0.03299699656745754
+          },
+          {
+            "fascia": 1,
+            "righe": 31438,
+            "frazione": 0.054363850971661916,
+            "stimata": 0.13731453698423582,
+            "osservata": 0.13495671702472134
+          },
+          {
+            "fascia": 2,
+            "righe": 9684,
+            "frazione": 0.014773862360351137,
+            "stimata": 0.24104789244872663,
+            "osservata": 0.24154600021598366
+          },
+          {
+            "fascia": 3,
+            "righe": 3905,
+            "frazione": 0.005502526599932636,
+            "stimata": 0.34258772154074135,
+            "osservata": 0.33555200881157576
+          },
+          {
+            "fascia": 4,
+            "righe": 1983,
+            "frazione": 0.002681558911851541,
+            "stimata": 0.44472659528640895,
+            "osservata": 0.45848359428105917
+          },
+          {
+            "fascia": 5,
+            "righe": 988,
+            "frazione": 0.0012992334964630225,
+            "stimata": 0.5444312767204138,
+            "osservata": 0.5590307559693447
+          },
+          {
+            "fascia": 6,
+            "righe": 392,
+            "frazione": 0.000505117886395464,
+            "stimata": 0.6399694184030785,
+            "osservata": 0.707521771323012
+          },
+          {
+            "fascia": 7,
+            "righe": 50,
+            "frazione": 6.34332930756602e-05,
+            "stimata": 0.7255055219055488,
+            "osservata": 0.8414810344779237
+          },
+          {
+            "fascia": 8,
+            "righe": 2,
+            "frazione": 2.172666122049846e-06,
+            "stimata": 0.8281119615714922,
+            "osservata": 1.0
+          },
+          {
+            "fascia": 9,
+            "righe": 0,
+            "frazione": 0.0,
+            "stimata": null,
+            "osservata": null
+          }
+        ],
+        "L": [
+          {
+            "fascia": 0,
+            "righe": 38454,
+            "frazione": 0.0846219281075551,
+            "stimata": 0.03575130388386192,
+            "osservata": 0.03770818933514265
+          },
+          {
+            "fascia": 1,
+            "righe": 22184,
+            "frazione": 0.05660823785844422,
+            "stimata": 0.15130516634261487,
+            "osservata": 0.13685057613532026
+          },
+          {
+            "fascia": 2,
+            "righe": 28206,
+            "frazione": 0.07742452380619126,
+            "stimata": 0.2536037349488347,
+            "osservata": 0.23608177178982748
+          },
+          {
+            "fascia": 3,
+            "righe": 41630,
+            "frazione": 0.12115102765864559,
+            "stimata": 0.35379110083353427,
+            "osservata": 0.3470691661212206
+          },
+          {
+            "fascia": 4,
+            "righe": 63071,
+            "frazione": 0.1957243577836157,
+            "stimata": 0.4554199935409458,
+            "osservata": 0.4513420933018855
+          },
+          {
+            "fascia": 5,
+            "righe": 55301,
+            "frazione": 0.1701259420842677,
+            "stimata": 0.548017591964663,
+            "osservata": 0.5465772752827412
+          },
+          {
+            "fascia": 6,
+            "righe": 38444,
+            "frazione": 0.1136747942898315,
+            "stimata": 0.6460540091285889,
+            "osservata": 0.6514022054539101
+          },
+          {
+            "fascia": 7,
+            "righe": 26607,
+            "frazione": 0.07459881269635504,
+            "stimata": 0.747015016340513,
+            "osservata": 0.7506828569783458
+          },
+          {
+            "fascia": 8,
+            "righe": 22244,
+            "frazione": 0.05678386960331346,
+            "stimata": 0.8488182096992366,
+            "osservata": 0.8507064995087744
+          },
+          {
+            "fascia": 9,
+            "righe": 20517,
+            "frazione": 0.04928650611178046,
+            "stimata": 0.9459380126200982,
+            "osservata": 0.9419477066157037
+          }
+        ]
+      }
+    }
+  }
+}
