@@ -1,5 +1,20 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-10 · Quanto valgono i segnali della ricerca in corso?
+
+[Rapporto](runs/AUTO-10/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-10/PIANO.md) · [Costruzione di B](runs/AUTO-10/STRATEGIE.md) · [Aperture](runs/AUTO-10/APERTURE.md) · [Misure](runs/AUTO-10/MISURE.md) · [Colori, famiglie e credito](runs/AUTO-10/DETTAGLIO.md) · [Costi, PGN e registri](runs/AUTO-10/VERIFICHE.md) · [Codice](auto10)
+
+A sceglie quanto calcolare dai segnali del turno corrente. B dispone dello stesso credito e usa segnali campionati da altre posizioni. Su 576 partite dirette A ottiene **299 punti (51,91%, intervallo descrittivo 49,31–54,43%)**. Entrambe le repliche di B rispettano le tolleranze di spesa. Contro C a quota fissa A ottiene il 52,26% e B il 52,95%. La flessibilità può essere utile. Il contributo dei segnali rimane incerto. C-PVS resta il riferimento.
+
+Dalla radice di `esperimenti/auto-10` si può ricalcolare l’archivio senza eseguibili. Il primo comando usa Node 24 e chess.js del laboratorio. I tre successivi richiedono solo Node.
+
+```powershell
+node ricerca/auto10/avvia.mjs verifica
+node ricerca/runs/AUTO-10/riscontro.mjs
+node ricerca/runs/AUTO-10/dettaglio.mjs
+node ricerca/runs/AUTO-10/grafici.mjs
+```
+
 ## AUTO-09 · Verifica della regola R34 contro A, C e un controllo casuale
 
 [Rapporto](runs/AUTO-09/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-09/PIANO.md) · [Strategie](runs/AUTO-09/STRATEGIE.md) · [Aperture](runs/AUTO-09/APERTURE.md) · [Misure](runs/AUTO-09/MISURE.md) · [Famiglie e colori](runs/AUTO-09/DETTAGLIO.md) · [Tabella di M](runs/AUTO-09/CONTROLLO.md) · [Costi, PGN e registri](runs/AUTO-09/VERIFICHE.md) · [Codice](auto09)

@@ -1,3 +1,12 @@
+# AUTO-10 · Segnali di A e controllo a pari credito
+
+**1 gennaio 2027. Il vantaggio dei segnali resta incerto. C-PVS resta il riferimento.** [Rapporto](runs/AUTO-10/RAPPORTO.md) · [Esito](runs/AUTO-10/esito.json) · [Spesa](runs/AUTO-10/confronto.json) · [Archivio e verifiche](runs/AUTO-10/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-10` parte dal [mandato 7f95a62](https://github.com/mosca200/chess-engine/commit/7f95a62c3c314e4cd3e3c79af9d193af8c466176) e integra AUTO-09 nella sola copia sperimentale. [Ingressi, tabella, modelli, flussi, aperture e calendario](https://github.com/mosca200/chess-engine/commit/6918c7736d1fbf569f365657a042f3d4a46a8350) registrati prima del gioco. Nessun addestramento.
+- A supera B1 con 149/288 e B2 con 150/288. Media **51,91%**, intervallo descrittivo 49,31–54,43%. Entrambe le repliche sono comparabili secondo i criteri aggregati. Con almeno tre quote disponibili B estende più spesso di A di 8,82 e 10,97 punti percentuali. [Dettaglio per fascia, famiglia e colore](runs/AUTO-10/DETTAGLIO.md).
+- Contro C, A segna 150,5/288 (52,26%) e B 305/576 (52,95%). Entrambi usano circa il 3% di nodi in meno per turno rispetto a C. Possibile beneficio della flessibilità di spesa. Nessuna promozione.
+- [1.440 partite in 2.962,736 secondi](runs/AUTO-10/tempi.json) su 7.200 con dodici flussi e nessuna anomalia. [30 test](runs/AUTO-10/test.log), [ricalcolo offline](runs/AUTO-10/offline.log) e [riscontro indipendente](runs/AUTO-10/riscontro.json). Motore e archivi precedenti invariati.
+
 # AUTO-09 · R34 contro A, C e l'alternanza casuale M
 
 **31 dicembre 2026. Nessuna candidatura. Si conserva C con PVS.** [Rapporto](runs/AUTO-09/RAPPORTO.md) · [Esito](runs/AUTO-09/esito.json) · [Controllo M](runs/AUTO-09/CONTROLLO.md) · [Verifiche](runs/AUTO-09/VERIFICHE.md)
