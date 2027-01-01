@@ -1,0 +1,134 @@
+{
+  "impronta": "c2950e821c33125f96fde6ab0f189e9d846d7a8faaeeacd7f9a30f986607f06b",
+  "arresto": "piano completato",
+  "completati": 3,
+  "semePrimario": 17011,
+  "candidato": false,
+  "verdetto": "Nessuna candidatura, conservare C",
+  "risultati": [
+    {
+      "seme": 17011,
+      "prove": {
+        "C": {
+          "n": 96,
+          "vinte": 33,
+          "patte": 18,
+          "perse": 45,
+          "punti": 42,
+          "percentuale": 43.75,
+          "ic": [
+            34.895833333333336,
+            53.125
+          ],
+          "includePareggio": true
+        },
+        "V": {
+          "n": 96,
+          "vinte": 32,
+          "patte": 21,
+          "perse": 43,
+          "punti": 42.5,
+          "percentuale": 44.270833333333336,
+          "ic": [
+            35.9375,
+            53.125
+          ],
+          "includePareggio": true
+        }
+      },
+      "minimo": {
+        "percentuale": 43.75,
+        "ic": [
+          33.854166666666664,
+          48.958333333333336
+        ],
+        "includePareggio": false
+      },
+      "regolare": true,
+      "superaEntrambi": false
+    },
+    {
+      "seme": 17012,
+      "prove": {
+        "C": {
+          "n": 96,
+          "vinte": 36,
+          "patte": 14,
+          "perse": 46,
+          "punti": 43,
+          "percentuale": 44.791666666666664,
+          "ic": [
+            37.5,
+            52.604166666666664
+          ],
+          "includePareggio": true
+        },
+        "V": {
+          "n": 96,
+          "vinte": 41,
+          "patte": 10,
+          "perse": 45,
+          "punti": 46,
+          "percentuale": 47.916666666666664,
+          "ic": [
+            39.583333333333336,
+            56.25
+          ],
+          "includePareggio": true
+        }
+      },
+      "minimo": {
+        "percentuale": 44.791666666666664,
+        "ic": [
+          36.979166666666664,
+          50
+        ],
+        "includePareggio": true
+      },
+      "regolare": true,
+      "superaEntrambi": false
+    },
+    {
+      "seme": 17013,
+      "prove": {
+        "C": {
+          "n": 96,
+          "vinte": 30,
+          "patte": 13,
+          "perse": 53,
+          "punti": 36.5,
+          "percentuale": 38.020833333333336,
+          "ic": [
+            30.208333333333332,
+            45.833333333333336
+          ],
+          "includePareggio": false
+        },
+        "V": {
+          "n": 96,
+          "vinte": 41,
+          "patte": 18,
+          "perse": 37,
+          "punti": 50,
+          "percentuale": 52.083333333333336,
+          "ic": [
+            43.229166666666664,
+            61.458333333333336
+          ],
+          "includePareggio": true
+        }
+      },
+      "minimo": {
+        "percentuale": 38.020833333333336,
+        "ic": [
+          30.208333333333332,
+          45.833333333333336
+        ],
+        "includePareggio": false
+      },
+      "regolare": true,
+      "superaEntrambi": false
+    }
+  ],
+  "ripetutoInEntrambe": false
+}

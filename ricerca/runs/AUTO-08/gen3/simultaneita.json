@@ -1,0 +1,157 @@
+{
+  "contesto": {
+    "impronta": "59acd92a03e930433b8a8575d2004409f3caad6cb95c63f64c33eeb2f180b0b5",
+    "calendario": "d7fc3df3c87c3d16df33ff0095bb777afe9461ff6ba6c3b0507ce7f1276363be",
+    "numero": 480,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "eseguibili": {
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "A": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+    "strategie": {
+      "C": "C",
+      "E22": [
+        "stasi",
+        0,
+        "C",
+        "S"
+      ],
+      "E31": [
+        "donne",
+        1,
+        "C",
+        "S"
+      ],
+      "E32": [
+        "stasi",
+        0,
+        [
+          "donne",
+          1,
+          "A",
+          [
+            "pezzi",
+            8,
+            "A",
+            "S"
+          ]
+        ],
+        "S"
+      ],
+      "E33": [
+        "stasi",
+        0,
+        "A",
+        "S"
+      ],
+      "E34": [
+        "stasi",
+        0,
+        "C",
+        "A"
+      ],
+      "R24": [
+        "pedoni",
+        8,
+        "A",
+        [
+          "centro",
+          7,
+          [
+            "stasi",
+            0,
+            "S",
+            "C"
+          ],
+          "A"
+        ]
+      ],
+      "R31": [
+        "credito",
+        0,
+        "S",
+        "A"
+      ],
+      "R32": [
+        "stasi",
+        3,
+        "A",
+        "S"
+      ],
+      "R33": [
+        "credito",
+        262143,
+        [
+          "pedoni",
+          14,
+          "A",
+          "S"
+        ],
+        [
+          "pezzi",
+          6,
+          "S",
+          "C"
+        ]
+      ],
+      "R34": [
+        "stasi",
+        3,
+        "A",
+        "C"
+      ]
+    },
+    "interprete": "2aac6c8567297b11788a3d67f08d41a26cd46a11ccfcdfd4d3ff136080702101"
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 468,
+  "riusi": 16717,
+  "ricerche": 36923,
+  "partite": 480,
+  "turni": 53640,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "C / E22": 48,
+    "C / E31": 48,
+    "C / E32": 48,
+    "C / E33": 48,
+    "C / E34": 48,
+    "C / R24": 48,
+    "C / R31": 48,
+    "C / R32": 48,
+    "C / R33": 48,
+    "C / R34": 48
+  },
+  "nsDodici": 437966391400,
+  "nsFinestra": 867336048100,
+  "finestreNulle": 17,
+  "intervalloFineInizioNs": {
+    "osservazioni": 468,
+    "mediana": 34443800,
+    "massimo": 77701300
+  }
+}

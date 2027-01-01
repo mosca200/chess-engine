@@ -1,0 +1,20 @@
+Commit b997eb8289a2ac187291f7223ddbbd72ededd141
+Node v24.19.0
+Copia pulita senza ricerca/build, chess.js dal progetto
+node ricerca/auto06/avvia.mjs verifica
+Campioni
+D1
+D2
+D3
+D4
+D5
+D6
+R6
+Diagnosi
+Diagnosi riprodotta 2285 372
+Studio
+Margine
+Massimo, miglior fisso, margine, soglia 40 28 12 60
+Ricalcolo offline conforme {"impronta":"0425e0300a77cce0d7be6de487e2e066c02749f4fca3e3d44c0c901f733a3253","arresto":"margine","margine":12,"soglia":60}
+node ricerca/runs/AUTO-06/riscontro.mjs
+Riscontro indipendente identico a riscontro.json, albero pulito

@@ -1,0 +1,33 @@
+P03-01-SEL · Clone separato, Node v24.19.0, chess.js 1.4.0, senza eseguibili
+Codice congelato 650d05d4864c69e506d1472bcc43cbb82efde435
+node ricerca/sel/avvia.mjs pgn
+node ricerca/sel/avvia.mjs verifica
+
+1e1bc2c408f58c52784da54be0b39c535aa956e7
+## esperimenti/p03-01-sel...origin/esperimenti/p03-01-sel
+Prima decisione dai soli PGN e calendario {
+  stop: true,
+  esito: 'positiva',
+  prefisso: 116,
+  llr: 2.9594811277688877,
+  conteggi: [ 11, 10, 50, 24, 21 ]
+} extra 9
+2026-12-30T10:29:14.277Z Verifica della separazione dal pilota
+2026-12-30T10:29:34.559Z Costo C/S - 1 0.021506294949775295 ammesso true
+ID verificati 40 / 250
+ID verificati 80 / 250
+ID verificati 120 / 250
+ID verificati 160 / 250
+ID verificati 200 / 250
+ID verificati 240 / 250
+ID verificati 250 / 250
+Riproduzione offline conforme.
+Costo relativo 0.021506294949775295 partite 250 esito {
+  stop: true,
+  esito: 'positiva',
+  prefisso: 116,
+  llr: 2.9594811277688877,
+  conteggi: [ 11, 10, 50, 24, 21 ]
+}
+## esperimenti/p03-01-sel...origin/esperimenti/p03-01-sel
+Exit code 0

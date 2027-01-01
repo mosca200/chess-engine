@@ -1,0 +1,109 @@
+{
+  "impronta": "5521a319a7883a2ebc34217aee2b4ece4c0a1b48c2bca4bf6d8ee83f1f810d45",
+  "arresto": "piano completato",
+  "primaria": "R34-A",
+  "partite": 1728,
+  "completa": true,
+  "seme": 19081,
+  "repliche": 10000,
+  "prove": {
+    "R34-A": {
+      "n": 288,
+      "vinte": 102,
+      "patte": 62,
+      "perse": 124,
+      "punti": 133,
+      "percentuale": 46.18055555555556,
+      "ic": [
+        43.40277777777778,
+        48.958333333333336
+      ],
+      "includePareggio": false
+    },
+    "R34-C": {
+      "n": 288,
+      "vinte": 127,
+      "patte": 52,
+      "perse": 109,
+      "punti": 153,
+      "percentuale": 53.125,
+      "ic": [
+        48.611111111111114,
+        57.638888888888886
+      ],
+      "includePareggio": true
+    },
+    "R34-M": {
+      "n": 288,
+      "vinte": 104,
+      "patte": 59,
+      "perse": 125,
+      "punti": 133.5,
+      "percentuale": 46.354166666666664,
+      "ic": [
+        42.53472222222222,
+        50.520833333333336
+      ],
+      "includePareggio": true
+    },
+    "A-C": {
+      "n": 288,
+      "vinte": 130,
+      "patte": 58,
+      "perse": 100,
+      "punti": 159,
+      "percentuale": 55.208333333333336,
+      "ic": [
+        51.90972222222222,
+        58.50694444444444
+      ],
+      "includePareggio": false
+    },
+    "A-M": {
+      "n": 288,
+      "vinte": 114,
+      "patte": 54,
+      "perse": 120,
+      "punti": 141,
+      "percentuale": 48.958333333333336,
+      "ic": [
+        45.486111111111114,
+        52.951388888888886
+      ],
+      "includePareggio": true
+    },
+    "M-C": {
+      "n": 288,
+      "vinte": 120,
+      "patte": 62,
+      "perse": 106,
+      "punti": 151,
+      "percentuale": 52.43055555555556,
+      "ic": [
+        47.56944444444444,
+        56.94444444444444
+      ],
+      "includePareggio": true
+    }
+  },
+  "minimo": {
+    "n": 288,
+    "punti": 133,
+    "percentuale": 46.18055555555556,
+    "ic": [
+      42.361111111111114,
+      48.09027777777778
+    ],
+    "includePareggio": false
+  },
+  "supera": {
+    "A": false,
+    "C": true,
+    "M": false
+  },
+  "comparabile": true,
+  "anomalie": 0,
+  "candidato": false,
+  "verdetto": "R34 non candidato, C-PVS resta stabile",
+  "sceltaContestuale": "R34 non supera M nel campione"
+}

@@ -1,0 +1,191 @@
+{
+  "partite": 1440,
+  "totale": {
+    "turni": 163714,
+    "nodi": 41982287659,
+    "riusi": 43990,
+    "ricerche": 119724,
+    "nodiFisici": 30962640030,
+    "nsFisici": 32057846962900,
+    "nodiPerTurno": 256436.75958684046
+  },
+  "perStrategia": {
+    "A": {
+      "turni": 48733,
+      "nodi": 12380626370,
+      "riusi": 16261,
+      "ricerche": 32472,
+      "nodiFisici": 8386532973,
+      "nsFisici": 8708866550300,
+      "modalita": {
+        "A": {
+          "turni": 48733,
+          "nodi": 12380626370,
+          "riusi": 16261,
+          "ricerche": 32472,
+          "nodiFisici": 8386532973,
+          "nsFisici": 8708866550300,
+          "nodiPerTurno": 254050.15841421625,
+          "frequenza": 1
+        },
+        "C": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 394437182,
+      "piccoCredito": 4742658,
+      "estensioni": 12865,
+      "risparmi": 29859,
+      "nodiPerTurno": 254050.15841421625
+    },
+    "B1": {
+      "turni": 33220,
+      "nodi": 8437890878,
+      "riusi": 6187,
+      "ricerche": 27033,
+      "nodiFisici": 6940269905,
+      "nsFisici": 7233058480900,
+      "modalita": {
+        "A": {
+          "turni": 33220,
+          "nodi": 8437890878,
+          "riusi": 6187,
+          "ricerche": 27033,
+          "nodiFisici": 6940269905,
+          "nsFisici": 7233058480900,
+          "nodiPerTurno": 254000.32745334136,
+          "frequenza": 1
+        },
+        "C": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 270532802,
+      "piccoCredito": 1619267,
+      "estensioni": 9157,
+      "risparmi": 20081,
+      "nodiPerTurno": 254000.32745334136
+    },
+    "B2": {
+      "turni": 32270,
+      "nodi": 8192712144,
+      "riusi": 6472,
+      "ricerche": 25798,
+      "nodiFisici": 6615288965,
+      "nsFisici": 6957774599200,
+      "modalita": {
+        "A": {
+          "turni": 32270,
+          "nodi": 8192712144,
+          "riusi": 6472,
+          "ricerche": 25798,
+          "nodiFisici": 6615288965,
+          "nsFisici": 6957774599200,
+          "nodiPerTurno": 253880.1408118996,
+          "frequenza": 1
+        },
+        "C": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 266674736,
+      "piccoCredito": 1777673,
+      "estensioni": 8847,
+      "risparmi": 19467,
+      "nodiPerTurno": 253880.1408118996
+    },
+    "C": {
+      "turni": 49491,
+      "nodi": 12971058267,
+      "riusi": 15070,
+      "ricerche": 34421,
+      "nodiFisici": 9020548187,
+      "nsFisici": 9158147332500,
+      "modalita": {
+        "A": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "C": {
+          "turni": 49491,
+          "nodi": 12971058267,
+          "riusi": 15070,
+          "ricerche": 34421,
+          "nodiFisici": 9020548187,
+          "nsFisici": 9158147332500,
+          "nodiPerTurno": 262089.23373946777,
+          "frequenza": 1
+        },
+        "S": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        }
+      },
+      "cambi": 0,
+      "creditoFinale": 2710437,
+      "piccoCredito": 509925,
+      "estensioni": 0,
+      "risparmi": 11,
+      "nodiPerTurno": 262089.23373946777
+    }
+  },
+  "anomalie": 0
+}

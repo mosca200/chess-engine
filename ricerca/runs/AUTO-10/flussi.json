@@ -1,0 +1,8650 @@
+{
+  "numero": 576,
+  "scelte": 65490,
+  "senzaPunto": 6360,
+  "sostituzioni": 6198,
+  "distinte": 38080,
+  "verificheFraAvversari": 27410,
+  "flussi": {
+    "B1/1/nero": {
+      "avversari": {
+        "A": {
+          "id": 1,
+          "turni": 26
+        },
+        "C": {
+          "id": 169,
+          "turni": 110
+        }
+      },
+      "comune": 26,
+      "lunghezza": 110,
+      "sha256": "fa95c3c8e2e12d2dce5f634999e662c174a0397d11ffa28d0c2eb281fa006995"
+    },
+    "B1/2/nero": {
+      "avversari": {
+        "A": {
+          "id": 2,
+          "turni": 101
+        },
+        "C": {
+          "id": 170,
+          "turni": 136
+        }
+      },
+      "comune": 101,
+      "lunghezza": 136,
+      "sha256": "71c103327a877424be4dbb25fbe3ba89a5fd88ed3fd87ad03f632ba510eadb0c"
+    },
+    "B1/3/nero": {
+      "avversari": {
+        "A": {
+          "id": 3,
+          "turni": 42
+        },
+        "C": {
+          "id": 171,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "04a3ad06e0f47d71422168d79f3ce4f659863571265c85d07068239f96516081"
+    },
+    "B1/4/nero": {
+      "avversari": {
+        "A": {
+          "id": 4,
+          "turni": 34
+        },
+        "C": {
+          "id": 172,
+          "turni": 66
+        }
+      },
+      "comune": 34,
+      "lunghezza": 66,
+      "sha256": "68b075ae4fdaea6ab1820b8d0405522d25ed3e4fe2e04f933137f8544adc9c35"
+    },
+    "B1/5/nero": {
+      "avversari": {
+        "A": {
+          "id": 5,
+          "turni": 53
+        },
+        "C": {
+          "id": 173,
+          "turni": 49
+        }
+      },
+      "comune": 49,
+      "lunghezza": 53,
+      "sha256": "dcfb82ec66f55ece2b7d4eddb65d7e251b875f45eb992fbd4501d78af2890b80"
+    },
+    "B1/6/nero": {
+      "avversari": {
+        "A": {
+          "id": 6,
+          "turni": 117
+        },
+        "C": {
+          "id": 174,
+          "turni": 85
+        }
+      },
+      "comune": 85,
+      "lunghezza": 117,
+      "sha256": "01e51e83458f7009f0aa73352894821366b204379ae209f58d995d18830b9bf9"
+    },
+    "B1/7/nero": {
+      "avversari": {
+        "A": {
+          "id": 7,
+          "turni": 57
+        },
+        "C": {
+          "id": 175,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 57,
+      "sha256": "e6f94eb60168db25b948b9cb74a2bc039f7d0f3f20b9a92abeaf32042c37746d"
+    },
+    "B1/8/nero": {
+      "avversari": {
+        "A": {
+          "id": 8,
+          "turni": 81
+        },
+        "C": {
+          "id": 176,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 81,
+      "sha256": "aef9b53b372cb16f42676b50ec2249536d22b851d1e668883d640cae8b420a4f"
+    },
+    "B1/9/nero": {
+      "avversari": {
+        "A": {
+          "id": 9,
+          "turni": 92
+        },
+        "C": {
+          "id": 177,
+          "turni": 72
+        }
+      },
+      "comune": 72,
+      "lunghezza": 92,
+      "sha256": "d274030fb7725936a49d395f14f2edeb0b34615784b4fbeb28b7538b4600fd7c"
+    },
+    "B1/10/nero": {
+      "avversari": {
+        "A": {
+          "id": 10,
+          "turni": 56
+        },
+        "C": {
+          "id": 178,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 56,
+      "sha256": "e02e649c1361467349948272bebea6252bcaf1b123d88a6edf1836d98bc00fc7"
+    },
+    "B1/11/nero": {
+      "avversari": {
+        "A": {
+          "id": 11,
+          "turni": 25
+        },
+        "C": {
+          "id": 179,
+          "turni": 26
+        }
+      },
+      "comune": 25,
+      "lunghezza": 26,
+      "sha256": "2cc5ff5a0bbf4f68d081dea3de23ed93d330a7592fec17ec6a34e49abec8ffe6"
+    },
+    "B1/12/nero": {
+      "avversari": {
+        "A": {
+          "id": 12,
+          "turni": 48
+        },
+        "C": {
+          "id": 180,
+          "turni": 70
+        }
+      },
+      "comune": 48,
+      "lunghezza": 70,
+      "sha256": "180a571f92da659e5319bf3ad57e05a9a209d8dfe720c1255fff2e778918b714"
+    },
+    "B1/13/nero": {
+      "avversari": {
+        "A": {
+          "id": 13,
+          "turni": 31
+        },
+        "C": {
+          "id": 181,
+          "turni": 50
+        }
+      },
+      "comune": 31,
+      "lunghezza": 50,
+      "sha256": "0904ca124f4a5c98d269aa13813cca30ee7273f1bd99ea499dfe6259b22eca06"
+    },
+    "B1/14/nero": {
+      "avversari": {
+        "A": {
+          "id": 14,
+          "turni": 55
+        },
+        "C": {
+          "id": 182,
+          "turni": 68
+        }
+      },
+      "comune": 55,
+      "lunghezza": 68,
+      "sha256": "ceb271623d49317e777c68fef2b3e300f0581bd45d8f36c19683740daa9e06c6"
+    },
+    "B1/15/nero": {
+      "avversari": {
+        "A": {
+          "id": 15,
+          "turni": 68
+        },
+        "C": {
+          "id": 183,
+          "turni": 68
+        }
+      },
+      "comune": 68,
+      "lunghezza": 68,
+      "sha256": "f8c507bf954fb8b14d545dfefceb84a48ad00ad04a856895ecbc9c740c1a9162"
+    },
+    "B1/16/nero": {
+      "avversari": {
+        "A": {
+          "id": 16,
+          "turni": 37
+        },
+        "C": {
+          "id": 184,
+          "turni": 60
+        }
+      },
+      "comune": 37,
+      "lunghezza": 60,
+      "sha256": "55b2d578456c1d95355664912e9dbb31a30715a3fc4af40d3a61c93651cae475"
+    },
+    "B1/17/nero": {
+      "avversari": {
+        "A": {
+          "id": 17,
+          "turni": 111
+        },
+        "C": {
+          "id": 185,
+          "turni": 73
+        }
+      },
+      "comune": 73,
+      "lunghezza": 111,
+      "sha256": "a66094f254cd69bc6a8c888863a456315bad4a0a8a4481ee75e31e9a9c71d107"
+    },
+    "B1/18/nero": {
+      "avversari": {
+        "A": {
+          "id": 18,
+          "turni": 56
+        },
+        "C": {
+          "id": 186,
+          "turni": 33
+        }
+      },
+      "comune": 33,
+      "lunghezza": 56,
+      "sha256": "c7cd06985eebf28702c13aa592390af3b91ef9514335e0f531287b5e1c1b70c7"
+    },
+    "B1/19/nero": {
+      "avversari": {
+        "A": {
+          "id": 19,
+          "turni": 41
+        },
+        "C": {
+          "id": 187,
+          "turni": 39
+        }
+      },
+      "comune": 39,
+      "lunghezza": 41,
+      "sha256": "553157a32bc0a15100d90ff28f3d0eaa392cfd663fc94eb010492febc80b06e8"
+    },
+    "B1/20/nero": {
+      "avversari": {
+        "A": {
+          "id": 20,
+          "turni": 105
+        },
+        "C": {
+          "id": 188,
+          "turni": 61
+        }
+      },
+      "comune": 61,
+      "lunghezza": 105,
+      "sha256": "28e1311cb4f4fb8d8cf5638edc845c5dfdc63bd81227c5c69d7ea05102ab844a"
+    },
+    "B1/21/nero": {
+      "avversari": {
+        "A": {
+          "id": 21,
+          "turni": 23
+        },
+        "C": {
+          "id": 189,
+          "turni": 44
+        }
+      },
+      "comune": 23,
+      "lunghezza": 44,
+      "sha256": "4ecc88b799eb03191e5539d4ce5b3e1e1cbc2dc569eff2b48fe8e92c48824bbd"
+    },
+    "B1/22/nero": {
+      "avversari": {
+        "A": {
+          "id": 22,
+          "turni": 78
+        },
+        "C": {
+          "id": 190,
+          "turni": 75
+        }
+      },
+      "comune": 75,
+      "lunghezza": 78,
+      "sha256": "8ea04b643dce118b7dfe4de64bbfa855c23471a236b908531c971c6ef27533b9"
+    },
+    "B1/23/nero": {
+      "avversari": {
+        "A": {
+          "id": 23,
+          "turni": 106
+        },
+        "C": {
+          "id": 191,
+          "turni": 106
+        }
+      },
+      "comune": 106,
+      "lunghezza": 106,
+      "sha256": "fe503f39dc52c25942c95fd0a3d4ddb81f7be80f8ccf511962605d8e046fb14b"
+    },
+    "B1/24/nero": {
+      "avversari": {
+        "A": {
+          "id": 24,
+          "turni": 65
+        },
+        "C": {
+          "id": 192,
+          "turni": 89
+        }
+      },
+      "comune": 65,
+      "lunghezza": 89,
+      "sha256": "3396fddf4d7e107b5be411e9a38b210f4111bffd84aa3417814ebb3f6ca20d81"
+    },
+    "B2/1/nero": {
+      "avversari": {
+        "A": {
+          "id": 25,
+          "turni": 50
+        },
+        "C": {
+          "id": 193,
+          "turni": 51
+        }
+      },
+      "comune": 50,
+      "lunghezza": 51,
+      "sha256": "5dcac407c2f387432a35e483bdf684c4b14992101c1a30e33f6285c4c0576d47"
+    },
+    "B2/2/nero": {
+      "avversari": {
+        "A": {
+          "id": 26,
+          "turni": 140
+        },
+        "C": {
+          "id": 194,
+          "turni": 60
+        }
+      },
+      "comune": 60,
+      "lunghezza": 140,
+      "sha256": "420c301fc129964f57ffc35735f08447111178c19c4ddf0d726443437d9ea624"
+    },
+    "B2/3/nero": {
+      "avversari": {
+        "A": {
+          "id": 27,
+          "turni": 42
+        },
+        "C": {
+          "id": 195,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "d7bdd0687243279ed433e32f5e543bd1b487e75b5f556af462b5b1f404f277b3"
+    },
+    "B2/4/nero": {
+      "avversari": {
+        "A": {
+          "id": 28,
+          "turni": 62
+        },
+        "C": {
+          "id": 196,
+          "turni": 62
+        }
+      },
+      "comune": 62,
+      "lunghezza": 62,
+      "sha256": "ad0456ceb79949ed00e4d33e6a72ab91a36018bae03211cb4500c1da96badb2f"
+    },
+    "B2/5/nero": {
+      "avversari": {
+        "A": {
+          "id": 29,
+          "turni": 53
+        },
+        "C": {
+          "id": 197,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 53,
+      "sha256": "7586fb5630edf0b109ac1913b211fbe2f31c9a3878c8c34be046fbea582525ee"
+    },
+    "B2/6/nero": {
+      "avversari": {
+        "A": {
+          "id": 30,
+          "turni": 95
+        },
+        "C": {
+          "id": 198,
+          "turni": 83
+        }
+      },
+      "comune": 83,
+      "lunghezza": 95,
+      "sha256": "d1cb61e017703f17569a6d05f8baf220797d23e33a71c753dd6c221e8b1c50c3"
+    },
+    "B2/7/nero": {
+      "avversari": {
+        "A": {
+          "id": 31,
+          "turni": 57
+        },
+        "C": {
+          "id": 199,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 57,
+      "sha256": "c51b68c1cddd2cba61ea1ceef68f26391fd8f1d9c2298bc6f9938c8d0a994bad"
+    },
+    "B2/8/nero": {
+      "avversari": {
+        "A": {
+          "id": 32,
+          "turni": 59
+        },
+        "C": {
+          "id": 200,
+          "turni": 28
+        }
+      },
+      "comune": 28,
+      "lunghezza": 59,
+      "sha256": "89fe1fe1d550f586f015085625cce68870c6841d6328ddb60f964897efe3a8b8"
+    },
+    "B2/9/nero": {
+      "avversari": {
+        "A": {
+          "id": 33,
+          "turni": 74
+        },
+        "C": {
+          "id": 201,
+          "turni": 75
+        }
+      },
+      "comune": 74,
+      "lunghezza": 75,
+      "sha256": "846c3d26194693f399028156bd6f3fba796e64f0d40fc7c73460926542167cf2"
+    },
+    "B2/10/nero": {
+      "avversari": {
+        "A": {
+          "id": 34,
+          "turni": 58
+        },
+        "C": {
+          "id": 202,
+          "turni": 44
+        }
+      },
+      "comune": 44,
+      "lunghezza": 58,
+      "sha256": "f6dab78e07e080c08d96e65c3016e3137456aa6e615b41559cb6cd38d9ea2f80"
+    },
+    "B2/11/nero": {
+      "avversari": {
+        "A": {
+          "id": 35,
+          "turni": 25
+        },
+        "C": {
+          "id": 203,
+          "turni": 26
+        }
+      },
+      "comune": 25,
+      "lunghezza": 26,
+      "sha256": "2f3a8ec63ef996cc34db0de8fcc17a884f32862fa6b957d7eef8993df8c80d1a"
+    },
+    "B2/12/nero": {
+      "avversari": {
+        "A": {
+          "id": 36,
+          "turni": 48
+        },
+        "C": {
+          "id": 204,
+          "turni": 75
+        }
+      },
+      "comune": 48,
+      "lunghezza": 75,
+      "sha256": "328182ae021e35fe01ea94cb10fad607252f7c63725912b9b6ee6528ebd78c97"
+    },
+    "B2/13/nero": {
+      "avversari": {
+        "A": {
+          "id": 37,
+          "turni": 31
+        },
+        "C": {
+          "id": 205,
+          "turni": 63
+        }
+      },
+      "comune": 31,
+      "lunghezza": 63,
+      "sha256": "f07bb24155319a1b62ae7b6552d51579c713049d1d747d7430777d69c69480e7"
+    },
+    "B2/14/nero": {
+      "avversari": {
+        "A": {
+          "id": 38,
+          "turni": 70
+        },
+        "C": {
+          "id": 206,
+          "turni": 119
+        }
+      },
+      "comune": 70,
+      "lunghezza": 119,
+      "sha256": "f48637f5f3436368ebb3253ecffec791f6ff71d8fb872844a9d0d9a49c6b5b94"
+    },
+    "B2/15/nero": {
+      "avversari": {
+        "A": {
+          "id": 39,
+          "turni": 46
+        },
+        "C": {
+          "id": 207,
+          "turni": 94
+        }
+      },
+      "comune": 46,
+      "lunghezza": 94,
+      "sha256": "afcada6ce277867c89e48717dfc0daa02ed39f6a31bcfcf067ad00619746b27d"
+    },
+    "B2/16/nero": {
+      "avversari": {
+        "A": {
+          "id": 40,
+          "turni": 37
+        },
+        "C": {
+          "id": 208,
+          "turni": 62
+        }
+      },
+      "comune": 37,
+      "lunghezza": 62,
+      "sha256": "5ed842b6cdac8926a7ae93e1b6bd18604efb8a17da80b45ffb58cd7082e55140"
+    },
+    "B2/17/nero": {
+      "avversari": {
+        "A": {
+          "id": 41,
+          "turni": 82
+        },
+        "C": {
+          "id": 209,
+          "turni": 43
+        }
+      },
+      "comune": 43,
+      "lunghezza": 82,
+      "sha256": "2795f28b622e15b29fc4234223b26aae5f7cf6049173e76e7d548d87569f6265"
+    },
+    "B2/18/nero": {
+      "avversari": {
+        "A": {
+          "id": 42,
+          "turni": 55
+        },
+        "C": {
+          "id": 210,
+          "turni": 50
+        }
+      },
+      "comune": 50,
+      "lunghezza": 55,
+      "sha256": "fbe7f2b56fcfd149efc303ceee9406bdaa27805d2711c7bcc320b26933c74391"
+    },
+    "B2/19/nero": {
+      "avversari": {
+        "A": {
+          "id": 43,
+          "turni": 35
+        },
+        "C": {
+          "id": 211,
+          "turni": 49
+        }
+      },
+      "comune": 35,
+      "lunghezza": 49,
+      "sha256": "cf90a577581b84540b741cbfa7a5019f0f820843179ab336ccb614f785f38a7d"
+    },
+    "B2/20/nero": {
+      "avversari": {
+        "A": {
+          "id": 44,
+          "turni": 108
+        },
+        "C": {
+          "id": 212,
+          "turni": 69
+        }
+      },
+      "comune": 69,
+      "lunghezza": 108,
+      "sha256": "623474f4196ba91daa51fe25660cc6e5866e1649f14754a7de163896d4b483b3"
+    },
+    "B2/21/nero": {
+      "avversari": {
+        "A": {
+          "id": 45,
+          "turni": 23
+        },
+        "C": {
+          "id": 213,
+          "turni": 47
+        }
+      },
+      "comune": 23,
+      "lunghezza": 47,
+      "sha256": "17b3016607d80ee73a095abd2530af275a8463a148f983205c27f982480b4d1e"
+    },
+    "B2/22/nero": {
+      "avversari": {
+        "A": {
+          "id": 46,
+          "turni": 28
+        },
+        "C": {
+          "id": 214,
+          "turni": 75
+        }
+      },
+      "comune": 28,
+      "lunghezza": 75,
+      "sha256": "b2ce760c87ad3d2a96c7f8a242a279ca34d2c605fa9370b6d8a6814009061afe"
+    },
+    "B2/23/nero": {
+      "avversari": {
+        "A": {
+          "id": 47,
+          "turni": 62
+        },
+        "C": {
+          "id": 215,
+          "turni": 61
+        }
+      },
+      "comune": 61,
+      "lunghezza": 62,
+      "sha256": "ad82a6827fc639612693d76506ae3c3a245027d11c8481c8de1ec45bff01aafd"
+    },
+    "B2/24/nero": {
+      "avversari": {
+        "A": {
+          "id": 48,
+          "turni": 74
+        },
+        "C": {
+          "id": 216,
+          "turni": 89
+        }
+      },
+      "comune": 74,
+      "lunghezza": 89,
+      "sha256": "24988f1d997e9f4f705385a084699d5c14d758845ac7ae90e7d7348968bb111c"
+    },
+    "B1/1/bianco": {
+      "avversari": {
+        "C": {
+          "id": 49,
+          "turni": 51
+        },
+        "A": {
+          "id": 121,
+          "turni": 53
+        }
+      },
+      "comune": 51,
+      "lunghezza": 53,
+      "sha256": "e76186da4f136713bded8748a4764c18959b6a56e53a431906f1c4826b7b0d5e"
+    },
+    "B1/2/bianco": {
+      "avversari": {
+        "C": {
+          "id": 50,
+          "turni": 83
+        },
+        "A": {
+          "id": 122,
+          "turni": 75
+        }
+      },
+      "comune": 75,
+      "lunghezza": 83,
+      "sha256": "ee4b856045e344eac79d9be68c9dd003b1808c8c0f7408f5a9c83b4408e7dcb8"
+    },
+    "B1/3/bianco": {
+      "avversari": {
+        "C": {
+          "id": 51,
+          "turni": 43
+        },
+        "A": {
+          "id": 123,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 43,
+      "sha256": "02e5207d7edd666b3368fb4286415de936a6063334252f5ac736b99c257b3d4f"
+    },
+    "B1/4/bianco": {
+      "avversari": {
+        "C": {
+          "id": 52,
+          "turni": 61
+        },
+        "A": {
+          "id": 124,
+          "turni": 93
+        }
+      },
+      "comune": 61,
+      "lunghezza": 93,
+      "sha256": "4c91ac4779490b66027989328d16fd351b014df03a9e6f67abed20b17c1f7097"
+    },
+    "B1/5/bianco": {
+      "avversari": {
+        "C": {
+          "id": 53,
+          "turni": 59
+        },
+        "A": {
+          "id": 125,
+          "turni": 59
+        }
+      },
+      "comune": 59,
+      "lunghezza": 59,
+      "sha256": "5eb287becfa865ca2fade53772c774208c88811856b12083713671fc12024f3c"
+    },
+    "B1/6/bianco": {
+      "avversari": {
+        "C": {
+          "id": 54,
+          "turni": 67
+        },
+        "A": {
+          "id": 126,
+          "turni": 66
+        }
+      },
+      "comune": 66,
+      "lunghezza": 67,
+      "sha256": "0ddf837dfc809c70a12d6fe1660bcad2c57e651ab0e0de5238f8a443a4495666"
+    },
+    "B1/7/bianco": {
+      "avversari": {
+        "C": {
+          "id": 55,
+          "turni": 58
+        },
+        "A": {
+          "id": 127,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 58,
+      "sha256": "63a783f98a91b3229d85cfd93cd93d187ba619e936289999edfd87bf15c0c21b"
+    },
+    "B1/8/bianco": {
+      "avversari": {
+        "C": {
+          "id": 56,
+          "turni": 55
+        },
+        "A": {
+          "id": 128,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 55,
+      "sha256": "e9a1ab1ca1f7566d2c03fca743d79397208ce1bbe16d2c70d183128b787cf384"
+    },
+    "B1/9/bianco": {
+      "avversari": {
+        "C": {
+          "id": 57,
+          "turni": 46
+        },
+        "A": {
+          "id": 129,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 46,
+      "sha256": "5a0e924df5f35c7f3f5a56f0550279d7ca08bd58e8e8f0cc216deb8a3bf74edd"
+    },
+    "B1/10/bianco": {
+      "avversari": {
+        "C": {
+          "id": 58,
+          "turni": 54
+        },
+        "A": {
+          "id": 130,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 54,
+      "sha256": "57da69c20a943368a64016c9b7efdca23a28cf5cacbbfa61927c3a5b6e79c7ce"
+    },
+    "B1/11/bianco": {
+      "avversari": {
+        "C": {
+          "id": 59,
+          "turni": 27
+        },
+        "A": {
+          "id": 131,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 27,
+      "sha256": "8ab1f5c3be2ff9b16a511ed2721c2891951919556cb606882c264d4c56ddb7c2"
+    },
+    "B1/12/bianco": {
+      "avversari": {
+        "C": {
+          "id": 60,
+          "turni": 30
+        },
+        "A": {
+          "id": 132,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 30,
+      "sha256": "f8f108ebd22390fffce10c6d69b8890d5db492800f5b5f778ad8b5434cfa98b4"
+    },
+    "B1/13/bianco": {
+      "avversari": {
+        "C": {
+          "id": 61,
+          "turni": 32
+        },
+        "A": {
+          "id": 133,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "80d5f64e96fb9d49cf1a7b1fed59c3a134475c29487f12c46705315be9d5b625"
+    },
+    "B1/14/bianco": {
+      "avversari": {
+        "C": {
+          "id": 62,
+          "turni": 52
+        },
+        "A": {
+          "id": 134,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 52,
+      "sha256": "320e218cc8df347a97688e0533d34344da376fc2b8059660f966275408a5e0b2"
+    },
+    "B1/15/bianco": {
+      "avversari": {
+        "C": {
+          "id": 63,
+          "turni": 37
+        },
+        "A": {
+          "id": 135,
+          "turni": 25
+        }
+      },
+      "comune": 25,
+      "lunghezza": 37,
+      "sha256": "be5f268175f0e4c4d59e2d12db29d733f15b2f79318ce74c6d055172e30dced0"
+    },
+    "B1/16/bianco": {
+      "avversari": {
+        "C": {
+          "id": 64,
+          "turni": 89
+        },
+        "A": {
+          "id": 136,
+          "turni": 95
+        }
+      },
+      "comune": 89,
+      "lunghezza": 95,
+      "sha256": "2a82a83b2d2ef277f009288a88f06e82488bcfbe6018dbd7b383fe7bc430f45f"
+    },
+    "B1/17/bianco": {
+      "avversari": {
+        "C": {
+          "id": 65,
+          "turni": 73
+        },
+        "A": {
+          "id": 137,
+          "turni": 73
+        }
+      },
+      "comune": 73,
+      "lunghezza": 73,
+      "sha256": "3f4fcd307fc4c69bd7322ca9086ba6071b83fe9befc63a7cffee432400293d3a"
+    },
+    "B1/18/bianco": {
+      "avversari": {
+        "C": {
+          "id": 66,
+          "turni": 60
+        },
+        "A": {
+          "id": 138,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 60,
+      "sha256": "df16f48976fb2f2f454539d3eec2e26bc10bcb0efc2fda0e24aa17f84567faa2"
+    },
+    "B1/19/bianco": {
+      "avversari": {
+        "C": {
+          "id": 67,
+          "turni": 22
+        },
+        "A": {
+          "id": 139,
+          "turni": 22
+        }
+      },
+      "comune": 22,
+      "lunghezza": 22,
+      "sha256": "1a43e46d13f56ba9833aab8513535844f3c6aa4b64e92c03f5df762769355d7c"
+    },
+    "B1/20/bianco": {
+      "avversari": {
+        "C": {
+          "id": 68,
+          "turni": 67
+        },
+        "A": {
+          "id": 140,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 67,
+      "sha256": "64d9782095cafeb6921f7efc0f18f9b92a61925c053f9b554c82f43f7d7c5079"
+    },
+    "B1/21/bianco": {
+      "avversari": {
+        "C": {
+          "id": 69,
+          "turni": 39
+        },
+        "A": {
+          "id": 141,
+          "turni": 107
+        }
+      },
+      "comune": 39,
+      "lunghezza": 107,
+      "sha256": "f857d1edf6b8d5a4d139fe253abb2885bd316cc9f7a390fc0c7ec0bdc2db52b7"
+    },
+    "B1/22/bianco": {
+      "avversari": {
+        "C": {
+          "id": 70,
+          "turni": 71
+        },
+        "A": {
+          "id": 142,
+          "turni": 63
+        }
+      },
+      "comune": 63,
+      "lunghezza": 71,
+      "sha256": "fbda8f6a3ac6de6d448d414d29781d0b6c922846084cdeb3559aba5bdf2865bc"
+    },
+    "B1/23/bianco": {
+      "avversari": {
+        "C": {
+          "id": 71,
+          "turni": 49
+        },
+        "A": {
+          "id": 143,
+          "turni": 52
+        }
+      },
+      "comune": 49,
+      "lunghezza": 52,
+      "sha256": "ef9beb1e5040e6f29a34b643a4445a97f02524a36ed012ee0694a9a8d4335721"
+    },
+    "B1/24/bianco": {
+      "avversari": {
+        "C": {
+          "id": 72,
+          "turni": 60
+        },
+        "A": {
+          "id": 144,
+          "turni": 85
+        }
+      },
+      "comune": 60,
+      "lunghezza": 85,
+      "sha256": "ed651baa016aba96a484b256a6daecdfdb9bfe211e46aee925102986ae0f2f80"
+    },
+    "B2/1/bianco": {
+      "avversari": {
+        "C": {
+          "id": 73,
+          "turni": 41
+        },
+        "A": {
+          "id": 145,
+          "turni": 53
+        }
+      },
+      "comune": 41,
+      "lunghezza": 53,
+      "sha256": "14b10b85065f8e851b29372a094f51b34748e649f7dba8ebf46b565aaa11a067"
+    },
+    "B2/2/bianco": {
+      "avversari": {
+        "C": {
+          "id": 74,
+          "turni": 65
+        },
+        "A": {
+          "id": 146,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 65,
+      "sha256": "37ec549ea193e63cd07e6bce363fda046dad1e6b9ecbb37005e66da49fd62339"
+    },
+    "B2/3/bianco": {
+      "avversari": {
+        "C": {
+          "id": 75,
+          "turni": 43
+        },
+        "A": {
+          "id": 147,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 43,
+      "sha256": "25e602b1e3443d13151067ac08b02f7f0608973013840b099ea14772c9cb3852"
+    },
+    "B2/4/bianco": {
+      "avversari": {
+        "C": {
+          "id": 76,
+          "turni": 100
+        },
+        "A": {
+          "id": 148,
+          "turni": 103
+        }
+      },
+      "comune": 100,
+      "lunghezza": 103,
+      "sha256": "823bb44d1c5aa28611c4ffa74b6cc06448b9846930e896b8071a46224ff29d03"
+    },
+    "B2/5/bianco": {
+      "avversari": {
+        "C": {
+          "id": 77,
+          "turni": 39
+        },
+        "A": {
+          "id": 149,
+          "turni": 39
+        }
+      },
+      "comune": 39,
+      "lunghezza": 39,
+      "sha256": "0eaadbe4ecdd40820bf8b31a081dafbeba1d8216e1c310644099bf4d32957b74"
+    },
+    "B2/6/bianco": {
+      "avversari": {
+        "C": {
+          "id": 78,
+          "turni": 67
+        },
+        "A": {
+          "id": 150,
+          "turni": 79
+        }
+      },
+      "comune": 67,
+      "lunghezza": 79,
+      "sha256": "57ae90847a6567f0610738792a59a61f6ddb419b0456c557dc2265d787e8ab37"
+    },
+    "B2/7/bianco": {
+      "avversari": {
+        "C": {
+          "id": 79,
+          "turni": 58
+        },
+        "A": {
+          "id": 151,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 58,
+      "sha256": "17a88762ef66b389842193da3c684805b778e8527d491f06808380614457dc4b"
+    },
+    "B2/8/bianco": {
+      "avversari": {
+        "C": {
+          "id": 80,
+          "turni": 55
+        },
+        "A": {
+          "id": 152,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 55,
+      "sha256": "4610e31c931e59de72a441f0e71c6a763b8ae258af8710295de7706b4fb20648"
+    },
+    "B2/9/bianco": {
+      "avversari": {
+        "C": {
+          "id": 81,
+          "turni": 46
+        },
+        "A": {
+          "id": 153,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 46,
+      "sha256": "2451d40f167359728bf56c5e5fc8abadbdb6ccc56d11126e6c66fe30259737d2"
+    },
+    "B2/10/bianco": {
+      "avversari": {
+        "C": {
+          "id": 82,
+          "turni": 27
+        },
+        "A": {
+          "id": 154,
+          "turni": 64
+        }
+      },
+      "comune": 27,
+      "lunghezza": 64,
+      "sha256": "4afbce094259aa0e9a024bfdaeadeed600a6b88f5c7f597cd124141a6034c408"
+    },
+    "B2/11/bianco": {
+      "avversari": {
+        "C": {
+          "id": 83,
+          "turni": 27
+        },
+        "A": {
+          "id": 155,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 27,
+      "sha256": "74236c8156fc502ac81723ec16c03f5e3ce921c0c364ebd291e24e5faf31532f"
+    },
+    "B2/12/bianco": {
+      "avversari": {
+        "C": {
+          "id": 84,
+          "turni": 62
+        },
+        "A": {
+          "id": 156,
+          "turni": 64
+        }
+      },
+      "comune": 62,
+      "lunghezza": 64,
+      "sha256": "f25c049c15cfd3a932e95f369a6431715d22eb0c47d2018e2cfd922a1397ddf5"
+    },
+    "B2/13/bianco": {
+      "avversari": {
+        "C": {
+          "id": 85,
+          "turni": 46
+        },
+        "A": {
+          "id": 157,
+          "turni": 47
+        }
+      },
+      "comune": 46,
+      "lunghezza": 47,
+      "sha256": "da0a6257e27da97bf87eb80f1caff1e02e78c622538da1d7bcd19597881c7392"
+    },
+    "B2/14/bianco": {
+      "avversari": {
+        "C": {
+          "id": 86,
+          "turni": 52
+        },
+        "A": {
+          "id": 158,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 52,
+      "sha256": "327839f55b0849865c08f313e90f9bec76c5d468715ca53d0b2f6b84379bb1be"
+    },
+    "B2/15/bianco": {
+      "avversari": {
+        "C": {
+          "id": 87,
+          "turni": 80
+        },
+        "A": {
+          "id": 159,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 80,
+      "sha256": "882ea805fd166f6ee326b22100504914b0780e5c2d7e41c43905642558731187"
+    },
+    "B2/16/bianco": {
+      "avversari": {
+        "C": {
+          "id": 88,
+          "turni": 83
+        },
+        "A": {
+          "id": 160,
+          "turni": 85
+        }
+      },
+      "comune": 83,
+      "lunghezza": 85,
+      "sha256": "f795aed08f0e1b86dcee5f60d85cd1de9635e74eb33f4685d699e625b0b5f538"
+    },
+    "B2/17/bianco": {
+      "avversari": {
+        "C": {
+          "id": 89,
+          "turni": 73
+        },
+        "A": {
+          "id": 161,
+          "turni": 73
+        }
+      },
+      "comune": 73,
+      "lunghezza": 73,
+      "sha256": "cbceb77f6f0231bd384c86a6868ed13a9b455dc538f40d0cc303fbf458ba40d1"
+    },
+    "B2/18/bianco": {
+      "avversari": {
+        "C": {
+          "id": 90,
+          "turni": 64
+        },
+        "A": {
+          "id": 162,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 64,
+      "sha256": "a2049e34947bdec33795e524d29609b64db0f5f48554e392e5700b8b3710052d"
+    },
+    "B2/19/bianco": {
+      "avversari": {
+        "C": {
+          "id": 91,
+          "turni": 35
+        },
+        "A": {
+          "id": 163,
+          "turni": 36
+        }
+      },
+      "comune": 35,
+      "lunghezza": 36,
+      "sha256": "affe3b03387ecefdc7f498505be43971c59fdbadc3843b6e56bd1d239018b974"
+    },
+    "B2/20/bianco": {
+      "avversari": {
+        "C": {
+          "id": 92,
+          "turni": 59
+        },
+        "A": {
+          "id": 164,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 59,
+      "sha256": "61f074dff2f3316afea5dd918399fdfb6681b9b4234f68b892c013f31afac409"
+    },
+    "B2/21/bianco": {
+      "avversari": {
+        "C": {
+          "id": 93,
+          "turni": 46
+        },
+        "A": {
+          "id": 165,
+          "turni": 24
+        }
+      },
+      "comune": 24,
+      "lunghezza": 46,
+      "sha256": "bc915c5bb8cf89d4de89ce0e5efe286d6ab29528c17a15d03f3ad18aae7b7b35"
+    },
+    "B2/22/bianco": {
+      "avversari": {
+        "C": {
+          "id": 94,
+          "turni": 46
+        },
+        "A": {
+          "id": 166,
+          "turni": 47
+        }
+      },
+      "comune": 46,
+      "lunghezza": 47,
+      "sha256": "cc606c636be9f24d646c4a1c48e78d74e4ea3252cac9e15626d2fc47b32f70d4"
+    },
+    "B2/23/bianco": {
+      "avversari": {
+        "C": {
+          "id": 95,
+          "turni": 49
+        },
+        "A": {
+          "id": 167,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 49,
+      "sha256": "0d971a5084e3bc5afa398abc1e0a41797eeddb5a959224ba09b3dca868a2c72c"
+    },
+    "B2/24/bianco": {
+      "avversari": {
+        "C": {
+          "id": 96,
+          "turni": 64
+        },
+        "A": {
+          "id": 168,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 64,
+      "sha256": "56888ffe67a549ca6eba99330a0e98247bf614d9a8c7567c99b6e56bad518c3e"
+    },
+    "B2/25/bianco": {
+      "avversari": {
+        "A": {
+          "id": 241,
+          "turni": 59
+        },
+        "C": {
+          "id": 409,
+          "turni": 59
+        }
+      },
+      "comune": 59,
+      "lunghezza": 59,
+      "sha256": "4388c800e3d586d8557254a1d094ead5b63fafa94d289a04835435de50b62ca5"
+    },
+    "B2/26/bianco": {
+      "avversari": {
+        "A": {
+          "id": 242,
+          "turni": 59
+        },
+        "C": {
+          "id": 410,
+          "turni": 49
+        }
+      },
+      "comune": 49,
+      "lunghezza": 59,
+      "sha256": "121a65a08707d65bfce3096511edd8d14f8428ed855a0fd5b0245bd805bdd7cd"
+    },
+    "B2/27/bianco": {
+      "avversari": {
+        "A": {
+          "id": 243,
+          "turni": 52
+        },
+        "C": {
+          "id": 411,
+          "turni": 68
+        }
+      },
+      "comune": 52,
+      "lunghezza": 68,
+      "sha256": "a4283834efe55b34cec711aec2a6bba994a730ce694e46d56f6aa24ee5ff1fd3"
+    },
+    "B2/28/bianco": {
+      "avversari": {
+        "A": {
+          "id": 244,
+          "turni": 70
+        },
+        "C": {
+          "id": 412,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 70,
+      "sha256": "f6448d0a22cfcdcd6b5767f3fed357b38791d8c6b989f4bef1ac45ac8c6bb52c"
+    },
+    "B2/29/bianco": {
+      "avversari": {
+        "A": {
+          "id": 245,
+          "turni": 25
+        },
+        "C": {
+          "id": 413,
+          "turni": 26
+        }
+      },
+      "comune": 25,
+      "lunghezza": 26,
+      "sha256": "b4413ca18a8944eaf47906fd75933533f65aa0ad870e986af45facbb21ef28e6"
+    },
+    "B2/30/bianco": {
+      "avversari": {
+        "A": {
+          "id": 246,
+          "turni": 44
+        },
+        "C": {
+          "id": 414,
+          "turni": 44
+        }
+      },
+      "comune": 44,
+      "lunghezza": 44,
+      "sha256": "1cd3798881280d82bdaf448060448192b3ef1f7ab0abf5d9ec1b8e91ab905943"
+    },
+    "B2/31/bianco": {
+      "avversari": {
+        "A": {
+          "id": 247,
+          "turni": 57
+        },
+        "C": {
+          "id": 415,
+          "turni": 16
+        }
+      },
+      "comune": 16,
+      "lunghezza": 57,
+      "sha256": "c6faf1133fadc9a46d2669a74afc90906561fd455e3e7298f0e1a5d03fc39e9a"
+    },
+    "B2/32/bianco": {
+      "avversari": {
+        "A": {
+          "id": 248,
+          "turni": 31
+        },
+        "C": {
+          "id": 416,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 31,
+      "sha256": "c36ddd692b3ea65ac937d86a94836b97036e0b8059e1970c4adb674d8cbb12ab"
+    },
+    "B2/33/bianco": {
+      "avversari": {
+        "A": {
+          "id": 249,
+          "turni": 47
+        },
+        "C": {
+          "id": 417,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 47,
+      "sha256": "329d1a51ae9989bb190c2c76ebbe38f015bb60428d9e7c0cf71aec11cf175ba3"
+    },
+    "B2/34/bianco": {
+      "avversari": {
+        "A": {
+          "id": 250,
+          "turni": 14
+        },
+        "C": {
+          "id": 418,
+          "turni": 14
+        }
+      },
+      "comune": 14,
+      "lunghezza": 14,
+      "sha256": "98ec9a36472d5367354562b05d63469134ac25664a327789b9d4c55f15cd7845"
+    },
+    "B2/35/bianco": {
+      "avversari": {
+        "A": {
+          "id": 251,
+          "turni": 118
+        },
+        "C": {
+          "id": 419,
+          "turni": 115
+        }
+      },
+      "comune": 115,
+      "lunghezza": 118,
+      "sha256": "b5139bf46ad7f49f5190a8fca9558a70a1dcba44af48e574370f97c820d2d6b1"
+    },
+    "B2/36/bianco": {
+      "avversari": {
+        "A": {
+          "id": 252,
+          "turni": 28
+        },
+        "C": {
+          "id": 420,
+          "turni": 22
+        }
+      },
+      "comune": 22,
+      "lunghezza": 28,
+      "sha256": "98abb5f586dd87bf9dceb8b3811ca4af7ebab2fce9c3b236272d5ea0f9f422f0"
+    },
+    "B2/37/bianco": {
+      "avversari": {
+        "A": {
+          "id": 253,
+          "turni": 100
+        },
+        "C": {
+          "id": 421,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 100,
+      "sha256": "ae242a2e3a51a562f953c925f3cd7056f88585882287dc9b724e064c85d07bd5"
+    },
+    "B2/38/bianco": {
+      "avversari": {
+        "A": {
+          "id": 254,
+          "turni": 51
+        },
+        "C": {
+          "id": 422,
+          "turni": 73
+        }
+      },
+      "comune": 51,
+      "lunghezza": 73,
+      "sha256": "7742c197d7ea25c412f72561d4f457895fba13ba8c7268ce1a8736de60c48831"
+    },
+    "B2/39/bianco": {
+      "avversari": {
+        "A": {
+          "id": 255,
+          "turni": 39
+        },
+        "C": {
+          "id": 423,
+          "turni": 29
+        }
+      },
+      "comune": 29,
+      "lunghezza": 39,
+      "sha256": "465c414347d16fde47da8d43152bfa5deb5c5d2259f5e1c6e7723400099520d3"
+    },
+    "B2/40/bianco": {
+      "avversari": {
+        "A": {
+          "id": 256,
+          "turni": 62
+        },
+        "C": {
+          "id": 424,
+          "turni": 63
+        }
+      },
+      "comune": 62,
+      "lunghezza": 63,
+      "sha256": "b723531ddeb1c84785049883cbea785edbf1ab35f01b42e30b792e8e1ac633ca"
+    },
+    "B2/41/bianco": {
+      "avversari": {
+        "A": {
+          "id": 257,
+          "turni": 62
+        },
+        "C": {
+          "id": 425,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 62,
+      "sha256": "dfa71a192a42e58b6298af6683a0d5a36ad472fe071e1d24e6fabffe62f5015b"
+    },
+    "B2/42/bianco": {
+      "avversari": {
+        "A": {
+          "id": 258,
+          "turni": 13
+        },
+        "C": {
+          "id": 426,
+          "turni": 13
+        }
+      },
+      "comune": 13,
+      "lunghezza": 13,
+      "sha256": "e00d9cbc48a8d9947cadd0160d9f381a3768ac4ba19b425c2b5fd5d20718f78a"
+    },
+    "B2/43/bianco": {
+      "avversari": {
+        "A": {
+          "id": 259,
+          "turni": 109
+        },
+        "C": {
+          "id": 427,
+          "turni": 67
+        }
+      },
+      "comune": 67,
+      "lunghezza": 109,
+      "sha256": "9672b122406911d6360bbc06d68cd386781618b9579ce5d57ff4a39f9821ad58"
+    },
+    "B2/44/bianco": {
+      "avversari": {
+        "A": {
+          "id": 260,
+          "turni": 36
+        },
+        "C": {
+          "id": 428,
+          "turni": 49
+        }
+      },
+      "comune": 36,
+      "lunghezza": 49,
+      "sha256": "6fce2ee71f8ff90afc4815fed41cae1bc1bced3fd0b2d4c70c0f6ef0f486b415"
+    },
+    "B2/45/bianco": {
+      "avversari": {
+        "A": {
+          "id": 261,
+          "turni": 41
+        },
+        "C": {
+          "id": 429,
+          "turni": 53
+        }
+      },
+      "comune": 41,
+      "lunghezza": 53,
+      "sha256": "779a1c6947b63a59250d74b0adf61d0aee110653fdf071d04d287a7cce8d4b62"
+    },
+    "B2/46/bianco": {
+      "avversari": {
+        "A": {
+          "id": 262,
+          "turni": 59
+        },
+        "C": {
+          "id": 430,
+          "turni": 63
+        }
+      },
+      "comune": 59,
+      "lunghezza": 63,
+      "sha256": "f5018a1c587bc8395dc05d88a27a47db93c0eb44d80e7c157cba021946432e61"
+    },
+    "B2/47/bianco": {
+      "avversari": {
+        "A": {
+          "id": 263,
+          "turni": 90
+        },
+        "C": {
+          "id": 431,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 90,
+      "sha256": "12b17baf49c07fd1661e148827c480626b8fd99bca57c2a1bb1af7c735dbb682"
+    },
+    "B2/48/bianco": {
+      "avversari": {
+        "A": {
+          "id": 264,
+          "turni": 66
+        },
+        "C": {
+          "id": 432,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 66,
+      "sha256": "2b82afac1fc96c5a8af53bf85a8a2fa55032f2df5e88d13e82d9b17c09b26a90"
+    },
+    "B1/25/nero": {
+      "avversari": {
+        "C": {
+          "id": 265,
+          "turni": 56
+        },
+        "A": {
+          "id": 457,
+          "turni": 75
+        }
+      },
+      "comune": 56,
+      "lunghezza": 75,
+      "sha256": "e49200ab42ae7d19f86a6c7db39305a6371e577f686a3e03d663edf718b07506"
+    },
+    "B1/26/nero": {
+      "avversari": {
+        "C": {
+          "id": 266,
+          "turni": 69
+        },
+        "A": {
+          "id": 458,
+          "turni": 65
+        }
+      },
+      "comune": 65,
+      "lunghezza": 69,
+      "sha256": "487017c834749d0fa080692a6b033fe25f574bd93bde46229af6820478743484"
+    },
+    "B1/27/nero": {
+      "avversari": {
+        "C": {
+          "id": 267,
+          "turni": 78
+        },
+        "A": {
+          "id": 459,
+          "turni": 86
+        }
+      },
+      "comune": 78,
+      "lunghezza": 86,
+      "sha256": "4c6b3d3ad69eeb91088444ae5edff0e0c5acc59255600c3c8ff034ae7dd31f53"
+    },
+    "B1/28/nero": {
+      "avversari": {
+        "C": {
+          "id": 268,
+          "turni": 102
+        },
+        "A": {
+          "id": 460,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 102,
+      "sha256": "cb807b112e327cdfa8a784e35c71f8cb2e6a6546bbce5072a5bb2f4d5c868789"
+    },
+    "B1/29/nero": {
+      "avversari": {
+        "C": {
+          "id": 269,
+          "turni": 25
+        },
+        "A": {
+          "id": 461,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 25,
+      "sha256": "a8626750e31f7dc108986e50a99b53462e0a51e16f9a261fbd1e29eba00e4658"
+    },
+    "B1/30/nero": {
+      "avversari": {
+        "C": {
+          "id": 270,
+          "turni": 71
+        },
+        "A": {
+          "id": 462,
+          "turni": 73
+        }
+      },
+      "comune": 71,
+      "lunghezza": 73,
+      "sha256": "8b458794067f3451dbd563e0a35c3321208b2fdf82b0de2d6114dedc11df6152"
+    },
+    "B1/31/nero": {
+      "avversari": {
+        "C": {
+          "id": 271,
+          "turni": 15
+        },
+        "A": {
+          "id": 463,
+          "turni": 15
+        }
+      },
+      "comune": 15,
+      "lunghezza": 15,
+      "sha256": "9b8ff4d45348bdcd1947658dc825debff3bb17b3f2bad6f3de9092b2303b3c2c"
+    },
+    "B1/32/nero": {
+      "avversari": {
+        "C": {
+          "id": 272,
+          "turni": 51
+        },
+        "A": {
+          "id": 464,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 51,
+      "sha256": "3260ad7a1ec8d9542905b72f28b979374afd3d047035d35d6f24858500d917b7"
+    },
+    "B1/33/nero": {
+      "avversari": {
+        "C": {
+          "id": 273,
+          "turni": 71
+        },
+        "A": {
+          "id": 465,
+          "turni": 74
+        }
+      },
+      "comune": 71,
+      "lunghezza": 74,
+      "sha256": "14c8e8440ed6cb5b977252ab002df2c5fdb974cb3543b317971b0a5c0412f93d"
+    },
+    "B1/34/nero": {
+      "avversari": {
+        "C": {
+          "id": 274,
+          "turni": 13
+        },
+        "A": {
+          "id": 466,
+          "turni": 18
+        }
+      },
+      "comune": 13,
+      "lunghezza": 18,
+      "sha256": "e6c7305319429f047f4bef9a49a6cfa58032f5e46fd7bdb1c1bd31eb09c4c733"
+    },
+    "B1/35/nero": {
+      "avversari": {
+        "C": {
+          "id": 275,
+          "turni": 59
+        },
+        "A": {
+          "id": 467,
+          "turni": 39
+        }
+      },
+      "comune": 39,
+      "lunghezza": 59,
+      "sha256": "c667a72e4975b41ea0baf76a3fe0e8d36a78616086bf83d81deed118b5a232ac"
+    },
+    "B1/36/nero": {
+      "avversari": {
+        "C": {
+          "id": 276,
+          "turni": 30
+        },
+        "A": {
+          "id": 468,
+          "turni": 48
+        }
+      },
+      "comune": 30,
+      "lunghezza": 48,
+      "sha256": "cdaf2030c04f9744a3b347572bd0cb96fd8db26740a286d22f65af2d9a4ca52d"
+    },
+    "B1/37/nero": {
+      "avversari": {
+        "C": {
+          "id": 277,
+          "turni": 116
+        },
+        "A": {
+          "id": 469,
+          "turni": 107
+        }
+      },
+      "comune": 107,
+      "lunghezza": 116,
+      "sha256": "a2d188f93d9193fe36205647d764cb2eb3fa8df37f31771a687a9c8ca6fcfe58"
+    },
+    "B1/38/nero": {
+      "avversari": {
+        "C": {
+          "id": 278,
+          "turni": 99
+        },
+        "A": {
+          "id": 470,
+          "turni": 51
+        }
+      },
+      "comune": 51,
+      "lunghezza": 99,
+      "sha256": "db652dc4196d419fb7c9650429e2bb030e6c2e1fbf87dc929f76306d31181d5d"
+    },
+    "B1/39/nero": {
+      "avversari": {
+        "C": {
+          "id": 279,
+          "turni": 29
+        },
+        "A": {
+          "id": 471,
+          "turni": 29
+        }
+      },
+      "comune": 29,
+      "lunghezza": 29,
+      "sha256": "72c49b79a4ddf91aba2035c070b6a655080de160dd32032a722934b6215be760"
+    },
+    "B1/40/nero": {
+      "avversari": {
+        "C": {
+          "id": 280,
+          "turni": 46
+        },
+        "A": {
+          "id": 472,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 46,
+      "sha256": "6705fc256053daf6934231a7d852b9564c0c1f27e76a3a1d5c40f94886bb1730"
+    },
+    "B1/41/nero": {
+      "avversari": {
+        "C": {
+          "id": 281,
+          "turni": 52
+        },
+        "A": {
+          "id": 473,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 52,
+      "sha256": "b7a0cc61de3f834d4cf4c532e2754c5d9904bbd3a1786848801673c7918572aa"
+    },
+    "B1/42/nero": {
+      "avversari": {
+        "C": {
+          "id": 282,
+          "turni": 13
+        },
+        "A": {
+          "id": 474,
+          "turni": 13
+        }
+      },
+      "comune": 13,
+      "lunghezza": 13,
+      "sha256": "2f963913d97b0fcc36f1da7381e9ff4f1bbea67ba6bf1ba274f7d18030fc1fa8"
+    },
+    "B1/43/nero": {
+      "avversari": {
+        "C": {
+          "id": 283,
+          "turni": 61
+        },
+        "A": {
+          "id": 475,
+          "turni": 45
+        }
+      },
+      "comune": 45,
+      "lunghezza": 61,
+      "sha256": "a67583701903c2e209ae2679e769be07ac6b0b28850ea06c6a850ca20365df5b"
+    },
+    "B1/44/nero": {
+      "avversari": {
+        "C": {
+          "id": 284,
+          "turni": 37
+        },
+        "A": {
+          "id": 476,
+          "turni": 28
+        }
+      },
+      "comune": 28,
+      "lunghezza": 37,
+      "sha256": "64901d6ace78ce463ac1b40ec0fe9adc3c7dc1315ac63f581779cf1cbe33b28c"
+    },
+    "B1/45/nero": {
+      "avversari": {
+        "C": {
+          "id": 285,
+          "turni": 65
+        },
+        "A": {
+          "id": 477,
+          "turni": 74
+        }
+      },
+      "comune": 65,
+      "lunghezza": 74,
+      "sha256": "35f181bfaf647f64dc5aaa9130d76ac3f4683a1c7243c6f7103e90f810e7d0c1"
+    },
+    "B1/46/nero": {
+      "avversari": {
+        "C": {
+          "id": 286,
+          "turni": 80
+        },
+        "A": {
+          "id": 478,
+          "turni": 56
+        }
+      },
+      "comune": 56,
+      "lunghezza": 80,
+      "sha256": "af8c0e9342578f209ea382542088c9268bdc6cc9ffa35770b38e147d4034ab5b"
+    },
+    "B1/47/nero": {
+      "avversari": {
+        "C": {
+          "id": 287,
+          "turni": 56
+        },
+        "A": {
+          "id": 479,
+          "turni": 74
+        }
+      },
+      "comune": 56,
+      "lunghezza": 74,
+      "sha256": "55b3018d1fff5cb5e17880ded15a470a6fe0f458864727297372880e43b04183"
+    },
+    "B1/48/nero": {
+      "avversari": {
+        "C": {
+          "id": 288,
+          "turni": 181
+        },
+        "A": {
+          "id": 480,
+          "turni": 72
+        }
+      },
+      "comune": 72,
+      "lunghezza": 181,
+      "sha256": "2694455b7b7ec4679defc4f4747b977cfc6dbb99a74c3090ab8a6884ba5474dd"
+    },
+    "B2/25/nero": {
+      "avversari": {
+        "C": {
+          "id": 289,
+          "turni": 119
+        },
+        "A": {
+          "id": 361,
+          "turni": 88
+        }
+      },
+      "comune": 88,
+      "lunghezza": 119,
+      "sha256": "c4c54a2c1183fe2404de50e5d2584740b2e0ad24be2ad8968e677ca284b65e11"
+    },
+    "B2/26/nero": {
+      "avversari": {
+        "C": {
+          "id": 290,
+          "turni": 42
+        },
+        "A": {
+          "id": 362,
+          "turni": 108
+        }
+      },
+      "comune": 42,
+      "lunghezza": 108,
+      "sha256": "bb24b69740c090c793e44112a8bd8cb0da85c4a062122507369ca4ae5a086307"
+    },
+    "B2/27/nero": {
+      "avversari": {
+        "C": {
+          "id": 291,
+          "turni": 66
+        },
+        "A": {
+          "id": 363,
+          "turni": 79
+        }
+      },
+      "comune": 66,
+      "lunghezza": 79,
+      "sha256": "4534c6f2d59f7a6d9d4622ce698fc527c25768f80e74b08a950e91836dd97919"
+    },
+    "B2/28/nero": {
+      "avversari": {
+        "C": {
+          "id": 292,
+          "turni": 97
+        },
+        "A": {
+          "id": 364,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 97,
+      "sha256": "be12532ffbac16341b60d59f8eafd5e93eb2a5bc96126048a7b3372f3fa8b1a2"
+    },
+    "B2/29/nero": {
+      "avversari": {
+        "C": {
+          "id": 293,
+          "turni": 25
+        },
+        "A": {
+          "id": 365,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 25,
+      "sha256": "654acae532c8a38be7662debdf867d3a8b097cf644d5344a19ae215917108761"
+    },
+    "B2/30/nero": {
+      "avversari": {
+        "C": {
+          "id": 294,
+          "turni": 71
+        },
+        "A": {
+          "id": 366,
+          "turni": 73
+        }
+      },
+      "comune": 71,
+      "lunghezza": 73,
+      "sha256": "4bdf6fa469caa09bed5223e895a55f78a04c8c391e420f7ea51d9e976d10511b"
+    },
+    "B2/31/nero": {
+      "avversari": {
+        "C": {
+          "id": 295,
+          "turni": 15
+        },
+        "A": {
+          "id": 367,
+          "turni": 15
+        }
+      },
+      "comune": 15,
+      "lunghezza": 15,
+      "sha256": "51d3ec78661a7ee3d375aba6e9d5ee24bd6987afd51bba68c03f007e3af8c706"
+    },
+    "B2/32/nero": {
+      "avversari": {
+        "C": {
+          "id": 296,
+          "turni": 52
+        },
+        "A": {
+          "id": 368,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 52,
+      "sha256": "077234503906358f5835ae63ec3eadb4561b91a23888eecaee3c21db1b980071"
+    },
+    "B2/33/nero": {
+      "avversari": {
+        "C": {
+          "id": 297,
+          "turni": 36
+        },
+        "A": {
+          "id": 369,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 36,
+      "sha256": "16994a4b43772a3f4ec21d8fbcb17037de2887e0f2420792892dc88e06d478bb"
+    },
+    "B2/34/nero": {
+      "avversari": {
+        "C": {
+          "id": 298,
+          "turni": 13
+        },
+        "A": {
+          "id": 370,
+          "turni": 18
+        }
+      },
+      "comune": 13,
+      "lunghezza": 18,
+      "sha256": "8e4b2a87db017b7e685cfba318b1c2fef293b5be02b8ae2bd3cbd9218950ce96"
+    },
+    "B2/35/nero": {
+      "avversari": {
+        "C": {
+          "id": 299,
+          "turni": 75
+        },
+        "A": {
+          "id": 371,
+          "turni": 84
+        }
+      },
+      "comune": 75,
+      "lunghezza": 84,
+      "sha256": "2a9b5fc46494f45f686e14af0b0ad9cb67d4e3a6e8fed32cd98e9fe06bf1decf"
+    },
+    "B2/36/nero": {
+      "avversari": {
+        "C": {
+          "id": 300,
+          "turni": 82
+        },
+        "A": {
+          "id": 372,
+          "turni": 163
+        }
+      },
+      "comune": 82,
+      "lunghezza": 163,
+      "sha256": "c8c0b071266ba000ccb8585e1907ed13f076eaf0f4802b06b971d2b7e225ee18"
+    },
+    "B2/37/nero": {
+      "avversari": {
+        "C": {
+          "id": 301,
+          "turni": 63
+        },
+        "A": {
+          "id": 373,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 63,
+      "sha256": "4aeee1cfb89f44df3c7953afce5250ac90c40296a9d9d659dbf557670944881a"
+    },
+    "B2/38/nero": {
+      "avversari": {
+        "C": {
+          "id": 302,
+          "turni": 29
+        },
+        "A": {
+          "id": 374,
+          "turni": 76
+        }
+      },
+      "comune": 29,
+      "lunghezza": 76,
+      "sha256": "ffe35e84718746cbb75e14931120aee6b50fbb065c2032d4f42a4310be8dafa4"
+    },
+    "B2/39/nero": {
+      "avversari": {
+        "C": {
+          "id": 303,
+          "turni": 39
+        },
+        "A": {
+          "id": 375,
+          "turni": 39
+        }
+      },
+      "comune": 39,
+      "lunghezza": 39,
+      "sha256": "430af620152b35591e9dfc64108ad60a35a63eb31a473bde9a2a72cb4c3c7dee"
+    },
+    "B2/40/nero": {
+      "avversari": {
+        "C": {
+          "id": 304,
+          "turni": 55
+        },
+        "A": {
+          "id": 376,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 55,
+      "sha256": "06e04d1620ece71c4d94eba3b695f6938fcf037ee53f591ec6c5ccd0ddf8ee5a"
+    },
+    "B2/41/nero": {
+      "avversari": {
+        "C": {
+          "id": 305,
+          "turni": 124
+        },
+        "A": {
+          "id": 377,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 124,
+      "sha256": "f5314a2cbe3228e85f1be90201cc3e59a2417002124de8bf0211246b5c138764"
+    },
+    "B2/42/nero": {
+      "avversari": {
+        "C": {
+          "id": 306,
+          "turni": 13
+        },
+        "A": {
+          "id": 378,
+          "turni": 13
+        }
+      },
+      "comune": 13,
+      "lunghezza": 13,
+      "sha256": "42a907ce2d5a72a7e8f036866bc32a8fd8e26092ecf928a918a86e0fb25dd459"
+    },
+    "B2/43/nero": {
+      "avversari": {
+        "C": {
+          "id": 307,
+          "turni": 56
+        },
+        "A": {
+          "id": 379,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 56,
+      "sha256": "8c4204fdab67f1f8488f65e04afbce2412c13109e5b090cb0340d91ec6ea7cb2"
+    },
+    "B2/44/nero": {
+      "avversari": {
+        "C": {
+          "id": 308,
+          "turni": 37
+        },
+        "A": {
+          "id": 380,
+          "turni": 34
+        }
+      },
+      "comune": 34,
+      "lunghezza": 37,
+      "sha256": "19129b153332fd567a3de4a1d28a6a5c6a28b4f5b0f06967122ca9d746f9816a"
+    },
+    "B2/45/nero": {
+      "avversari": {
+        "C": {
+          "id": 309,
+          "turni": 68
+        },
+        "A": {
+          "id": 381,
+          "turni": 70
+        }
+      },
+      "comune": 68,
+      "lunghezza": 70,
+      "sha256": "5a03750ae56da777759905f29c0ea7903be25c1a837c6ff6290bf0651e7863bd"
+    },
+    "B2/46/nero": {
+      "avversari": {
+        "C": {
+          "id": 310,
+          "turni": 94
+        },
+        "A": {
+          "id": 382,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 94,
+      "sha256": "506fa7fbfdd5c87f029566879952acb11bd966980aa39765d57d22d71d98782e"
+    },
+    "B2/47/nero": {
+      "avversari": {
+        "C": {
+          "id": 311,
+          "turni": 43
+        },
+        "A": {
+          "id": 383,
+          "turni": 63
+        }
+      },
+      "comune": 43,
+      "lunghezza": 63,
+      "sha256": "3d5cbc22176cd53fbaf96852e6058b539a5738d6f5dec0f2524f115ebb6fc48b"
+    },
+    "B2/48/nero": {
+      "avversari": {
+        "C": {
+          "id": 312,
+          "turni": 79
+        },
+        "A": {
+          "id": 384,
+          "turni": 66
+        }
+      },
+      "comune": 66,
+      "lunghezza": 79,
+      "sha256": "b4468291a05424e81b0ff99e7a7a4ff98b2a31b5acf2958051034a7db401da9e"
+    },
+    "B1/25/bianco": {
+      "avversari": {
+        "A": {
+          "id": 337,
+          "turni": 50
+        },
+        "C": {
+          "id": 385,
+          "turni": 50
+        }
+      },
+      "comune": 50,
+      "lunghezza": 50,
+      "sha256": "d4805ad9ff41792381cc5ee92e4549a69387674760c07965ddb876c43ee8e313"
+    },
+    "B1/26/bianco": {
+      "avversari": {
+        "A": {
+          "id": 338,
+          "turni": 71
+        },
+        "C": {
+          "id": 386,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 71,
+      "sha256": "aea81426638726ce228670e9d941d3cb2850f651ed2eed91c661eedc9d87a8d9"
+    },
+    "B1/27/bianco": {
+      "avversari": {
+        "A": {
+          "id": 339,
+          "turni": 60
+        },
+        "C": {
+          "id": 387,
+          "turni": 78
+        }
+      },
+      "comune": 60,
+      "lunghezza": 78,
+      "sha256": "0091e80e028ab9c7109ddeb87394a151b4d9d2488416b346db7ccbb3034be021"
+    },
+    "B1/28/bianco": {
+      "avversari": {
+        "A": {
+          "id": 340,
+          "turni": 70
+        },
+        "C": {
+          "id": 388,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 70,
+      "sha256": "56abadb797fcdb832b25bd7a7a7a22e7ed217a8d025b53cc267ddb8ab0572583"
+    },
+    "B1/29/bianco": {
+      "avversari": {
+        "A": {
+          "id": 341,
+          "turni": 25
+        },
+        "C": {
+          "id": 389,
+          "turni": 26
+        }
+      },
+      "comune": 25,
+      "lunghezza": 26,
+      "sha256": "0a12fac91d92610d7fc8a08c1e1224d716c0ec42c937694c04c9f6cd191248c1"
+    },
+    "B1/30/bianco": {
+      "avversari": {
+        "A": {
+          "id": 342,
+          "turni": 42
+        },
+        "C": {
+          "id": 390,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "16894d8857e10d263a4c27fdfbffbbee2565ecc8c6855eeaf79e62dc4d9b7dde"
+    },
+    "B1/31/bianco": {
+      "avversari": {
+        "A": {
+          "id": 343,
+          "turni": 59
+        },
+        "C": {
+          "id": 391,
+          "turni": 16
+        }
+      },
+      "comune": 16,
+      "lunghezza": 59,
+      "sha256": "4b48e574311dc11b50851e3141de662d98e413b2204f4b4f799d8ecc91e5f0e6"
+    },
+    "B1/32/bianco": {
+      "avversari": {
+        "A": {
+          "id": 344,
+          "turni": 38
+        },
+        "C": {
+          "id": 392,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 38,
+      "sha256": "36959001530853730e022a9c58b9031dd5276c7b331f54ea6420a0c1e2fa1ce4"
+    },
+    "B1/33/bianco": {
+      "avversari": {
+        "A": {
+          "id": 345,
+          "turni": 47
+        },
+        "C": {
+          "id": 393,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 47,
+      "sha256": "394e3f48c951627d4f08bf4af637b289d3286d3a1a4dff3843bbdd20a5be507f"
+    },
+    "B1/34/bianco": {
+      "avversari": {
+        "A": {
+          "id": 346,
+          "turni": 12
+        },
+        "C": {
+          "id": 394,
+          "turni": 12
+        }
+      },
+      "comune": 12,
+      "lunghezza": 12,
+      "sha256": "71a93817963e41bc0a3ff8aed889a8d7388d417ddcf13762e28a33eed69ecadc"
+    },
+    "B1/35/bianco": {
+      "avversari": {
+        "A": {
+          "id": 347,
+          "turni": 56
+        },
+        "C": {
+          "id": 395,
+          "turni": 59
+        }
+      },
+      "comune": 56,
+      "lunghezza": 59,
+      "sha256": "5daa6d1ddfca24845178e3af07a6941f8814887866037321e1cfd5286f1fb1b8"
+    },
+    "B1/36/bianco": {
+      "avversari": {
+        "A": {
+          "id": 348,
+          "turni": 96
+        },
+        "C": {
+          "id": 396,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 96,
+      "sha256": "1b58bab0bd61118f552247027313a76db14431f8d1512587e1e26a48ee3e3453"
+    },
+    "B1/37/bianco": {
+      "avversari": {
+        "A": {
+          "id": 349,
+          "turni": 119
+        },
+        "C": {
+          "id": 397,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 119,
+      "sha256": "36b67fff8e9734e22a1d8bb516a132daa3319991c9c8c7ca2fc740b849fd526e"
+    },
+    "B1/38/bianco": {
+      "avversari": {
+        "A": {
+          "id": 350,
+          "turni": 57
+        },
+        "C": {
+          "id": 398,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 57,
+      "sha256": "b4c54337ae95f517861c90c23c77ec7bae6df1c9ae8117fccad856057d09b68d"
+    },
+    "B1/39/bianco": {
+      "avversari": {
+        "A": {
+          "id": 351,
+          "turni": 39
+        },
+        "C": {
+          "id": 399,
+          "turni": 29
+        }
+      },
+      "comune": 29,
+      "lunghezza": 39,
+      "sha256": "30713e9b46121734a1de595542b78e0721f98ac4d1f132d3440c1541d2fa652f"
+    },
+    "B1/40/bianco": {
+      "avversari": {
+        "A": {
+          "id": 352,
+          "turni": 71
+        },
+        "C": {
+          "id": 400,
+          "turni": 65
+        }
+      },
+      "comune": 65,
+      "lunghezza": 71,
+      "sha256": "570708689817af0c29f6537342c5406e936306cb52d96efa1217fcb0bb6f3f56"
+    },
+    "B1/41/bianco": {
+      "avversari": {
+        "A": {
+          "id": 353,
+          "turni": 62
+        },
+        "C": {
+          "id": 401,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 62,
+      "sha256": "f57b3b0a394e2a7bb5066ef5b2af35da78db8185a9b8681532d5b605fa97805b"
+    },
+    "B1/42/bianco": {
+      "avversari": {
+        "A": {
+          "id": 354,
+          "turni": 13
+        },
+        "C": {
+          "id": 402,
+          "turni": 13
+        }
+      },
+      "comune": 13,
+      "lunghezza": 13,
+      "sha256": "9de12dedd174c57c8754e3ea0fd1babd1f4331a9bb323fc2013fdeaf35df6de4"
+    },
+    "B1/43/bianco": {
+      "avversari": {
+        "A": {
+          "id": 355,
+          "turni": 86
+        },
+        "C": {
+          "id": 403,
+          "turni": 61
+        }
+      },
+      "comune": 61,
+      "lunghezza": 86,
+      "sha256": "8c2442c5ffe09b2e95fc0fd82abdbfe572544548d746394ffb15dda685798bdc"
+    },
+    "B1/44/bianco": {
+      "avversari": {
+        "A": {
+          "id": 356,
+          "turni": 61
+        },
+        "C": {
+          "id": 404,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 61,
+      "sha256": "3349751c2cc38d4a2ae41a883a068c70cb78d4ad6e2aaa1defa9875946080914"
+    },
+    "B1/45/bianco": {
+      "avversari": {
+        "A": {
+          "id": 357,
+          "turni": 43
+        },
+        "C": {
+          "id": 405,
+          "turni": 49
+        }
+      },
+      "comune": 43,
+      "lunghezza": 49,
+      "sha256": "e45803a37f67f1f0b906848a491054d8b442f65e998a28498b91bf144b262686"
+    },
+    "B1/46/bianco": {
+      "avversari": {
+        "A": {
+          "id": 358,
+          "turni": 59
+        },
+        "C": {
+          "id": 406,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 59,
+      "sha256": "53eafe70e101a67b4dc192879e136da99843af00c19261812304bdcff46a06d1"
+    },
+    "B1/47/bianco": {
+      "avversari": {
+        "A": {
+          "id": 359,
+          "turni": 77
+        },
+        "C": {
+          "id": 407,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 77,
+      "sha256": "5cc3e7a61d93804304b1684000ce735371490f247e09e230fee260976403293d"
+    },
+    "B1/48/bianco": {
+      "avversari": {
+        "A": {
+          "id": 360,
+          "turni": 67
+        },
+        "C": {
+          "id": 408,
+          "turni": 35
+        }
+      },
+      "comune": 35,
+      "lunghezza": 67,
+      "sha256": "b725ba2b4ece386a3f705d9a25c6ecb445d2efcf684794a70d7ebfb145b4bce1"
+    },
+    "B1/49/bianco": {
+      "avversari": {
+        "C": {
+          "id": 481,
+          "turni": 25
+        },
+        "A": {
+          "id": 673,
+          "turni": 25
+        }
+      },
+      "comune": 25,
+      "lunghezza": 25,
+      "sha256": "aa57cf7217b3b4bd89f678cd7788b0a81ad272a5e4e44bcf03aa896f8b973b87"
+    },
+    "B1/50/bianco": {
+      "avversari": {
+        "C": {
+          "id": 482,
+          "turni": 46
+        },
+        "A": {
+          "id": 674,
+          "turni": 64
+        }
+      },
+      "comune": 46,
+      "lunghezza": 64,
+      "sha256": "f3d8ab5a2cf3f742c8c32148239ec01e6ecb55ed56ad49046649d9fd2809b8b8"
+    },
+    "B1/51/bianco": {
+      "avversari": {
+        "C": {
+          "id": 483,
+          "turni": 18
+        },
+        "A": {
+          "id": 675,
+          "turni": 22
+        }
+      },
+      "comune": 18,
+      "lunghezza": 22,
+      "sha256": "4e366c74eb466d8198a21733b13004f97d10fb96fe2834bc0eb2a83a85b69c85"
+    },
+    "B1/52/bianco": {
+      "avversari": {
+        "C": {
+          "id": 484,
+          "turni": 35
+        },
+        "A": {
+          "id": 676,
+          "turni": 98
+        }
+      },
+      "comune": 35,
+      "lunghezza": 98,
+      "sha256": "f67b028a0a467e7c92e2757594f30d17eac0a294d40971dabfc398fb4104ccb8"
+    },
+    "B1/53/bianco": {
+      "avversari": {
+        "C": {
+          "id": 485,
+          "turni": 32
+        },
+        "A": {
+          "id": 677,
+          "turni": 25
+        }
+      },
+      "comune": 25,
+      "lunghezza": 32,
+      "sha256": "f82cf3a58afa48cacc5b15e8040262a0d9efc7e7ab09d61070a43f4d1c0d6553"
+    },
+    "B1/54/bianco": {
+      "avversari": {
+        "C": {
+          "id": 486,
+          "turni": 67
+        },
+        "A": {
+          "id": 678,
+          "turni": 198
+        }
+      },
+      "comune": 67,
+      "lunghezza": 198,
+      "sha256": "907868179367cecaf6a5c0ab08bc1b514237374fbe613621c6fd950340d6e90a"
+    },
+    "B1/55/bianco": {
+      "avversari": {
+        "C": {
+          "id": 487,
+          "turni": 79
+        },
+        "A": {
+          "id": 679,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 79,
+      "sha256": "b7a4528c59fe9c2b42008a051e1319aa2646f4c03d90cabedd65743f2497d301"
+    },
+    "B1/56/bianco": {
+      "avversari": {
+        "C": {
+          "id": 488,
+          "turni": 69
+        },
+        "A": {
+          "id": 680,
+          "turni": 49
+        }
+      },
+      "comune": 49,
+      "lunghezza": 69,
+      "sha256": "9c220ca5ed7c0b561a111c8cc90bc588bd65a3c190dc29a564cc42f6b3c2da70"
+    },
+    "B1/57/bianco": {
+      "avversari": {
+        "C": {
+          "id": 489,
+          "turni": 89
+        },
+        "A": {
+          "id": 681,
+          "turni": 68
+        }
+      },
+      "comune": 68,
+      "lunghezza": 89,
+      "sha256": "62b8cad0b3518dce49afd394308bfd0f793636454de61b863de9b9c463a1bfb2"
+    },
+    "B1/58/bianco": {
+      "avversari": {
+        "C": {
+          "id": 490,
+          "turni": 59
+        },
+        "A": {
+          "id": 682,
+          "turni": 83
+        }
+      },
+      "comune": 59,
+      "lunghezza": 83,
+      "sha256": "ee99a9d3d3b0913287ec2c4f83ffdffcdee3d780d610fbad690d8b6b27a565a6"
+    },
+    "B1/59/bianco": {
+      "avversari": {
+        "C": {
+          "id": 491,
+          "turni": 30
+        },
+        "A": {
+          "id": 683,
+          "turni": 35
+        }
+      },
+      "comune": 30,
+      "lunghezza": 35,
+      "sha256": "087d7b045f8f473399a2a64c9c7b83dd8d7200cd75dbdd16a86fcaf3d7738e87"
+    },
+    "B1/60/bianco": {
+      "avversari": {
+        "C": {
+          "id": 492,
+          "turni": 85
+        },
+        "A": {
+          "id": 684,
+          "turni": 76
+        }
+      },
+      "comune": 76,
+      "lunghezza": 85,
+      "sha256": "fce0b33503c2948823ff9c16e11b1e16a19050ed07bd3944f3cbd6bdacd5f409"
+    },
+    "B1/61/bianco": {
+      "avversari": {
+        "C": {
+          "id": 493,
+          "turni": 55
+        },
+        "A": {
+          "id": 685,
+          "turni": 60
+        }
+      },
+      "comune": 55,
+      "lunghezza": 60,
+      "sha256": "a663d26b83433d5803ad5c27d99b37b94b1fdc3c56d8c2aab1d69caa8ad2aa33"
+    },
+    "B1/62/bianco": {
+      "avversari": {
+        "C": {
+          "id": 494,
+          "turni": 107
+        },
+        "A": {
+          "id": 686,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 107,
+      "sha256": "0490469975a70fcb5d58f9943926e012b2c13b70ad3822a05320948d3cec352f"
+    },
+    "B1/63/bianco": {
+      "avversari": {
+        "C": {
+          "id": 495,
+          "turni": 100
+        },
+        "A": {
+          "id": 687,
+          "turni": 61
+        }
+      },
+      "comune": 61,
+      "lunghezza": 100,
+      "sha256": "47b9af2f0552ca8d901dd24f31749fb23f9003edf8bc423c0798f646378177ac"
+    },
+    "B1/64/bianco": {
+      "avversari": {
+        "C": {
+          "id": 496,
+          "turni": 112
+        },
+        "A": {
+          "id": 688,
+          "turni": 56
+        }
+      },
+      "comune": 56,
+      "lunghezza": 112,
+      "sha256": "30f142362be2ccda07f39341407cdeebaccca09959aa4c6f7d8b9cfc1f4d7953"
+    },
+    "B1/65/bianco": {
+      "avversari": {
+        "C": {
+          "id": 497,
+          "turni": 154
+        },
+        "A": {
+          "id": 689,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 154,
+      "sha256": "7055f75f0112905af4793c0be6a194cbe96d6f67de513c933da302b54eaec69f"
+    },
+    "B1/66/bianco": {
+      "avversari": {
+        "C": {
+          "id": 498,
+          "turni": 93
+        },
+        "A": {
+          "id": 690,
+          "turni": 45
+        }
+      },
+      "comune": 45,
+      "lunghezza": 93,
+      "sha256": "5e73bfd714b8ea9c2836857aaba9068add61670d89f02ad2d0c083b1a53775f1"
+    },
+    "B1/67/bianco": {
+      "avversari": {
+        "C": {
+          "id": 499,
+          "turni": 27
+        },
+        "A": {
+          "id": 691,
+          "turni": 39
+        }
+      },
+      "comune": 27,
+      "lunghezza": 39,
+      "sha256": "2f243bd2e1fcbc3fcaee0efc0e249dc11ad078339a36f842779d74ebeca325e7"
+    },
+    "B1/68/bianco": {
+      "avversari": {
+        "C": {
+          "id": 500,
+          "turni": 60
+        },
+        "A": {
+          "id": 692,
+          "turni": 80
+        }
+      },
+      "comune": 60,
+      "lunghezza": 80,
+      "sha256": "982ad887a3839dd3a78d99a3dbd1d46cf8b5180c0a03bf9bdca5deb758996231"
+    },
+    "B1/69/bianco": {
+      "avversari": {
+        "C": {
+          "id": 501,
+          "turni": 75
+        },
+        "A": {
+          "id": 693,
+          "turni": 138
+        }
+      },
+      "comune": 75,
+      "lunghezza": 138,
+      "sha256": "6e5f3212221f95937f14b71dede642a16d942f73e8f23df1a2df63d39d96e81f"
+    },
+    "B1/70/bianco": {
+      "avversari": {
+        "C": {
+          "id": 502,
+          "turni": 67
+        },
+        "A": {
+          "id": 694,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 67,
+      "sha256": "ee5a7a2b32d9b830827f3bed2553c528497c4811556b50ce75ad036c8754229d"
+    },
+    "B1/71/bianco": {
+      "avversari": {
+        "C": {
+          "id": 503,
+          "turni": 61
+        },
+        "A": {
+          "id": 695,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 61,
+      "sha256": "4e50d27bcd3d99a1f22e25813aa327ea93de1b5e8d784d1227fb6034f0fb8f2e"
+    },
+    "B1/72/bianco": {
+      "avversari": {
+        "C": {
+          "id": 504,
+          "turni": 57
+        },
+        "A": {
+          "id": 696,
+          "turni": 97
+        }
+      },
+      "comune": 57,
+      "lunghezza": 97,
+      "sha256": "402be77d23dd2e9c9befb64fbdbdad3b96304cf32f97b19e6ffb53566a2e9e29"
+    },
+    "B2/49/bianco": {
+      "avversari": {
+        "C": {
+          "id": 505,
+          "turni": 25
+        },
+        "A": {
+          "id": 697,
+          "turni": 25
+        }
+      },
+      "comune": 25,
+      "lunghezza": 25,
+      "sha256": "2042d7dcbef4aeb2d7f3c91fa9de09e4738c4b4401880152ee65dd03e0de4183"
+    },
+    "B2/50/bianco": {
+      "avversari": {
+        "C": {
+          "id": 506,
+          "turni": 46
+        },
+        "A": {
+          "id": 698,
+          "turni": 64
+        }
+      },
+      "comune": 46,
+      "lunghezza": 64,
+      "sha256": "c0af9b53b97e73a6ea4b5e37de429f154fa340afe22e4309dc08b0a217994df7"
+    },
+    "B2/51/bianco": {
+      "avversari": {
+        "C": {
+          "id": 507,
+          "turni": 18
+        },
+        "A": {
+          "id": 699,
+          "turni": 22
+        }
+      },
+      "comune": 18,
+      "lunghezza": 22,
+      "sha256": "7ac94a5255656fd2da19253015d7471f9faa91d8f6d56e5de27f8bd2b94909c3"
+    },
+    "B2/52/bianco": {
+      "avversari": {
+        "C": {
+          "id": 508,
+          "turni": 45
+        },
+        "A": {
+          "id": 700,
+          "turni": 47
+        }
+      },
+      "comune": 45,
+      "lunghezza": 47,
+      "sha256": "c77b37cc4d9d123b4a6897e056c32f5d7739e00281bbd2a22a9177eddc7ebca6"
+    },
+    "B2/53/bianco": {
+      "avversari": {
+        "C": {
+          "id": 509,
+          "turni": 32
+        },
+        "A": {
+          "id": 701,
+          "turni": 25
+        }
+      },
+      "comune": 25,
+      "lunghezza": 32,
+      "sha256": "cf63633c030dfb66d01e7cb1dda34ba4b988b09f8777e7ce91aa9d7ebb6b767c"
+    },
+    "B2/54/bianco": {
+      "avversari": {
+        "C": {
+          "id": 510,
+          "turni": 64
+        },
+        "A": {
+          "id": 702,
+          "turni": 59
+        }
+      },
+      "comune": 59,
+      "lunghezza": 64,
+      "sha256": "df21714b93a53751941a0a9889dc6a65589bcc58c6115ab198ac5f95b9a59782"
+    },
+    "B2/55/bianco": {
+      "avversari": {
+        "C": {
+          "id": 511,
+          "turni": 82
+        },
+        "A": {
+          "id": 703,
+          "turni": 68
+        }
+      },
+      "comune": 68,
+      "lunghezza": 82,
+      "sha256": "4d7dce628046c2ab4a59a17afa365558a4cf9340b25d6ea9524a49d700b0ad4e"
+    },
+    "B2/56/bianco": {
+      "avversari": {
+        "C": {
+          "id": 512,
+          "turni": 65
+        },
+        "A": {
+          "id": 704,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 65,
+      "sha256": "7705857c9dce058921fc9a8adddf8518fb46c530731bdd63e99caf6dcca93f18"
+    },
+    "B2/57/bianco": {
+      "avversari": {
+        "C": {
+          "id": 513,
+          "turni": 95
+        },
+        "A": {
+          "id": 705,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 95,
+      "sha256": "9277775200e32e3c089ad525dc002cde0940211e8aae80c1563fb8bf53703bd3"
+    },
+    "B2/58/bianco": {
+      "avversari": {
+        "C": {
+          "id": 514,
+          "turni": 84
+        },
+        "A": {
+          "id": 706,
+          "turni": 151
+        }
+      },
+      "comune": 84,
+      "lunghezza": 151,
+      "sha256": "9b47edf96b78e2dbed1bfa35008c66ab36ae8cd23b05291b16da201754536af4"
+    },
+    "B2/59/bianco": {
+      "avversari": {
+        "C": {
+          "id": 515,
+          "turni": 41
+        },
+        "A": {
+          "id": 707,
+          "turni": 35
+        }
+      },
+      "comune": 35,
+      "lunghezza": 41,
+      "sha256": "acce4c039cb5fe034c002fc31dad6fc52a0a16400a404925bb8e30138c6dd013"
+    },
+    "B2/60/bianco": {
+      "avversari": {
+        "C": {
+          "id": 516,
+          "turni": 52
+        },
+        "A": {
+          "id": 708,
+          "turni": 63
+        }
+      },
+      "comune": 52,
+      "lunghezza": 63,
+      "sha256": "1d66e849df2c304e0c8285d35fc129b62942fa1e61eefc2ff6b4aae3050e2c7d"
+    },
+    "B2/61/bianco": {
+      "avversari": {
+        "C": {
+          "id": 517,
+          "turni": 138
+        },
+        "A": {
+          "id": 709,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 138,
+      "sha256": "6996e5313d95c9f7d9887438ad507781df6761af0df292ea5414635e820bc204"
+    },
+    "B2/62/bianco": {
+      "avversari": {
+        "C": {
+          "id": 518,
+          "turni": 59
+        },
+        "A": {
+          "id": 710,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 59,
+      "sha256": "a5c0af7ed71241b671eca093619e4e4a34d4f1a565792a7f50282c040b0d6a3c"
+    },
+    "B2/63/bianco": {
+      "avversari": {
+        "C": {
+          "id": 519,
+          "turni": 64
+        },
+        "A": {
+          "id": 711,
+          "turni": 69
+        }
+      },
+      "comune": 64,
+      "lunghezza": 69,
+      "sha256": "664ed3a217d195d378ca949cb7c47dfe06ea4c56d43280d6f4dc2f529959a523"
+    },
+    "B2/64/bianco": {
+      "avversari": {
+        "C": {
+          "id": 520,
+          "turni": 99
+        },
+        "A": {
+          "id": 712,
+          "turni": 99
+        }
+      },
+      "comune": 99,
+      "lunghezza": 99,
+      "sha256": "64c284f3c287ee89ad3f16d36cd4d2d1a160dd30f4a802d52e19fa8bde0c6f55"
+    },
+    "B2/65/bianco": {
+      "avversari": {
+        "C": {
+          "id": 521,
+          "turni": 46
+        },
+        "A": {
+          "id": 713,
+          "turni": 70
+        }
+      },
+      "comune": 46,
+      "lunghezza": 70,
+      "sha256": "e90f1340862bab345cd292241473cbfc93aee6263b3a6d86f1766cc8dd9c527a"
+    },
+    "B2/66/bianco": {
+      "avversari": {
+        "C": {
+          "id": 522,
+          "turni": 93
+        },
+        "A": {
+          "id": 714,
+          "turni": 45
+        }
+      },
+      "comune": 45,
+      "lunghezza": 93,
+      "sha256": "957d42e108f505eeceb1de3b67bd231627e8feef8cf1fca6c4a52a566813c4c2"
+    },
+    "B2/67/bianco": {
+      "avversari": {
+        "C": {
+          "id": 523,
+          "turni": 27
+        },
+        "A": {
+          "id": 715,
+          "turni": 39
+        }
+      },
+      "comune": 27,
+      "lunghezza": 39,
+      "sha256": "560477a444af4b7d398f9fbf5b7d83bb9e615fac8f8f6da2d2cd5766cffd4718"
+    },
+    "B2/68/bianco": {
+      "avversari": {
+        "C": {
+          "id": 524,
+          "turni": 32
+        },
+        "A": {
+          "id": 716,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "39498954560c47ea58e3f6befdf77be7b8bb9f2b0c0f1fd1b50213ae49bfba6f"
+    },
+    "B2/69/bianco": {
+      "avversari": {
+        "C": {
+          "id": 525,
+          "turni": 42
+        },
+        "A": {
+          "id": 717,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 42,
+      "sha256": "b393dbfb643769e5d6e18ddc520fdf6ec4552f7e32b3000f7885ba1c55fe925a"
+    },
+    "B2/70/bianco": {
+      "avversari": {
+        "C": {
+          "id": 526,
+          "turni": 52
+        },
+        "A": {
+          "id": 718,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 52,
+      "sha256": "dbc0164d9c204f5a84c90c82052ae84732b68713db2cf6e0c8ee2dc26b3b24c7"
+    },
+    "B2/71/bianco": {
+      "avversari": {
+        "C": {
+          "id": 527,
+          "turni": 147
+        },
+        "A": {
+          "id": 719,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 147,
+      "sha256": "2f995a6d14eda842357ad88c7500750c001d8a64f1353cdcb3ff32de583612cc"
+    },
+    "B2/72/bianco": {
+      "avversari": {
+        "C": {
+          "id": 528,
+          "turni": 57
+        },
+        "A": {
+          "id": 720,
+          "turni": 66
+        }
+      },
+      "comune": 57,
+      "lunghezza": 66,
+      "sha256": "8fe8259d6196d5be5e5d7efaa33c553d10e6f34f32d1cc50dbad50c690460cc7"
+    },
+    "B1/49/nero": {
+      "avversari": {
+        "A": {
+          "id": 553,
+          "turni": 24
+        },
+        "C": {
+          "id": 601,
+          "turni": 24
+        }
+      },
+      "comune": 24,
+      "lunghezza": 24,
+      "sha256": "809d7e9274528e1dfba1d13cb685e9bd48e5675af6199391d95eeeb354b879f4"
+    },
+    "B1/50/nero": {
+      "avversari": {
+        "A": {
+          "id": 554,
+          "turni": 48
+        },
+        "C": {
+          "id": 602,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 48,
+      "sha256": "b2639d4ad3775b8ae905dba7048fd047fa5337b87071e0cf4c649e04ba4fc969"
+    },
+    "B1/51/nero": {
+      "avversari": {
+        "A": {
+          "id": 555,
+          "turni": 19
+        },
+        "C": {
+          "id": 603,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "a75e71a93c9f823e837e4e9d2eb8f206ace8ea58398da2d0027cd100cbd4db50"
+    },
+    "B1/52/nero": {
+      "avversari": {
+        "A": {
+          "id": 556,
+          "turni": 34
+        },
+        "C": {
+          "id": 604,
+          "turni": 34
+        }
+      },
+      "comune": 34,
+      "lunghezza": 34,
+      "sha256": "5fb25a366690ae755697524340bd22b67c19e10c7639e046ea4a6d1bdbd8ad86"
+    },
+    "B1/53/nero": {
+      "avversari": {
+        "A": {
+          "id": 557,
+          "turni": 29
+        },
+        "C": {
+          "id": 605,
+          "turni": 33
+        }
+      },
+      "comune": 29,
+      "lunghezza": 33,
+      "sha256": "ad8586974b1f64436b51b2adc4b2e1bf4f4560e7b8883b99208dde98a6841d63"
+    },
+    "B1/54/nero": {
+      "avversari": {
+        "A": {
+          "id": 558,
+          "turni": 38
+        },
+        "C": {
+          "id": 606,
+          "turni": 75
+        }
+      },
+      "comune": 38,
+      "lunghezza": 75,
+      "sha256": "346b5c65f3948d24e1d37fc8af5b5dc3fc16f34bf6e8329ab9eaa04601dd12d7"
+    },
+    "B1/55/nero": {
+      "avversari": {
+        "A": {
+          "id": 559,
+          "turni": 45
+        },
+        "C": {
+          "id": 607,
+          "turni": 49
+        }
+      },
+      "comune": 45,
+      "lunghezza": 49,
+      "sha256": "e87204a33bacc7544097550dc860c83a0d2b0982d278c3725d7c3abe4accebb2"
+    },
+    "B1/56/nero": {
+      "avversari": {
+        "A": {
+          "id": 560,
+          "turni": 31
+        },
+        "C": {
+          "id": 608,
+          "turni": 112
+        }
+      },
+      "comune": 31,
+      "lunghezza": 112,
+      "sha256": "12a75cd08ed45808b3c682b26566fc24627201ad7c464c2ccfc7211cc2011345"
+    },
+    "B1/57/nero": {
+      "avversari": {
+        "A": {
+          "id": 561,
+          "turni": 79
+        },
+        "C": {
+          "id": 609,
+          "turni": 59
+        }
+      },
+      "comune": 59,
+      "lunghezza": 79,
+      "sha256": "d3049bd6795cbb646785545025f310cf7bc28e41a73fdfa480d2888fc5601e54"
+    },
+    "B1/58/nero": {
+      "avversari": {
+        "A": {
+          "id": 562,
+          "turni": 33
+        },
+        "C": {
+          "id": 610,
+          "turni": 49
+        }
+      },
+      "comune": 33,
+      "lunghezza": 49,
+      "sha256": "57ae5f85f8d7173b944a8e2e3ff03623945f37419d359cea2076770b85452a15"
+    },
+    "B1/59/nero": {
+      "avversari": {
+        "A": {
+          "id": 563,
+          "turni": 30
+        },
+        "C": {
+          "id": 611,
+          "turni": 28
+        }
+      },
+      "comune": 28,
+      "lunghezza": 30,
+      "sha256": "ef49fa483a6f2ecd146e4a3b5beab5177a12a5c34a4fcbe1ebda2c48016f8815"
+    },
+    "B1/60/nero": {
+      "avversari": {
+        "A": {
+          "id": 564,
+          "turni": 36
+        },
+        "C": {
+          "id": 612,
+          "turni": 86
+        }
+      },
+      "comune": 36,
+      "lunghezza": 86,
+      "sha256": "58dd7ba1462383570a845c4992361411bc5049cfe182e9c252c414243041726e"
+    },
+    "B1/61/nero": {
+      "avversari": {
+        "A": {
+          "id": 565,
+          "turni": 56
+        },
+        "C": {
+          "id": 613,
+          "turni": 75
+        }
+      },
+      "comune": 56,
+      "lunghezza": 75,
+      "sha256": "9867116361acc084672103e481d16d98c10a3be25481fd2fc0aa0b6fbf4fd04f"
+    },
+    "B1/62/nero": {
+      "avversari": {
+        "A": {
+          "id": 566,
+          "turni": 74
+        },
+        "C": {
+          "id": 614,
+          "turni": 78
+        }
+      },
+      "comune": 74,
+      "lunghezza": 78,
+      "sha256": "1642cd4816cbeb237e3d2cac0b7abbf4c8b67e032d71f3e41eba8a028ee24e7a"
+    },
+    "B1/63/nero": {
+      "avversari": {
+        "A": {
+          "id": 567,
+          "turni": 57
+        },
+        "C": {
+          "id": 615,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 57,
+      "sha256": "d292aae08ebae3cda98629d6f4f4f865e0c7fbe64a0abaca1d5b0ccb41847195"
+    },
+    "B1/64/nero": {
+      "avversari": {
+        "A": {
+          "id": 568,
+          "turni": 41
+        },
+        "C": {
+          "id": 616,
+          "turni": 50
+        }
+      },
+      "comune": 41,
+      "lunghezza": 50,
+      "sha256": "910b7e217f12e7f9508378bf029afacde489ede6ba1ae8382243195ce354aa09"
+    },
+    "B1/65/nero": {
+      "avversari": {
+        "A": {
+          "id": 569,
+          "turni": 74
+        },
+        "C": {
+          "id": 617,
+          "turni": 96
+        }
+      },
+      "comune": 74,
+      "lunghezza": 96,
+      "sha256": "27d164fae1a0b945883ff0ed57d3cf9f1d80c56f18a57bcd3122339354a83154"
+    },
+    "B1/66/nero": {
+      "avversari": {
+        "A": {
+          "id": 570,
+          "turni": 87
+        },
+        "C": {
+          "id": 618,
+          "turni": 89
+        }
+      },
+      "comune": 87,
+      "lunghezza": 89,
+      "sha256": "238a8f1de92d6d9aca55ae7e7d3d1b72d88687e96593f5614c46c702fcad2a82"
+    },
+    "B1/67/nero": {
+      "avversari": {
+        "A": {
+          "id": 571,
+          "turni": 26
+        },
+        "C": {
+          "id": 619,
+          "turni": 26
+        }
+      },
+      "comune": 26,
+      "lunghezza": 26,
+      "sha256": "71bb8c366cf8673ab3eec295d92e91b3dba29604852e4a6af87929f1d8bee6ad"
+    },
+    "B1/68/nero": {
+      "avversari": {
+        "A": {
+          "id": 572,
+          "turni": 62
+        },
+        "C": {
+          "id": 620,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 62,
+      "sha256": "0e8f13e2428b794cdfeb05a68970f6a0dd93c8cfae16333ab1816f5b2bf9192c"
+    },
+    "B1/69/nero": {
+      "avversari": {
+        "A": {
+          "id": 573,
+          "turni": 41
+        },
+        "C": {
+          "id": 621,
+          "turni": 70
+        }
+      },
+      "comune": 41,
+      "lunghezza": 70,
+      "sha256": "edc061f564dada1020d38ff4ce95bd0cc5d9a9ad080efe65185af146aa800fca"
+    },
+    "B1/70/nero": {
+      "avversari": {
+        "A": {
+          "id": 574,
+          "turni": 27
+        },
+        "C": {
+          "id": 622,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 27,
+      "sha256": "b908372156e562c91bd9de4b2c294e0f5280e861c673d4bbd0bfcc9d52489c07"
+    },
+    "B1/71/nero": {
+      "avversari": {
+        "A": {
+          "id": 575,
+          "turni": 33
+        },
+        "C": {
+          "id": 623,
+          "turni": 90
+        }
+      },
+      "comune": 33,
+      "lunghezza": 90,
+      "sha256": "52f9251c7c8ac0455a4fef9b68a62daefdc760d8687c494572a79d99f66e5640"
+    },
+    "B1/72/nero": {
+      "avversari": {
+        "A": {
+          "id": 576,
+          "turni": 32
+        },
+        "C": {
+          "id": 624,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "e266c0d5c91530e8856ae776d10619ad4b1fa80b5e565fd39916042f39cebd45"
+    },
+    "B2/49/nero": {
+      "avversari": {
+        "A": {
+          "id": 577,
+          "turni": 24
+        },
+        "C": {
+          "id": 625,
+          "turni": 24
+        }
+      },
+      "comune": 24,
+      "lunghezza": 24,
+      "sha256": "12d0b4c2786fae358efee0a8dd7a51ffed4a3de71063979a04144c92c4f60515"
+    },
+    "B2/50/nero": {
+      "avversari": {
+        "A": {
+          "id": 578,
+          "turni": 31
+        },
+        "C": {
+          "id": 626,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 31,
+      "sha256": "2a54b77f4552faf839ad446de9f37ebdbb35a60fe4fc3640879a2387217aafbc"
+    },
+    "B2/51/nero": {
+      "avversari": {
+        "A": {
+          "id": 579,
+          "turni": 19
+        },
+        "C": {
+          "id": 627,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "da5898c16394d457b5623d18a5ae74fee9644678241a189255721e1da6bd8c7e"
+    },
+    "B2/52/nero": {
+      "avversari": {
+        "A": {
+          "id": 580,
+          "turni": 47
+        },
+        "C": {
+          "id": 628,
+          "turni": 68
+        }
+      },
+      "comune": 47,
+      "lunghezza": 68,
+      "sha256": "7ff9f0fa4c51d5a10add49754519c5ec9d9a14f2e52fdc75e7ef186bbde96a4e"
+    },
+    "B2/53/nero": {
+      "avversari": {
+        "A": {
+          "id": 581,
+          "turni": 33
+        },
+        "C": {
+          "id": 629,
+          "turni": 33
+        }
+      },
+      "comune": 33,
+      "lunghezza": 33,
+      "sha256": "29bef7dc356529c241093eb9efb22d8265f78276f72198c2a656c5236839fd57"
+    },
+    "B2/54/nero": {
+      "avversari": {
+        "A": {
+          "id": 582,
+          "turni": 38
+        },
+        "C": {
+          "id": 630,
+          "turni": 75
+        }
+      },
+      "comune": 38,
+      "lunghezza": 75,
+      "sha256": "14f6bf2c62f6876ddaa0dded9c7539235854a53ad84c1bc5873f27b1ca3e2fee"
+    },
+    "B2/55/nero": {
+      "avversari": {
+        "A": {
+          "id": 583,
+          "turni": 45
+        },
+        "C": {
+          "id": 631,
+          "turni": 56
+        }
+      },
+      "comune": 45,
+      "lunghezza": 56,
+      "sha256": "c61cc14d2d1568557cb372bd0a81df6f8e1e80d68b51483894678bd575120f44"
+    },
+    "B2/56/nero": {
+      "avversari": {
+        "A": {
+          "id": 584,
+          "turni": 66
+        },
+        "C": {
+          "id": 632,
+          "turni": 74
+        }
+      },
+      "comune": 66,
+      "lunghezza": 74,
+      "sha256": "def7c6f2d872861bdc006b9a8ac7220326c195e5fb204bdf372a210a4adb9149"
+    },
+    "B2/57/nero": {
+      "avversari": {
+        "A": {
+          "id": 585,
+          "turni": 77
+        },
+        "C": {
+          "id": 633,
+          "turni": 96
+        }
+      },
+      "comune": 77,
+      "lunghezza": 96,
+      "sha256": "10f88a36a7bdbe38eea14051e378123866188440259b86c164e601aa5dce624a"
+    },
+    "B2/58/nero": {
+      "avversari": {
+        "A": {
+          "id": 586,
+          "turni": 33
+        },
+        "C": {
+          "id": 634,
+          "turni": 49
+        }
+      },
+      "comune": 33,
+      "lunghezza": 49,
+      "sha256": "518e2130d996fa59e49bb01c3b00b00ab17e9b0a3fc7cdfc652b129dbd8a86ac"
+    },
+    "B2/59/nero": {
+      "avversari": {
+        "A": {
+          "id": 587,
+          "turni": 30
+        },
+        "C": {
+          "id": 635,
+          "turni": 33
+        }
+      },
+      "comune": 30,
+      "lunghezza": 33,
+      "sha256": "eef9879b1f5a2b8f31cccc4d5543fd559da9c9605fa701625d82766fd76d2e65"
+    },
+    "B2/60/nero": {
+      "avversari": {
+        "A": {
+          "id": 588,
+          "turni": 37
+        },
+        "C": {
+          "id": 636,
+          "turni": 82
+        }
+      },
+      "comune": 37,
+      "lunghezza": 82,
+      "sha256": "0fa0a6cf745908b99ff73605ca34ff2a8803c9e2abf6055245599a65ccbc4392"
+    },
+    "B2/61/nero": {
+      "avversari": {
+        "A": {
+          "id": 589,
+          "turni": 62
+        },
+        "C": {
+          "id": 637,
+          "turni": 79
+        }
+      },
+      "comune": 62,
+      "lunghezza": 79,
+      "sha256": "d32e4f17dd266f587e4d7bac4cc0120114ef8ba48bb1eeb0682f6c2d417cb3fe"
+    },
+    "B2/62/nero": {
+      "avversari": {
+        "A": {
+          "id": 590,
+          "turni": 41
+        },
+        "C": {
+          "id": 638,
+          "turni": 41
+        }
+      },
+      "comune": 41,
+      "lunghezza": 41,
+      "sha256": "206acec313d9b51f11b18e9ce763a8c33cc1b7af9caacf0234641ec499973dfb"
+    },
+    "B2/63/nero": {
+      "avversari": {
+        "A": {
+          "id": 591,
+          "turni": 61
+        },
+        "C": {
+          "id": 639,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 61,
+      "sha256": "8fbc4793643127d81953c589c4f348db3a4d6703f2153a23666de05349f78fa6"
+    },
+    "B2/64/nero": {
+      "avversari": {
+        "A": {
+          "id": 592,
+          "turni": 42
+        },
+        "C": {
+          "id": 640,
+          "turni": 50
+        }
+      },
+      "comune": 42,
+      "lunghezza": 50,
+      "sha256": "d51d777a34391c7d3a0cb0c93eb4766e02a3f4d723093246ad65da57e38ad3e5"
+    },
+    "B2/65/nero": {
+      "avversari": {
+        "A": {
+          "id": 593,
+          "turni": 75
+        },
+        "C": {
+          "id": 641,
+          "turni": 71
+        }
+      },
+      "comune": 71,
+      "lunghezza": 75,
+      "sha256": "3ff7d8f283b9bb193e173a039369cfd059942243cdb37a4bf2da224f5a914c11"
+    },
+    "B2/66/nero": {
+      "avversari": {
+        "A": {
+          "id": 594,
+          "turni": 86
+        },
+        "C": {
+          "id": 642,
+          "turni": 109
+        }
+      },
+      "comune": 86,
+      "lunghezza": 109,
+      "sha256": "9a763b90d3eee5cc2af84e74499954e8e16bd3287803eb67b7b0356095bbadb3"
+    },
+    "B2/67/nero": {
+      "avversari": {
+        "A": {
+          "id": 595,
+          "turni": 56
+        },
+        "C": {
+          "id": 643,
+          "turni": 72
+        }
+      },
+      "comune": 56,
+      "lunghezza": 72,
+      "sha256": "5cd0c91210904b46181707d62f989202e3983b284d25eb8f6778f3e75c21df97"
+    },
+    "B2/68/nero": {
+      "avversari": {
+        "A": {
+          "id": 596,
+          "turni": 59
+        },
+        "C": {
+          "id": 644,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 59,
+      "sha256": "75d944903f89e883c4394923a7b7138328dcdf353e0f29b17f1ba3854baca642"
+    },
+    "B2/69/nero": {
+      "avversari": {
+        "A": {
+          "id": 597,
+          "turni": 41
+        },
+        "C": {
+          "id": 645,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 41,
+      "sha256": "758b8adba20c54c0b914773e9b6d0fe57fa277035344b2bd690e6b494b5f221e"
+    },
+    "B2/70/nero": {
+      "avversari": {
+        "A": {
+          "id": 598,
+          "turni": 42
+        },
+        "C": {
+          "id": 646,
+          "turni": 52
+        }
+      },
+      "comune": 42,
+      "lunghezza": 52,
+      "sha256": "33a6dd480cf5fd2d503d86a5d2b4d56f8c5197025f1971358ebfce425ac6f2fe"
+    },
+    "B2/71/nero": {
+      "avversari": {
+        "A": {
+          "id": 599,
+          "turni": 49
+        },
+        "C": {
+          "id": 647,
+          "turni": 57
+        }
+      },
+      "comune": 49,
+      "lunghezza": 57,
+      "sha256": "349731eaa4415400e696229549d14db29ccce76d367935f9f3ebcaed0881120c"
+    },
+    "B2/72/nero": {
+      "avversari": {
+        "A": {
+          "id": 600,
+          "turni": 65
+        },
+        "C": {
+          "id": 648,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 65,
+      "sha256": "aaefee0a9d024dc70190b1d695dbfe09b5d55e3be156a323ea6d16e1b4cfde2a"
+    },
+    "B2/73/nero": {
+      "avversari": {
+        "C": {
+          "id": 721,
+          "turni": 49
+        },
+        "A": {
+          "id": 913,
+          "turni": 58
+        }
+      },
+      "comune": 49,
+      "lunghezza": 58,
+      "sha256": "ce8db034941a5a2617179c120346c6865c7b1e9cb41d9667c4214a0c3bef664b"
+    },
+    "B2/74/nero": {
+      "avversari": {
+        "C": {
+          "id": 722,
+          "turni": 39
+        },
+        "A": {
+          "id": 914,
+          "turni": 39
+        }
+      },
+      "comune": 39,
+      "lunghezza": 39,
+      "sha256": "6e4f83da6be9313326e48183a93f0640a168c1b0d6143fc4c5e8fa8405d313d9"
+    },
+    "B2/75/nero": {
+      "avversari": {
+        "C": {
+          "id": 723,
+          "turni": 69
+        },
+        "A": {
+          "id": 915,
+          "turni": 69
+        }
+      },
+      "comune": 69,
+      "lunghezza": 69,
+      "sha256": "84cc397c53f0f0e607b2dfb5700614284bab55978ab29e8cde639866d10c29d8"
+    },
+    "B2/76/nero": {
+      "avversari": {
+        "C": {
+          "id": 724,
+          "turni": 65
+        },
+        "A": {
+          "id": 916,
+          "turni": 60
+        }
+      },
+      "comune": 60,
+      "lunghezza": 65,
+      "sha256": "541239b380a3f65d51e5c863dbb758059120170f6f498c1a2a903525a97fb1aa"
+    },
+    "B2/77/nero": {
+      "avversari": {
+        "C": {
+          "id": 725,
+          "turni": 76
+        },
+        "A": {
+          "id": 917,
+          "turni": 54
+        }
+      },
+      "comune": 54,
+      "lunghezza": 76,
+      "sha256": "a243ba5b71937e348ae18e5236659fdb209c0af048960bacefbb9e589d42eae5"
+    },
+    "B2/78/nero": {
+      "avversari": {
+        "C": {
+          "id": 726,
+          "turni": 84
+        },
+        "A": {
+          "id": 918,
+          "turni": 78
+        }
+      },
+      "comune": 78,
+      "lunghezza": 84,
+      "sha256": "a48dc705a20716af04c1f1cc7b0391b4e646dee4e50a27b1cf70b516418a8d6f"
+    },
+    "B2/79/nero": {
+      "avversari": {
+        "C": {
+          "id": 727,
+          "turni": 52
+        },
+        "A": {
+          "id": 919,
+          "turni": 28
+        }
+      },
+      "comune": 28,
+      "lunghezza": 52,
+      "sha256": "102dfd236f33d56d7d7956f5002b2ec0900465dbe869046b2b9b6a4f767c37f1"
+    },
+    "B2/80/nero": {
+      "avversari": {
+        "C": {
+          "id": 728,
+          "turni": 52
+        },
+        "A": {
+          "id": 920,
+          "turni": 56
+        }
+      },
+      "comune": 52,
+      "lunghezza": 56,
+      "sha256": "8737aa2c7aae1b1dc1f7f86f10d91dd2c72eb463cf3ceda92cf267aea73b4907"
+    },
+    "B2/81/nero": {
+      "avversari": {
+        "C": {
+          "id": 729,
+          "turni": 58
+        },
+        "A": {
+          "id": 921,
+          "turni": 65
+        }
+      },
+      "comune": 58,
+      "lunghezza": 65,
+      "sha256": "61907a2bf3d71120d3a338677ec67ac4bd518df23b16052ed0585f43f53aeb84"
+    },
+    "B2/82/nero": {
+      "avversari": {
+        "C": {
+          "id": 730,
+          "turni": 19
+        },
+        "A": {
+          "id": 922,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "ae26fd41a4bfc2e9d4446b5852e0c116b91da2dc44025c4eb382f2fb28870297"
+    },
+    "B2/83/nero": {
+      "avversari": {
+        "C": {
+          "id": 731,
+          "turni": 37
+        },
+        "A": {
+          "id": 923,
+          "turni": 41
+        }
+      },
+      "comune": 37,
+      "lunghezza": 41,
+      "sha256": "092b88e72559bedafbbb72eff0b2282b0bd6ea65c07fee9c2724ff17aafc0fe8"
+    },
+    "B2/84/nero": {
+      "avversari": {
+        "C": {
+          "id": 732,
+          "turni": 58
+        },
+        "A": {
+          "id": 924,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 58,
+      "sha256": "53d8cfc2519c1e545587c2e100d8c0826dab510b15e9339ef0237edbfae1d5a8"
+    },
+    "B2/85/nero": {
+      "avversari": {
+        "C": {
+          "id": 733,
+          "turni": 67
+        },
+        "A": {
+          "id": 925,
+          "turni": 43
+        }
+      },
+      "comune": 43,
+      "lunghezza": 67,
+      "sha256": "67a435b564999efadc2761c6e31cdb8855814bda783bd34fbd70a6d7881eb008"
+    },
+    "B2/86/nero": {
+      "avversari": {
+        "C": {
+          "id": 734,
+          "turni": 80
+        },
+        "A": {
+          "id": 926,
+          "turni": 28
+        }
+      },
+      "comune": 28,
+      "lunghezza": 80,
+      "sha256": "2d13ab0082ffdaa0984d8488460ba37c12c19a35aa1792ee421630a021649437"
+    },
+    "B2/87/nero": {
+      "avversari": {
+        "C": {
+          "id": 735,
+          "turni": 37
+        },
+        "A": {
+          "id": 927,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 37,
+      "sha256": "e68c8475dd324cbabfb83ddd44beabd9e919cfb56478c866e5686d11125dde42"
+    },
+    "B2/88/nero": {
+      "avversari": {
+        "C": {
+          "id": 736,
+          "turni": 63
+        },
+        "A": {
+          "id": 928,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 63,
+      "sha256": "1213ce181c36ef9715d6067ca8a0474994d494dfafd00094ccc65594c4a6b539"
+    },
+    "B2/89/nero": {
+      "avversari": {
+        "C": {
+          "id": 737,
+          "turni": 57
+        },
+        "A": {
+          "id": 929,
+          "turni": 76
+        }
+      },
+      "comune": 57,
+      "lunghezza": 76,
+      "sha256": "c43c1cc8fbf2e08a956aaad116fd9568fda2e9a4a6c1f7e1262143cb6fd5a0b3"
+    },
+    "B2/90/nero": {
+      "avversari": {
+        "C": {
+          "id": 738,
+          "turni": 35
+        },
+        "A": {
+          "id": 930,
+          "turni": 37
+        }
+      },
+      "comune": 35,
+      "lunghezza": 37,
+      "sha256": "a41895ba81d8f6913315cef41abe4b29c6d93e0dde818477f3d18b257d94c5b6"
+    },
+    "B2/91/nero": {
+      "avversari": {
+        "C": {
+          "id": 739,
+          "turni": 60
+        },
+        "A": {
+          "id": 931,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 60,
+      "sha256": "2bf632bcce5a34fd015cddbfbc3ca06507e92dd345ba65ce71fa570dc1aee013"
+    },
+    "B2/92/nero": {
+      "avversari": {
+        "C": {
+          "id": 740,
+          "turni": 37
+        },
+        "A": {
+          "id": 932,
+          "turni": 46
+        }
+      },
+      "comune": 37,
+      "lunghezza": 46,
+      "sha256": "e258ae47a6548537f65e50250b50b087ff1327cc4f8f4c4e9d0d275770f4a55a"
+    },
+    "B2/93/nero": {
+      "avversari": {
+        "C": {
+          "id": 741,
+          "turni": 30
+        },
+        "A": {
+          "id": 933,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 30,
+      "sha256": "72854d1156f37122c95756b7676e2c94db8b40f491ab14765e8311c5f23b75a5"
+    },
+    "B2/94/nero": {
+      "avversari": {
+        "C": {
+          "id": 742,
+          "turni": 40
+        },
+        "A": {
+          "id": 934,
+          "turni": 46
+        }
+      },
+      "comune": 40,
+      "lunghezza": 46,
+      "sha256": "a34d5004c6e0d7cd76a115eb1c39f49632613128134f33d3c2c390fb29775b3d"
+    },
+    "B2/95/nero": {
+      "avversari": {
+        "C": {
+          "id": 743,
+          "turni": 66
+        },
+        "A": {
+          "id": 935,
+          "turni": 76
+        }
+      },
+      "comune": 66,
+      "lunghezza": 76,
+      "sha256": "9d19103eba8366223a3a24f91f794db1ab0669e41795d02c16d40166f64f8d5f"
+    },
+    "B2/96/nero": {
+      "avversari": {
+        "C": {
+          "id": 744,
+          "turni": 54
+        },
+        "A": {
+          "id": 936,
+          "turni": 57
+        }
+      },
+      "comune": 54,
+      "lunghezza": 57,
+      "sha256": "37dfdc06b450af537e0108adee7ba75bb0fd89ba1a240b86f55c42fd34751e03"
+    },
+    "B1/73/bianco": {
+      "avversari": {
+        "A": {
+          "id": 769,
+          "turni": 37
+        },
+        "C": {
+          "id": 937,
+          "turni": 56
+        }
+      },
+      "comune": 37,
+      "lunghezza": 56,
+      "sha256": "a1ed81f8179dd0c4a2e2cbf4ea94c6c66e44861ca52c73e1fd224c916e1c2d81"
+    },
+    "B1/74/bianco": {
+      "avversari": {
+        "A": {
+          "id": 770,
+          "turni": 47
+        },
+        "C": {
+          "id": 938,
+          "turni": 70
+        }
+      },
+      "comune": 47,
+      "lunghezza": 70,
+      "sha256": "1d4be428bf35b40ca3e13a6e91d63b5d1538a23e0c973dbeba6f8825a3fbcd15"
+    },
+    "B1/75/bianco": {
+      "avversari": {
+        "A": {
+          "id": 771,
+          "turni": 83
+        },
+        "C": {
+          "id": 939,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 83,
+      "sha256": "c0b080d9bd9f46e96add834ba94ec2393eb621a6daf11e6d0ce92c8e071e1a0e"
+    },
+    "B1/76/bianco": {
+      "avversari": {
+        "A": {
+          "id": 772,
+          "turni": 32
+        },
+        "C": {
+          "id": 940,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "1ede9d6eaf21ae8f30393605822cf89e1708e49d0f03540471ded0bb88ce7b34"
+    },
+    "B1/77/bianco": {
+      "avversari": {
+        "A": {
+          "id": 773,
+          "turni": 65
+        },
+        "C": {
+          "id": 941,
+          "turni": 77
+        }
+      },
+      "comune": 65,
+      "lunghezza": 77,
+      "sha256": "b483457a89853b76eae4d94e99768cceeb19ce7ef90d22d95000b0438f41cbb0"
+    },
+    "B1/78/bianco": {
+      "avversari": {
+        "A": {
+          "id": 774,
+          "turni": 83
+        },
+        "C": {
+          "id": 942,
+          "turni": 83
+        }
+      },
+      "comune": 83,
+      "lunghezza": 83,
+      "sha256": "a491ad532f345118ca0e5a5441258df0fbd78d611fe5e3f79b91962257cda2bb"
+    },
+    "B1/79/bianco": {
+      "avversari": {
+        "A": {
+          "id": 775,
+          "turni": 51
+        },
+        "C": {
+          "id": 943,
+          "turni": 112
+        }
+      },
+      "comune": 51,
+      "lunghezza": 112,
+      "sha256": "429d36706050b7236e09264b302ffdf18a2dd2b8533372bd8e32139880cb587e"
+    },
+    "B1/80/bianco": {
+      "avversari": {
+        "A": {
+          "id": 776,
+          "turni": 56
+        },
+        "C": {
+          "id": 944,
+          "turni": 49
+        }
+      },
+      "comune": 49,
+      "lunghezza": 56,
+      "sha256": "7c56c2bba680a578defcaa657b7bd831fc51c7b16c03aa1d9620190277d7c928"
+    },
+    "B1/81/bianco": {
+      "avversari": {
+        "A": {
+          "id": 777,
+          "turni": 35
+        },
+        "C": {
+          "id": 945,
+          "turni": 41
+        }
+      },
+      "comune": 35,
+      "lunghezza": 41,
+      "sha256": "f5b0915d22394c987cf2437ab58081fa6b2f26b06ff18b2eda6566ebb28986e0"
+    },
+    "B1/82/bianco": {
+      "avversari": {
+        "A": {
+          "id": 778,
+          "turni": 19
+        },
+        "C": {
+          "id": 946,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "829eceefd7764afd1a6e419c8e027ae10979dbd87a0f4e1f33f48cc8f65e9334"
+    },
+    "B1/83/bianco": {
+      "avversari": {
+        "A": {
+          "id": 779,
+          "turni": 34
+        },
+        "C": {
+          "id": 947,
+          "turni": 41
+        }
+      },
+      "comune": 34,
+      "lunghezza": 41,
+      "sha256": "571324498bccc51ec2c79e59d3e982275d8cad0781c8cee75d98450581645e32"
+    },
+    "B1/84/bianco": {
+      "avversari": {
+        "A": {
+          "id": 780,
+          "turni": 68
+        },
+        "C": {
+          "id": 948,
+          "turni": 75
+        }
+      },
+      "comune": 68,
+      "lunghezza": 75,
+      "sha256": "1dd578e30c5d5eaa5798b61532c710f75979ed5b9792c20fa78aaba8883f212b"
+    },
+    "B1/85/bianco": {
+      "avversari": {
+        "A": {
+          "id": 781,
+          "turni": 80
+        },
+        "C": {
+          "id": 949,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 80,
+      "sha256": "175525d4b859df0c07115fdfed5ed68c1c0167d0f4378c2949b66d35c7770acb"
+    },
+    "B1/86/bianco": {
+      "avversari": {
+        "A": {
+          "id": 782,
+          "turni": 76
+        },
+        "C": {
+          "id": 950,
+          "turni": 82
+        }
+      },
+      "comune": 76,
+      "lunghezza": 82,
+      "sha256": "9ac52bcadb828e242e38f57625127da334977606fa96b948d8613b9eb246a4a2"
+    },
+    "B1/87/bianco": {
+      "avversari": {
+        "A": {
+          "id": 783,
+          "turni": 78
+        },
+        "C": {
+          "id": 951,
+          "turni": 71
+        }
+      },
+      "comune": 71,
+      "lunghezza": 78,
+      "sha256": "d96b8c7d3500f30fdd2c29c23c4ca1010d120b0053dc471794469a118edcaf1a"
+    },
+    "B1/88/bianco": {
+      "avversari": {
+        "A": {
+          "id": 784,
+          "turni": 47
+        },
+        "C": {
+          "id": 952,
+          "turni": 107
+        }
+      },
+      "comune": 47,
+      "lunghezza": 107,
+      "sha256": "4066bb1decd9d73edc93dc1741d23589a589df2dd6c0bc573236db34f5d5a3b9"
+    },
+    "B1/89/bianco": {
+      "avversari": {
+        "A": {
+          "id": 785,
+          "turni": 197
+        },
+        "C": {
+          "id": 953,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 197,
+      "sha256": "2f07f5f92e1c91a8c0fd3b620c5b7221d0a04e2c109b8fa0a56aebc38bbecfcb"
+    },
+    "B1/90/bianco": {
+      "avversari": {
+        "A": {
+          "id": 786,
+          "turni": 55
+        },
+        "C": {
+          "id": 954,
+          "turni": 66
+        }
+      },
+      "comune": 55,
+      "lunghezza": 66,
+      "sha256": "4637d6cccd69416fee859568385eaf93bf679b8ea5398fcff7b01902360376e1"
+    },
+    "B1/91/bianco": {
+      "avversari": {
+        "A": {
+          "id": 787,
+          "turni": 30
+        },
+        "C": {
+          "id": 955,
+          "turni": 29
+        }
+      },
+      "comune": 29,
+      "lunghezza": 30,
+      "sha256": "875ebc96bc851ec6c73851ceb250fba866149f610cc4dacb40ba31ad00c40439"
+    },
+    "B1/92/bianco": {
+      "avversari": {
+        "A": {
+          "id": 788,
+          "turni": 48
+        },
+        "C": {
+          "id": 956,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 48,
+      "sha256": "d51e83747cc0021850705cf69d648f261918f844cecc58b79c3eb6f7d63c9a10"
+    },
+    "B1/93/bianco": {
+      "avversari": {
+        "A": {
+          "id": 789,
+          "turni": 72
+        },
+        "C": {
+          "id": 957,
+          "turni": 65
+        }
+      },
+      "comune": 65,
+      "lunghezza": 72,
+      "sha256": "891352619bac1841a751749f193d05daac5664dc23894eae412ccc89a413ad62"
+    },
+    "B1/94/bianco": {
+      "avversari": {
+        "A": {
+          "id": 790,
+          "turni": 41
+        },
+        "C": {
+          "id": 958,
+          "turni": 41
+        }
+      },
+      "comune": 41,
+      "lunghezza": 41,
+      "sha256": "0eb6dedd3dd2244c0b533fe6189e3f1fa23512895d3af00aa2046543f144271b"
+    },
+    "B1/95/bianco": {
+      "avversari": {
+        "A": {
+          "id": 791,
+          "turni": 73
+        },
+        "C": {
+          "id": 959,
+          "turni": 60
+        }
+      },
+      "comune": 60,
+      "lunghezza": 73,
+      "sha256": "957d4a01c4e242514941457dca67ed434cdd08ea9ea71e8c2335638ed4d8a85c"
+    },
+    "B1/96/bianco": {
+      "avversari": {
+        "A": {
+          "id": 792,
+          "turni": 59
+        },
+        "C": {
+          "id": 960,
+          "turni": 89
+        }
+      },
+      "comune": 59,
+      "lunghezza": 89,
+      "sha256": "995408451d33fbb182ac7232c16278a4ec641549ff8b73616ecd3081dad383d2"
+    },
+    "B2/73/bianco": {
+      "avversari": {
+        "A": {
+          "id": 793,
+          "turni": 37
+        },
+        "C": {
+          "id": 841,
+          "turni": 51
+        }
+      },
+      "comune": 37,
+      "lunghezza": 51,
+      "sha256": "8945e754a92409156164f30f6b44bc768604c846d49a9ab01d6aec99f9123d81"
+    },
+    "B2/74/bianco": {
+      "avversari": {
+        "A": {
+          "id": 794,
+          "turni": 47
+        },
+        "C": {
+          "id": 842,
+          "turni": 44
+        }
+      },
+      "comune": 44,
+      "lunghezza": 47,
+      "sha256": "7862509ddd7216b0b7f7eb04abba0a50706d7c8495e5d5022b4c4d3f162f669f"
+    },
+    "B2/75/bianco": {
+      "avversari": {
+        "A": {
+          "id": 795,
+          "turni": 27
+        },
+        "C": {
+          "id": 843,
+          "turni": 67
+        }
+      },
+      "comune": 27,
+      "lunghezza": 67,
+      "sha256": "1a476d92516349f4870fba5180c8db094b40dfb0fb73463ef4687b72dbf8533e"
+    },
+    "B2/76/bianco": {
+      "avversari": {
+        "A": {
+          "id": 796,
+          "turni": 32
+        },
+        "C": {
+          "id": 844,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "5e1a3e6fc8762339f742015a6f2b5fbf7c46f2d25b9bdcd4e11a830ca21f3076"
+    },
+    "B2/77/bianco": {
+      "avversari": {
+        "A": {
+          "id": 797,
+          "turni": 80
+        },
+        "C": {
+          "id": 845,
+          "turni": 97
+        }
+      },
+      "comune": 80,
+      "lunghezza": 97,
+      "sha256": "a88ccc02ce4a4291fd0667b2691b5064a8f4ed0fbee463f0d97f8c16e2fe60ca"
+    },
+    "B2/78/bianco": {
+      "avversari": {
+        "A": {
+          "id": 798,
+          "turni": 85
+        },
+        "C": {
+          "id": 846,
+          "turni": 85
+        }
+      },
+      "comune": 85,
+      "lunghezza": 85,
+      "sha256": "bed481cfbef7aba225019ff2a7b8b125ba81654d3f775f90ece9e5f2ae376eb2"
+    },
+    "B2/79/bianco": {
+      "avversari": {
+        "A": {
+          "id": 799,
+          "turni": 70
+        },
+        "C": {
+          "id": 847,
+          "turni": 89
+        }
+      },
+      "comune": 70,
+      "lunghezza": 89,
+      "sha256": "8ee3f603c95769c96930a6e19ca9f907a2d4858aa4570a0512cc5eeabe9b8185"
+    },
+    "B2/80/bianco": {
+      "avversari": {
+        "A": {
+          "id": 800,
+          "turni": 47
+        },
+        "C": {
+          "id": 848,
+          "turni": 52
+        }
+      },
+      "comune": 47,
+      "lunghezza": 52,
+      "sha256": "063911a167b02fb8081bd67fbce909b7f93f9b05ea544cf017e265b4f30669e2"
+    },
+    "B2/81/bianco": {
+      "avversari": {
+        "A": {
+          "id": 801,
+          "turni": 42
+        },
+        "C": {
+          "id": 849,
+          "turni": 59
+        }
+      },
+      "comune": 42,
+      "lunghezza": 59,
+      "sha256": "bd2d3b6cd1181aaad776f3693c460bc9cb94911b2f9106fcae2678ed5917837c"
+    },
+    "B2/82/bianco": {
+      "avversari": {
+        "A": {
+          "id": 802,
+          "turni": 19
+        },
+        "C": {
+          "id": 850,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "9f566f668d49815a3f53f3e905204538caeed48ad094dc7f6df07b7ef47e34ac"
+    },
+    "B2/83/bianco": {
+      "avversari": {
+        "A": {
+          "id": 803,
+          "turni": 34
+        },
+        "C": {
+          "id": 851,
+          "turni": 41
+        }
+      },
+      "comune": 34,
+      "lunghezza": 41,
+      "sha256": "7dda11924c96d4ad57991f2df1e731b3dd06e48d248624d94f28c348ae815958"
+    },
+    "B2/84/bianco": {
+      "avversari": {
+        "A": {
+          "id": 804,
+          "turni": 66
+        },
+        "C": {
+          "id": 852,
+          "turni": 61
+        }
+      },
+      "comune": 61,
+      "lunghezza": 66,
+      "sha256": "d554def662dd98770627a4c9bfb016e931d9320fa61d53f08bba1428f591c2b9"
+    },
+    "B2/85/bianco": {
+      "avversari": {
+        "A": {
+          "id": 805,
+          "turni": 46
+        },
+        "C": {
+          "id": 853,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 46,
+      "sha256": "f53b99696c4b0c0d157c077ad13e86c124c37c800acb8e865cdfa787417c25f7"
+    },
+    "B2/86/bianco": {
+      "avversari": {
+        "A": {
+          "id": 806,
+          "turni": 178
+        },
+        "C": {
+          "id": 854,
+          "turni": 148
+        }
+      },
+      "comune": 148,
+      "lunghezza": 178,
+      "sha256": "aa5fe67eeb57ed732972c3046ec3c3e186947dbe423a35164f6dab06894fd861"
+    },
+    "B2/87/bianco": {
+      "avversari": {
+        "A": {
+          "id": 807,
+          "turni": 67
+        },
+        "C": {
+          "id": 855,
+          "turni": 71
+        }
+      },
+      "comune": 67,
+      "lunghezza": 71,
+      "sha256": "ca8290741693a62b577ad707c33652b535b62e39eac33d1ef760619bdb211b56"
+    },
+    "B2/88/bianco": {
+      "avversari": {
+        "A": {
+          "id": 808,
+          "turni": 46
+        },
+        "C": {
+          "id": 856,
+          "turni": 63
+        }
+      },
+      "comune": 46,
+      "lunghezza": 63,
+      "sha256": "fa8d4591108dfa2da085922f45c8b95d08765bfde1241d67292861431e61209a"
+    },
+    "B2/89/bianco": {
+      "avversari": {
+        "A": {
+          "id": 809,
+          "turni": 85
+        },
+        "C": {
+          "id": 857,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 85,
+      "sha256": "dfe2adde4dfce1fc8af6be0f4796d02e542ed9b99656e15f0bb294d434fab0ec"
+    },
+    "B2/90/bianco": {
+      "avversari": {
+        "A": {
+          "id": 810,
+          "turni": 53
+        },
+        "C": {
+          "id": 858,
+          "turni": 60
+        }
+      },
+      "comune": 53,
+      "lunghezza": 60,
+      "sha256": "7cd75fd8e6a6847af1ae6ab0e4947de3b62802539ff35a6d6ef8618586d7101f"
+    },
+    "B2/91/bianco": {
+      "avversari": {
+        "A": {
+          "id": 811,
+          "turni": 30
+        },
+        "C": {
+          "id": 859,
+          "turni": 51
+        }
+      },
+      "comune": 30,
+      "lunghezza": 51,
+      "sha256": "e459ab125e4b484ad8dccca26f38b1d6964fb1a0eef0b3879fc1744c402b0ec2"
+    },
+    "B2/92/bianco": {
+      "avversari": {
+        "A": {
+          "id": 812,
+          "turni": 42
+        },
+        "C": {
+          "id": 860,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 42,
+      "sha256": "92ca84e195010f9867e873bbf3af2fa1669ec5eb5d39773fb15f3aa56f9cbd62"
+    },
+    "B2/93/bianco": {
+      "avversari": {
+        "A": {
+          "id": 813,
+          "turni": 61
+        },
+        "C": {
+          "id": 861,
+          "turni": 61
+        }
+      },
+      "comune": 61,
+      "lunghezza": 61,
+      "sha256": "8532a24be41641f5b136f3d94f64ff35ac0475c6f9d055ec4b1f77b87be54454"
+    },
+    "B2/94/bianco": {
+      "avversari": {
+        "A": {
+          "id": 814,
+          "turni": 47
+        },
+        "C": {
+          "id": 862,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 47,
+      "sha256": "367b5d6419b39066c5c19d1d646e51eb5e37bc4c9b0034a3c36492c131329340"
+    },
+    "B2/95/bianco": {
+      "avversari": {
+        "A": {
+          "id": 815,
+          "turni": 77
+        },
+        "C": {
+          "id": 863,
+          "turni": 77
+        }
+      },
+      "comune": 77,
+      "lunghezza": 77,
+      "sha256": "8516f4639096ff975e732d319655eac2cf5c07faf5a2f38738bb4916c297b613"
+    },
+    "B2/96/bianco": {
+      "avversari": {
+        "A": {
+          "id": 816,
+          "turni": 60
+        },
+        "C": {
+          "id": 864,
+          "turni": 113
+        }
+      },
+      "comune": 60,
+      "lunghezza": 113,
+      "sha256": "cfb2cfcdf61476037fa0536f6b8875c5e6e1961ec211165843900da068f75ec1"
+    },
+    "B1/73/nero": {
+      "avversari": {
+        "C": {
+          "id": 817,
+          "turni": 53
+        },
+        "A": {
+          "id": 889,
+          "turni": 53
+        }
+      },
+      "comune": 53,
+      "lunghezza": 53,
+      "sha256": "ae3be6e733290c776329c0fb73dc0ed5c5a915860fbf975a058a75976e26506d"
+    },
+    "B1/74/nero": {
+      "avversari": {
+        "C": {
+          "id": 818,
+          "turni": 82
+        },
+        "A": {
+          "id": 890,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 82,
+      "sha256": "affe8aa113dd5a9367b4f85b41b64584aa7bc12989b7e6efed7ca0798d0e5690"
+    },
+    "B1/75/nero": {
+      "avversari": {
+        "C": {
+          "id": 819,
+          "turni": 55
+        },
+        "A": {
+          "id": 891,
+          "turni": 54
+        }
+      },
+      "comune": 54,
+      "lunghezza": 55,
+      "sha256": "42b483b8de7a6255b4187dc7413bc1a294025ab1e6fb310541573675a0d6d1af"
+    },
+    "B1/76/nero": {
+      "avversari": {
+        "C": {
+          "id": 820,
+          "turni": 32
+        },
+        "A": {
+          "id": 892,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "c534e179c74881476ca5e374a7419046e1e2af4665b2d7d04c95df6a55bad1a0"
+    },
+    "B1/77/nero": {
+      "avversari": {
+        "C": {
+          "id": 821,
+          "turni": 55
+        },
+        "A": {
+          "id": 893,
+          "turni": 113
+        }
+      },
+      "comune": 55,
+      "lunghezza": 113,
+      "sha256": "3c80edabdb0cdd3a24b0abe4a0c9078e4dd4b2674f432858dcb7307eeef78a72"
+    },
+    "B1/78/nero": {
+      "avversari": {
+        "C": {
+          "id": 822,
+          "turni": 84
+        },
+        "A": {
+          "id": 894,
+          "turni": 76
+        }
+      },
+      "comune": 76,
+      "lunghezza": 84,
+      "sha256": "23b1a3a18b902b5d121f2d1ace94bdb0691abd974b2db40a9609b1b69435d0d1"
+    },
+    "B1/79/nero": {
+      "avversari": {
+        "C": {
+          "id": 823,
+          "turni": 67
+        },
+        "A": {
+          "id": 895,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 67,
+      "sha256": "979a9a43b99bee65cafbb0101fe846b564c92b4531c3e22b65a21a9d378f9f2e"
+    },
+    "B1/80/nero": {
+      "avversari": {
+        "C": {
+          "id": 824,
+          "turni": 52
+        },
+        "A": {
+          "id": 896,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 52,
+      "sha256": "87819298c70406e12d3b7b95163f74e3f23755dbf0001ccb0197216602e98e3b"
+    },
+    "B1/81/nero": {
+      "avversari": {
+        "C": {
+          "id": 825,
+          "turni": 90
+        },
+        "A": {
+          "id": 897,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 90,
+      "sha256": "082165bcd0fedfb998bf7fe2187e7cb0a3c28704305688658083792a9873246a"
+    },
+    "B1/82/nero": {
+      "avversari": {
+        "C": {
+          "id": 826,
+          "turni": 19
+        },
+        "A": {
+          "id": 898,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "30bf820e7d761a90e039c42c25f6844b610cb0f560940352b53caaaa5571bf5a"
+    },
+    "B1/83/nero": {
+      "avversari": {
+        "C": {
+          "id": 827,
+          "turni": 46
+        },
+        "A": {
+          "id": 899,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 46,
+      "sha256": "563c232b3cb4772ee1d3cf503562ec452bb82e534604b40c3adde1d80d7dd18b"
+    },
+    "B1/84/nero": {
+      "avversari": {
+        "C": {
+          "id": 828,
+          "turni": 52
+        },
+        "A": {
+          "id": 900,
+          "turni": 45
+        }
+      },
+      "comune": 45,
+      "lunghezza": 52,
+      "sha256": "3a2d95a323a19f978b7e874a6886bede2998026fc2b299b2d2ba07bf1357668f"
+    },
+    "B1/85/nero": {
+      "avversari": {
+        "C": {
+          "id": 829,
+          "turni": 47
+        },
+        "A": {
+          "id": 901,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 47,
+      "sha256": "73b9538da23574e525865756a0cfe82eb5323588be5979bb2274afec9a84e503"
+    },
+    "B1/86/nero": {
+      "avversari": {
+        "C": {
+          "id": 830,
+          "turni": 80
+        },
+        "A": {
+          "id": 902,
+          "turni": 33
+        }
+      },
+      "comune": 33,
+      "lunghezza": 80,
+      "sha256": "3cc5cc4ca3564de62a24539d6aa73059966d39f54259032ab9c8c6076a02cffd"
+    },
+    "B1/87/nero": {
+      "avversari": {
+        "C": {
+          "id": 831,
+          "turni": 89
+        },
+        "A": {
+          "id": 903,
+          "turni": 89
+        }
+      },
+      "comune": 89,
+      "lunghezza": 89,
+      "sha256": "dadbff08c61715ad75f62cc3103bf3a28a6c7541a53c5abf33824c29ac56464a"
+    },
+    "B1/88/nero": {
+      "avversari": {
+        "C": {
+          "id": 832,
+          "turni": 43
+        },
+        "A": {
+          "id": 904,
+          "turni": 52
+        }
+      },
+      "comune": 43,
+      "lunghezza": 52,
+      "sha256": "920da800d043f7f73eebdf3fbf5181f70e62e71dc5e037a3c08c2715dfac50a5"
+    },
+    "B1/89/nero": {
+      "avversari": {
+        "C": {
+          "id": 833,
+          "turni": 57
+        },
+        "A": {
+          "id": 905,
+          "turni": 70
+        }
+      },
+      "comune": 57,
+      "lunghezza": 70,
+      "sha256": "ae6bf4dc80d2fa4de08e79a6a075e2c4be2e64d3b6b90d9a07af0007b72dee74"
+    },
+    "B1/90/nero": {
+      "avversari": {
+        "C": {
+          "id": 834,
+          "turni": 72
+        },
+        "A": {
+          "id": 906,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 72,
+      "sha256": "79385674052db8ce9044fda0d96d05bd4f96f08bcd22737325fb16fe5aef10dc"
+    },
+    "B1/91/nero": {
+      "avversari": {
+        "C": {
+          "id": 835,
+          "turni": 60
+        },
+        "A": {
+          "id": 907,
+          "turni": 45
+        }
+      },
+      "comune": 45,
+      "lunghezza": 60,
+      "sha256": "4f0814fa01f88da3ba9bf02c21c49b27d40dd403c46b2767f9f37ddcd6d435cf"
+    },
+    "B1/92/nero": {
+      "avversari": {
+        "C": {
+          "id": 836,
+          "turni": 37
+        },
+        "A": {
+          "id": 908,
+          "turni": 46
+        }
+      },
+      "comune": 37,
+      "lunghezza": 46,
+      "sha256": "f97806c84bfec0ab75eb112e6afbf19bc2c1f95fe3381e015c6807079b9e06fe"
+    },
+    "B1/93/nero": {
+      "avversari": {
+        "C": {
+          "id": 837,
+          "turni": 30
+        },
+        "A": {
+          "id": 909,
+          "turni": 89
+        }
+      },
+      "comune": 30,
+      "lunghezza": 89,
+      "sha256": "ce9be4fab163ea8aed90f0c374abbf8ea82eff78511581eda2e643500b270aff"
+    },
+    "B1/94/nero": {
+      "avversari": {
+        "C": {
+          "id": 838,
+          "turni": 40
+        },
+        "A": {
+          "id": 910,
+          "turni": 46
+        }
+      },
+      "comune": 40,
+      "lunghezza": 46,
+      "sha256": "fe8b085094e8a82277b1bf90429c088baef801c0250619903c2b6f5d8b831d5f"
+    },
+    "B1/95/nero": {
+      "avversari": {
+        "C": {
+          "id": 839,
+          "turni": 69
+        },
+        "A": {
+          "id": 911,
+          "turni": 76
+        }
+      },
+      "comune": 69,
+      "lunghezza": 76,
+      "sha256": "89497c2aeb8e11ca9685683666a33e55adca48e64be2de7457efb2222c99625b"
+    },
+    "B1/96/nero": {
+      "avversari": {
+        "C": {
+          "id": 840,
+          "turni": 29
+        },
+        "A": {
+          "id": 912,
+          "turni": 29
+        }
+      },
+      "comune": 29,
+      "lunghezza": 29,
+      "sha256": "e108db586eee2007a9c04fbb927d2a576731df62bab9c971a5c5480819098a04"
+    },
+    "B1/97/nero": {
+      "avversari": {
+        "A": {
+          "id": 985,
+          "turni": 34
+        },
+        "C": {
+          "id": 1153,
+          "turni": 34
+        }
+      },
+      "comune": 34,
+      "lunghezza": 34,
+      "sha256": "dc8bb13a9bf5ca962d007ea5f82b709eaaeec3ea53c54eba557403b802975765"
+    },
+    "B1/98/nero": {
+      "avversari": {
+        "A": {
+          "id": 986,
+          "turni": 120
+        },
+        "C": {
+          "id": 1154,
+          "turni": 44
+        }
+      },
+      "comune": 44,
+      "lunghezza": 120,
+      "sha256": "db665aac2978a8b5dbbf2f6d221097d3f06db62f8db7659d64fba3002ca0e76e"
+    },
+    "B1/99/nero": {
+      "avversari": {
+        "A": {
+          "id": 987,
+          "turni": 48
+        },
+        "C": {
+          "id": 1155,
+          "turni": 97
+        }
+      },
+      "comune": 48,
+      "lunghezza": 97,
+      "sha256": "dd423b82f1716b2b315984cbb067b10f2963e7412ae51ca6c0d96b6be434d6ea"
+    },
+    "B1/100/nero": {
+      "avversari": {
+        "A": {
+          "id": 988,
+          "turni": 108
+        },
+        "C": {
+          "id": 1156,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 108,
+      "sha256": "fea37fc956ed6faa4fd91537f59ec7b0891eec83dcccec37a010403eb8d9c5a9"
+    },
+    "B1/101/nero": {
+      "avversari": {
+        "A": {
+          "id": 989,
+          "turni": 70
+        },
+        "C": {
+          "id": 1157,
+          "turni": 76
+        }
+      },
+      "comune": 70,
+      "lunghezza": 76,
+      "sha256": "f3e512d197b35a4353fdfca8b436d009ec43668d025754a48ed3e3ef898e7fce"
+    },
+    "B1/102/nero": {
+      "avversari": {
+        "A": {
+          "id": 990,
+          "turni": 56
+        },
+        "C": {
+          "id": 1158,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 56,
+      "sha256": "846d14aebca73bf5d69bc7994f40dfdf49d601933e801c31e503070d4913534f"
+    },
+    "B1/103/nero": {
+      "avversari": {
+        "A": {
+          "id": 991,
+          "turni": 56
+        },
+        "C": {
+          "id": 1159,
+          "turni": 62
+        }
+      },
+      "comune": 56,
+      "lunghezza": 62,
+      "sha256": "1285078c9d08c79c0708e6faa55c0fa13ad5ba1024268616157312531c7016fd"
+    },
+    "B1/104/nero": {
+      "avversari": {
+        "A": {
+          "id": 992,
+          "turni": 40
+        },
+        "C": {
+          "id": 1160,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 40,
+      "sha256": "96a7a13814b60ac62f003791fb554aa94ce400f1815658350483a56a41a6377d"
+    },
+    "B1/105/nero": {
+      "avversari": {
+        "A": {
+          "id": 993,
+          "turni": 112
+        },
+        "C": {
+          "id": 1161,
+          "turni": 109
+        }
+      },
+      "comune": 109,
+      "lunghezza": 112,
+      "sha256": "7ad9869091fce7b3f2225f17cc484097ce2976ce69452a4826acbc688b0cf8dc"
+    },
+    "B1/106/nero": {
+      "avversari": {
+        "A": {
+          "id": 994,
+          "turni": 51
+        },
+        "C": {
+          "id": 1162,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 51,
+      "sha256": "7519cb6cb9f4ee49d33cd7da71a528fe54f6b266e59c2a2c53e62df73c2b22a6"
+    },
+    "B1/107/nero": {
+      "avversari": {
+        "A": {
+          "id": 995,
+          "turni": 43
+        },
+        "C": {
+          "id": 1163,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 43,
+      "sha256": "33d4404683a731822b6c6d85a32a507e091de44bef997e1e3e52b2ea5b3d99bb"
+    },
+    "B1/108/nero": {
+      "avversari": {
+        "A": {
+          "id": 996,
+          "turni": 63
+        },
+        "C": {
+          "id": 1164,
+          "turni": 60
+        }
+      },
+      "comune": 60,
+      "lunghezza": 63,
+      "sha256": "076cdb14524c82e3e9bf366297a8c60f1beee5965fca2a4f4c7ab66f775b1a88"
+    },
+    "B1/109/nero": {
+      "avversari": {
+        "A": {
+          "id": 997,
+          "turni": 32
+        },
+        "C": {
+          "id": 1165,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "ebe9a42a4cbd4c06a6468665250705a27581dfa3b05b36f0f2d77d9957d80517"
+    },
+    "B1/110/nero": {
+      "avversari": {
+        "A": {
+          "id": 998,
+          "turni": 42
+        },
+        "C": {
+          "id": 1166,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "a8d78ef8d8cbeec00480e421053b4bbf99c01991db0169b462414e18aff0fd82"
+    },
+    "B1/111/nero": {
+      "avversari": {
+        "A": {
+          "id": 999,
+          "turni": 53
+        },
+        "C": {
+          "id": 1167,
+          "turni": 72
+        }
+      },
+      "comune": 53,
+      "lunghezza": 72,
+      "sha256": "f1da609722e1a442b34b9dbcd2f45eae1fa1750d8a5fb833b0a0661708eeb4af"
+    },
+    "B1/112/nero": {
+      "avversari": {
+        "A": {
+          "id": 1000,
+          "turni": 51
+        },
+        "C": {
+          "id": 1168,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 51,
+      "sha256": "dac16702df963d1d46777deab2621f01d3a26e8b4c4de3e5ceef3249c6149f17"
+    },
+    "B1/113/nero": {
+      "avversari": {
+        "A": {
+          "id": 1001,
+          "turni": 15
+        },
+        "C": {
+          "id": 1169,
+          "turni": 15
+        }
+      },
+      "comune": 15,
+      "lunghezza": 15,
+      "sha256": "b81e7e5e6c461b526431f6e93f407f6dfc52e38f5bfffb84b1bd7645d97a271e"
+    },
+    "B1/114/nero": {
+      "avversari": {
+        "A": {
+          "id": 1002,
+          "turni": 59
+        },
+        "C": {
+          "id": 1170,
+          "turni": 26
+        }
+      },
+      "comune": 26,
+      "lunghezza": 59,
+      "sha256": "c73c9dc8982c6b8e4c2d71da6c12c4aa9900bb5adf27be9f43d7a434e6cb6d03"
+    },
+    "B1/115/nero": {
+      "avversari": {
+        "A": {
+          "id": 1003,
+          "turni": 64
+        },
+        "C": {
+          "id": 1171,
+          "turni": 56
+        }
+      },
+      "comune": 56,
+      "lunghezza": 64,
+      "sha256": "eec7c1225b5a49e6ff4931b04b479eaf8c81df726267a20db30b3e204045c32f"
+    },
+    "B1/116/nero": {
+      "avversari": {
+        "A": {
+          "id": 1004,
+          "turni": 63
+        },
+        "C": {
+          "id": 1172,
+          "turni": 63
+        }
+      },
+      "comune": 63,
+      "lunghezza": 63,
+      "sha256": "aab9ebee57f2cdcd2d21cebc6d75f8685c8c7fed59485a6af14e36c53dd5686f"
+    },
+    "B1/117/nero": {
+      "avversari": {
+        "A": {
+          "id": 1005,
+          "turni": 53
+        },
+        "C": {
+          "id": 1173,
+          "turni": 76
+        }
+      },
+      "comune": 53,
+      "lunghezza": 76,
+      "sha256": "f60d28c0166e7599629350c883855cf9453356fa7172a2000296731a3f405211"
+    },
+    "B1/118/nero": {
+      "avversari": {
+        "A": {
+          "id": 1006,
+          "turni": 33
+        },
+        "C": {
+          "id": 1174,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 33,
+      "sha256": "71f8944e56552269b0d02af104c253ec80a791dea5df047bb41eb8f6deade236"
+    },
+    "B1/119/nero": {
+      "avversari": {
+        "A": {
+          "id": 1007,
+          "turni": 55
+        },
+        "C": {
+          "id": 1175,
+          "turni": 68
+        }
+      },
+      "comune": 55,
+      "lunghezza": 68,
+      "sha256": "a9173665d66c837a278b1d540eb70013224bacc052f75499474a9101488c77e4"
+    },
+    "B1/120/nero": {
+      "avversari": {
+        "A": {
+          "id": 1008,
+          "turni": 54
+        },
+        "C": {
+          "id": 1176,
+          "turni": 72
+        }
+      },
+      "comune": 54,
+      "lunghezza": 72,
+      "sha256": "130b919f83fca556f1488f113c85d0b26e9a996c68db66233c87a041031279b9"
+    },
+    "B2/97/nero": {
+      "avversari": {
+        "A": {
+          "id": 1009,
+          "turni": 34
+        },
+        "C": {
+          "id": 1177,
+          "turni": 34
+        }
+      },
+      "comune": 34,
+      "lunghezza": 34,
+      "sha256": "0506e4bc0585a13daa3e07e64d9642556ff50e8b2ad467877064125ea80ce344"
+    },
+    "B2/98/nero": {
+      "avversari": {
+        "A": {
+          "id": 1010,
+          "turni": 95
+        },
+        "C": {
+          "id": 1178,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 95,
+      "sha256": "f169eec9527cca3f169dd16d678b56fcc0b12bdc5a052a14091b9d7f6d0f570a"
+    },
+    "B2/99/nero": {
+      "avversari": {
+        "A": {
+          "id": 1011,
+          "turni": 46
+        },
+        "C": {
+          "id": 1179,
+          "turni": 41
+        }
+      },
+      "comune": 41,
+      "lunghezza": 46,
+      "sha256": "76b377779ad291aa6f7a984476c86cbdbc9d1550ea943a0ef75e27970c08022b"
+    },
+    "B2/100/nero": {
+      "avversari": {
+        "A": {
+          "id": 1012,
+          "turni": 79
+        },
+        "C": {
+          "id": 1180,
+          "turni": 50
+        }
+      },
+      "comune": 50,
+      "lunghezza": 79,
+      "sha256": "0f4b5a12daf0cdc3fc6572957d337637822c3c0b94b13606403ca40bd54b133e"
+    },
+    "B2/101/nero": {
+      "avversari": {
+        "A": {
+          "id": 1013,
+          "turni": 44
+        },
+        "C": {
+          "id": 1181,
+          "turni": 44
+        }
+      },
+      "comune": 44,
+      "lunghezza": 44,
+      "sha256": "184545e6df801e8eb0201f792b1f41d33851016000c49c27dfb0e1b9e9a9c62b"
+    },
+    "B2/102/nero": {
+      "avversari": {
+        "A": {
+          "id": 1014,
+          "turni": 34
+        },
+        "C": {
+          "id": 1182,
+          "turni": 64
+        }
+      },
+      "comune": 34,
+      "lunghezza": 64,
+      "sha256": "4ed68e67d4fa81ea87fe4024a1af538aa4ea463359c96e4f18424d3f3ac7b60c"
+    },
+    "B2/103/nero": {
+      "avversari": {
+        "A": {
+          "id": 1015,
+          "turni": 58
+        },
+        "C": {
+          "id": 1183,
+          "turni": 61
+        }
+      },
+      "comune": 58,
+      "lunghezza": 61,
+      "sha256": "28ef302bcea8096a6707dda4ee0e8f609e152a4c1110f272976bfcd172ff9a10"
+    },
+    "B2/104/nero": {
+      "avversari": {
+        "A": {
+          "id": 1016,
+          "turni": 40
+        },
+        "C": {
+          "id": 1184,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 40,
+      "sha256": "d3003d973151d129e4a946d7ce882378b6404421b1533e5419b6ce1c8bc40eaf"
+    },
+    "B2/105/nero": {
+      "avversari": {
+        "A": {
+          "id": 1017,
+          "turni": 141
+        },
+        "C": {
+          "id": 1185,
+          "turni": 49
+        }
+      },
+      "comune": 49,
+      "lunghezza": 141,
+      "sha256": "2e0ea7bf8ddf55baa730ac4f64bdc1ea738fe40faeb2db63f9c5d63fdacf153c"
+    },
+    "B2/106/nero": {
+      "avversari": {
+        "A": {
+          "id": 1018,
+          "turni": 35
+        },
+        "C": {
+          "id": 1186,
+          "turni": 37
+        }
+      },
+      "comune": 35,
+      "lunghezza": 37,
+      "sha256": "df3e8c0bf5a2dc2d9e7721f11739124bf553f37a0218d7374904c8b1aaef543f"
+    },
+    "B2/107/nero": {
+      "avversari": {
+        "A": {
+          "id": 1019,
+          "turni": 43
+        },
+        "C": {
+          "id": 1187,
+          "turni": 48
+        }
+      },
+      "comune": 43,
+      "lunghezza": 48,
+      "sha256": "1cd1a973c8b489d9d5ba421a93316550db794de56712ee6ce4dcdb04878d3156"
+    },
+    "B2/108/nero": {
+      "avversari": {
+        "A": {
+          "id": 1020,
+          "turni": 66
+        },
+        "C": {
+          "id": 1188,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 66,
+      "sha256": "ef5318dcee21dc463c0bb6f703959fa87e77c677247bbdc08101b603f60be3fd"
+    },
+    "B2/109/nero": {
+      "avversari": {
+        "A": {
+          "id": 1021,
+          "turni": 39
+        },
+        "C": {
+          "id": 1189,
+          "turni": 34
+        }
+      },
+      "comune": 34,
+      "lunghezza": 39,
+      "sha256": "17fc90e5992b4da49d13ef72261c6b29b636cfc8a15f446f4a5e725bb241e3e7"
+    },
+    "B2/110/nero": {
+      "avversari": {
+        "A": {
+          "id": 1022,
+          "turni": 42
+        },
+        "C": {
+          "id": 1190,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "01907091431bf4f61ac4902a65701b65869b5afa273d2a9d167e65a7f5de6d97"
+    },
+    "B2/111/nero": {
+      "avversari": {
+        "A": {
+          "id": 1023,
+          "turni": 88
+        },
+        "C": {
+          "id": 1191,
+          "turni": 72
+        }
+      },
+      "comune": 72,
+      "lunghezza": 88,
+      "sha256": "fdcb265fd05cfb480f4ccf9ec033835bfda264047324dd39ea18bcaa512cbd4a"
+    },
+    "B2/112/nero": {
+      "avversari": {
+        "A": {
+          "id": 1024,
+          "turni": 74
+        },
+        "C": {
+          "id": 1192,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 74,
+      "sha256": "a1ecbfe6be44b657b4a8d13cfadee9b7f1d52e44e5a4d64c4030ce64fbf872fd"
+    },
+    "B2/113/nero": {
+      "avversari": {
+        "A": {
+          "id": 1025,
+          "turni": 17
+        },
+        "C": {
+          "id": 1193,
+          "turni": 17
+        }
+      },
+      "comune": 17,
+      "lunghezza": 17,
+      "sha256": "aa2a318231b10623818ac5aec1795b0502f2aa33480f37199d30df617192ec44"
+    },
+    "B2/114/nero": {
+      "avversari": {
+        "A": {
+          "id": 1026,
+          "turni": 102
+        },
+        "C": {
+          "id": 1194,
+          "turni": 67
+        }
+      },
+      "comune": 67,
+      "lunghezza": 102,
+      "sha256": "9946311e117695fd36b3716e93ad76fc36f3c511bb22f707f6ad18ae5581addc"
+    },
+    "B2/115/nero": {
+      "avversari": {
+        "A": {
+          "id": 1027,
+          "turni": 73
+        },
+        "C": {
+          "id": 1195,
+          "turni": 73
+        }
+      },
+      "comune": 73,
+      "lunghezza": 73,
+      "sha256": "7f577557262abc189aa7f9092ef48a1d8d5f9587978ceaa9929a0e056a3f9730"
+    },
+    "B2/116/nero": {
+      "avversari": {
+        "A": {
+          "id": 1028,
+          "turni": 51
+        },
+        "C": {
+          "id": 1196,
+          "turni": 51
+        }
+      },
+      "comune": 51,
+      "lunghezza": 51,
+      "sha256": "87c1d14d74dcbd9acec2c4023b9f1f7edf395ce1bf714063c9571ae528994099"
+    },
+    "B2/117/nero": {
+      "avversari": {
+        "A": {
+          "id": 1029,
+          "turni": 46
+        },
+        "C": {
+          "id": 1197,
+          "turni": 92
+        }
+      },
+      "comune": 46,
+      "lunghezza": 92,
+      "sha256": "8aff2ba996c080ca8022d88d75b67105035a69435fb11ed87d0cf7e2c551466c"
+    },
+    "B2/118/nero": {
+      "avversari": {
+        "A": {
+          "id": 1030,
+          "turni": 89
+        },
+        "C": {
+          "id": 1198,
+          "turni": 60
+        }
+      },
+      "comune": 60,
+      "lunghezza": 89,
+      "sha256": "b7dfe639d7f037ab2581c9576e1ed5f23273ac9a6ab5bbc4f042f71dad697539"
+    },
+    "B2/119/nero": {
+      "avversari": {
+        "A": {
+          "id": 1031,
+          "turni": 44
+        },
+        "C": {
+          "id": 1199,
+          "turni": 74
+        }
+      },
+      "comune": 44,
+      "lunghezza": 74,
+      "sha256": "64a01239bc45b7947f1061f13c4ffa96aecf8fa72f9e50e71050ecafaf40d195"
+    },
+    "B2/120/nero": {
+      "avversari": {
+        "A": {
+          "id": 1032,
+          "turni": 55
+        },
+        "C": {
+          "id": 1200,
+          "turni": 53
+        }
+      },
+      "comune": 53,
+      "lunghezza": 55,
+      "sha256": "681594ea841e41dbb5dca401ffa030f4f85ba3c2f256063bf1dd0be815d42643"
+    },
+    "B1/97/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1033,
+          "turni": 67
+        },
+        "A": {
+          "id": 1105,
+          "turni": 133
+        }
+      },
+      "comune": 67,
+      "lunghezza": 133,
+      "sha256": "4a04f0ecff59a533d8d0e0b25a2d360b06e9146b5d070b9b0d4b137a3cd20e01"
+    },
+    "B1/98/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1034,
+          "turni": 81
+        },
+        "A": {
+          "id": 1106,
+          "turni": 86
+        }
+      },
+      "comune": 81,
+      "lunghezza": 86,
+      "sha256": "c0d613fe2e05eb259300388e2a04d2f73068f694532cd2d10719e314b4868878"
+    },
+    "B1/99/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1035,
+          "turni": 80
+        },
+        "A": {
+          "id": 1107,
+          "turni": 65
+        }
+      },
+      "comune": 65,
+      "lunghezza": 80,
+      "sha256": "1c06abbff5952b64e8109fefa69c66bec8d000bff7b49e7cbe546c9af252401f"
+    },
+    "B1/100/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1036,
+          "turni": 47
+        },
+        "A": {
+          "id": 1108,
+          "turni": 47
+        }
+      },
+      "comune": 47,
+      "lunghezza": 47,
+      "sha256": "7e97e3dd84eba631714cdd18216ebe0bb0f6c63c8760f211b84d8d021526c698"
+    },
+    "B1/101/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1037,
+          "turni": 23
+        },
+        "A": {
+          "id": 1109,
+          "turni": 23
+        }
+      },
+      "comune": 23,
+      "lunghezza": 23,
+      "sha256": "7b4796bc78b78ff486b834abc906b9df4d7cbdb044537b5f3c1185be433dfe11"
+    },
+    "B1/102/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1038,
+          "turni": 30
+        },
+        "A": {
+          "id": 1110,
+          "turni": 93
+        }
+      },
+      "comune": 30,
+      "lunghezza": 93,
+      "sha256": "37fd41cfe7f562af48bd59e8d6b3b8360a79edfd6a52381a580f894728981073"
+    },
+    "B1/103/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1039,
+          "turni": 19
+        },
+        "A": {
+          "id": 1111,
+          "turni": 85
+        }
+      },
+      "comune": 19,
+      "lunghezza": 85,
+      "sha256": "844b676e431d747c552a63721e941ad667eab436ea2ac17a2f1dac19da1d399b"
+    },
+    "B1/104/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1040,
+          "turni": 151
+        },
+        "A": {
+          "id": 1112,
+          "turni": 66
+        }
+      },
+      "comune": 66,
+      "lunghezza": 151,
+      "sha256": "2e8e92299ddf909afb33fb6d01690040ebee30962288ee98aa9bd77129c4f9d9"
+    },
+    "B1/105/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1041,
+          "turni": 100
+        },
+        "A": {
+          "id": 1113,
+          "turni": 69
+        }
+      },
+      "comune": 69,
+      "lunghezza": 100,
+      "sha256": "fe4634a3f4c570e50662284ffadcc79b5b222da0773695d46c027331cbf405dd"
+    },
+    "B1/106/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1042,
+          "turni": 53
+        },
+        "A": {
+          "id": 1114,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 53,
+      "sha256": "daacb3adc65a04b3228b403ef38d7409846db339cbdc5a36d7b885189718b872"
+    },
+    "B1/107/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1043,
+          "turni": 68
+        },
+        "A": {
+          "id": 1115,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 68,
+      "sha256": "3e58983238ceef45476e911bd83e66baf385bb0edf635ca7308e7f5bdc2357d7"
+    },
+    "B1/108/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1044,
+          "turni": 56
+        },
+        "A": {
+          "id": 1116,
+          "turni": 89
+        }
+      },
+      "comune": 56,
+      "lunghezza": 89,
+      "sha256": "dc7eb6ec701f2c13ce9113b3feff5a8e967fc00a8bdcd5e238c776ebdb654485"
+    },
+    "B1/109/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1045,
+          "turni": 55
+        },
+        "A": {
+          "id": 1117,
+          "turni": 64
+        }
+      },
+      "comune": 55,
+      "lunghezza": 64,
+      "sha256": "996daa5f00bb6f4bbc6e6d658248b9f4a015984e68fc471921d5dc89e71d5876"
+    },
+    "B1/110/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1046,
+          "turni": 42
+        },
+        "A": {
+          "id": 1118,
+          "turni": 20
+        }
+      },
+      "comune": 20,
+      "lunghezza": 42,
+      "sha256": "b89ae030bfd408c9fdaf00ea7b632089ea15166fb4e736c8ac30d08ca28b3a52"
+    },
+    "B1/111/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1047,
+          "turni": 109
+        },
+        "A": {
+          "id": 1119,
+          "turni": 102
+        }
+      },
+      "comune": 102,
+      "lunghezza": 109,
+      "sha256": "6bfa5658dd6e5c9b602ea71a100b9c63dd4c132dea6755f782858a50e19cdb00"
+    },
+    "B1/112/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1048,
+          "turni": 58
+        },
+        "A": {
+          "id": 1120,
+          "turni": 74
+        }
+      },
+      "comune": 58,
+      "lunghezza": 74,
+      "sha256": "0a36f09b53d48f6e972fa624be2fc313eab4a4a5caef76a78953a875e8352d2d"
+    },
+    "B1/113/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1049,
+          "turni": 16
+        },
+        "A": {
+          "id": 1121,
+          "turni": 16
+        }
+      },
+      "comune": 16,
+      "lunghezza": 16,
+      "sha256": "8e3045f7202c2cdb7c6d119f7554c05cebd5aefdbc43360abe6b39b191554353"
+    },
+    "B1/114/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1050,
+          "turni": 45
+        },
+        "A": {
+          "id": 1122,
+          "turni": 101
+        }
+      },
+      "comune": 45,
+      "lunghezza": 101,
+      "sha256": "ce2a82322777f368616fa0e24934afcd1840554a05bb084236ac7900cbf47678"
+    },
+    "B1/115/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1051,
+          "turni": 48
+        },
+        "A": {
+          "id": 1123,
+          "turni": 111
+        }
+      },
+      "comune": 48,
+      "lunghezza": 111,
+      "sha256": "604b4642bcfeeda0867cbedb86d87c0af1bda3d19026948b6d20e9e3ace60b5b"
+    },
+    "B1/116/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1052,
+          "turni": 37
+        },
+        "A": {
+          "id": 1124,
+          "turni": 51
+        }
+      },
+      "comune": 37,
+      "lunghezza": 51,
+      "sha256": "c075323caada4ba10f727bbb0e5fc55dc4b058b053fdb634023571ee35e6a706"
+    },
+    "B1/117/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1053,
+          "turni": 73
+        },
+        "A": {
+          "id": 1125,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 73,
+      "sha256": "279a5090f44f1772d30964508cac695d9c1e20dc724e85bff4b825c1aff8bfd4"
+    },
+    "B1/118/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1054,
+          "turni": 78
+        },
+        "A": {
+          "id": 1126,
+          "turni": 41
+        }
+      },
+      "comune": 41,
+      "lunghezza": 78,
+      "sha256": "0c1fdf881b6f59d4a8dfc22b54943d38205164ee29df4b1a4cbb58fb06cf6e00"
+    },
+    "B1/119/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1055,
+          "turni": 44
+        },
+        "A": {
+          "id": 1127,
+          "turni": 48
+        }
+      },
+      "comune": 44,
+      "lunghezza": 48,
+      "sha256": "a51c7d1e94971447d6cdce9e28efb7d1c55be29d859f2275d869c8e64df9df06"
+    },
+    "B1/120/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1056,
+          "turni": 34
+        },
+        "A": {
+          "id": 1128,
+          "turni": 67
+        }
+      },
+      "comune": 34,
+      "lunghezza": 67,
+      "sha256": "ddac5dabef1fedaab54706900a0dc2a08f507bbc7b9142aaf9c3d3731ad88b66"
+    },
+    "B2/97/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1057,
+          "turni": 35
+        },
+        "A": {
+          "id": 1129,
+          "turni": 35
+        }
+      },
+      "comune": 35,
+      "lunghezza": 35,
+      "sha256": "be434b5038f21bd0eb9ef16aaabbf80eeae59fd67e46d8c9efe5420579a45fec"
+    },
+    "B2/98/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1058,
+          "turni": 81
+        },
+        "A": {
+          "id": 1130,
+          "turni": 54
+        }
+      },
+      "comune": 54,
+      "lunghezza": 81,
+      "sha256": "18e4f1e24e366564a3cb09027aeb76aab6a51d25d20c66f133a5b095573f3f0c"
+    },
+    "B2/99/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1059,
+          "turni": 48
+        },
+        "A": {
+          "id": 1131,
+          "turni": 40
+        }
+      },
+      "comune": 40,
+      "lunghezza": 48,
+      "sha256": "378ac329b597f36f0f52ba19dbf931c9ca8ff208a641aac2f8131d1d8b29f822"
+    },
+    "B2/100/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1060,
+          "turni": 44
+        },
+        "A": {
+          "id": 1132,
+          "turni": 50
+        }
+      },
+      "comune": 44,
+      "lunghezza": 50,
+      "sha256": "d7d67fe6bb62f851002718f2293695d2ec11fd071be35a25ce38f3826e903581"
+    },
+    "B2/101/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1061,
+          "turni": 19
+        },
+        "A": {
+          "id": 1133,
+          "turni": 19
+        }
+      },
+      "comune": 19,
+      "lunghezza": 19,
+      "sha256": "d9310d4a76d4bcdc3f0d764df7bedc31e00ebca9790d5e5d6f0ac53079a05ae8"
+    },
+    "B2/102/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1062,
+          "turni": 30
+        },
+        "A": {
+          "id": 1134,
+          "turni": 102
+        }
+      },
+      "comune": 30,
+      "lunghezza": 102,
+      "sha256": "14650cdd99c36ce06c0fdd36096745dcc3f9c331fd0f9139f4e59b19b94e21ce"
+    },
+    "B2/103/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1063,
+          "turni": 46
+        },
+        "A": {
+          "id": 1135,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 46,
+      "sha256": "d324272bf589ecc11abf9d27d39795a1885fcc0f2a00432f0dd97eaa9857c176"
+    },
+    "B2/104/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1064,
+          "turni": 32
+        },
+        "A": {
+          "id": 1136,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 32,
+      "sha256": "a958a55b28c4eaff309137a9f3e4ba7267e39a74f50ab2db5b04f383a9a6a988"
+    },
+    "B2/105/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1065,
+          "turni": 100
+        },
+        "A": {
+          "id": 1137,
+          "turni": 67
+        }
+      },
+      "comune": 67,
+      "lunghezza": 100,
+      "sha256": "301acaa6e40374cbd6c1191a6e1b99266d0052fbc8a1c0cbf5e4618a005cdeb1"
+    },
+    "B2/106/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1066,
+          "turni": 73
+        },
+        "A": {
+          "id": 1138,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 73,
+      "sha256": "62e5d6213cd773c29a9d3a741bf9df512109c7c3e4a2568b673e02c28281234a"
+    },
+    "B2/107/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1067,
+          "turni": 61
+        },
+        "A": {
+          "id": 1139,
+          "turni": 44
+        }
+      },
+      "comune": 44,
+      "lunghezza": 61,
+      "sha256": "4fe48217526409c900510e809f84f0c6c6a57ea74a50f0b1d39529933725a1e3"
+    },
+    "B2/108/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1068,
+          "turni": 84
+        },
+        "A": {
+          "id": 1140,
+          "turni": 106
+        }
+      },
+      "comune": 84,
+      "lunghezza": 106,
+      "sha256": "10aad8bc5be9c30c40c26ebd4f64972b5f2507551db7c18d17abf176ffbbafad"
+    },
+    "B2/109/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1069,
+          "turni": 42
+        },
+        "A": {
+          "id": 1141,
+          "turni": 43
+        }
+      },
+      "comune": 42,
+      "lunghezza": 43,
+      "sha256": "3b9ee5abc75cc875719574de51e9bd593fe9bf8bfff4a70fbacad9523f8a43cf"
+    },
+    "B2/110/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1070,
+          "turni": 42
+        },
+        "A": {
+          "id": 1142,
+          "turni": 20
+        }
+      },
+      "comune": 20,
+      "lunghezza": 42,
+      "sha256": "4242724969aa116ca0afd8528e87116dcbc30262843cba78a55eeaac63e100d5"
+    },
+    "B2/111/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1071,
+          "turni": 60
+        },
+        "A": {
+          "id": 1143,
+          "turni": 114
+        }
+      },
+      "comune": 60,
+      "lunghezza": 114,
+      "sha256": "13690dc263b6ecc4d02c74e781b2b6fdce80486e400395e287c828a979bcff1d"
+    },
+    "B2/112/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1072,
+          "turni": 28
+        },
+        "A": {
+          "id": 1144,
+          "turni": 74
+        }
+      },
+      "comune": 28,
+      "lunghezza": 74,
+      "sha256": "bf1b617991a84dee51e64540ff7a5f47d10711bf604704728dcc4b7024019fa0"
+    },
+    "B2/113/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1073,
+          "turni": 16
+        },
+        "A": {
+          "id": 1145,
+          "turni": 16
+        }
+      },
+      "comune": 16,
+      "lunghezza": 16,
+      "sha256": "b449cb338b98eaf9157d3ca5f3e4a8e0dc544e7cffa841dcbb18285ec9188881"
+    },
+    "B2/114/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1074,
+          "turni": 41
+        },
+        "A": {
+          "id": 1146,
+          "turni": 64
+        }
+      },
+      "comune": 41,
+      "lunghezza": 64,
+      "sha256": "4c397fbb287a51343dec3d7d9d71af518bf5b84d9e7776a520ab2d88c4baa73c"
+    },
+    "B2/115/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1075,
+          "turni": 49
+        },
+        "A": {
+          "id": 1147,
+          "turni": 111
+        }
+      },
+      "comune": 49,
+      "lunghezza": 111,
+      "sha256": "8a1b7a5e92aca849caa675db9198c5b5f155e67fb92ca34c6413f913145e1a07"
+    },
+    "B2/116/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1076,
+          "turni": 43
+        },
+        "A": {
+          "id": 1148,
+          "turni": 53
+        }
+      },
+      "comune": 43,
+      "lunghezza": 53,
+      "sha256": "74584a37427eaad5fc07437a2d54873f01de721ffc9d2004cb535d8a40523c3b"
+    },
+    "B2/117/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1077,
+          "turni": 108
+        },
+        "A": {
+          "id": 1149,
+          "turni": 52
+        }
+      },
+      "comune": 52,
+      "lunghezza": 108,
+      "sha256": "006d3086e73ba330f058f521e3efc26a4a4e11b27f543d9caada49cdd5326f3a"
+    },
+    "B2/118/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1078,
+          "turni": 72
+        },
+        "A": {
+          "id": 1150,
+          "turni": 43
+        }
+      },
+      "comune": 43,
+      "lunghezza": 72,
+      "sha256": "8279fcd7a4adcc5755bafa4551398a900828ac2b2ca40af2fdc671e3836aa443"
+    },
+    "B2/119/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1079,
+          "turni": 59
+        },
+        "A": {
+          "id": 1151,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 59,
+      "sha256": "50c6fd81c263a0e6434a984ba3e6c44a57b5136ce045af8544ea5642f38adab9"
+    },
+    "B2/120/bianco": {
+      "avversari": {
+        "C": {
+          "id": 1080,
+          "turni": 34
+        },
+        "A": {
+          "id": 1152,
+          "turni": 67
+        }
+      },
+      "comune": 34,
+      "lunghezza": 67,
+      "sha256": "977c543adeb02c271ef2ded153caff32aa9f8dce302b1ba76d18bc6491868c3b"
+    },
+    "B1/121/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1201,
+          "turni": 25
+        },
+        "C": {
+          "id": 1369,
+          "turni": 35
+        }
+      },
+      "comune": 25,
+      "lunghezza": 35,
+      "sha256": "a5abfc5e687e30e6969276b37282e8d1d3237d7b61976e0545833417a3f23c72"
+    },
+    "B1/122/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1202,
+          "turni": 33
+        },
+        "C": {
+          "id": 1370,
+          "turni": 28
+        }
+      },
+      "comune": 28,
+      "lunghezza": 33,
+      "sha256": "6d54e804fb7e9a106a031bb4924b88b58da93e45e4826f2f63378cac92c67b04"
+    },
+    "B1/123/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1203,
+          "turni": 39
+        },
+        "C": {
+          "id": 1371,
+          "turni": 54
+        }
+      },
+      "comune": 39,
+      "lunghezza": 54,
+      "sha256": "304b92d4c1ea0ba76eb2c54f79e376ce275687fae10b90f32953d3f7f3ccd472"
+    },
+    "B1/124/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1204,
+          "turni": 87
+        },
+        "C": {
+          "id": 1372,
+          "turni": 65
+        }
+      },
+      "comune": 65,
+      "lunghezza": 87,
+      "sha256": "83e6d2aad038abe1ac38a9c21320f59ed647f7895a822daa8c25008c0d097c5d"
+    },
+    "B1/125/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1205,
+          "turni": 61
+        },
+        "C": {
+          "id": 1373,
+          "turni": 90
+        }
+      },
+      "comune": 61,
+      "lunghezza": 90,
+      "sha256": "2aa41c209ea191c6c5ea6992c14842ffa90a9158c93f6147341e998fd68bf602"
+    },
+    "B1/126/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1206,
+          "turni": 42
+        },
+        "C": {
+          "id": 1374,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "68a46ea6cd7b9fb4db6009fcaff20d3de94f2ff622ded202c3ef7a524b34f72e"
+    },
+    "B1/127/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1207,
+          "turni": 38
+        },
+        "C": {
+          "id": 1375,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 38,
+      "sha256": "c0bf5585ccc1a3f671a84a5da187dbff3ac9ef23b4c6c057d9c70f8c6cc0e07b"
+    },
+    "B1/128/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1208,
+          "turni": 66
+        },
+        "C": {
+          "id": 1376,
+          "turni": 69
+        }
+      },
+      "comune": 66,
+      "lunghezza": 69,
+      "sha256": "1e49520bd370d657e9b4a4e7164374e552246f2458072bdf86175b441e7a9245"
+    },
+    "B1/129/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1209,
+          "turni": 58
+        },
+        "C": {
+          "id": 1377,
+          "turni": 125
+        }
+      },
+      "comune": 58,
+      "lunghezza": 125,
+      "sha256": "9807f7bd863ed6949adb2d138e4eaff04b1de48de4f79c90cde6fcf9023f7667"
+    },
+    "B1/130/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1210,
+          "turni": 82
+        },
+        "C": {
+          "id": 1378,
+          "turni": 43
+        }
+      },
+      "comune": 43,
+      "lunghezza": 82,
+      "sha256": "6dd785f582a0d2899324d78ba28dc500976512ac968b87a2d9ff8f7bacdfcc06"
+    },
+    "B1/131/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1211,
+          "turni": 54
+        },
+        "C": {
+          "id": 1379,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 54,
+      "sha256": "c50959f8b2441000bcb79521b958d2343b3da0cb9994d42a2460e800edd292d8"
+    },
+    "B1/132/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1212,
+          "turni": 38
+        },
+        "C": {
+          "id": 1380,
+          "turni": 53
+        }
+      },
+      "comune": 38,
+      "lunghezza": 53,
+      "sha256": "edd85c219ddafd5035904bdb12bb9684136fac1723cd86879e294dcf5930e966"
+    },
+    "B1/133/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1213,
+          "turni": 53
+        },
+        "C": {
+          "id": 1381,
+          "turni": 59
+        }
+      },
+      "comune": 53,
+      "lunghezza": 59,
+      "sha256": "2824be9f67f31ced137402476654e30843f18a9f11839b8c8bdb42779e78adc8"
+    },
+    "B1/134/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1214,
+          "turni": 72
+        },
+        "C": {
+          "id": 1382,
+          "turni": 76
+        }
+      },
+      "comune": 72,
+      "lunghezza": 76,
+      "sha256": "8301097e140fe05bd49051b66f8483a1ce146c5b0cad36004e94e847843a15ea"
+    },
+    "B1/135/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1215,
+          "turni": 25
+        },
+        "C": {
+          "id": 1383,
+          "turni": 27
+        }
+      },
+      "comune": 25,
+      "lunghezza": 27,
+      "sha256": "eebe984057fe51c06a45d4d5d1583df9b624f2a512fea1629314970997266b1c"
+    },
+    "B1/136/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1216,
+          "turni": 54
+        },
+        "C": {
+          "id": 1384,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 54,
+      "sha256": "d08887fabdac36f6b8393b8ceefcb8510f7af3fafa76eefe05f6d65fc53896df"
+    },
+    "B1/137/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1217,
+          "turni": 67
+        },
+        "C": {
+          "id": 1385,
+          "turni": 29
+        }
+      },
+      "comune": 29,
+      "lunghezza": 67,
+      "sha256": "364ac2b3508ea5a83cec13248facf9114cb48b545a134041e6c975e152b06292"
+    },
+    "B1/138/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1218,
+          "turni": 104
+        },
+        "C": {
+          "id": 1386,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 104,
+      "sha256": "6931d841ced45a8ab08cc14a5d2c9d59e48f6fe59d6b2be7d85e0e03d5ca188d"
+    },
+    "B1/139/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1219,
+          "turni": 41
+        },
+        "C": {
+          "id": 1387,
+          "turni": 54
+        }
+      },
+      "comune": 41,
+      "lunghezza": 54,
+      "sha256": "05df7eee2cb711a678e67c39462e08f9d40417d64c97d07dd4905414db7aa1a3"
+    },
+    "B1/140/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1220,
+          "turni": 77
+        },
+        "C": {
+          "id": 1388,
+          "turni": 82
+        }
+      },
+      "comune": 77,
+      "lunghezza": 82,
+      "sha256": "1d5786699676832406ec225f8dbfac790e8d1e75084c7dc17edc8ac220866c3e"
+    },
+    "B1/141/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1221,
+          "turni": 54
+        },
+        "C": {
+          "id": 1389,
+          "turni": 76
+        }
+      },
+      "comune": 54,
+      "lunghezza": 76,
+      "sha256": "51ea72221cd527f90c62899caa29609b2deda21ce6095fbf62975a3f001861d9"
+    },
+    "B1/142/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1222,
+          "turni": 59
+        },
+        "C": {
+          "id": 1390,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 59,
+      "sha256": "e08afadfd36750621a741300fa377aa5ab02704e8b28efb7d401658d417e5b10"
+    },
+    "B1/143/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1223,
+          "turni": 116
+        },
+        "C": {
+          "id": 1391,
+          "turni": 148
+        }
+      },
+      "comune": 116,
+      "lunghezza": 148,
+      "sha256": "331676d84a5694fda40b97ee1ec7568096885bad892ac6f755b706c7313e83db"
+    },
+    "B1/144/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1224,
+          "turni": 66
+        },
+        "C": {
+          "id": 1392,
+          "turni": 34
+        }
+      },
+      "comune": 34,
+      "lunghezza": 66,
+      "sha256": "6a2aeb0bf26904e4a6ec76ecc17a07065eb7a995cdc030b343a7caa8dc1061c1"
+    },
+    "B2/121/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1225,
+          "turni": 25
+        },
+        "C": {
+          "id": 1393,
+          "turni": 51
+        }
+      },
+      "comune": 25,
+      "lunghezza": 51,
+      "sha256": "62c0422881de90d0c547c9aa8bb6a9ab32442ece62b2883996cf36d87d151518"
+    },
+    "B2/122/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1226,
+          "turni": 33
+        },
+        "C": {
+          "id": 1394,
+          "turni": 68
+        }
+      },
+      "comune": 33,
+      "lunghezza": 68,
+      "sha256": "b648bd1ebe893708f9c28e1583cbf3b123c04e75d84d716d0b8c90b9b011dc33"
+    },
+    "B2/123/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1227,
+          "turni": 30
+        },
+        "C": {
+          "id": 1395,
+          "turni": 30
+        }
+      },
+      "comune": 30,
+      "lunghezza": 30,
+      "sha256": "5adaa2075703e70820bb82b1e06f68f5ef086af8e2a1f938516c01c060f7d920"
+    },
+    "B2/124/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1228,
+          "turni": 48
+        },
+        "C": {
+          "id": 1396,
+          "turni": 131
+        }
+      },
+      "comune": 48,
+      "lunghezza": 131,
+      "sha256": "2bea7ef7cf52ee2df4f05f48127cd25613967db7e578de44fd147239c93c9894"
+    },
+    "B2/125/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1229,
+          "turni": 61
+        },
+        "C": {
+          "id": 1397,
+          "turni": 71
+        }
+      },
+      "comune": 61,
+      "lunghezza": 71,
+      "sha256": "651fd104ee3fcb0fa8980b3f79ee396b06fff3bb3819f402aeb264aba6e8d0b5"
+    },
+    "B2/126/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1230,
+          "turni": 54
+        },
+        "C": {
+          "id": 1398,
+          "turni": 56
+        }
+      },
+      "comune": 54,
+      "lunghezza": 56,
+      "sha256": "90c6149426543fdca0924c82df3e464354581eab43c444b0b778668906cb7274"
+    },
+    "B2/127/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1231,
+          "turni": 24
+        },
+        "C": {
+          "id": 1399,
+          "turni": 24
+        }
+      },
+      "comune": 24,
+      "lunghezza": 24,
+      "sha256": "ee4ce60bad9ce56d0590b9ca326b8a8836f937bc9ec231761f6b2b2e89d58f47"
+    },
+    "B2/128/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1232,
+          "turni": 56
+        },
+        "C": {
+          "id": 1400,
+          "turni": 62
+        }
+      },
+      "comune": 56,
+      "lunghezza": 62,
+      "sha256": "ec2754bfa2ad5960623ef7ec74c6bc13bd20214fd561be08fd9d51620c61554b"
+    },
+    "B2/129/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1233,
+          "turni": 96
+        },
+        "C": {
+          "id": 1401,
+          "turni": 78
+        }
+      },
+      "comune": 78,
+      "lunghezza": 96,
+      "sha256": "15aa024ed756a4df97e00922b82fdcb6418d784e31192806618bc310c9816c96"
+    },
+    "B2/130/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1234,
+          "turni": 32
+        },
+        "C": {
+          "id": 1402,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 32,
+      "sha256": "c477705c65db6d043d0924b8068cc7fc7e78647b68e589b0391a63e273021191"
+    },
+    "B2/131/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1235,
+          "turni": 48
+        },
+        "C": {
+          "id": 1403,
+          "turni": 134
+        }
+      },
+      "comune": 48,
+      "lunghezza": 134,
+      "sha256": "f18b30bc3a75783c9c9d57d7dd70f7647e0618198e8be4ed2904d1884694f559"
+    },
+    "B2/132/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1236,
+          "turni": 39
+        },
+        "C": {
+          "id": 1404,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 39,
+      "sha256": "6b1f3d83ebba03eca36e9d871fe027a0bbf1ca61251e23e7680673569d58c39b"
+    },
+    "B2/133/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1237,
+          "turni": 66
+        },
+        "C": {
+          "id": 1405,
+          "turni": 54
+        }
+      },
+      "comune": 54,
+      "lunghezza": 66,
+      "sha256": "d8ae36ece569925c1a419724c63fe8e6cb91924f309f2478e2be6377dc8a75b2"
+    },
+    "B2/134/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1238,
+          "turni": 85
+        },
+        "C": {
+          "id": 1406,
+          "turni": 83
+        }
+      },
+      "comune": 83,
+      "lunghezza": 85,
+      "sha256": "8e1f8d2e057bd0ba2e35260185a2a10c4fe2d1dbd67e2f005552d720e607722d"
+    },
+    "B2/135/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1239,
+          "turni": 31
+        },
+        "C": {
+          "id": 1407,
+          "turni": 27
+        }
+      },
+      "comune": 27,
+      "lunghezza": 31,
+      "sha256": "c5cd9f5c7fc7eeb14a6d667c3db9fe35e2fd8fc9726db22adf881a31c68e8b8f"
+    },
+    "B2/136/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1240,
+          "turni": 79
+        },
+        "C": {
+          "id": 1408,
+          "turni": 112
+        }
+      },
+      "comune": 79,
+      "lunghezza": 112,
+      "sha256": "074eec7e5924af9c1bd3e22bfe4ad8bb165513579a2b103d6b7d1cd39d8ff7fb"
+    },
+    "B2/137/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1241,
+          "turni": 35
+        },
+        "C": {
+          "id": 1409,
+          "turni": 43
+        }
+      },
+      "comune": 35,
+      "lunghezza": 43,
+      "sha256": "4685fae0e356fa7024d68f1aa60ab3b185b1a93429f4cebab2df96b9720cda8e"
+    },
+    "B2/138/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1242,
+          "turni": 99
+        },
+        "C": {
+          "id": 1410,
+          "turni": 57
+        }
+      },
+      "comune": 57,
+      "lunghezza": 99,
+      "sha256": "6bea6801fcf9752b709499257a00e9376c5bdd7bed223d0a84a3793482e57749"
+    },
+    "B2/139/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1243,
+          "turni": 60
+        },
+        "C": {
+          "id": 1411,
+          "turni": 76
+        }
+      },
+      "comune": 60,
+      "lunghezza": 76,
+      "sha256": "6f009adf0a2c597d1564f9679938344ae96fe97ac014849c3c06f82403087a7f"
+    },
+    "B2/140/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1244,
+          "turni": 113
+        },
+        "C": {
+          "id": 1412,
+          "turni": 67
+        }
+      },
+      "comune": 67,
+      "lunghezza": 113,
+      "sha256": "7d9fae824803e19e13a0cf7e89e9a650189146e5b50847a1a6a3fe71299a752e"
+    },
+    "B2/141/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1245,
+          "turni": 69
+        },
+        "C": {
+          "id": 1413,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 69,
+      "sha256": "2f4ef6d7961ab6004d4bc9e348b07a2d62fc5d4f11ccdc76a311195d565d256d"
+    },
+    "B2/142/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1246,
+          "turni": 47
+        },
+        "C": {
+          "id": 1414,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 47,
+      "sha256": "d402d2b2f790416ebea7011225e1ffc61733a85dce19996f5f2f2b49ed9f07b1"
+    },
+    "B2/143/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1247,
+          "turni": 129
+        },
+        "C": {
+          "id": 1415,
+          "turni": 99
+        }
+      },
+      "comune": 99,
+      "lunghezza": 129,
+      "sha256": "d642ea6e27e5f9d0c812e289a33ecd498a8f65dd027b398d869244cb655b39a4"
+    },
+    "B2/144/bianco": {
+      "avversari": {
+        "A": {
+          "id": 1248,
+          "turni": 60
+        },
+        "C": {
+          "id": 1416,
+          "turni": 99
+        }
+      },
+      "comune": 60,
+      "lunghezza": 99,
+      "sha256": "000a0d3ca4f1b1d9e2672d1a81d17b525c6721805a1eacd063a25a8ab40efd2c"
+    },
+    "B1/121/nero": {
+      "avversari": {
+        "C": {
+          "id": 1249,
+          "turni": 38
+        },
+        "A": {
+          "id": 1321,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 38,
+      "sha256": "54c605273a907fcbd3606b16886bc85866df7bccce7c704c0a6c3a1f5947b773"
+    },
+    "B1/122/nero": {
+      "avversari": {
+        "C": {
+          "id": 1250,
+          "turni": 33
+        },
+        "A": {
+          "id": 1322,
+          "turni": 57
+        }
+      },
+      "comune": 33,
+      "lunghezza": 57,
+      "sha256": "2bc361861b93910663887e42e32ed4f63d1df7e9c595469a389ac7224e5cdab9"
+    },
+    "B1/123/nero": {
+      "avversari": {
+        "C": {
+          "id": 1251,
+          "turni": 29
+        },
+        "A": {
+          "id": 1323,
+          "turni": 51
+        }
+      },
+      "comune": 29,
+      "lunghezza": 51,
+      "sha256": "ec5e7456b912d8b651fd116e84d9696cd9fdf792af41803ec3d8c3c00b5e7abb"
+    },
+    "B1/124/nero": {
+      "avversari": {
+        "C": {
+          "id": 1252,
+          "turni": 48
+        },
+        "A": {
+          "id": 1324,
+          "turni": 65
+        }
+      },
+      "comune": 48,
+      "lunghezza": 65,
+      "sha256": "0edc5b605dae30a0d6d9e40bf8b734914247d53289b29d48c206811c635360d9"
+    },
+    "B1/125/nero": {
+      "avversari": {
+        "C": {
+          "id": 1253,
+          "turni": 36
+        },
+        "A": {
+          "id": 1325,
+          "turni": 36
+        }
+      },
+      "comune": 36,
+      "lunghezza": 36,
+      "sha256": "ee7eb282833d6e8214772044589b3a7b61ed4fa96496a3312bfc3a56775e6941"
+    },
+    "B1/126/nero": {
+      "avversari": {
+        "C": {
+          "id": 1254,
+          "turni": 152
+        },
+        "A": {
+          "id": 1326,
+          "turni": 51
+        }
+      },
+      "comune": 51,
+      "lunghezza": 152,
+      "sha256": "e23f1d134049f0fb3f657c0e92598bb6c76eb9d73959207407826066065be386"
+    },
+    "B1/127/nero": {
+      "avversari": {
+        "C": {
+          "id": 1255,
+          "turni": 39
+        },
+        "A": {
+          "id": 1327,
+          "turni": 41
+        }
+      },
+      "comune": 39,
+      "lunghezza": 41,
+      "sha256": "70692e091a0742ddb8dfc99dc9d804f4f85d47f6e1220adfaa495c27e9040a00"
+    },
+    "B1/128/nero": {
+      "avversari": {
+        "C": {
+          "id": 1256,
+          "turni": 60
+        },
+        "A": {
+          "id": 1328,
+          "turni": 59
+        }
+      },
+      "comune": 59,
+      "lunghezza": 60,
+      "sha256": "a75cbb832171ecec5420c1c6cbbf99ece8c1bb658d9dce3fe734dfa0f14812ed"
+    },
+    "B1/129/nero": {
+      "avversari": {
+        "C": {
+          "id": 1257,
+          "turni": 63
+        },
+        "A": {
+          "id": 1329,
+          "turni": 127
+        }
+      },
+      "comune": 63,
+      "lunghezza": 127,
+      "sha256": "8d9d9fcc0844a5d762b6fa706babcbb7a2c2c5deba7c67eccb7ab929fed6b5ec"
+    },
+    "B1/130/nero": {
+      "avversari": {
+        "C": {
+          "id": 1258,
+          "turni": 61
+        },
+        "A": {
+          "id": 1330,
+          "turni": 24
+        }
+      },
+      "comune": 24,
+      "lunghezza": 61,
+      "sha256": "3b00ad34f2328a738128cbb266e6ecb8f08d849919168510370364cca60d6248"
+    },
+    "B1/131/nero": {
+      "avversari": {
+        "C": {
+          "id": 1259,
+          "turni": 62
+        },
+        "A": {
+          "id": 1331,
+          "turni": 101
+        }
+      },
+      "comune": 62,
+      "lunghezza": 101,
+      "sha256": "b8341ca97c8e6042cc67b7d467957f19fa5b536b23910f47eb868e6aa1c3f55e"
+    },
+    "B1/132/nero": {
+      "avversari": {
+        "C": {
+          "id": 1260,
+          "turni": 49
+        },
+        "A": {
+          "id": 1332,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 49,
+      "sha256": "6b81b97c75a06f05d4d85c8d818af46bd9e34ecbc511da5617380d11bdd503ea"
+    },
+    "B1/133/nero": {
+      "avversari": {
+        "C": {
+          "id": 1261,
+          "turni": 47
+        },
+        "A": {
+          "id": 1333,
+          "turni": 49
+        }
+      },
+      "comune": 47,
+      "lunghezza": 49,
+      "sha256": "8e0e1ad0762a1781350763ab5a57345bafe74524e2ccd3c3c7a2b0738edba2df"
+    },
+    "B1/134/nero": {
+      "avversari": {
+        "C": {
+          "id": 1262,
+          "turni": 44
+        },
+        "A": {
+          "id": 1334,
+          "turni": 37
+        }
+      },
+      "comune": 37,
+      "lunghezza": 44,
+      "sha256": "eb43972253138fe833cbbc9616f3ad355827d61a6656b75c9a935e762c96f85e"
+    },
+    "B1/135/nero": {
+      "avversari": {
+        "C": {
+          "id": 1263,
+          "turni": 26
+        },
+        "A": {
+          "id": 1335,
+          "turni": 14
+        }
+      },
+      "comune": 14,
+      "lunghezza": 26,
+      "sha256": "53be5ac4bcf557a474ab405d6a7170a8b6b42e29633bf1c78e7142786ba836a0"
+    },
+    "B1/136/nero": {
+      "avversari": {
+        "C": {
+          "id": 1264,
+          "turni": 56
+        },
+        "A": {
+          "id": 1336,
+          "turni": 64
+        }
+      },
+      "comune": 56,
+      "lunghezza": 64,
+      "sha256": "c1a96c1729dbcdc6b5f13d8e2cbc04863e1bdd6087c7c4d948dd6c5ac175d227"
+    },
+    "B1/137/nero": {
+      "avversari": {
+        "C": {
+          "id": 1265,
+          "turni": 86
+        },
+        "A": {
+          "id": 1337,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 86,
+      "sha256": "aa77f95f55adb2381cb6348965467b0b57611698b3ac247db59a9eb63cca8feb"
+    },
+    "B1/138/nero": {
+      "avversari": {
+        "C": {
+          "id": 1266,
+          "turni": 52
+        },
+        "A": {
+          "id": 1338,
+          "turni": 55
+        }
+      },
+      "comune": 52,
+      "lunghezza": 55,
+      "sha256": "91d4e0e8af1d34c98d73b24d0e1ee235400a4372ac4e512aa321e2540e3aafde"
+    },
+    "B1/139/nero": {
+      "avversari": {
+        "C": {
+          "id": 1267,
+          "turni": 61
+        },
+        "A": {
+          "id": 1339,
+          "turni": 90
+        }
+      },
+      "comune": 61,
+      "lunghezza": 90,
+      "sha256": "7114fda6562845850b119b39b6d2791fb0d870646faf3a66782330a1952f3162"
+    },
+    "B1/140/nero": {
+      "avversari": {
+        "C": {
+          "id": 1268,
+          "turni": 68
+        },
+        "A": {
+          "id": 1340,
+          "turni": 64
+        }
+      },
+      "comune": 64,
+      "lunghezza": 68,
+      "sha256": "c4e4cf888fa6904d2e9bbdcd9df42bd3d2003e283af2126ab2e625fc4f749521"
+    },
+    "B1/141/nero": {
+      "avversari": {
+        "C": {
+          "id": 1269,
+          "turni": 168
+        },
+        "A": {
+          "id": 1341,
+          "turni": 87
+        }
+      },
+      "comune": 87,
+      "lunghezza": 168,
+      "sha256": "42063c0020506557f8277047381523307b598601c21faf541c5dafae6adb1a3d"
+    },
+    "B1/142/nero": {
+      "avversari": {
+        "C": {
+          "id": 1270,
+          "turni": 41
+        },
+        "A": {
+          "id": 1342,
+          "turni": 32
+        }
+      },
+      "comune": 32,
+      "lunghezza": 41,
+      "sha256": "569315502701832ad0079e76d0dc47aa3d43b99583134b2d89b41757155dfabd"
+    },
+    "B1/143/nero": {
+      "avversari": {
+        "C": {
+          "id": 1271,
+          "turni": 102
+        },
+        "A": {
+          "id": 1343,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 102,
+      "sha256": "fe12fe31b02a5e9481c066dcd17bdf0683b719de2fcb659c2988cf3716252d33"
+    },
+    "B1/144/nero": {
+      "avversari": {
+        "C": {
+          "id": 1272,
+          "turni": 85
+        },
+        "A": {
+          "id": 1344,
+          "turni": 58
+        }
+      },
+      "comune": 58,
+      "lunghezza": 85,
+      "sha256": "b24f1c9c71432d86f57776a96e832fc34495e712c389ee7e20878a7a92ab02a5"
+    },
+    "B2/121/nero": {
+      "avversari": {
+        "C": {
+          "id": 1273,
+          "turni": 38
+        },
+        "A": {
+          "id": 1345,
+          "turni": 38
+        }
+      },
+      "comune": 38,
+      "lunghezza": 38,
+      "sha256": "3657ef031469ac14c3ba05093676e64e6fac77aab96b29acb417c68b593000b1"
+    },
+    "B2/122/nero": {
+      "avversari": {
+        "C": {
+          "id": 1274,
+          "turni": 33
+        },
+        "A": {
+          "id": 1346,
+          "turni": 66
+        }
+      },
+      "comune": 33,
+      "lunghezza": 66,
+      "sha256": "557890f363902bf5004ad52d7ca6e49608c3648685843720b0dba64af39987ed"
+    },
+    "B2/123/nero": {
+      "avversari": {
+        "C": {
+          "id": 1275,
+          "turni": 30
+        },
+        "A": {
+          "id": 1347,
+          "turni": 52
+        }
+      },
+      "comune": 30,
+      "lunghezza": 52,
+      "sha256": "27ac31825cf326484651678956df0c882e1c3b7d50f103f6f28900fc697473bc"
+    },
+    "B2/124/nero": {
+      "avversari": {
+        "C": {
+          "id": 1276,
+          "turni": 48
+        },
+        "A": {
+          "id": 1348,
+          "turni": 62
+        }
+      },
+      "comune": 48,
+      "lunghezza": 62,
+      "sha256": "8521d111ec86b04d14e2ef827bbe98bf2a0a8eb5247891ea0bf365c7f5e692fd"
+    },
+    "B2/125/nero": {
+      "avversari": {
+        "C": {
+          "id": 1277,
+          "turni": 30
+        },
+        "A": {
+          "id": 1349,
+          "turni": 47
+        }
+      },
+      "comune": 30,
+      "lunghezza": 47,
+      "sha256": "2690d2f802ae3d609d25542ebe19de0e4c6191d77a716174585abecb2cd0fe59"
+    },
+    "B2/126/nero": {
+      "avversari": {
+        "C": {
+          "id": 1278,
+          "turni": 56
+        },
+        "A": {
+          "id": 1350,
+          "turni": 48
+        }
+      },
+      "comune": 48,
+      "lunghezza": 56,
+      "sha256": "407fd6eb0d453eb5a7b71c039e127c98952e6460656039dd04ff6f797232fb6e"
+    },
+    "B2/127/nero": {
+      "avversari": {
+        "C": {
+          "id": 1279,
+          "turni": 39
+        },
+        "A": {
+          "id": 1351,
+          "turni": 41
+        }
+      },
+      "comune": 39,
+      "lunghezza": 41,
+      "sha256": "be104902108aebf2fb5dae65f0cf27e59e622d11b288b2ae3828238d24367d47"
+    },
+    "B2/128/nero": {
+      "avversari": {
+        "C": {
+          "id": 1280,
+          "turni": 57
+        },
+        "A": {
+          "id": 1352,
+          "turni": 59
+        }
+      },
+      "comune": 57,
+      "lunghezza": 59,
+      "sha256": "70b1c3ffdc4cf64cd4dbb7069f04bf4f9dd11cb6bcc0a32f31ec8b35b2965ef3"
+    },
+    "B2/129/nero": {
+      "avversari": {
+        "C": {
+          "id": 1281,
+          "turni": 93
+        },
+        "A": {
+          "id": 1353,
+          "turni": 79
+        }
+      },
+      "comune": 79,
+      "lunghezza": 93,
+      "sha256": "ba358e685c094c19272f85adc0b28ac398832ee10b98d655fa6f4f3565080a05"
+    },
+    "B2/130/nero": {
+      "avversari": {
+        "C": {
+          "id": 1282,
+          "turni": 59
+        },
+        "A": {
+          "id": 1354,
+          "turni": 16
+        }
+      },
+      "comune": 16,
+      "lunghezza": 59,
+      "sha256": "6e2103516147538d0c1818b4ea0df1a00a1594c89ecf6f4b28233385c303292d"
+    },
+    "B2/131/nero": {
+      "avversari": {
+        "C": {
+          "id": 1283,
+          "turni": 67
+        },
+        "A": {
+          "id": 1355,
+          "turni": 124
+        }
+      },
+      "comune": 67,
+      "lunghezza": 124,
+      "sha256": "76dc2a62d1f55a5c69eb5b8659b80777644cc2202db4b21dc136d402d2d2d59a"
+    },
+    "B2/132/nero": {
+      "avversari": {
+        "C": {
+          "id": 1284,
+          "turni": 49
+        },
+        "A": {
+          "id": 1356,
+          "turni": 46
+        }
+      },
+      "comune": 46,
+      "lunghezza": 49,
+      "sha256": "eefb263b0a37feec0f7d834687f3bac528ce86b005ff3de656155301557b44f1"
+    },
+    "B2/133/nero": {
+      "avversari": {
+        "C": {
+          "id": 1285,
+          "turni": 44
+        },
+        "A": {
+          "id": 1357,
+          "turni": 67
+        }
+      },
+      "comune": 44,
+      "lunghezza": 67,
+      "sha256": "8a9afa910d831218b2ee5b78c9bf6f82bff7ec73db80c16c1f4f48c8835a01d4"
+    },
+    "B2/134/nero": {
+      "avversari": {
+        "C": {
+          "id": 1286,
+          "turni": 65
+        },
+        "A": {
+          "id": 1358,
+          "turni": 65
+        }
+      },
+      "comune": 65,
+      "lunghezza": 65,
+      "sha256": "ddf1b38edf005399a2fa0210e9736a6dde6ff5156df0720e1552f79279d392bf"
+    },
+    "B2/135/nero": {
+      "avversari": {
+        "C": {
+          "id": 1287,
+          "turni": 26
+        },
+        "A": {
+          "id": 1359,
+          "turni": 14
+        }
+      },
+      "comune": 14,
+      "lunghezza": 26,
+      "sha256": "96fffb62ca47332417a7293b2adaa74aa7de7c9ee0b73818de8afac8af389397"
+    },
+    "B2/136/nero": {
+      "avversari": {
+        "C": {
+          "id": 1288,
+          "turni": 42
+        },
+        "A": {
+          "id": 1360,
+          "turni": 42
+        }
+      },
+      "comune": 42,
+      "lunghezza": 42,
+      "sha256": "6b620325ce3614e30234dd38dcde9e4093a348cd4fe74cff44f4321a56b95784"
+    },
+    "B2/137/nero": {
+      "avversari": {
+        "C": {
+          "id": 1289,
+          "turni": 62
+        },
+        "A": {
+          "id": 1361,
+          "turni": 51
+        }
+      },
+      "comune": 51,
+      "lunghezza": 62,
+      "sha256": "214d59849bcb7a0783f721c62da5bef683873c2443e58de9f63978e0affa4df8"
+    },
+    "B2/138/nero": {
+      "avversari": {
+        "C": {
+          "id": 1290,
+          "turni": 69
+        },
+        "A": {
+          "id": 1362,
+          "turni": 50
+        }
+      },
+      "comune": 50,
+      "lunghezza": 69,
+      "sha256": "ccc66a56b9ed53074dc09eb8c6de81b35e942ec9b68845d5a63d52138dd60dc2"
+    },
+    "B2/139/nero": {
+      "avversari": {
+        "C": {
+          "id": 1291,
+          "turni": 48
+        },
+        "A": {
+          "id": 1363,
+          "turni": 111
+        }
+      },
+      "comune": 48,
+      "lunghezza": 111,
+      "sha256": "54dae46c83f3489e9c092e6c7a3b39e07883249ed3df4ce2f6d2d45308171bb3"
+    },
+    "B2/140/nero": {
+      "avversari": {
+        "C": {
+          "id": 1292,
+          "turni": 73
+        },
+        "A": {
+          "id": 1364,
+          "turni": 55
+        }
+      },
+      "comune": 55,
+      "lunghezza": 73,
+      "sha256": "54fdfd638768503e044dbda7ccedd81b02e2e94a71fe4189735ceb827fe905f8"
+    },
+    "B2/141/nero": {
+      "avversari": {
+        "C": {
+          "id": 1293,
+          "turni": 45
+        },
+        "A": {
+          "id": 1365,
+          "turni": 57
+        }
+      },
+      "comune": 45,
+      "lunghezza": 57,
+      "sha256": "5b6bfaac999f5a46379fc7563aff921423070d3af0b8b2bf110310f004e3dcbd"
+    },
+    "B2/142/nero": {
+      "avversari": {
+        "C": {
+          "id": 1294,
+          "turni": 66
+        },
+        "A": {
+          "id": 1366,
+          "turni": 35
+        }
+      },
+      "comune": 35,
+      "lunghezza": 66,
+      "sha256": "41d8ca7e840a64a70966045549191aa4226647942d53b97d663c7fb419093bac"
+    },
+    "B2/143/nero": {
+      "avversari": {
+        "C": {
+          "id": 1295,
+          "turni": 134
+        },
+        "A": {
+          "id": 1367,
+          "turni": 31
+        }
+      },
+      "comune": 31,
+      "lunghezza": 134,
+      "sha256": "4d09d0a82d449e29f5d179a91b77a6bdfc386542bcb6f11598d2ad70c54b5600"
+    },
+    "B2/144/nero": {
+      "avversari": {
+        "C": {
+          "id": 1296,
+          "turni": 68
+        },
+        "A": {
+          "id": 1368,
+          "turni": 54
+        }
+      },
+      "comune": 54,
+      "lunghezza": 68,
+      "sha256": "31520d7aaafb35b4882b5350d4cf3882f05b9e0a7675b8862d5dae4dbfc98396"
+    }
+  }
+}

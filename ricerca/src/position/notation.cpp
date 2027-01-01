@@ -41,6 +41,10 @@ Board::Board(const std::string& fen) {
     std::istringstream input(fen);
     std::string board, side, castling, ep, half, full, extra;
     if (!(input >> board >> side >> castling >> ep >> half >> full) || input >> extra) invalid();
+    // La rete Q10 ammette le posizioni raggiungibili, al massimo 32 pezzi.
+    if (placements && std::count_if(board.begin(), board.end(), [](char c) {
+        return pieces.find(c) != pieces.npos;
+    }) > 32) invalid();
     state_.cells.fill('.');
     int x = 0, y = 7;
     bool digit = false;

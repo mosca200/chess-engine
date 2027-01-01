@@ -1,0 +1,38 @@
+✔ salvataggio con rename transitoriamente negato, una sola risposta (58.3203ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1244.535ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (23.3265ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (3783.5695ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (62.9555ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (23.1451ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (19.3218ms)
+✔ dodici partite, salvataggio prima della chiusura, ripresa in altra cartella e dodici riusi (485.7268ms)
+✔ Sei giri per 24 famiglie e sei riserve ciascuna, senza collisioni o selezione sui risultati (6226.6759ms)
+✔ Un gruppo incompleto blocca il calendario senza consumare famiglie inedite (1784.1216ms)
+✔ Il seme 20061 permuta le linee in ordine di accettazione e poi i sei giri (2510.137ms)
+✔ Tutte le partite di AUTO-09, i prefissi e le riserve entrano nelle esclusioni (7181.1278ms)
+✔ sei blocchi bilanciati indipendenti dai risultati e due prefissi per ciascuno dei 576 flussi (258.2435ms)
+✔ salvataggio transitorio, trasferimento della pausa, saldi e ripresa B senza duplicati (190.7473ms)
+✔ due avversari simultanei, riuso di B solo dopo il salvataggio della fonte (11.4996ms)
+✔ un salvataggio sincronizzato ma senza rinomina prolunga il prefisso una sola volta (917.8689ms)
+✔ parità C++20 e cinque processi UCI, inclusa la stessa azione da modelli diversi (5961.1204ms)
+✔ cinque serie e due medie appaiate per famiglia e colore (140.8158ms)
+✔ stesse famiglie per entrambe le repliche, medie ricalcolate a ogni estrazione (221.9906ms)
+✔ soglie strette per entrambe le repliche, intervallo primario e A contro C (477.8727ms)
+✔ azioni sui soli punti utili, spesa su tutti i turni, fasce prima dell’accredito (214.388ms)
+✔ scarti esatti ai due estremi inclusi con denominatori diversi (0.3389ms)
+✔ ogni replica conta separatamente, le fasce e gli incontri con C sono descrittivi (646.6813ms)
+✔ nessun verdetto per un torneo incompleto, duplicato o con registri incoerenti (22.0297ms)
+✔ solo x di studio, ordine e duplicati conservati, conteggi ricavati da A (7.3248ms)
+✔ ANDREA03 a prezzo uno, azioni costanti compatibili con saldo e punto utile (1.3828ms)
+✔ vettori SHA-256, estremi accettati e scarto entro il turno (0.9762ms)
+✔ il saldo seleziona solo la colonna della riga estratta (1.3309ms)
+✔ 576 flussi riproducibili invertendo la coda e ripartendo da un turno arbitrario (60.8207ms)
+✔ rifiuto di flussi, saldi e indici di turno non validi (2.85ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17887.1486
