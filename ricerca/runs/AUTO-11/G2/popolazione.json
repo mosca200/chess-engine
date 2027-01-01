@@ -1,0 +1,834 @@
+[
+  {
+    "ramo": "E",
+    "genitore": "G13",
+    "uscente": "G13",
+    "nuove": [
+      "E21",
+      "E22",
+      "E23",
+      "E24"
+    ],
+    "candidati": [
+      "G13",
+      "E21",
+      "E22",
+      "E23",
+      "E24"
+    ],
+    "seme": 3671415110,
+    "proposte": [
+      {
+        "id": "E21",
+        "genitore": "G13",
+        "seme": 3671415110,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 11,
+            "colonna": 0,
+            "prima": -22655,
+            "dopo": -23286
+          },
+          {
+            "riga": 4,
+            "colonna": 9,
+            "prima": 50,
+            "dopo": 47
+          },
+          {
+            "riga": 9,
+            "colonna": 20,
+            "prima": -34,
+            "dopo": -29
+          },
+          {
+            "riga": 15,
+            "colonna": 6,
+            "prima": 43,
+            "dopo": 36
+          },
+          {
+            "riga": 3,
+            "colonna": 21,
+            "prima": 1,
+            "dopo": 7
+          },
+          {
+            "riga": 1,
+            "colonna": 22,
+            "prima": 81,
+            "dopo": 78
+          },
+          {
+            "riga": 5,
+            "colonna": 23,
+            "prima": 58,
+            "dopo": 19
+          },
+          {
+            "riga": 12,
+            "colonna": 25,
+            "prima": 426,
+            "dopo": 386
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": 93295,
+            "dopo": 201702
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2844628,
+            "dopo": -2925480
+          }
+        ],
+        "sha256": "7d71f610913178418319db1d2948f7391c5e90fa44d88cd2482a05e8416e4ca6",
+        "firma": "b01a2b580e81af59c4da43741e8926661bb385be3653b0c2d57bfc5d007e14e8",
+        "conteggi": [
+          [
+            5223,
+            107,
+            0
+          ],
+          [
+            3385,
+            671,
+            1274
+          ],
+          [
+            1460,
+            1344,
+            2526
+          ],
+          [
+            656,
+            1525,
+            3149
+          ]
+        ],
+        "distanze": {
+          "G13": 2379,
+          "A": 3142
+        },
+        "percorso": "modelli/E21.txt"
+      },
+      {
+        "id": "E22",
+        "genitore": "G13",
+        "seme": 3671415110,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 8,
+            "colonna": 0,
+            "prima": 8499,
+            "dopo": 7496
+          },
+          {
+            "riga": 10,
+            "colonna": 19,
+            "prima": -8,
+            "dopo": -10
+          },
+          {
+            "riga": 4,
+            "colonna": 6,
+            "prima": 22,
+            "dopo": 20
+          },
+          {
+            "riga": 15,
+            "colonna": 5,
+            "prima": 103,
+            "dopo": 95
+          },
+          {
+            "riga": 14,
+            "colonna": 21,
+            "prima": 41,
+            "dopo": 39
+          },
+          {
+            "riga": 12,
+            "colonna": 22,
+            "prima": 66,
+            "dopo": 63
+          },
+          {
+            "riga": 8,
+            "colonna": 23,
+            "prima": 920,
+            "dopo": 1005
+          },
+          {
+            "riga": 7,
+            "colonna": 26,
+            "prima": 1657,
+            "dopo": 1709
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": 93295,
+            "dopo": 51838
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2844628,
+            "dopo": -2897021
+          }
+        ],
+        "sha256": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2",
+        "firma": "e5d2a43fab4fa7992e17c5752136bac84c38c4fd17f996bd2309f0712e6405b5",
+        "conteggi": [
+          [
+            5298,
+            32,
+            0
+          ],
+          [
+            3480,
+            202,
+            1648
+          ],
+          [
+            2057,
+            375,
+            2898
+          ],
+          [
+            1223,
+            426,
+            3681
+          ]
+        ],
+        "distanze": {
+          "G13": 1221,
+          "A": 1099,
+          "E21": 3010
+        },
+        "percorso": "modelli/E22.txt"
+      },
+      {
+        "id": "E23",
+        "genitore": "G13",
+        "seme": 3671415110,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 9,
+            "colonna": 0,
+            "prima": 3155,
+            "dopo": 2001
+          },
+          {
+            "riga": 0,
+            "colonna": 14,
+            "prima": 52,
+            "dopo": 54
+          },
+          {
+            "riga": 14,
+            "colonna": 17,
+            "prima": 36,
+            "dopo": 43
+          },
+          {
+            "riga": 7,
+            "colonna": 17,
+            "prima": 15,
+            "dopo": 19
+          },
+          {
+            "riga": 1,
+            "colonna": 21,
+            "prima": -3,
+            "dopo": 1
+          },
+          {
+            "riga": 3,
+            "colonna": 22,
+            "prima": 42,
+            "dopo": 40
+          },
+          {
+            "riga": 4,
+            "colonna": 23,
+            "prima": 219,
+            "dopo": 261
+          },
+          {
+            "riga": 2,
+            "colonna": 25,
+            "prima": 522,
+            "dopo": 570
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": 93295,
+            "dopo": 215327
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2844628,
+            "dopo": -2974913
+          }
+        ],
+        "sha256": "2390c5de11a3621ec96b22468426d15c865f3598d18bc25629a9d13b4e61fa7d",
+        "firma": "133d5bdc8d3776dbb5e666a29fda779783db1e8bce5019378a54e0eb7d59a69b",
+        "conteggi": [
+          [
+            5107,
+            223,
+            0
+          ],
+          [
+            3188,
+            1125,
+            1017
+          ],
+          [
+            1377,
+            1749,
+            2204
+          ],
+          [
+            641,
+            1846,
+            2843
+          ]
+        ],
+        "distanze": {
+          "G13": 3943,
+          "A": 4842,
+          "E21": 2254,
+          "E22": 4690
+        },
+        "percorso": "modelli/E23.txt"
+      },
+      {
+        "id": "E24",
+        "genitore": "G13",
+        "seme": 3671415110,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 8,
+            "colonna": 0,
+            "prima": 8499,
+            "dopo": 10011
+          },
+          {
+            "riga": 7,
+            "colonna": 15,
+            "prima": 1,
+            "dopo": -5
+          },
+          {
+            "riga": 4,
+            "colonna": 11,
+            "prima": -23,
+            "dopo": -25
+          },
+          {
+            "riga": 7,
+            "colonna": 3,
+            "prima": -97,
+            "dopo": -102
+          },
+          {
+            "riga": 4,
+            "colonna": 21,
+            "prima": -25,
+            "dopo": -22
+          },
+          {
+            "riga": 11,
+            "colonna": 22,
+            "prima": 97,
+            "dopo": 92
+          },
+          {
+            "riga": 5,
+            "colonna": 24,
+            "prima": -799,
+            "dopo": -909
+          },
+          {
+            "riga": 4,
+            "colonna": 25,
+            "prima": 437,
+            "dopo": 496
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": 93295,
+            "dopo": -14522
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2844628,
+            "dopo": -2726832
+          }
+        ],
+        "sha256": "6b91be366f28d0ac4b5595de522a8fad6514a9767b069d2993e44eb0846d8303",
+        "firma": "ab180d6b0207d34cce1e120104ef0226f92c2b508b0dc7486c794c3c1af44247",
+        "conteggi": [
+          [
+            5325,
+            5,
+            0
+          ],
+          [
+            4144,
+            103,
+            1083
+          ],
+          [
+            2642,
+            227,
+            2461
+          ],
+          [
+            1893,
+            289,
+            3148
+          ]
+        ],
+        "distanze": {
+          "G13": 1980,
+          "A": 1562,
+          "E21": 3736,
+          "E22": 2449,
+          "E23": 4559
+        },
+        "percorso": "modelli/E24.txt"
+      }
+    ],
+    "scarti": []
+  },
+  {
+    "ramo": "R",
+    "genitore": "A",
+    "uscente": "G13",
+    "nuove": [
+      "R21",
+      "R22",
+      "R23",
+      "R24"
+    ],
+    "candidati": [
+      "G13",
+      "R21",
+      "R22",
+      "R23",
+      "R24"
+    ],
+    "seme": 1659957200,
+    "proposte": [
+      {
+        "id": "R21",
+        "genitore": "A",
+        "seme": 1659957200,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 9,
+            "colonna": 0,
+            "prima": 3155,
+            "dopo": 4237
+          },
+          {
+            "riga": 3,
+            "colonna": 9,
+            "prima": 4,
+            "dopo": -2
+          },
+          {
+            "riga": 13,
+            "colonna": 1,
+            "prima": -85,
+            "dopo": -93
+          },
+          {
+            "riga": 7,
+            "colonna": 16,
+            "prima": -8,
+            "dopo": -6
+          },
+          {
+            "riga": 12,
+            "colonna": 21,
+            "prima": -10,
+            "dopo": -7
+          },
+          {
+            "riga": 0,
+            "colonna": 22,
+            "prima": 174,
+            "dopo": 176
+          },
+          {
+            "riga": 15,
+            "colonna": 24,
+            "prima": 1302,
+            "dopo": 1198
+          },
+          {
+            "riga": 8,
+            "colonna": 25,
+            "prima": 581,
+            "dopo": 517
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": 35037
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -3038987
+          }
+        ],
+        "sha256": "133646cb1b645e6a23ff81e45be47450c688ddbf3a69d670ecf1259d3061a9cb",
+        "firma": "d09809818d1df51573b0f5a527a1a53140a913c91fdf32877803278d4f12917e",
+        "conteggi": [
+          [
+            5298,
+            32,
+            0
+          ],
+          [
+            3651,
+            235,
+            1444
+          ],
+          [
+            2091,
+            546,
+            2693
+          ],
+          [
+            1268,
+            712,
+            3350
+          ]
+        ],
+        "distanze": {
+          "A": 1062,
+          "G13": 770
+        },
+        "percorso": "modelli/R21.txt"
+      },
+      {
+        "id": "R22",
+        "genitore": "A",
+        "seme": 1659957200,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 4,
+            "colonna": 0,
+            "prima": -8510,
+            "dopo": -9081
+          },
+          {
+            "riga": 10,
+            "colonna": 20,
+            "prima": -2,
+            "dopo": 5
+          },
+          {
+            "riga": 9,
+            "colonna": 12,
+            "prima": -19,
+            "dopo": -24
+          },
+          {
+            "riga": 10,
+            "colonna": 3,
+            "prima": 45,
+            "dopo": 47
+          },
+          {
+            "riga": 2,
+            "colonna": 21,
+            "prima": -6,
+            "dopo": -2
+          },
+          {
+            "riga": 8,
+            "colonna": 22,
+            "prima": -241,
+            "dopo": -239
+          },
+          {
+            "riga": 5,
+            "colonna": 23,
+            "prima": 58,
+            "dopo": -54
+          },
+          {
+            "riga": 7,
+            "colonna": 25,
+            "prima": 780,
+            "dopo": 808
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": -133263
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -3023180
+          }
+        ],
+        "sha256": "8f6813a61f7731619f68dcfb05fe966fca324417878b2f4d9f0c9d50bddbc168",
+        "firma": "0ef768074cf9ec3f8dbbdf605ac087cbc78a5ef3520561c6b6c2a2f9582b0246",
+        "conteggi": [
+          [
+            5327,
+            3,
+            0
+          ],
+          [
+            3833,
+            36,
+            1461
+          ],
+          [
+            2379,
+            94,
+            2857
+          ],
+          [
+            1578,
+            116,
+            3636
+          ]
+        ],
+        "distanze": {
+          "A": 673,
+          "G13": 1605,
+          "R21": 1644
+        },
+        "percorso": "modelli/R22.txt"
+      },
+      {
+        "id": "R23",
+        "genitore": "A",
+        "seme": 1659957200,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 14,
+            "colonna": 0,
+            "prima": 31008,
+            "dopo": 32482
+          },
+          {
+            "riga": 5,
+            "colonna": 1,
+            "prima": -99,
+            "dopo": -97
+          },
+          {
+            "riga": 11,
+            "colonna": 15,
+            "prima": 12,
+            "dopo": 7
+          },
+          {
+            "riga": 10,
+            "colonna": 2,
+            "prima": -41,
+            "dopo": -43
+          },
+          {
+            "riga": 2,
+            "colonna": 21,
+            "prima": -6,
+            "dopo": -12
+          },
+          {
+            "riga": 9,
+            "colonna": 22,
+            "prima": 199,
+            "dopo": 204
+          },
+          {
+            "riga": 1,
+            "colonna": 23,
+            "prima": 337,
+            "dopo": 389
+          },
+          {
+            "riga": 1,
+            "colonna": 26,
+            "prima": 1453,
+            "dopo": 1477
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": -67017
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -2893892
+          }
+        ],
+        "sha256": "5ce1e455a88e2b57c79ba5569f6bdb6aef76c04bd1916c27ad347bc857d1b390",
+        "firma": "7ca01d85edb3c04a6df131d9f3d8e36f1e87974f9113ae99715b0ee09627e39d",
+        "conteggi": [
+          [
+            5321,
+            9,
+            0
+          ],
+          [
+            3296,
+            58,
+            1976
+          ],
+          [
+            1932,
+            120,
+            3278
+          ],
+          [
+            1184,
+            118,
+            4028
+          ]
+        ],
+        "distanze": {
+          "A": 1558,
+          "G13": 2245,
+          "R21": 2354,
+          "R22": 1509
+        },
+        "percorso": "modelli/R23.txt"
+      },
+      {
+        "id": "R24",
+        "genitore": "A",
+        "seme": 1659957200,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 5,
+            "colonna": 0,
+            "prima": -5086,
+            "dopo": -5680
+          },
+          {
+            "riga": 4,
+            "colonna": 3,
+            "prima": -3,
+            "dopo": -11
+          },
+          {
+            "riga": 1,
+            "colonna": 10,
+            "prima": 3,
+            "dopo": -2
+          },
+          {
+            "riga": 14,
+            "colonna": 9,
+            "prima": -64,
+            "dopo": -71
+          },
+          {
+            "riga": 8,
+            "colonna": 21,
+            "prima": -69,
+            "dopo": -67
+          },
+          {
+            "riga": 13,
+            "colonna": 22,
+            "prima": 173,
+            "dopo": 179
+          },
+          {
+            "riga": 10,
+            "colonna": 24,
+            "prima": 826,
+            "dopo": 914
+          },
+          {
+            "riga": 15,
+            "colonna": 25,
+            "prima": 476,
+            "dopo": 507
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": 89946
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -3061672
+          }
+        ],
+        "sha256": "42e0274ea93fc8e59a9e04136444b6940ee8089228468d5a8d2009e1a40c1e12",
+        "firma": "889b3ad5040a73fd88b1b48889de1e9f2b999ec6fe2be29ea642b79fa25e27aa",
+        "conteggi": [
+          [
+            5290,
+            40,
+            0
+          ],
+          [
+            3871,
+            337,
+            1122
+          ],
+          [
+            1963,
+            854,
+            2513
+          ],
+          [
+            1052,
+            1027,
+            3251
+          ]
+        ],
+        "distanze": {
+          "A": 2085,
+          "G13": 1410,
+          "R21": 1432,
+          "R22": 2508,
+          "R23": 3393
+        },
+        "percorso": "modelli/R24.txt"
+      }
+    ],
+    "scarti": []
+  }
+]
