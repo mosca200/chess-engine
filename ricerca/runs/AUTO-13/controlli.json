@@ -1,0 +1,569 @@
+{
+  "seme": 23061,
+  "catalogo": 3865,
+  "storico": {
+    "manifesti": {
+      "AUTO-03": "df25bebbbed508decb14c8cb00ed98fe68bad788bd58d6dded8b9a3e5c4d597f",
+      "AUTO-04": "524d19500a66933a4e35bba3bbb80d15a02ceb15777b538937030484d583e41f",
+      "AUTO-05": "6695d404756fff87afd257bc04480ea3bf1282b6aae77b4ed3d2e945edbdcda1",
+      "AUTO-06": "9a1cf3639e94cef268d43adf13904f9b322d1b0e58c38cd94200944ab5276bb6",
+      "AUTO-07": "6ca07f6cc453a7c529e7c8847f8b281d72453ee56e7f156926c6cb45c5ab696e",
+      "AUTO-08": "8b5526c7d6b8f05799f4353710ba0825ac8ab3a65442835ef240698b3f5d1100",
+      "AUTO-09": "dd2619c65d0ff0a2664d88d328a27185de9f44a36bcf43e4f9ced58c82dba7c1",
+      "AUTO-10": "a38eba9f2135d154477b6a3340ed56c80c36ac47090d291223b0455a17a1f5cc",
+      "AUTO-11": "326007b0d75d8785f221b08200e352346717bfcabefc053ccc14460e9fad41cd",
+      "AUTO-12": "17394f9604f81011386232eda412a30b5b926905f36751b3e4ae864fe57d9427"
+    },
+    "finoAdAuto04": {
+      "numero": 500814,
+      "sha256": "f28ca5b8368f15647bd65492f7d389ef8cc06f6cbf045dc6b266d212db973ff2"
+    },
+    "auto05": {
+      "fasi": {
+        "studio1": {
+          "titolari": 40,
+          "riserve": 16,
+          "partite": 40,
+          "semimosse": 3743
+        },
+        "controllo1": {
+          "titolari": 12,
+          "riserve": 8,
+          "partite": 12,
+          "semimosse": 1369
+        },
+        "sfida1": {
+          "titolari": 16,
+          "riserve": 8,
+          "partite": 64,
+          "semimosse": 7859
+        },
+        "studio2": {
+          "titolari": 40,
+          "riserve": 16,
+          "partite": 40,
+          "semimosse": 4414
+        },
+        "controllo2": {
+          "titolari": 12,
+          "riserve": 8,
+          "partite": 12,
+          "semimosse": 1283
+        },
+        "sfida2": {
+          "titolari": 16,
+          "riserve": 8,
+          "partite": 64,
+          "semimosse": 6643
+        },
+        "studio3": {
+          "titolari": 40,
+          "riserve": 16,
+          "partite": 80,
+          "semimosse": 9408
+        },
+        "controllo3": {
+          "titolari": 12,
+          "riserve": 8,
+          "partite": 24,
+          "semimosse": 2417
+        },
+        "sfida3": {
+          "titolari": 16,
+          "riserve": 8,
+          "partite": 64,
+          "semimosse": 7061
+        },
+        "studio4": {
+          "titolari": 40,
+          "riserve": 16,
+          "partite": 80,
+          "semimosse": 8723
+        },
+        "controllo4": {
+          "titolari": 12,
+          "riserve": 8,
+          "partite": 24,
+          "semimosse": 2997
+        },
+        "sfida4": {
+          "titolari": 16,
+          "riserve": 8,
+          "partite": 64,
+          "semimosse": 6842
+        },
+        "studio5": {
+          "titolari": 40,
+          "riserve": 16,
+          "partite": 80,
+          "semimosse": 9251
+        },
+        "controllo5": {
+          "titolari": 12,
+          "riserve": 8,
+          "partite": 24,
+          "semimosse": 2772
+        },
+        "sfida5": {
+          "titolari": 16,
+          "riserve": 8,
+          "partite": 64,
+          "semimosse": 7524
+        },
+        "studio6": {
+          "titolari": 40,
+          "riserve": 16,
+          "partite": 80,
+          "semimosse": 9267
+        },
+        "controllo6": {
+          "titolari": 12,
+          "riserve": 8,
+          "partite": 24,
+          "semimosse": 2743
+        },
+        "sfida6": {
+          "titolari": 16,
+          "riserve": 8,
+          "partite": 64,
+          "semimosse": 7631
+        },
+        "finale": {
+          "titolari": 50,
+          "riserve": 50,
+          "partite": 300,
+          "semimosse": 34733
+        }
+      },
+      "partite": 1204,
+      "semimosse": 136680,
+      "confronti": 1506,
+      "libro": {
+        "numero": 3168,
+        "sha256": "375f6618acd4a38fc572ebcf46f506d0e15b0c34e6b9a943700e47a08ec066e9"
+      },
+      "giocate": {
+        "numero": 128278,
+        "sha256": "da8ffc450d8814ca974cbce1327927abb9f132e4a8ff2f397ac4bc9a200cc300"
+      },
+      "rianalisi": {
+        "numero": 7252,
+        "sha256": "fb8c0907b54120e3d9868f3c7e6b5a7972ecb7b54951f2b7f31320462ee042ee"
+      }
+    },
+    "auto06": {
+      "D1": 384,
+      "D2": 384,
+      "D3": 382,
+      "D4": 384,
+      "D5": 384,
+      "D6": 367,
+      "R6": 372,
+      "studio": 5920,
+      "posizioni": {
+        "numero": 18590,
+        "sha256": "1c4ea57aa4c3cd86ed90e1a0ce0542ea4b7cb69bef0d7a1bc7c7a74c3f849abb"
+      }
+    },
+    "finoAdAuto06": {
+      "numero": 635241,
+      "sha256": "8828764538ebf730cba555f226f29707695d31b43ed5dde5cf3320e271832437"
+    },
+    "auto07": {
+      "semi": {
+        "seme1": {
+          "partite": 192,
+          "semimosse": 23347,
+          "verifica": {
+            "numero": 6202,
+            "sha256": "1715676b77897d64702a08e2b4f3ec978189121ba33a6f22a7cb932a15bcc309"
+          }
+        },
+        "seme2": {
+          "partite": 192,
+          "semimosse": 22801,
+          "verifica": {
+            "numero": 6225,
+            "sha256": "7c2b15e9e9a01587a7fdbf564df84b3d2b9ee5218359af9ac38cfed4446c4aaf"
+          }
+        },
+        "seme3": {
+          "partite": 192,
+          "semimosse": 22544,
+          "verifica": {
+            "numero": 6215,
+            "sha256": "9d86a79ab6dd1852b71d0ad18f5282baaec69ef7d6c5d7469e0b5f3708710022"
+          }
+        }
+      },
+      "libro": {
+        "numero": 498,
+        "sha256": "e39dbbca4025f84824fd2ae68d011b0b2feb4cfea77d97fe26e4471b6311fa9e"
+      },
+      "giocate": {
+        "numero": 62059,
+        "sha256": "92afd318c0d87021225e2cff4f4bbb7ad51287ec572afa7e9af83ef1d97b68d9"
+      },
+      "sviluppo": {
+        "numero": 44483,
+        "sha256": "5bc711392f9fb7ffde68ee23118f2477583d5461ad33af57709cbaf3b69fb711"
+      }
+    },
+    "studio03": {
+      "storie": 5920,
+      "posizioni": {
+        "numero": 39716,
+        "sha256": "11a3ca55eeeb803edcd2bc801ae641cea39695ea004bd0ed59e7c780a038dcb7"
+      }
+    },
+    "totale": {
+      "numero": 985169,
+      "sha256": "100d5fd2143f089cf3353e3f95e7cd13fb6076357ba50d51d3011fd6b54b9265"
+    },
+    "radiciDalTorneo03": {
+      "numero": 2300,
+      "sha256": "16c70a8b9acd187e0f96ed79f8570283734548357a4af1ded817b30c58bf7752"
+    },
+    "famiglieNote": 105,
+    "escluseFinale": [
+      "carokanndefense",
+      "dutchdefense",
+      "englishopening",
+      "frenchdefense",
+      "italiangame",
+      "kingsgambit",
+      "kingsindiandefense",
+      "nimzoindiandefense",
+      "queensgambit",
+      "ruylopez",
+      "scotchgame",
+      "siciliandefense"
+    ],
+    "finoAdAuto07": {
+      "numero": 699846,
+      "sha256": "7c1b2210718be2fa986cc48138fd48120c8fc347e0c540f02ebcecd39c339920"
+    },
+    "auto08": {
+      "fasi": {
+        "gen1": {
+          "titolari": 24,
+          "riserve": 24,
+          "sostituzioni": 0,
+          "partite": 240,
+          "semimosse": 27219,
+          "continuazioni": {
+            "numero": 6022,
+            "sha256": "d21c1442121d01aa2e7bd1a2e1cea8c66c8d29eb423e2c9f8e3d490af5ea5da4"
+          },
+          "visteCumulate": {
+            "numero": 6046,
+            "sha256": "b95b62e9ce8c604867aa278ce84dc65c7f0077051db5fbbcc6e624edd17140ca"
+          }
+        },
+        "gen2": {
+          "titolari": 24,
+          "riserve": 24,
+          "sostituzioni": 0,
+          "partite": 432,
+          "semimosse": 53525,
+          "continuazioni": {
+            "numero": 15628,
+            "sha256": "02ff507636710c5da6c889311942b5be9112441e7c2c67167a7fe252a27db905"
+          },
+          "visteCumulate": {
+            "numero": 21617,
+            "sha256": "febcff51c76ffa0cfe9e5bf558ff8a5c20a0f31d4ba10a7640113ec03d5af23e"
+          }
+        },
+        "gen3": {
+          "titolari": 24,
+          "riserve": 24,
+          "sostituzioni": 0,
+          "partite": 480,
+          "semimosse": 53640,
+          "continuazioni": {
+            "numero": 16941,
+            "sha256": "2b127cbeae938db7ab64289b7e6035d98b02dc8eb4eb827468e2a30c7c710b89"
+          },
+          "visteCumulate": {
+            "numero": 38340,
+            "sha256": "b4b94d8febff73c939b60756ff713bf0681d26407def10002c5c05adc01ada58"
+          }
+        },
+        "finale": {
+          "titolari": 48,
+          "riserve": 48,
+          "sostituzioni": 0,
+          "partite": 384,
+          "semimosse": 45811,
+          "continuazioni": {
+            "numero": 22276,
+            "sha256": "e044a8690666351fa19bb5ed9684416a87b34b929a92de1212cc2000c7b6c887"
+          },
+          "visteCumulate": {
+            "numero": 60350,
+            "sha256": "8424a0585b84e9507cbc3bd24eae39b8634b0f0298915961eed149275e824a73"
+          }
+        }
+      },
+      "titolari": {
+        "numero": 120,
+        "sha256": "7da262a6b5d73e0d068e4a150222cc8f396801664f8a64bf486ef2350ff5de4f"
+      },
+      "riserve": {
+        "numero": 120,
+        "sha256": "e5cd6cd30bacedcb7f2524c05a94573bcfde10409c86098658e8a4d868295ba7"
+      },
+      "prefissi": {
+        "numero": 964,
+        "sha256": "88d71433cdc9c5511fae9ff6300b8a569fae80ac069d9ed8ac7dffbac16e9423"
+      },
+      "attiveEContinuazioni": {
+        "numero": 60350,
+        "sha256": "8424a0585b84e9507cbc3bd24eae39b8634b0f0298915961eed149275e824a73"
+      }
+    },
+    "finoAdAuto08": {
+      "numero": 759132,
+      "sha256": "71bc6f095c2dac94f0b0bd054a7647f37dd95000828c379961845d0db044eebc"
+    },
+    "auto09": {
+      "partite": 1728,
+      "semimosse": 190260,
+      "titolari": {
+        "numero": 144,
+        "sha256": "f28b2aaa97bea49ec153c8c0e435439a9e759648e3a910b0564de793a6014f56"
+      },
+      "riserve": {
+        "numero": 144,
+        "sha256": "ee8addd7f808ab669f67a4eb951772cfb085abb44655152e698d4d2b78c1ea14"
+      },
+      "prefissi": {
+        "numero": 912,
+        "sha256": "03bd2a48c3a2496ecbf693073f23524d8a7afb2b3ec475dd94a7383d289f2d79"
+      },
+      "continuazioni": {
+        "numero": 63905,
+        "sha256": "c293d71329bf8bc974a5a74ce1bc776523707fcbf3953ac84a952354fd489212"
+      }
+    },
+    "finoAdAuto09": {
+      "numero": 821974,
+      "sha256": "d9728cc753e73f2e1937ee66c6d56ad2011bbdb917deafae44703d2f86685dc5"
+    },
+    "auto10": {
+      "partite": 1440,
+      "semimosse": 163714,
+      "titolari": {
+        "numero": 144,
+        "sha256": "7ad3fe36cb6e5640e37c262d466908e183e4012e129d52c2124e2aad4f3ea781"
+      },
+      "riserve": {
+        "numero": 144,
+        "sha256": "c05f3560f582ee607d3eb6209c96e60a908d585c9468a014842227c043b3a4c6"
+      },
+      "prefissi": {
+        "numero": 946,
+        "sha256": "7dee9081040cd6084969f87d5dd52415ad342cd7c52c9954eeea140d7e81fc51"
+      },
+      "continuazioni": {
+        "numero": 79237,
+        "sha256": "4cc9287abcc87b32277908492480cf27f1f24fcde5728d828798e64900def5d4"
+      }
+    },
+    "finoAdAuto10": {
+      "numero": 899380,
+      "sha256": "acdcdb64cdb5958260e74916d5979b0a03671cd6e813aa4a32f30bb690ede64a"
+    },
+    "auto11": {
+      "partite": 1472,
+      "semimosse": 159180,
+      "fasi": {
+        "G1": {
+          "partite": 256,
+          "semimosse": 25733
+        },
+        "G2": {
+          "partite": 576,
+          "semimosse": 62464
+        },
+        "G3": {
+          "partite": 640,
+          "semimosse": 70983
+        }
+      },
+      "titolari": {
+        "numero": 48,
+        "sha256": "bbf4ddeea5b90a829fc2e6d7ffc11a3a20728dd054cb3d3cea0820ef408f8edc"
+      },
+      "riserve": {
+        "numero": 48,
+        "sha256": "d854e105d82444336e10780b2c7e4f5e0dbe9d3369ab3a45566a937b96fbb04b"
+      },
+      "prefissi": {
+        "numero": 374,
+        "sha256": "0df18143baaa00f350c4f59328b4650e52dd9273b545151acf06097489a45e1b"
+      },
+      "continuazioni": {
+        "numero": 28950,
+        "sha256": "6733b45e23313d983438a79a7708a8ce56a5b744fb772f6beda6841d648e7f7b"
+      }
+    },
+    "finoAdAuto11": {
+      "numero": 926646,
+      "sha256": "8815054533f67b04eda79fe6dc1ec0bfde3c7096b83fcc45a0fe7d848e843a2d"
+    },
+    "auto12": {
+      "partite": 1440,
+      "semimosse": 156633,
+      "titolari": {
+        "numero": 144,
+        "sha256": "0c32d16a2b3fe77b636b19d2125ff9f368e3ded6341ff5c9b112f2d879a6caa8"
+      },
+      "riserve": {
+        "numero": 144,
+        "sha256": "95745a006002da98c3f5e95cdae56cfddfd020130e06bf5a23e2d5ed4e644736"
+      },
+      "prefissi": {
+        "numero": 979,
+        "sha256": "1bed09ac8917e69bfddabd1f60f34693b0809264b454f92884f93cb8cefac96d"
+      },
+      "continuazioni": {
+        "numero": 59684,
+        "sha256": "b8e4890603f089e51dc786ee215b0a231a808c2587bbbf76670d2f5a264145e9"
+      }
+    }
+  },
+  "famiglieStudio": [
+    "carokanndefense",
+    "dutchdefense",
+    "kingsindiandefense",
+    "nimzoindiandefense",
+    "queensgambit",
+    "ruylopez",
+    "scotchgame",
+    "siciliandefense"
+  ],
+  "gruppi": {
+    "AUTO-03": {
+      "candidati": [
+        "amaropening",
+        "amazonattack",
+        "anderssensopening",
+        "blumenfeldcountergambit",
+        "carrdefense",
+        "clemenzopening",
+        "collesystem",
+        "goldsmithdefense",
+        "hippopotamusdefense",
+        "miesesopening",
+        "sodiumattack",
+        "stgeorgedefense"
+      ],
+      "usate": [
+        "amaropening",
+        "amazonattack",
+        "anderssensopening",
+        "blumenfeldcountergambit",
+        "carrdefense",
+        "clemenzopening",
+        "collesystem",
+        "goldsmithdefense"
+      ],
+      "escluse": []
+    },
+    "AUTO-04": {
+      "candidati": [
+        "amsterdamattack",
+        "australiandefense",
+        "barnesdefense",
+        "basqueopening",
+        "bongcloudattack",
+        "canardopening",
+        "horwitzdefense",
+        "marienbadsystem",
+        "polishdefense",
+        "rubinsteinopening",
+        "waredefense",
+        "zukertortdefense"
+      ],
+      "usate": [
+        "amsterdamattack",
+        "australiandefense",
+        "barnesdefense",
+        "basqueopening",
+        "bongcloudattack",
+        "canardopening",
+        "horwitzdefense",
+        "marienbadsystem"
+      ],
+      "escluse": []
+    },
+    "AUTO-05": {
+      "candidati": [
+        "creepycrawlyformation",
+        "czechdefense",
+        "dorydefense",
+        "dresdenopening",
+        "durasgambit",
+        "eastindiandefense",
+        "friedfoxdefense",
+        "globalopening",
+        "gunderamdefense",
+        "irishgambit"
+      ],
+      "usate": [
+        "creepycrawlyformation",
+        "czechdefense",
+        "dorydefense",
+        "dresdenopening",
+        "durasgambit",
+        "eastindiandefense",
+        "friedfoxdefense",
+        "globalopening"
+      ],
+      "escluse": []
+    }
+  },
+  "inedite": [
+    "laskersimulspecial",
+    "lemmingdefense",
+    "montevideodefense",
+    "palefaceattack",
+    "saragossaopening",
+    "valenciaopening",
+    "vulturedefense",
+    "wadedefense",
+    "zairedefense"
+  ],
+  "titolari": {
+    "numero": 144,
+    "sha256": "d17353d863a95bd940901b9fb9cc767f04433752493b07315bb858e79ba4a1c2"
+  },
+  "riserve": {
+    "numero": 144,
+    "sha256": "d3930b1361819177968b0754caa9e42ffa0c29614d6510942a611d1d78aa767b"
+  },
+  "radici": {
+    "numero": 288,
+    "sha256": "071b37f721179a9d60728036fc258cfe4eedc080cb23d8d4ed40eda20c5a23d9"
+  },
+  "prefissi": {
+    "numero": 997,
+    "sha256": "a5b718b41f5325da5ed19d7207c39de58689bc1b6b960342bd40589f17b2a790"
+  },
+  "intersezioni": {
+    "storico": 0,
+    "famiglieSviluppo": 0,
+    "inedite": 0,
+    "prefissi": 0,
+    "precedentiSuPrefissi": 0,
+    "titolariRiserve": 0
+  },
+  "scarti": {
+    "storica": 1321,
+    "prefisso di catalogo più lungo": 50,
+    "radice equivalente": 1
+  },
+  "impossibilita": []
+}
