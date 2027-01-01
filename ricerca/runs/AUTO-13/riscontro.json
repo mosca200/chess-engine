@@ -1,0 +1,167 @@
+{
+  "conforme": true,
+  "piano": "ce4c40a04e9b10824e8f7858e6a9de7bd594ce04e27229c7ca0fe7e530702cc2",
+  "sha256Verdetto": "8b031e87eff25c814e802ea4d757bd7b803ec2e0e474c25d1a3e12bddbab75e5",
+  "partite": 960,
+  "ms": 3277072,
+  "archivio": {
+    "partite": 1497237,
+    "usate": 979237,
+    "righe": 7832982,
+    "orbite": 6928940
+  },
+  "modelli": {
+    "N0": "5fc085391ee81bcc6e5cbd4f2f185b9e5b66e171e5bfa1a593d0c5cf2db229ba",
+    "L": "0b9e5b139f75622c3998150fd1622eb08e6c552c1901f8f094def07d3ea1f21b",
+    "N": "11f909292c1f87156b9ffa95e6699661a1457210d25c91172f6a5a2be1c82ee1",
+    "H": "1f0ebf092203877c6d996999d15938a96bc742ec2d36d88c351d5e686a5333ac"
+  },
+  "epoche": 6,
+  "righePerEpoca": 7125737,
+  "esempiPerContinuazione": 524288,
+  "esempiPropri": 65536,
+  "previsione": {
+    "base": {
+      "perdita": 0.846673246237853,
+      "brier": 0.5423994158690543,
+      "ece": 0.0003405980139083742
+    },
+    "N0": {
+      "perdita": 0.6881275823661211,
+      "brier": 0.42351402516628245,
+      "ece": 0.006453304497617592
+    },
+    "L": {
+      "perdita": 0.7100946912149497,
+      "brier": 0.4390720926878151,
+      "ece": 0.01295734265538757
+    },
+    "N": {
+      "perdita": 0.6910000768240648,
+      "brier": 0.42433053916634894,
+      "ece": 0.008488910011348294
+    },
+    "H": {
+      "perdita": 0.6863582028632695,
+      "brier": 0.42205307851141177,
+      "ece": 0.006205739458353859
+    }
+  },
+  "esperienza": {
+    "partite": 96,
+    "esiti": {
+      "1-0": 40,
+      "1/2-1/2": 23,
+      "0-1": 33
+    },
+    "sha256PGN": "fc19d5fed9b91dd0eef383bbd8d1b73351c1e9dbd9a77c30d2bbcc0010d4abae",
+    "sha256Eventi": "391b0ec42e5f24ea3a6d87567a0ff6ed883df7f5af359476289f532709373c4a",
+    "turni": 11508,
+    "nodi": 3010665679,
+    "ns": 3849561454100,
+    "ricerche": 11508,
+    "riusi": 0,
+    "nodiFisici": 3010665679,
+    "nsFisici": 3849561454100,
+    "profondita": 74311,
+    "cambi": 26549,
+    "confrontiFraLivelli": 62803,
+    "turniConCambi": 9374,
+    "senzaLivello": 0,
+    "orbiteAutonome": 10645
+  },
+  "finale": {
+    "partite": 864,
+    "esiti": {
+      "1-0": 420,
+      "1/2-1/2": 103,
+      "0-1": 341
+    },
+    "sha256PGN": "a9ca0f1c5ff554732b6d8f77b2ef5077b38161aa0aadb49d2bbe12283357001e",
+    "sha256Eventi": "3230e2f428fee3c4690f9f7484403c3a5985fd5975e715e796a43da49fbf9fba",
+    "turni": 96915,
+    "nodi": 25391821199,
+    "ns": 30024971952700,
+    "ricerche": 95076,
+    "riusi": 1839,
+    "nodiFisici": 24909738383,
+    "nsFisici": 29413225511600,
+    "profondita": 608018,
+    "cambi": 169096,
+    "confrontiFraLivelli": 511103,
+    "turniConCambi": 69463,
+    "senzaLivello": 0,
+    "orbiteAutonome": 10645
+  },
+  "famiglie": 24,
+  "repliche": 10000,
+  "prove": {
+    "N-C": {
+      "n": 288,
+      "vinte": 169,
+      "patte": 24,
+      "perse": 95,
+      "punti": 181,
+      "percentuale": 62.84722222222222,
+      "ic": [
+        58.68055555555556,
+        67.01388888888889
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole"
+    },
+    "H-C": {
+      "n": 288,
+      "vinte": 165,
+      "patte": 35,
+      "perse": 88,
+      "punti": 182.5,
+      "percentuale": 63.36805555555556,
+      "ic": [
+        57.8125,
+        68.75
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole"
+    },
+    "N-H": {
+      "n": 288,
+      "vinte": 128,
+      "patte": 44,
+      "perse": 116,
+      "punti": 150,
+      "percentuale": 52.083333333333336,
+      "ic": [
+        46.52777777777778,
+        57.8125
+      ],
+      "includePareggio": true,
+      "lettura": "incerto"
+    }
+  },
+  "differenza": {
+    "n": 288,
+    "pp": -0.5208333333333334,
+    "ic": [
+      -6.944444444444445,
+      6.25
+    ],
+    "includePareggio": true,
+    "lettura": "incerto"
+  },
+  "appaiate": {
+    "n": 288,
+    "sequenzeIdentiche": 4,
+    "esitiUguali": 149,
+    "miglioriN": 73,
+    "peggioriN": 66,
+    "turniComuni": 1314,
+    "mosseDiverse": 284,
+    "puntiN": 181,
+    "puntiH": 182.5,
+    "pp": -0.5208333333333334,
+    "percentualeMosseDiverse": 21.61339421613394
+  },
+  "candidatoN": true,
+  "beneficio": false
+}

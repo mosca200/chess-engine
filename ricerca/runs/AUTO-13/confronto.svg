@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="850" viewBox="0 0 1080 850" role="img" aria-labelledby="titolo desc">
+<title id="titolo">AUTO-13    /    Previsione e forza di gioco</title>
+<desc id="desc">Modelli a confronto. N-C 62,85%, H-C 63,37%, N-H 52,08%. C resta il riferimento. N è candidato a conferma indipendente. La prova non consente di attribuire un beneficio all’esperienza propria.</desc>
+<rect x="0" y="0" width="1080" height="850" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="40" font-size="26" fill="#142f42" text-anchor="start" font-weight="700">AUTO-13    /    Previsione e forza di gioco</text>
+<text x="28" y="78" font-size="19" fill="#496070" text-anchor="start" font-weight="400">N0 impara dai risultati umani. N aggiunge esperienza autonoma. H continua sui soli dati umani.</text>
+<line x1="28" y1="102" x2="1052" y2="102" stroke="#d0dbe0" stroke-width="1"/>
+<text x="28" y="142" font-size="23" fill="#142f42" text-anchor="start" font-weight="700">Previsione degli esiti umani</text>
+<text x="28" y="172" font-size="17" fill="#496070" text-anchor="start" font-weight="400">Perdita su 49.314 partite di test, in nat. Valori più bassi sono migliori.</text>
+<text x="28" y="207" font-size="16" fill="#496070" text-anchor="start" font-weight="400">Modello</text>
+<text x="905" y="207" font-size="16" fill="#496070" text-anchor="end" font-weight="400">Perdita</text>
+<text x="1050" y="207" font-size="16" fill="#496070" text-anchor="end" font-weight="400">ECE</text>
+<line x1="230" y1="220" x2="230" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="230" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,680</text>
+<line x1="307.14" y1="220" x2="307.14" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="307.14" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,685</text>
+<line x1="384.29" y1="220" x2="384.29" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="384.29" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,690</text>
+<line x1="461.43" y1="220" x2="461.43" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="461.43" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,695</text>
+<line x1="538.57" y1="220" x2="538.57" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="538.57" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,700</text>
+<line x1="615.71" y1="220" x2="615.71" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="615.71" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,705</text>
+<line x1="692.86" y1="220" x2="692.86" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="692.86" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,710</text>
+<line x1="770" y1="220" x2="770" y2="415" stroke="#d0dbe0" stroke-width="1"/>
+<text x="770" y="207" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0,715</text>
+<text x="28" y="252" font-size="19" fill="#496070" text-anchor="start" font-weight="700">L   lineare</text>
+<circle cx="694.32" cy="246" r="8" fill="#496070" stroke="white" stroke-width="2"/>
+<text x="905" y="252" font-size="18" fill="#496070" text-anchor="end" font-weight="700">0,710095</text>
+<text x="1050" y="252" font-size="18" fill="#496070" text-anchor="end" font-weight="400">1,296%</text>
+<text x="28" y="300" font-size="19" fill="#142f42" text-anchor="start" font-weight="700">N0   iniziale</text>
+<circle cx="355.4" cy="294" r="8" fill="#142f42" stroke="white" stroke-width="2"/>
+<text x="905" y="300" font-size="18" fill="#142f42" text-anchor="end" font-weight="700">0,688128</text>
+<text x="1050" y="300" font-size="18" fill="#142f42" text-anchor="end" font-weight="400">0,645%</text>
+<text x="28" y="348" font-size="19" fill="#08685f" text-anchor="start" font-weight="700">N   mista</text>
+<circle cx="399.72" cy="342" r="8" fill="#08685f" stroke="white" stroke-width="2"/>
+<text x="905" y="348" font-size="18" fill="#08685f" text-anchor="end" font-weight="700">0,691000</text>
+<text x="1050" y="348" font-size="18" fill="#08685f" text-anchor="end" font-weight="400">0,849%</text>
+<text x="28" y="396" font-size="19" fill="#335e93" text-anchor="start" font-weight="700">H   umana</text>
+<circle cx="328.1" cy="390" r="8" fill="#335e93" stroke="white" stroke-width="2"/>
+<text x="905" y="396" font-size="18" fill="#335e93" text-anchor="end" font-weight="700">0,686358</text>
+<text x="1050" y="396" font-size="18" fill="#335e93" text-anchor="end" font-weight="400">0,621%</text>
+<text x="28" y="447" font-size="17" fill="#496070" text-anchor="start" font-weight="400">Il riferimento a frequenze costanti ha perdita 0,846673 nat. ECE indica l’errore di calibrazione.</text>
+<line x1="28" y1="468" x2="1052" y2="468" stroke="#d0dbe0" stroke-width="1"/>
+<text x="28" y="510" font-size="23" fill="#142f42" text-anchor="start" font-weight="700">Forza a parità di nodi</text>
+<text x="28" y="540" font-size="17" fill="#496070" text-anchor="start" font-weight="400">Punti del primo giocatore su 288 partite per serie. Le barre mostrano gli intervalli descrittivi al 95%.</text>
+<text x="28" y="578" font-size="16" fill="#496070" text-anchor="start" font-weight="400">Serie</text>
+<text x="878" y="578" font-size="16" fill="#496070" text-anchor="end" font-weight="400">Punti</text>
+<text x="1050" y="578" font-size="16" fill="#496070" text-anchor="end" font-weight="400">Intervallo in %</text>
+<line x1="216" y1="594" x2="216" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="216" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">0%</text>
+<line x1="270" y1="594" x2="270" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="270" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">10%</text>
+<line x1="324" y1="594" x2="324" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="324" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">20%</text>
+<line x1="378" y1="594" x2="378" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="378" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">30%</text>
+<line x1="432" y1="594" x2="432" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="432" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">40%</text>
+<line x1="486" y1="594" x2="486" y2="748" stroke="#142f42" stroke-width="2"/>
+<text x="486" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">50%</text>
+<line x1="540" y1="594" x2="540" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="540" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">60%</text>
+<line x1="594" y1="594" x2="594" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="594" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">70%</text>
+<line x1="648" y1="594" x2="648" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="648" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">80%</text>
+<line x1="702" y1="594" x2="702" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="702" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">90%</text>
+<line x1="756" y1="594" x2="756" y2="748" stroke="#d0dbe0" stroke-width="1"/>
+<text x="756" y="578" font-size="15" fill="#496070" text-anchor="middle" font-weight="400">100%</text>
+<text x="28" y="626" font-size="20" fill="#08685f" text-anchor="start" font-weight="700">N–C</text>
+<line x1="532.88" y1="620" x2="577.88" y2="620" stroke="#08685f" stroke-width="5"/>
+<line x1="532.88" y1="610" x2="532.88" y2="630" stroke="#08685f" stroke-width="2"/>
+<line x1="577.88" y1="610" x2="577.88" y2="630" stroke="#08685f" stroke-width="2"/>
+<circle cx="555.38" cy="620" r="7" fill="#08685f" stroke="white" stroke-width="2"/>
+<text x="878" y="626" font-size="19" fill="#08685f" text-anchor="end" font-weight="700">62,85%</text>
+<text x="1050" y="626" font-size="18" fill="#496070" text-anchor="end" font-weight="400">58,68 … 67,01</text>
+<text x="28" y="678" font-size="20" fill="#335e93" text-anchor="start" font-weight="700">H–C</text>
+<line x1="528.19" y1="672" x2="587.25" y2="672" stroke="#335e93" stroke-width="5"/>
+<line x1="528.19" y1="662" x2="528.19" y2="682" stroke="#335e93" stroke-width="2"/>
+<line x1="587.25" y1="662" x2="587.25" y2="682" stroke="#335e93" stroke-width="2"/>
+<circle cx="558.19" cy="672" r="7" fill="#335e93" stroke="white" stroke-width="2"/>
+<text x="878" y="678" font-size="19" fill="#335e93" text-anchor="end" font-weight="700">63,37%</text>
+<text x="1050" y="678" font-size="18" fill="#496070" text-anchor="end" font-weight="400">57,81 … 68,75</text>
+<text x="28" y="730" font-size="20" fill="#08685f" text-anchor="start" font-weight="700">N–H</text>
+<line x1="467.25" y1="724" x2="528.19" y2="724" stroke="#08685f" stroke-width="5"/>
+<line x1="467.25" y1="714" x2="467.25" y2="734" stroke="#08685f" stroke-width="2"/>
+<line x1="528.19" y1="714" x2="528.19" y2="734" stroke="#08685f" stroke-width="2"/>
+<circle cx="497.25" cy="724" r="7" fill="#08685f" stroke="white" stroke-width="2"/>
+<text x="878" y="730" font-size="19" fill="#08685f" text-anchor="end" font-weight="700">52,08%</text>
+<text x="1050" y="730" font-size="18" fill="#496070" text-anchor="end" font-weight="400">46,53 … 57,81</text>
+<text x="28" y="784" font-size="17" fill="#496070" text-anchor="start" font-weight="400">Contro C, N meno H vale -0,52 punti percentuali con intervallo al 95% da -6,94 a 6,25.</text>
+<text x="28" y="818" font-size="17" fill="#496070" text-anchor="start" font-weight="400">Tempo medio per ricerca fisica in finale.   C   271,83 ms      H   325,43 ms      N   328,23 ms</text>
+</g>
+</svg>

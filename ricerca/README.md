@@ -1,5 +1,22 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-13 · Andrea impara a valutare le posizioni dai risultati
+
+[Rapporto](runs/AUTO-13/RAPPORTO.md) · [Verdetto](runs/AUTO-13/verdetto.json) · [Istruzioni](runs/AUTO-13/PIANO.md) · [Archivio e filtri](runs/AUTO-13/DATI.md) · [Rete](runs/AUTO-13/RETE.md) · [Motore C++20](runs/AUTO-13/MOTORE.md) · [Modelli](runs/AUTO-13/modelli/) · [Verifiche](runs/AUTO-13/VERIFICHE.md) · [Codice](auto13/)
+
+**Andrea supera C a parità di nodi. N è candidato a conferma indipendente e C resta il riferimento.** La rete iniziale N0 ha imparato dai risultati di partite umane. Le due continuazioni hanno ricevuto lo stesso numero di esempi. N ha sostituito un ottavo degli esempi umani con posizioni ricavate da 96 partite autonome. H ha proseguito con soli dati umani.
+
+N ottiene il 62,85% contro C, H il 63,37%. Il 52,08% di N contro H ha un intervallo descrittivo al 95% da 46,53% a 57,81%. Il contributo dell’esperienza propria rimane incerto. H ha la perdita più bassa sul test umano. N impiega in media il 22% di tempo in più di C per ricerca nella serie primaria.
+
+![Perdita sul test umano e punteggi nelle tre serie da 288 partite](runs/AUTO-13/confronto.svg)
+
+Dalla radice del progetto, con i soli moduli nativi di Node 24, si possono controllare i risultati pubblicati e la corrispondenza del grafico con i dati. Per ricostruire il corpus dal PGN locale e ripetere anche l’apprendimento su CUDA seguire la [procedura di replica](runs/AUTO-13/VERIFICHE.md).
+
+```powershell
+node ricerca/runs/AUTO-13/riscontro.mjs
+node ricerca/runs/AUTO-13/grafici.mjs
+```
+
 ## AUTO-12 · Validatore indipendente di E22 e R32
 
 [Rapporto](runs/AUTO-12/RAPPORTO.md) · [Verdetto](runs/AUTO-12/verdetto.json) · [Guida e test](runs/AUTO-12/PIANO.md) · [Importatore](runs/AUTO-12/IMPORTAZIONE.md) · [Aperture](runs/AUTO-12/APERTURE.md) · [Criteri](runs/AUTO-12/MISURE.md) · [Famiglie e credito](runs/AUTO-12/DETTAGLIO.md) · [Verifiche](runs/AUTO-12/VERIFICHE.md) · [Codice](auto12)

@@ -1,3 +1,12 @@
+# AUTO-13 · Valutazione autonoma dalle posizioni
+
+**1 gennaio 2027. Revisione 3 completata. C resta il riferimento.** [Rapporto](runs/AUTO-13/RAPPORTO.md) · [Grafico](runs/AUTO-13/confronto.svg) · [Verdetto](runs/AUTO-13/verdetto.json) · [Procedura](runs/AUTO-13/PIANO.md) · [Revisioni e verifiche](runs/AUTO-13/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-13` parte da `ef23723` e integra AUTO-12 `4f4aa19`. L’importatore ha letto per intero [gennaio 2015](runs/AUTO-13/corpus.json). Delle 1.497.237 partite, 979.237 soddisfano i criteri. Tutte contribuiscono a una sola partizione. N0 e il controllo lineare hanno completato [sei passaggi](runs/AUTO-13/iniziale.json) sui 7.125.737 esempi di addestramento.
+- N0 ha giocato 96 partite contro sé stessa. N integra 11.492 esempi propri, H continua sui soli dati umani. Nel [test riservato](runs/AUTO-13/previsione.json) la perdita passa da 0,688128 per N0 a 0,691000 per N e 0,686358 per H.
+- N totalizza 181/288 contro C e supera il criterio per la conferma indipendente a parità di nodi. N–H e lo scarto appaiato contro C lasciano incerto il beneficio dell’esperienza. [Misure per famiglia, colore e tempo reale](runs/AUTO-13/DETTAGLIO.md).
+- 960 partite in [3.277,072 secondi](runs/AUTO-13/tempi.json) su 7.200, 12 flussi, nessuna anomalia. [31 prove](runs/AUTO-13/test.log), [replica offline](runs/AUTO-13/offline.log) e [riscontro indipendente](runs/AUTO-13/riscontro.json).
+
 # AUTO-12 · Verifica indipendente dei due finalisti
 
 **1 gennaio 2027. Prova completa. Si mantengono A e C.** [Rapporto](runs/AUTO-12/RAPPORTO.md) · [Verdetto](runs/AUTO-12/verdetto.json) · [Grafico](runs/AUTO-12/intervalli.svg) · [Guida](runs/AUTO-12/PIANO.md) · [Archivio](runs/AUTO-12/VERIFICHE.md)
