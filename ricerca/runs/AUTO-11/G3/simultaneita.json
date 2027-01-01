@@ -1,0 +1,146 @@
+{
+  "contesto": {
+    "impronta": "3eaa4a0b87b88985ace2f117b4ffae854d7372323ded48afbf8f57384652130e",
+    "calendario": "62f7b4bb7b077ab2b450dd76332a81cdf4da8afaa5d1fcb8555ac6bdaa7181fa",
+    "numero": 640,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "collaudo": false,
+    "eseguibili": {
+      "A": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "E22": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "E31": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "E32": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "E33": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "E34": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R22": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R31": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R32": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R33": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R34": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": {
+      "A": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+      "C": null,
+      "E22": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2",
+      "E31": "968413876a64754bbbae9eca81061cfa1f99e1935fbf93df07c68739f8c24b14",
+      "E32": "febe52e7aee0b3b16937b7faf54678209278e33450a9b94e4e69562e8a91dc13",
+      "E33": "bc40aa48337b9bb6bbda59292c8887239fa2e3a2672952095cc1f0ad7a3cc381",
+      "E34": "7d3693efc4607aaa58b3da93992e81d518fd5fcecc3223082fa32847766f260c",
+      "R22": "8f6813a61f7731619f68dcfb05fe966fca324417878b2f4d9f0c9d50bddbc168",
+      "R31": "7ab3c381d7663c18c235893386f307478fcae184a0cbdf4734616c47a9b137e6",
+      "R32": "5d5a025e02a1227558d187a1645f7876a20c12fe53c11f653f8457c92ca1c28b",
+      "R33": "23d42d76e91d56375f721d4f2b43dbbba77de68bc276f89ffea71b8a9dbc302c",
+      "R34": "b26dca74bf2d2cb25cb9ae9305f2140355a1407dd898638b491d6c8aa6dc20fb"
+    },
+    "strategie": {
+      "E22": {
+        "sha256": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2",
+        "firma": "e5d2a43fab4fa7992e17c5752136bac84c38c4fd17f996bd2309f0712e6405b5"
+      },
+      "E31": {
+        "sha256": "968413876a64754bbbae9eca81061cfa1f99e1935fbf93df07c68739f8c24b14",
+        "firma": "30ef357c3f718af020621c49bd10bde4fac4be19553ac0eb821c2da6a5dde8a3"
+      },
+      "E32": {
+        "sha256": "febe52e7aee0b3b16937b7faf54678209278e33450a9b94e4e69562e8a91dc13",
+        "firma": "919d38b6135abaf7e6cd09abb09a67b1106c1fad800ac538cee57cff81ad772b"
+      },
+      "E33": {
+        "sha256": "bc40aa48337b9bb6bbda59292c8887239fa2e3a2672952095cc1f0ad7a3cc381",
+        "firma": "92c04f02bbf49df0efd6c0623b0ef96821d3422c3237779a0f725abfa5cf27e0"
+      },
+      "E34": {
+        "sha256": "7d3693efc4607aaa58b3da93992e81d518fd5fcecc3223082fa32847766f260c",
+        "firma": "c83d66d99827fd56dcbdf7ca1b9b9bf56674d75b098eb7d959d5ea4cd6413a59"
+      },
+      "R22": {
+        "sha256": "8f6813a61f7731619f68dcfb05fe966fca324417878b2f4d9f0c9d50bddbc168",
+        "firma": "0ef768074cf9ec3f8dbbdf605ac087cbc78a5ef3520561c6b6c2a2f9582b0246"
+      },
+      "R31": {
+        "sha256": "7ab3c381d7663c18c235893386f307478fcae184a0cbdf4734616c47a9b137e6",
+        "firma": "0208140b5eff546f4f6b1b2910729911685fa63b23996c30b944c382a9c171eb"
+      },
+      "R32": {
+        "sha256": "5d5a025e02a1227558d187a1645f7876a20c12fe53c11f653f8457c92ca1c28b",
+        "firma": "db14d7c89e546729b9af86977876f307c12db994eb2249a57ef2d28852abf160"
+      },
+      "R33": {
+        "sha256": "23d42d76e91d56375f721d4f2b43dbbba77de68bc276f89ffea71b8a9dbc302c",
+        "firma": "d80a4c4eb67f7bfe5d491134944b4e3a3b68ade96559734508b2c8939d18e3ca"
+      },
+      "R34": {
+        "sha256": "b26dca74bf2d2cb25cb9ae9305f2140355a1407dd898638b491d6c8aa6dc20fb",
+        "firma": "6a8ede62e0d6f72a95d607b091ee31d96e02be93bcf3cbaae27537bd277b65a0"
+      },
+      "A": {
+        "sha256": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+        "firma": "df83f71ce20ee48b27556666ffbf3f18a1ad4bb4681952de15a6be49bbc45680"
+      },
+      "C": {
+        "sha256": null
+      }
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 628,
+  "riusi": 34478,
+  "ricerche": 36505,
+  "partite": 640,
+  "turni": 70983,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "A / E22": 32,
+    "C / E22": 32,
+    "A / E31": 32,
+    "C / E31": 32,
+    "A / E32": 32,
+    "C / E32": 32,
+    "A / E33": 32,
+    "C / E33": 32,
+    "A / E34": 32,
+    "C / E34": 32,
+    "A / R22": 32,
+    "C / R22": 32,
+    "A / R31": 32,
+    "C / R31": 32,
+    "A / R32": 32,
+    "C / R32": 32,
+    "A / R33": 32,
+    "C / R33": 32,
+    "A / R34": 32,
+    "C / R34": 32
+  },
+  "nsDodici": 391085780500,
+  "nsFinestra": 1027799854500,
+  "finestreNulle": 29,
+  "intervalloFineInizioNs": {
+    "osservazioni": 628,
+    "mediana": 36250900,
+    "massimo": 185543300
+  }
+}
