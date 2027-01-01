@@ -1,0 +1,13 @@
+git rev-parse HEAD
+eda5952fbe8ad52ce5ff8e36469c863746466002
+Test-Path ricerca/build
+False
+node ricerca/auto02/avvia.mjs verifica
+2026-12-30T14:08:48.5473753+01:00
+2026-12-30T13:08:56.220Z Sviluppo e rianalisi
+2026-12-30T13:09:27.818Z Verifica del margine
+Margine per 100 0.2702702702702703 addestrare false
+Ricalcolo offline conforme arresto prima del modello
+node ricerca/runs/AUTO-02/riscontro.mjs
+Riscontro JSON identico
+2026-12-30T14:09:28.3400455+01:00

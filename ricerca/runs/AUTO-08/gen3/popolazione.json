@@ -1,0 +1,366 @@
+{
+  "E": {
+    "generazione": 3,
+    "percorso": "E",
+    "genitore": "E22",
+    "seme": 18023,
+    "n": 23680,
+    "tentativi": 6,
+    "scarti": {
+      "costante": 1,
+      "identica": 0,
+      "concentrazione": 1,
+      "rara": 0,
+      "vicina": 0
+    },
+    "strategie": [
+      {
+        "id": "E22",
+        "albero": [
+          "stasi",
+          0,
+          "C",
+          "S"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 9204,
+          "F": 14476
+        },
+        "frequenze": {
+          "A": 0,
+          "C": 9204,
+          "S": 14476
+        },
+        "impronta": "5b3606d8754cf94c2e25d09a9a16e28668bc5e368c8ac9fb902d60c3ae237b82",
+        "cambi": 0,
+        "distanze": {},
+        "tipo": "genitore"
+      },
+      {
+        "id": "E31",
+        "albero": [
+          "donne",
+          1,
+          "C",
+          "S"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 12880,
+          "F": 10800
+        },
+        "frequenze": {
+          "A": 0,
+          "C": 12880,
+          "S": 10800
+        },
+        "impronta": "f2aac7816888de7bb3a62977389f5b1394f26ea3975950c3280401d909f1d19e",
+        "cambi": 13884,
+        "distanze": {
+          "E22": 13884
+        },
+        "tipo": "decisione",
+        "via": "",
+        "nuovo": [
+          "donne",
+          1,
+          "C",
+          "S"
+        ],
+        "tentativo": 1
+      },
+      {
+        "id": "E32",
+        "albero": [
+          "stasi",
+          0,
+          [
+            "donne",
+            1,
+            "A",
+            [
+              "pezzi",
+              8,
+              "A",
+              "S"
+            ]
+          ],
+          "S"
+        ],
+        "dimensione": 3,
+        "foglie": {
+          "VV": 4100,
+          "VFV": 1004,
+          "VFF": 4100,
+          "F": 14476
+        },
+        "frequenze": {
+          "A": 5104,
+          "C": 0,
+          "S": 18576
+        },
+        "impronta": "dbcb3cefc690b3b991c0c8d79ed0291e593cea0004a497427bee93b19d196a4f",
+        "cambi": 9204,
+        "distanze": {
+          "E22": 9204,
+          "E31": 13884
+        },
+        "tipo": "sottoalbero",
+        "via": "V",
+        "nuovo": [
+          "donne",
+          1,
+          "A",
+          [
+            "pezzi",
+            8,
+            "A",
+            "S"
+          ]
+        ],
+        "tentativo": 3
+      },
+      {
+        "id": "E33",
+        "albero": [
+          "stasi",
+          0,
+          "A",
+          "S"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 9204,
+          "F": 14476
+        },
+        "frequenze": {
+          "A": 9204,
+          "C": 0,
+          "S": 14476
+        },
+        "impronta": "c1ae0e37b578bee655605a5a46588618e074660f58003bd1dd56e4f4cfa1b376",
+        "cambi": 9204,
+        "distanze": {
+          "E22": 9204,
+          "E31": 17984,
+          "E32": 4100
+        },
+        "tipo": "sottoalbero",
+        "via": "V",
+        "nuovo": [
+          "credito",
+          262143,
+          "A",
+          "A"
+        ],
+        "tentativo": 4
+      },
+      {
+        "id": "E34",
+        "albero": [
+          "stasi",
+          0,
+          "C",
+          "A"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 9204,
+          "F": 14476
+        },
+        "frequenze": {
+          "A": 14476,
+          "C": 9204,
+          "S": 0
+        },
+        "impronta": "f4d55063667caabbfbc54dccf63da13cbcff5f5d0f699e2b90e06858383ccd1f",
+        "cambi": 14476,
+        "distanze": {
+          "E22": 14476,
+          "E31": 19580,
+          "E32": 23680,
+          "E33": 23680
+        },
+        "tipo": "foglia",
+        "via": "F",
+        "nuovo": "A",
+        "tentativo": 6
+      }
+    ]
+  },
+  "R": {
+    "generazione": 3,
+    "percorso": "R",
+    "genitore": "R24",
+    "seme": 18033,
+    "n": 23680,
+    "tentativi": 5,
+    "scarti": {
+      "costante": 0,
+      "identica": 0,
+      "concentrazione": 1,
+      "rara": 0,
+      "vicina": 0
+    },
+    "strategie": [
+      {
+        "id": "R24",
+        "albero": [
+          "pedoni",
+          8,
+          "A",
+          [
+            "centro",
+            7,
+            [
+              "stasi",
+              0,
+              "S",
+              "C"
+            ],
+            "A"
+          ]
+        ],
+        "dimensione": 3,
+        "foglie": {
+          "V": 10648,
+          "FVV": 4824,
+          "FVF": 5264,
+          "FF": 2944
+        },
+        "frequenze": {
+          "A": 13592,
+          "C": 5264,
+          "S": 4824
+        },
+        "impronta": "162306df5b3bae02fb86f0acbe5f608bc78e2690abe75d79b3412d58fd4b6c5b",
+        "cambi": 0,
+        "distanze": {},
+        "tipo": "genitore"
+      },
+      {
+        "id": "R31",
+        "albero": [
+          "credito",
+          0,
+          "S",
+          "A"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 5920,
+          "F": 17760
+        },
+        "frequenze": {
+          "A": 17760,
+          "C": 0,
+          "S": 5920
+        },
+        "impronta": "5faa6b8b07e66a219ff94e294fde1b343e9e332d0a118fa348332ba9030036ca",
+        "cambi": 12280,
+        "distanze": {
+          "R24": 12280
+        },
+        "tipo": "nuova",
+        "tentativo": 1
+      },
+      {
+        "id": "R32",
+        "albero": [
+          "stasi",
+          3,
+          "A",
+          "S"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 17764,
+          "F": 5916
+        },
+        "frequenze": {
+          "A": 17764,
+          "C": 0,
+          "S": 5916
+        },
+        "impronta": "4cae652c24eceaacf3644b784da597e7e8f3956b934454180def85ac24d88ea5",
+        "cambi": 14440,
+        "distanze": {
+          "R24": 14440,
+          "R31": 8878
+        },
+        "tipo": "nuova",
+        "tentativo": 2
+      },
+      {
+        "id": "R33",
+        "albero": [
+          "credito",
+          262143,
+          [
+            "pedoni",
+            14,
+            "A",
+            "S"
+          ],
+          [
+            "pezzi",
+            6,
+            "S",
+            "C"
+          ]
+        ],
+        "dimensione": 3,
+        "foglie": {
+          "VV": 11336,
+          "VF": 504,
+          "FV": 6070,
+          "FF": 5770
+        },
+        "frequenze": {
+          "A": 11336,
+          "C": 5770,
+          "S": 6574
+        },
+        "impronta": "ea51123e4018603a0eb4ea7b9e233aee5983e74ca1434d4c860be623b909a01c",
+        "cambi": 14640,
+        "distanze": {
+          "R24": 14640,
+          "R31": 17760,
+          "R32": 13164
+        },
+        "tipo": "nuova",
+        "tentativo": 3
+      },
+      {
+        "id": "R34",
+        "albero": [
+          "stasi",
+          3,
+          "A",
+          "C"
+        ],
+        "dimensione": 1,
+        "foglie": {
+          "V": 17764,
+          "F": 5916
+        },
+        "frequenze": {
+          "A": 17764,
+          "C": 5916,
+          "S": 0
+        },
+        "impronta": "76bd70dc9d3682c7b9715b9b41e9e2f49749bc14a1da0f823122cc39c2ddb4a8",
+        "cambi": 12876,
+        "distanze": {
+          "R24": 12876,
+          "R31": 10357,
+          "R32": 5916,
+          "R33": 14422
+        },
+        "tipo": "nuova",
+        "tentativo": 5
+      }
+    ]
+  }
+}

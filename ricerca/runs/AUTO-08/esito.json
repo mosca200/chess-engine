@@ -1,0 +1,513 @@
+{
+  "impronta": "59acd92a03e930433b8a8575d2004409f3caad6cb95c63f64c33eeb2f180b0b5",
+  "arresto": "piano completato",
+  "sviluppo": 1152,
+  "generazioni": [
+    {
+      "classifiche": {
+        "ER": {
+          "prove": [
+            {
+              "id": "A",
+              "fonte": "A",
+              "ordine": 0,
+              "dimensione": 0,
+              "genitore": true,
+              "n": 48,
+              "vinte": 20,
+              "patte": 12,
+              "perse": 16,
+              "punti": 26,
+              "percentuale": 54.166666666666664
+            },
+            {
+              "id": "ER11",
+              "fonte": "ER11",
+              "ordine": 1,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 18,
+              "patte": 14,
+              "perse": 16,
+              "punti": 25,
+              "percentuale": 52.083333333333336
+            },
+            {
+              "id": "ER12",
+              "fonte": "ER12",
+              "ordine": 2,
+              "dimensione": 2,
+              "genitore": false,
+              "n": 48,
+              "vinte": 17,
+              "patte": 13,
+              "perse": 18,
+              "punti": 23.5,
+              "percentuale": 48.958333333333336
+            },
+            {
+              "id": "ER13",
+              "fonte": "ER13",
+              "ordine": 3,
+              "dimensione": 2,
+              "genitore": false,
+              "n": 48,
+              "vinte": 17,
+              "patte": 14,
+              "perse": 17,
+              "punti": 24,
+              "percentuale": 50
+            },
+            {
+              "id": "ER14",
+              "fonte": "ER14",
+              "ordine": 4,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 17,
+              "patte": 14,
+              "perse": 17,
+              "punti": 24,
+              "percentuale": 50
+            }
+          ],
+          "vincitore": "A"
+        }
+      },
+      "vincitori": {
+        "E": {
+          "id": "A",
+          "albero": "A"
+        },
+        "R": {
+          "id": "A",
+          "albero": "A"
+        }
+      },
+      "partite": 240
+    },
+    {
+      "classifiche": {
+        "E": {
+          "prove": [
+            {
+              "id": "A",
+              "fonte": "A",
+              "ordine": 0,
+              "dimensione": 0,
+              "genitore": true,
+              "n": 48,
+              "vinte": 19,
+              "patte": 10,
+              "perse": 19,
+              "punti": 24,
+              "percentuale": 50
+            },
+            {
+              "id": "E21",
+              "fonte": "E21",
+              "ordine": 1,
+              "dimensione": 2,
+              "genitore": false,
+              "n": 48,
+              "vinte": 20,
+              "patte": 11,
+              "perse": 17,
+              "punti": 25.5,
+              "percentuale": 53.125
+            },
+            {
+              "id": "E22",
+              "fonte": "E22",
+              "ordine": 2,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 22,
+              "patte": 9,
+              "perse": 17,
+              "punti": 26.5,
+              "percentuale": 55.208333333333336
+            },
+            {
+              "id": "E23",
+              "fonte": "E23",
+              "ordine": 3,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 20,
+              "patte": 13,
+              "perse": 15,
+              "punti": 26.5,
+              "percentuale": 55.208333333333336
+            },
+            {
+              "id": "E24",
+              "fonte": "E24",
+              "ordine": 4,
+              "dimensione": 3,
+              "genitore": false,
+              "n": 48,
+              "vinte": 17,
+              "patte": 10,
+              "perse": 21,
+              "punti": 22,
+              "percentuale": 45.833333333333336
+            }
+          ],
+          "vincitore": "E22"
+        },
+        "R": {
+          "prove": [
+            {
+              "id": "A",
+              "fonte": "A",
+              "ordine": 0,
+              "dimensione": 0,
+              "genitore": true,
+              "n": 48,
+              "vinte": 19,
+              "patte": 10,
+              "perse": 19,
+              "punti": 24,
+              "percentuale": 50
+            },
+            {
+              "id": "R21",
+              "fonte": "R21",
+              "ordine": 1,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 18,
+              "patte": 12,
+              "perse": 18,
+              "punti": 24,
+              "percentuale": 50
+            },
+            {
+              "id": "R22",
+              "fonte": "R22",
+              "ordine": 2,
+              "dimensione": 2,
+              "genitore": false,
+              "n": 48,
+              "vinte": 18,
+              "patte": 11,
+              "perse": 19,
+              "punti": 23.5,
+              "percentuale": 48.958333333333336
+            },
+            {
+              "id": "R23",
+              "fonte": "R23",
+              "ordine": 3,
+              "dimensione": 2,
+              "genitore": false,
+              "n": 48,
+              "vinte": 20,
+              "patte": 12,
+              "perse": 16,
+              "punti": 26,
+              "percentuale": 54.166666666666664
+            },
+            {
+              "id": "R24",
+              "fonte": "R24",
+              "ordine": 4,
+              "dimensione": 3,
+              "genitore": false,
+              "n": 48,
+              "vinte": 23,
+              "patte": 10,
+              "perse": 15,
+              "punti": 28,
+              "percentuale": 58.333333333333336
+            }
+          ],
+          "vincitore": "R24"
+        }
+      },
+      "vincitori": {
+        "E": {
+          "id": "E22",
+          "albero": [
+            "stasi",
+            0,
+            "C",
+            "S"
+          ]
+        },
+        "R": {
+          "id": "R24",
+          "albero": [
+            "pedoni",
+            8,
+            "A",
+            [
+              "centro",
+              7,
+              [
+                "stasi",
+                0,
+                "S",
+                "C"
+              ],
+              "A"
+            ]
+          ]
+        }
+      },
+      "partite": 432
+    },
+    {
+      "classifiche": {
+        "E": {
+          "prove": [
+            {
+              "id": "E22",
+              "fonte": "E22",
+              "ordine": 0,
+              "dimensione": 1,
+              "genitore": true,
+              "n": 48,
+              "vinte": 18,
+              "patte": 12,
+              "perse": 18,
+              "punti": 24,
+              "percentuale": 50
+            },
+            {
+              "id": "E31",
+              "fonte": "E31",
+              "ordine": 1,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 23,
+              "patte": 10,
+              "perse": 15,
+              "punti": 28,
+              "percentuale": 58.333333333333336
+            },
+            {
+              "id": "E32",
+              "fonte": "E32",
+              "ordine": 2,
+              "dimensione": 3,
+              "genitore": false,
+              "n": 48,
+              "vinte": 19,
+              "patte": 15,
+              "perse": 14,
+              "punti": 26.5,
+              "percentuale": 55.208333333333336
+            },
+            {
+              "id": "E33",
+              "fonte": "E33",
+              "ordine": 3,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 21,
+              "patte": 9,
+              "perse": 18,
+              "punti": 25.5,
+              "percentuale": 53.125
+            },
+            {
+              "id": "E34",
+              "fonte": "E34",
+              "ordine": 4,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 17,
+              "patte": 10,
+              "perse": 21,
+              "punti": 22,
+              "percentuale": 45.833333333333336
+            }
+          ],
+          "vincitore": "E31"
+        },
+        "R": {
+          "prove": [
+            {
+              "id": "R24",
+              "fonte": "R24",
+              "ordine": 0,
+              "dimensione": 3,
+              "genitore": true,
+              "n": 48,
+              "vinte": 18,
+              "patte": 9,
+              "perse": 21,
+              "punti": 22.5,
+              "percentuale": 46.875
+            },
+            {
+              "id": "R31",
+              "fonte": "R31",
+              "ordine": 1,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 18,
+              "patte": 10,
+              "perse": 20,
+              "punti": 23,
+              "percentuale": 47.916666666666664
+            },
+            {
+              "id": "R32",
+              "fonte": "R32",
+              "ordine": 2,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 24,
+              "patte": 6,
+              "perse": 18,
+              "punti": 27,
+              "percentuale": 56.25
+            },
+            {
+              "id": "R33",
+              "fonte": "R33",
+              "ordine": 3,
+              "dimensione": 3,
+              "genitore": false,
+              "n": 48,
+              "vinte": 18,
+              "patte": 9,
+              "perse": 21,
+              "punti": 22.5,
+              "percentuale": 46.875
+            },
+            {
+              "id": "R34",
+              "fonte": "R34",
+              "ordine": 4,
+              "dimensione": 1,
+              "genitore": false,
+              "n": 48,
+              "vinte": 24,
+              "patte": 8,
+              "perse": 16,
+              "punti": 28,
+              "percentuale": 58.333333333333336
+            }
+          ],
+          "vincitore": "R34"
+        }
+      },
+      "vincitori": {
+        "E": {
+          "id": "E31",
+          "albero": [
+            "donne",
+            1,
+            "C",
+            "S"
+          ]
+        },
+        "R": {
+          "id": "R34",
+          "albero": [
+            "stasi",
+            3,
+            "A",
+            "C"
+          ]
+        }
+      },
+      "partite": 480
+    }
+  ],
+  "vincitori": {
+    "E": {
+      "id": "E31",
+      "albero": [
+        "donne",
+        1,
+        "C",
+        "S"
+      ]
+    },
+    "R": {
+      "id": "R34",
+      "albero": [
+        "stasi",
+        3,
+        "A",
+        "C"
+      ]
+    }
+  },
+  "finale": 384,
+  "prove": {
+    "C": {
+      "fonte": "C",
+      "n": 96,
+      "vinte": 39,
+      "patte": 18,
+      "perse": 39,
+      "punti": 48,
+      "percentuale": 50,
+      "ic": [
+        45.3125,
+        54.6875
+      ],
+      "includePareggio": true
+    },
+    "A": {
+      "fonte": "A",
+      "n": 96,
+      "vinte": 34,
+      "patte": 18,
+      "perse": 44,
+      "punti": 43,
+      "percentuale": 44.791666666666664,
+      "ic": [
+        38.541666666666664,
+        50.520833333333336
+      ],
+      "includePareggio": true
+    },
+    "S": {
+      "fonte": "S",
+      "n": 96,
+      "vinte": 40,
+      "patte": 19,
+      "perse": 37,
+      "punti": 49.5,
+      "percentuale": 51.5625,
+      "ic": [
+        47.395833333333336,
+        55.729166666666664
+      ],
+      "includePareggio": true
+    },
+    "R": {
+      "fonte": "R",
+      "n": 96,
+      "vinte": 29,
+      "patte": 23,
+      "perse": 44,
+      "punti": 40.5,
+      "percentuale": 42.1875,
+      "ic": [
+        34.895833333333336,
+        48.958333333333336
+      ],
+      "includePareggio": false
+    }
+  },
+  "candidato": false,
+  "verdetto": "E non candidato, si conserva C-PVS"
+}

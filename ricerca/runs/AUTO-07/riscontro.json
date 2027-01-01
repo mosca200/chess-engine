@@ -1,0 +1,319 @@
+{
+  "impronta": "c2950e821c33125f96fde6ab0f189e9d846d7a8faaeeacd7f9a30f986607f06b",
+  "completati": 3,
+  "prove": [
+    {
+      "seme": 17011,
+      "mosse": {
+        "n": 1760,
+        "due": 582,
+        "tre": 262,
+        "figli": 1950,
+        "terminali": 6,
+        "bilancio": {
+          "P-C": {
+            "cambi": 631,
+            "guadagni": 31,
+            "regressioni": 39,
+            "neutri": 498,
+            "incerti": 63,
+            "saldo": -8
+          },
+          "V-C": {
+            "cambi": 685,
+            "guadagni": 30,
+            "regressioni": 40,
+            "neutri": 530,
+            "incerti": 85,
+            "saldo": -10
+          },
+          "P-V": {
+            "cambi": 634,
+            "guadagni": 38,
+            "regressioni": 39,
+            "neutri": 493,
+            "incerti": 64,
+            "saldo": -1
+          }
+        },
+        "richieste": 7224,
+        "nuove": 7224,
+        "locali": 0,
+        "precedenti": 0,
+        "nodi": 5460211158,
+        "ns": 5471532249400,
+        "protezioni": 3
+      },
+      "partite": {
+        "n": 192,
+        "ricambi": 180,
+        "massimoRicerche": 12,
+        "nsDodici": 334798021600,
+        "anomalie": 0,
+        "richieste": 23347,
+        "nuove": 23148,
+        "locali": 199,
+        "precedenti": 0,
+        "nodi": 6062835270,
+        "ns": 5809005411000,
+        "protezioni": 24
+      }
+    },
+    {
+      "seme": 17012,
+      "mosse": {
+        "n": 1760,
+        "due": 601,
+        "tre": 258,
+        "figli": 1976,
+        "terminali": 6,
+        "bilancio": {
+          "P-C": {
+            "cambi": 616,
+            "guadagni": 27,
+            "regressioni": 39,
+            "neutri": 491,
+            "incerti": 59,
+            "saldo": -12
+          },
+          "V-C": {
+            "cambi": 692,
+            "guadagni": 31,
+            "regressioni": 44,
+            "neutri": 532,
+            "incerti": 85,
+            "saldo": -13
+          },
+          "P-V": {
+            "cambi": 668,
+            "guadagni": 37,
+            "regressioni": 38,
+            "neutri": 525,
+            "incerti": 68,
+            "saldo": -1
+          }
+        },
+        "richieste": 7250,
+        "nuove": 3864,
+        "locali": 0,
+        "precedenti": 3386,
+        "nodi": 1643652068,
+        "ns": 1619527366800,
+        "protezioni": 2
+      },
+      "partite": {
+        "n": 192,
+        "ricambi": 180,
+        "massimoRicerche": 12,
+        "nsDodici": 310068800200,
+        "anomalie": 0,
+        "richieste": 22801,
+        "nuove": 22239,
+        "locali": 182,
+        "precedenti": 380,
+        "nodi": 5825817191,
+        "ns": 5568789161900,
+        "protezioni": 18
+      }
+    },
+    {
+      "seme": 17013,
+      "mosse": {
+        "n": 1760,
+        "due": 588,
+        "tre": 262,
+        "figli": 1962,
+        "terminali": 6,
+        "bilancio": {
+          "P-C": {
+            "cambi": 605,
+            "guadagni": 24,
+            "regressioni": 41,
+            "neutri": 479,
+            "incerti": 61,
+            "saldo": -17
+          },
+          "V-C": {
+            "cambi": 692,
+            "guadagni": 31,
+            "regressioni": 43,
+            "neutri": 529,
+            "incerti": 89,
+            "saldo": -12
+          },
+          "P-V": {
+            "cambi": 665,
+            "guadagni": 39,
+            "regressioni": 43,
+            "neutri": 513,
+            "incerti": 70,
+            "saldo": -4
+          }
+        },
+        "richieste": 7236,
+        "nuove": 3684,
+        "locali": 0,
+        "precedenti": 3552,
+        "nodi": 1266164708,
+        "ns": 1267224314900,
+        "protezioni": 2
+      },
+      "partite": {
+        "n": 192,
+        "ricambi": 180,
+        "massimoRicerche": 12,
+        "nsDodici": 304817628000,
+        "anomalie": 0,
+        "richieste": 22544,
+        "nuove": 21674,
+        "locali": 188,
+        "precedenti": 682,
+        "nodi": 5677267134,
+        "ns": 5394393610800,
+        "protezioni": 21
+      }
+    }
+  ],
+  "totale": {
+    "partite": 576,
+    "richieste": 90402,
+    "nuove": 81833,
+    "locali": 569,
+    "precedenti": 8000,
+    "nodi": 25935947529,
+    "ns": 25130472114800,
+    "protezioni": 70
+  },
+  "verdetto": {
+    "semePrimario": 17011,
+    "candidato": false,
+    "verdetto": "Nessuna candidatura, conservare C",
+    "risultati": [
+      {
+        "seme": 17011,
+        "prove": {
+          "C": {
+            "n": 96,
+            "vinte": 33,
+            "patte": 18,
+            "perse": 45,
+            "punti": 42,
+            "percentuale": 43.75,
+            "ic": [
+              34.895833333333336,
+              53.125
+            ],
+            "includePareggio": true
+          },
+          "V": {
+            "n": 96,
+            "vinte": 32,
+            "patte": 21,
+            "perse": 43,
+            "punti": 42.5,
+            "percentuale": 44.270833333333336,
+            "ic": [
+              35.9375,
+              53.125
+            ],
+            "includePareggio": true
+          }
+        },
+        "minimo": {
+          "percentuale": 43.75,
+          "ic": [
+            33.854166666666664,
+            48.958333333333336
+          ],
+          "includePareggio": false
+        },
+        "regolare": true,
+        "superaEntrambi": false
+      },
+      {
+        "seme": 17012,
+        "prove": {
+          "C": {
+            "n": 96,
+            "vinte": 36,
+            "patte": 14,
+            "perse": 46,
+            "punti": 43,
+            "percentuale": 44.791666666666664,
+            "ic": [
+              37.5,
+              52.604166666666664
+            ],
+            "includePareggio": true
+          },
+          "V": {
+            "n": 96,
+            "vinte": 41,
+            "patte": 10,
+            "perse": 45,
+            "punti": 46,
+            "percentuale": 47.916666666666664,
+            "ic": [
+              39.583333333333336,
+              56.25
+            ],
+            "includePareggio": true
+          }
+        },
+        "minimo": {
+          "percentuale": 44.791666666666664,
+          "ic": [
+            36.979166666666664,
+            50
+          ],
+          "includePareggio": true
+        },
+        "regolare": true,
+        "superaEntrambi": false
+      },
+      {
+        "seme": 17013,
+        "prove": {
+          "C": {
+            "n": 96,
+            "vinte": 30,
+            "patte": 13,
+            "perse": 53,
+            "punti": 36.5,
+            "percentuale": 38.020833333333336,
+            "ic": [
+              30.208333333333332,
+              45.833333333333336
+            ],
+            "includePareggio": false
+          },
+          "V": {
+            "n": 96,
+            "vinte": 41,
+            "patte": 18,
+            "perse": 37,
+            "punti": 50,
+            "percentuale": 52.083333333333336,
+            "ic": [
+              43.229166666666664,
+              61.458333333333336
+            ],
+            "includePareggio": true
+          }
+        },
+        "minimo": {
+          "percentuale": 38.020833333333336,
+          "ic": [
+            30.208333333333332,
+            45.833333333333336
+          ],
+          "includePareggio": false
+        },
+        "regolare": true,
+        "superaEntrambi": false
+      }
+    ],
+    "ripetutoInEntrambe": false
+  },
+  "anomalie": []
+}

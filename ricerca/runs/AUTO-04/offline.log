@@ -1,0 +1,35 @@
+git rev-parse HEAD
+c47802ca460f31e7e55c82280b8ff3dbe6525385
+Test-Path ricerca/build
+False
+node ricerca/auto04/avvia.mjs verifica
+2026-12-30T20:07:21.0211321+01:00
+2026-12-30T19:07:21.312Z Calendari e storico
+2026-12-30T19:08:03.978Z studio1
+2026-12-30T19:08:18.632Z Diagnosi 1
+2026-12-30T19:08:21.865Z Rianalisi 1
+2026-12-30T19:08:34.212Z Aggiornamento A11
+2026-12-30T19:08:34.273Z Aggiornamento R11
+2026-12-30T19:08:34.333Z Aggiornamento A12
+2026-12-30T19:08:34.383Z Aggiornamento R12
+2026-12-30T19:08:34.665Z verifica1
+2026-12-30T19:09:03.726Z Confronto e selezione 1
+G1 A11 R1 R12 [ [ 'A11', 12 ], [ 'R11', 7 ], [ 'A12', 7.5 ], [ 'R12', 9.5 ] ]
+2026-12-30T19:09:05.468Z studio2
+2026-12-30T19:09:22.200Z Diagnosi 2
+2026-12-30T19:09:25.645Z Rianalisi 2
+2026-12-30T19:09:38.019Z Aggiornamento A21
+2026-12-30T19:09:38.081Z Aggiornamento R21
+2026-12-30T19:09:38.141Z Aggiornamento A22
+2026-12-30T19:09:38.201Z Aggiornamento R22
+2026-12-30T19:09:38.843Z verifica2
+2026-12-30T19:10:10.520Z Confronto e selezione 2
+G2 A21 R2 R21 [ [ 'A21', 11.5 ], [ 'R21', 13.5 ], [ 'A22', 11.5 ], [ 'R22', 11.5 ] ]
+2026-12-30T19:10:12.091Z Congelamento finale
+2026-12-30T19:10:12.898Z Tempi isolati
+2026-12-30T19:10:21.956Z finale
+2026-12-30T19:13:02.456Z Verdetto
+Ricalcolo offline conforme Fermare la linea e conservare C Vantaggio sul caso da dimostrare
+node ricerca/runs/AUTO-04/riscontro.mjs
+Riscontro JSON identico
+2026-12-30T20:13:04.3435360+01:00

@@ -1,0 +1,25 @@
+{
+  "id": "41/51",
+  "firma": "fa0f16956e1118fec829331c4ff3fe287668da743c25ddc23f0a67929fc7649c",
+  "prima": "bdd716ceb18836735d556a6ebb543294b723508367632a3e129d9d5a91d3ceb6",
+  "dopo": "434c3ff1923d8f92ececb15f385db909218da1819da33e1f23b89f95128a73cf",
+  "nodi": 262144,
+  "riuso": false,
+  "raw": {
+    "position": "position startpos moves e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 b8c6 f1e2 e7e5 d4f3 d6d5 e4d5 c6b4 e2b5 c8d7 d1e2 f6d5 a2a3 d5c3 e2e5 f8e7 b5d7 d8d7 e5c3 d7g4 e1g1 a8c8 h2h3 c8c3 h3g4 b4c2 b2c3 c2a1 f3d4 e7f6 c1b2 f6d4 c3d4 a1b3 b2c3 a7a5 a3a4 b7b5 a4b5 e8d7 f1e1 f7f6",
+    "go": "go nodes 262144",
+    "timeoutMs": 120000,
+    "lines": [
+      "info depth 1 score cp 166 nodes 51 time 0 pv b5b6",
+      "info depth 2 score cp 163 nodes 325 time 1 pv b5b6",
+      "info depth 3 score cp 134 nodes 3817 time 3 pv e1b1",
+      "info depth 4 score cp 138 nodes 6004 time 5 pv e1b1",
+      "info depth 5 score cp 90 nodes 39413 time 26 pv e1e3",
+      "info depth 6 score cp 103 nodes 118584 time 73 pv c3b2",
+      "info string pvs interrupted probe",
+      "info string total nodes 262144 qnodes 212511 time 167 tthits 20377 ttbytes 125829120 peakbytes 130510848 mode PVS probes 2234 researches 120 evaluations 188763 decisions 6 open 0 questions 0 interrupted 0",
+      "bestmove c3b2"
+    ],
+    "ns": 167400000
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "libro": 7983,
+  "continuazioni": [
+    52129,
+    64881,
+    109688
+  ],
+  "separazione": [
+    {
+      "fase": 1,
+      "esclusioni": 7983,
+      "famiglie": [
+        "carokanndefense",
+        "dutchdefense",
+        "englishopening",
+        "frenchdefense",
+        "kingsindiandefense",
+        "nimzoindiandefense",
+        "queensgambit",
+        "ruylopez",
+        "scotchgame",
+        "siciliandefense"
+      ]
+    },
+    {
+      "fase": 2,
+      "esclusioni": 60100,
+      "famiglie": [
+        "alekhinedefense",
+        "benonidefense",
+        "italiangame",
+        "queensindiandefense",
+        "slavdefense"
+      ]
+    },
+    {
+      "fase": 3,
+      "esclusioni": null,
+      "famiglie": [
+        "benkogambit",
+        "bishopsopening",
+        "blackmardiemergambit",
+        "catalanopening",
+        "fourknightsgame",
+        "grunfelddefense",
+        "kingsgambit",
+        "kingspawngame",
+        "latviangambit",
+        "moderndefense",
+        "nimzowitschdefense",
+        "petrovsdefense",
+        "philidordefense",
+        "pircdefense",
+        "pterodactyldefense",
+        "queenspawngame",
+        "retiopening",
+        "scandinaviandefense",
+        "tarraschdefense",
+        "viennagame"
+      ]
+    }
+  ],
+  "id": 1000,
+  "stats": {
+    "versioni": {
+      "1-S": {
+        "risposte": 55160,
+        "visite": 14455140332,
+        "nodi": {
+          "min": 2048,
+          "p10": 262144,
+          "mediana": 262144,
+          "p90": 262144,
+          "max": 262144
+        },
+        "profondita": {
+          "min": 2,
+          "p10": 5,
+          "mediana": 6,
+          "p90": 8,
+          "max": 128
+        },
+        "senzaLivello": 0,
+        "nsPipe": 10923696014200,
+        "msInterni": 10875047,
+        "piccoSingolo": 132034560
+      },
+      "2-S": {
+        "risposte": 13487,
+        "visite": 3535277184,
+        "nodi": {
+          "min": 3200,
+          "p10": 262144,
+          "mediana": 262144,
+          "p90": 262144,
+          "max": 262144
+        },
+        "profondita": {
+          "min": 3,
+          "p10": 5,
+          "mediana": 6,
+          "p90": 8,
+          "max": 128
+        },
+        "senzaLivello": 0,
+        "nsPipe": 2599865439700,
+        "msInterni": 2588493,
+        "piccoSingolo": 131063808
+      },
+      "3-C": {
+        "risposte": 23935,
+        "visite": 6271034315,
+        "nodi": {
+          "min": 2048,
+          "p10": 262144,
+          "mediana": 262144,
+          "p90": 262144,
+          "max": 262144
+        },
+        "profondita": {
+          "min": 3,
+          "p10": 5,
+          "mediana": 6,
+          "p90": 8,
+          "max": 128
+        },
+        "senzaLivello": 0,
+        "nsPipe": 4784237400900,
+        "msInterni": 4764027,
+        "piccoSingolo": 131252224
+      },
+      "3-S": {
+        "risposte": 23905,
+        "visite": 6263662994,
+        "nodi": {
+          "min": 1024,
+          "p10": 262144,
+          "mediana": 262144,
+          "p90": 262144,
+          "max": 262144
+        },
+        "profondita": {
+          "min": 3,
+          "p10": 5,
+          "mediana": 6,
+          "p90": 8,
+          "max": 128
+        },
+        "senzaLivello": 0,
+        "nsPipe": 4671394766000,
+        "msInterni": 4651551,
+        "piccoSingolo": 131174400
+      }
+    },
+    "anticipi": [
+      {
+        "id": 16,
+        "ply": 223,
+        "versione": "S",
+        "nodi": 2048,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 22,
+        "ply": 330,
+        "versione": "S",
+        "nodi": 64233,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 22,
+        "ply": 331,
+        "versione": "S",
+        "nodi": 61940,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 22,
+        "ply": 332,
+        "versione": "S",
+        "nodi": 3434,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 44,
+        "ply": 229,
+        "versione": "S",
+        "nodi": 3181,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 98,
+        "ply": 210,
+        "versione": "S",
+        "nodi": 41735,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 98,
+        "ply": 211,
+        "versione": "S",
+        "nodi": 19767,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 98,
+        "ply": 212,
+        "versione": "S",
+        "nodi": 2808,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 141,
+        "ply": 219,
+        "versione": "S",
+        "nodi": 11514,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 141,
+        "ply": 220,
+        "versione": "S",
+        "nodi": 3840,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 156,
+        "ply": 235,
+        "versione": "S",
+        "nodi": 2815,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 253,
+        "ply": 238,
+        "versione": "S",
+        "nodi": 5874,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 255,
+        "ply": 186,
+        "versione": "S",
+        "nodi": 3059,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 262,
+        "ply": 209,
+        "versione": "S",
+        "nodi": 5874,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 266,
+        "ply": 227,
+        "versione": "S",
+        "nodi": 3050,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 278,
+        "ply": 226,
+        "versione": "S",
+        "nodi": 12130,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 278,
+        "ply": 227,
+        "versione": "S",
+        "nodi": 4594,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 471,
+        "ply": 230,
+        "versione": "S",
+        "nodi": 4084,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 480,
+        "ply": 129,
+        "versione": "S",
+        "nodi": 2048,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 594,
+        "ply": 285,
+        "versione": "S",
+        "nodi": 3200,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 618,
+        "ply": 244,
+        "versione": "C",
+        "nodi": 2687,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 636,
+        "ply": 206,
+        "versione": "C",
+        "nodi": 4466,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 673,
+        "ply": 213,
+        "versione": "C",
+        "nodi": 79253,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 673,
+        "ply": 214,
+        "versione": "S",
+        "nodi": 35599,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 673,
+        "ply": 215,
+        "versione": "C",
+        "nodi": 3445,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 688,
+        "ply": 228,
+        "versione": "C",
+        "nodi": 120994,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 688,
+        "ply": 229,
+        "versione": "S",
+        "nodi": 28266,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 688,
+        "ply": 230,
+        "versione": "C",
+        "nodi": 24641,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 688,
+        "ply": 231,
+        "versione": "S",
+        "nodi": 3314,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 696,
+        "ply": 124,
+        "versione": "C",
+        "nodi": 5292,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 704,
+        "ply": 207,
+        "versione": "S",
+        "nodi": 240600,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 704,
+        "ply": 208,
+        "versione": "C",
+        "nodi": 29463,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 704,
+        "ply": 209,
+        "versione": "S",
+        "nodi": 13525,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 724,
+        "ply": 258,
+        "versione": "C",
+        "nodi": 3433,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 724,
+        "ply": 259,
+        "versione": "S",
+        "nodi": 1024,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 796,
+        "ply": 284,
+        "versione": "C",
+        "nodi": 224313,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 796,
+        "ply": 285,
+        "versione": "S",
+        "nodi": 30104,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 796,
+        "ply": 286,
+        "versione": "C",
+        "nodi": 15958,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 796,
+        "ply": 287,
+        "versione": "S",
+        "nodi": 3316,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 820,
+        "ply": 273,
+        "versione": "S",
+        "nodi": 98687,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 820,
+        "ply": 274,
+        "versione": "C",
+        "nodi": 24310,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 820,
+        "ply": 275,
+        "versione": "S",
+        "nodi": 12511,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 964,
+        "ply": 384,
+        "versione": "C",
+        "nodi": 40182,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 964,
+        "ply": 385,
+        "versione": "S",
+        "nodi": 15558,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 964,
+        "ply": 386,
+        "versione": "C",
+        "nodi": 2048,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 997,
+        "ply": 207,
+        "versione": "C",
+        "nodi": 214548,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 997,
+        "ply": 208,
+        "versione": "S",
+        "nodi": 32726,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 997,
+        "ply": 209,
+        "versione": "C",
+        "nodi": 16946,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      },
+      {
+        "id": 997,
+        "ply": 210,
+        "versione": "S",
+        "nodi": 3316,
+        "profondita": 128,
+        "motivo": "MaxDepth interno"
+      }
+    ]
+  },
+  "costi": {
+    "1": {
+      "inizio": "2026-12-29T23:36:39.348Z",
+      "fine": "2026-12-30T00:00:03.518Z",
+      "durataMs": [
+        0,
+        3580,
+        7553,
+        105,
+        3024,
+        2600,
+        3339,
+        9694,
+        1374275
+      ],
+      "esempio": {
+        "da": "2026-12-29T23:36:39.354Z",
+        "a": "2026-12-29T23:36:54.882Z",
+        "id": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ms": 1404525,
+      "caricoSistema": 53.716172663997504,
+      "bytes": 7502994,
+      "fineOltre200": 43,
+      "esiti": {
+        "matto": 383,
+        "reclamo per triplice ripetizione": 54,
+        "materiale insufficiente": 22,
+        "reclamo per 50 mosse": 21
+      }
+    },
+    "2": {
+      "inizio": "2026-12-30T00:02:48.940Z",
+      "fine": "2026-12-30T00:08:35.864Z",
+      "durataMs": [
+        0,
+        3349,
+        2696,
+        11649,
+        5086,
+        1400,
+        2197,
+        2078,
+        318469
+      ],
+      "esempio": {
+        "da": "2026-12-30T00:02:48.943Z",
+        "a": "2026-12-30T00:03:05.174Z",
+        "id": [
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488
+        ]
+      },
+      "ms": 347234,
+      "caricoSistema": 51.06534556233211,
+      "bytes": 1841655,
+      "fineOltre200": 8,
+      "esiti": {
+        "reclamo per triplice ripetizione": 11,
+        "reclamo per 50 mosse": 4,
+        "matto": 99,
+        "materiale insufficiente": 6
+      }
+    },
+    "3": {
+      "inizio": "2026-12-30T00:09:16.948Z",
+      "fine": "2026-12-30T00:29:32.606Z",
+      "durataMs": [
+        0,
+        483,
+        3716,
+        1747,
+        9561,
+        1259,
+        4286,
+        18568,
+        1176038
+      ],
+      "esempio": {
+        "da": "2026-12-30T00:09:16.951Z",
+        "a": "2026-12-30T00:09:28.343Z",
+        "id": [
+          601,
+          602,
+          603,
+          604,
+          605,
+          606,
+          607,
+          608
+        ]
+      },
+      "ms": 1215948,
+      "caricoSistema": 52.997016537645784,
+      "bytes": 6607408,
+      "fineOltre200": 43,
+      "esiti": {
+        "matto": 343,
+        "reclamo per triplice ripetizione": 19,
+        "materiale insufficiente": 21,
+        "reclamo per 50 mosse": 16,
+        "stallo": 1
+      }
+    }
+  },
+  "sostituzioni": [],
+  "bytes": 13720466
+}

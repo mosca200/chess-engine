@@ -1,0 +1,997 @@
+{
+  "stato": "conclusa",
+  "msCumulati": 3092712,
+  "fasi": {
+    "gen1": {
+      "costi": {
+        "partite": 240,
+        "ms": 442385,
+        "turni": 27219,
+        "nodi": 7087715885,
+        "riusi": 8908,
+        "ricerche": 18311,
+        "nodiFisici": 4752537133,
+        "nsFisici": 4699595941700,
+        "nodiPerTurno": 260395.89569785813,
+        "anomalie": 0
+      },
+      "percorsi": {
+        "ER": {
+          "genitore": "A",
+          "vincitore": "A",
+          "criterio": "punti",
+          "guadagnoSulGenitore": 0,
+          "punti": [
+            [
+              "A",
+              26
+            ],
+            [
+              "ER11",
+              25
+            ],
+            [
+              "ER12",
+              23.5
+            ],
+            [
+              "ER13",
+              24
+            ],
+            [
+              "ER14",
+              24
+            ]
+          ],
+          "esito": {
+            "id": "A",
+            "fonte": "A",
+            "ordine": 0,
+            "dimensione": 0,
+            "genitore": true,
+            "n": 48,
+            "vinte": 20,
+            "patte": 12,
+            "perse": 16,
+            "punti": 26,
+            "percentuale": 54.166666666666664
+          },
+          "costoVincitore": {
+            "turni": 2608,
+            "nodi": 661978765,
+            "riusi": 0,
+            "ricerche": 2608,
+            "nodiFisici": 661978765,
+            "nsFisici": 696033926600,
+            "modalita": {
+              "A": {
+                "turni": 2608,
+                "nodi": 661978765,
+                "riusi": 0,
+                "ricerche": 2608,
+                "nodiFisici": 661978765,
+                "nsFisici": 696033926600,
+                "nodiPerTurno": 253826.21357361964,
+                "frequenza": 1
+              },
+              "C": {
+                "turni": 0,
+                "nodi": 0,
+                "riusi": 0,
+                "ricerche": 0,
+                "nodiFisici": 0,
+                "nsFisici": 0,
+                "frequenza": 0
+              },
+              "S": {
+                "turni": 0,
+                "nodi": 0,
+                "riusi": 0,
+                "ricerche": 0,
+                "nodiFisici": 0,
+                "nsFisici": 0,
+                "frequenza": 0
+              }
+            },
+            "cambi": 0,
+            "creditoFinale": 21692787,
+            "piccoCredito": 1654077,
+            "estensioni": 706,
+            "risparmi": 1620,
+            "nodiPerTurno": 253826.21357361964
+          }
+        }
+      }
+    },
+    "gen2": {
+      "costi": {
+        "partite": 432,
+        "ms": 859916,
+        "turni": 53525,
+        "nodi": 13881921266,
+        "riusi": 16885,
+        "ricerche": 36640,
+        "nodiFisici": 9455619826,
+        "nsFisici": 9259761803500,
+        "nodiPerTurno": 259353.97040635216,
+        "anomalie": 0
+      },
+      "percorsi": {
+        "E": {
+          "genitore": "A",
+          "vincitore": "E22",
+          "criterio": "ordine",
+          "guadagnoSulGenitore": 2.5,
+          "punti": [
+            [
+              "A",
+              24
+            ],
+            [
+              "E21",
+              25.5
+            ],
+            [
+              "E22",
+              26.5
+            ],
+            [
+              "E23",
+              26.5
+            ],
+            [
+              "E24",
+              22
+            ]
+          ],
+          "esito": {
+            "id": "E22",
+            "fonte": "E22",
+            "ordine": 2,
+            "dimensione": 1,
+            "genitore": false,
+            "n": 48,
+            "vinte": 22,
+            "patte": 9,
+            "perse": 17,
+            "punti": 26.5,
+            "percentuale": 55.208333333333336
+          },
+          "costoVincitore": {
+            "turni": 2915,
+            "nodi": 749514753,
+            "riusi": 0,
+            "ricerche": 2915,
+            "nodiFisici": 749514753,
+            "nsFisici": 733381454800,
+            "modalita": {
+              "A": {
+                "turni": 0,
+                "nodi": 0,
+                "riusi": 0,
+                "ricerche": 0,
+                "nodiFisici": 0,
+                "nsFisici": 0,
+                "frequenza": 0
+              },
+              "C": {
+                "turni": 974,
+                "nodi": 255328256,
+                "riusi": 0,
+                "ricerche": 974,
+                "nodiFisici": 255328256,
+                "nsFisici": 254851904600,
+                "nodiPerTurno": 262144,
+                "frequenza": 0.33413379073756433
+              },
+              "S": {
+                "turni": 1941,
+                "nodi": 494186497,
+                "riusi": 0,
+                "ricerche": 1941,
+                "nodiFisici": 494186497,
+                "nsFisici": 478529550200,
+                "nodiPerTurno": 254604.06852138074,
+                "frequenza": 0.6658662092624357
+              }
+            },
+            "cambi": 1091,
+            "creditoFinale": 14635007,
+            "piccoCredito": 1310080,
+            "estensioni": 0,
+            "risparmi": 56,
+            "nodiPerTurno": 257123.41440823328
+          }
+        },
+        "R": {
+          "genitore": "A",
+          "vincitore": "R24",
+          "criterio": "punti",
+          "guadagnoSulGenitore": 4,
+          "punti": [
+            [
+              "A",
+              24
+            ],
+            [
+              "R21",
+              24
+            ],
+            [
+              "R22",
+              23.5
+            ],
+            [
+              "R23",
+              26
+            ],
+            [
+              "R24",
+              28
+            ]
+          ],
+          "esito": {
+            "id": "R24",
+            "fonte": "R24",
+            "ordine": 4,
+            "dimensione": 3,
+            "genitore": false,
+            "n": 48,
+            "vinte": 23,
+            "patte": 10,
+            "perse": 15,
+            "punti": 28,
+            "percentuale": 58.333333333333336
+          },
+          "costoVincitore": {
+            "turni": 3114,
+            "nodi": 794817599,
+            "riusi": 0,
+            "ricerche": 3114,
+            "nodiFisici": 794817599,
+            "nsFisici": 773320245200,
+            "modalita": {
+              "A": {
+                "turni": 2016,
+                "nodi": 507507005,
+                "riusi": 0,
+                "ricerche": 2016,
+                "nodiFisici": 507507005,
+                "nsFisici": 476768618100,
+                "nodiPerTurno": 251739.58581349207,
+                "frequenza": 0.6473988439306358
+              },
+              "C": {
+                "turni": 627,
+                "nodi": 164364288,
+                "riusi": 0,
+                "ricerche": 627,
+                "nodiFisici": 164364288,
+                "nsFisici": 167255417500,
+                "nodiPerTurno": 262144,
+                "frequenza": 0.20134874759152216
+              },
+              "S": {
+                "turni": 471,
+                "nodi": 122946306,
+                "riusi": 0,
+                "ricerche": 471,
+                "nodiFisici": 122946306,
+                "nsFisici": 129296209600,
+                "nodiPerTurno": 261032.49681528663,
+                "frequenza": 0.151252408477842
+              }
+            },
+            "cambi": 612,
+            "creditoFinale": 21498817,
+            "piccoCredito": 1575127,
+            "estensioni": 528,
+            "risparmi": 1267,
+            "nodiPerTurno": 255240.07675016057
+          }
+        }
+      }
+    },
+    "gen3": {
+      "costi": {
+        "partite": 480,
+        "ms": 876883,
+        "turni": 53640,
+        "nodi": 13859430162,
+        "riusi": 16717,
+        "ricerche": 36923,
+        "nodiFisici": 9477168914,
+        "nsFisici": 9425963498300,
+        "nodiPerTurno": 258378.63836689037,
+        "anomalie": 0
+      },
+      "percorsi": {
+        "E": {
+          "genitore": "E22",
+          "vincitore": "E31",
+          "criterio": "punti",
+          "guadagnoSulGenitore": 4,
+          "punti": [
+            [
+              "E22",
+              24
+            ],
+            [
+              "E31",
+              28
+            ],
+            [
+              "E32",
+              26.5
+            ],
+            [
+              "E33",
+              25.5
+            ],
+            [
+              "E34",
+              22
+            ]
+          ],
+          "esito": {
+            "id": "E31",
+            "fonte": "E31",
+            "ordine": 1,
+            "dimensione": 1,
+            "genitore": false,
+            "n": 48,
+            "vinte": 23,
+            "patte": 10,
+            "perse": 15,
+            "punti": 28,
+            "percentuale": 58.333333333333336
+          },
+          "costoVincitore": {
+            "turni": 2407,
+            "nodi": 627839145,
+            "riusi": 0,
+            "ricerche": 2407,
+            "nodiFisici": 627839145,
+            "nsFisici": 631179656500,
+            "modalita": {
+              "A": {
+                "turni": 0,
+                "nodi": 0,
+                "riusi": 0,
+                "ricerche": 0,
+                "nodiFisici": 0,
+                "nsFisici": 0,
+                "frequenza": 0
+              },
+              "C": {
+                "turni": 1577,
+                "nodi": 413401088,
+                "riusi": 0,
+                "ricerche": 1577,
+                "nodiFisici": 413401088,
+                "nsFisici": 393067985500,
+                "nodiPerTurno": 262144,
+                "frequenza": 0.6551724137931034
+              },
+              "S": {
+                "turni": 830,
+                "nodi": 214438057,
+                "riusi": 0,
+                "ricerche": 830,
+                "nodiFisici": 214438057,
+                "nsFisici": 238111671000,
+                "nodiPerTurno": 258359.1048192771,
+                "frequenza": 0.3448275862068966
+              }
+            },
+            "cambi": 52,
+            "creditoFinale": 3141463,
+            "piccoCredito": 524032,
+            "estensioni": 0,
+            "risparmi": 12,
+            "nodiPerTurno": 260838.8637307852
+          }
+        },
+        "R": {
+          "genitore": "R24",
+          "vincitore": "R34",
+          "criterio": "punti",
+          "guadagnoSulGenitore": 5.5,
+          "punti": [
+            [
+              "R24",
+              22.5
+            ],
+            [
+              "R31",
+              23
+            ],
+            [
+              "R32",
+              27
+            ],
+            [
+              "R33",
+              22.5
+            ],
+            [
+              "R34",
+              28
+            ]
+          ],
+          "esito": {
+            "id": "R34",
+            "fonte": "R34",
+            "ordine": 4,
+            "dimensione": 1,
+            "genitore": false,
+            "n": 48,
+            "vinte": 24,
+            "patte": 8,
+            "perse": 16,
+            "punti": 28,
+            "percentuale": 58.333333333333336
+          },
+          "costoVincitore": {
+            "turni": 2749,
+            "nodi": 703607345,
+            "riusi": 0,
+            "ricerche": 2749,
+            "nodiFisici": 703607345,
+            "nsFisici": 691006371400,
+            "modalita": {
+              "A": {
+                "turni": 1992,
+                "nodi": 505164337,
+                "riusi": 0,
+                "ricerche": 1992,
+                "nodiFisici": 505164337,
+                "nsFisici": 515321731300,
+                "nodiPerTurno": 253596.5547188755,
+                "frequenza": 0.7246271371407784
+              },
+              "C": {
+                "turni": 757,
+                "nodi": 198443008,
+                "riusi": 0,
+                "ricerche": 757,
+                "nodiFisici": 198443008,
+                "nsFisici": 175684640100,
+                "nodiPerTurno": 262144,
+                "frequenza": 0.2753728628592215
+              },
+              "S": {
+                "turni": 0,
+                "nodi": 0,
+                "riusi": 0,
+                "ricerche": 0,
+                "nodiFisici": 0,
+                "nsFisici": 0,
+                "frequenza": 0
+              }
+            },
+            "cambi": 478,
+            "creditoFinale": 17026511,
+            "piccoCredito": 1379880,
+            "estensioni": 520,
+            "risparmi": 1226,
+            "nodiPerTurno": 255950.2891960713
+          }
+        }
+      }
+    }
+  },
+  "sviluppo": 1152,
+  "vincitori": {
+    "E": {
+      "id": "E31",
+      "albero": [
+        "donne",
+        1,
+        "C",
+        "S"
+      ]
+    },
+    "R": {
+      "id": "R34",
+      "albero": [
+        "stasi",
+        3,
+        "A",
+        "C"
+      ]
+    }
+  },
+  "finale": {
+    "primaria": "R",
+    "confronti": {
+      "R": {
+        "fonte": "R",
+        "n": 96,
+        "vinte": 29,
+        "patte": 23,
+        "perse": 44,
+        "punti": 40.5,
+        "percentuale": 42.1875,
+        "ic": [
+          34.895833333333336,
+          48.958333333333336
+        ],
+        "includePareggio": false,
+        "E": {
+          "turni": 5868,
+          "nodi": 1529640447,
+          "riusi": 4161,
+          "ricerche": 1707,
+          "nodiFisici": 444599784,
+          "nsFisici": 398461678900,
+          "modalita": {
+            "A": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "C": {
+              "turni": 3866,
+              "nodi": 1013448704,
+              "riusi": 2282,
+              "ricerche": 1584,
+              "nodiFisici": 415236096,
+              "nsFisici": 368905123000,
+              "nodiPerTurno": 262144,
+              "frequenza": 0.6588275391956373
+            },
+            "S": {
+              "turni": 2002,
+              "nodi": 516191743,
+              "riusi": 1879,
+              "ricerche": 123,
+              "nodiFisici": 29363688,
+              "nsFisici": 29556555900,
+              "nodiPerTurno": 257838.03346653347,
+              "frequenza": 0.34117246080436264
+            }
+          },
+          "cambi": 109,
+          "creditoFinale": 8620545,
+          "piccoCredito": 1048064,
+          "estensioni": 0,
+          "risparmi": 33,
+          "nodiPerTurno": 260674.92280163598
+        },
+        "avversario": {
+          "turni": 5875,
+          "nodi": 1501983679,
+          "riusi": 0,
+          "ricerche": 5875,
+          "nodiFisici": 1501983679,
+          "nsFisici": 1516069988800,
+          "modalita": {
+            "A": {
+              "turni": 4101,
+              "nodi": 1037198411,
+              "riusi": 0,
+              "ricerche": 4101,
+              "nodiFisici": 1037198411,
+              "nsFisici": 1077520822100,
+              "nodiPerTurno": 252913.53596683737,
+              "frequenza": 0.6980425531914893
+            },
+            "C": {
+              "turni": 1774,
+              "nodi": 464785268,
+              "riusi": 0,
+              "ricerche": 1774,
+              "nodiFisici": 464785268,
+              "nsFisici": 438549166700,
+              "nodiPerTurno": 261998.4599774521,
+              "frequenza": 0.30195744680851067
+            },
+            "S": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            }
+          },
+          "cambi": 882,
+          "creditoFinale": 38112321,
+          "piccoCredito": 1820645,
+          "estensioni": 1073,
+          "risparmi": 2536,
+          "nodiPerTurno": 255656.7964255319
+        }
+      },
+      "C": {
+        "fonte": "C",
+        "n": 96,
+        "vinte": 39,
+        "patte": 18,
+        "perse": 39,
+        "punti": 48,
+        "percentuale": 50,
+        "ic": [
+          45.3125,
+          54.6875
+        ],
+        "includePareggio": true,
+        "E": {
+          "turni": 5770,
+          "nodi": 1504874381,
+          "riusi": 0,
+          "ricerche": 5770,
+          "nodiFisici": 1504874381,
+          "nsFisici": 1496476966700,
+          "modalita": {
+            "A": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "C": {
+              "turni": 3754,
+              "nodi": 983830131,
+              "riusi": 0,
+              "ricerche": 3754,
+              "nodiFisici": 983830131,
+              "nsFisici": 927087544300,
+              "nodiPerTurno": 262075.15476824722,
+              "frequenza": 0.6506065857885616
+            },
+            "S": {
+              "turni": 2016,
+              "nodi": 521044250,
+              "riusi": 0,
+              "ricerche": 2016,
+              "nodiFisici": 521044250,
+              "nsFisici": 569389422400,
+              "nodiPerTurno": 258454.4890873016,
+              "frequenza": 0.3493934142114385
+            }
+          },
+          "cambi": 114,
+          "creditoFinale": 7696499,
+          "piccoCredito": 786048,
+          "estensioni": 0,
+          "risparmi": 30,
+          "nodiPerTurno": 260810.11802426344
+        },
+        "avversario": {
+          "turni": 5769,
+          "nodi": 1512308736,
+          "riusi": 0,
+          "ricerche": 5769,
+          "nodiFisici": 1512308736,
+          "nsFisici": 1505836770800,
+          "modalita": {
+            "A": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "C": {
+              "turni": 5769,
+              "nodi": 1512308736,
+              "riusi": 0,
+              "ricerche": 5769,
+              "nodiFisici": 1512308736,
+              "nsFisici": 1505836770800,
+              "nodiPerTurno": 262144,
+              "frequenza": 1
+            },
+            "S": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            }
+          },
+          "cambi": 0,
+          "creditoFinale": 0,
+          "piccoCredito": 0,
+          "estensioni": 0,
+          "risparmi": 0,
+          "nodiPerTurno": 262144
+        }
+      },
+      "A": {
+        "fonte": "A",
+        "n": 96,
+        "vinte": 34,
+        "patte": 18,
+        "perse": 44,
+        "punti": 43,
+        "percentuale": 44.791666666666664,
+        "ic": [
+          38.541666666666664,
+          50.520833333333336
+        ],
+        "includePareggio": true,
+        "E": {
+          "turni": 5672,
+          "nodi": 1479306912,
+          "riusi": 2302,
+          "ricerche": 3370,
+          "nodiFisici": 879250462,
+          "nsFisici": 850325968300,
+          "modalita": {
+            "A": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "C": {
+              "turni": 3560,
+              "nodi": 933232640,
+              "riusi": 1021,
+              "ricerche": 2539,
+              "nodiFisici": 665583616,
+              "nsFisici": 622195987200,
+              "nodiPerTurno": 262144,
+              "frequenza": 0.6276445698166432
+            },
+            "S": {
+              "turni": 2112,
+              "nodi": 546074272,
+              "riusi": 1281,
+              "ricerche": 831,
+              "nodiFisici": 213666846,
+              "nsFisici": 228129981100,
+              "nodiPerTurno": 258557.89393939395,
+              "frequenza": 0.3723554301833568
+            }
+          },
+          "cambi": 100,
+          "creditoFinale": 7573856,
+          "piccoCredito": 1048064,
+          "estensioni": 0,
+          "risparmi": 29,
+          "nodiPerTurno": 260808.6939351199
+        },
+        "avversario": {
+          "turni": 5679,
+          "nodi": 1449446032,
+          "riusi": 0,
+          "ricerche": 5679,
+          "nodiFisici": 1449446032,
+          "nsFisici": 1512343406400,
+          "modalita": {
+            "A": {
+              "turni": 5679,
+              "nodi": 1449446032,
+              "riusi": 0,
+              "ricerche": 5679,
+              "nodiFisici": 1449446032,
+              "nsFisici": 1512343406400,
+              "nodiPerTurno": 255229.09526325058,
+              "frequenza": 1
+            },
+            "C": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "S": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            }
+          },
+          "cambi": 0,
+          "creditoFinale": 39269744,
+          "piccoCredito": 3185246,
+          "estensioni": 1505,
+          "risparmi": 3465,
+          "nodiPerTurno": 255229.09526325058
+        }
+      },
+      "S": {
+        "fonte": "S",
+        "n": 96,
+        "vinte": 40,
+        "patte": 19,
+        "perse": 37,
+        "punti": 49.5,
+        "percentuale": 51.5625,
+        "ic": [
+          47.395833333333336,
+          55.729166666666664
+        ],
+        "includePareggio": true,
+        "E": {
+          "turni": 5591,
+          "nodi": 1457955148,
+          "riusi": 2268,
+          "ricerche": 3323,
+          "nodiFisici": 865623540,
+          "nsFisici": 815140415300,
+          "modalita": {
+            "A": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "C": {
+              "turni": 3595,
+              "nodi": 942407680,
+              "riusi": 828,
+              "ricerche": 2767,
+              "nodiFisici": 725352448,
+              "nsFisici": 666727012700,
+              "nodiPerTurno": 262144,
+              "frequenza": 0.6429976748345555
+            },
+            "S": {
+              "turni": 1996,
+              "nodi": 515547468,
+              "riusi": 1440,
+              "ricerche": 556,
+              "nodiFisici": 140271092,
+              "nsFisici": 148413402600,
+              "nodiPerTurno": 258290.31462925853,
+              "frequenza": 0.35700232516544445
+            }
+          },
+          "cambi": 105,
+          "creditoFinale": 7691956,
+          "piccoCredito": 522755,
+          "estensioni": 0,
+          "risparmi": 30,
+          "nodiPerTurno": 260768.22536218923
+        },
+        "avversario": {
+          "turni": 5587,
+          "nodi": 1424438984,
+          "riusi": 0,
+          "ricerche": 5587,
+          "nodiFisici": 1424438984,
+          "nsFisici": 1403179205400,
+          "modalita": {
+            "A": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "C": {
+              "turni": 0,
+              "nodi": 0,
+              "riusi": 0,
+              "ricerche": 0,
+              "nodiFisici": 0,
+              "nsFisici": 0,
+              "frequenza": 0
+            },
+            "S": {
+              "turni": 5587,
+              "nodi": 1424438984,
+              "riusi": 0,
+              "ricerche": 5587,
+              "nodiFisici": 1424438984,
+              "nsFisici": 1403179205400,
+              "nodiPerTurno": 254955.9663504564,
+              "frequenza": 1
+            }
+          },
+          "cambi": 0,
+          "creditoFinale": 40159544,
+          "piccoCredito": 1833624,
+          "estensioni": 0,
+          "risparmi": 154,
+          "nodiPerTurno": 254955.9663504564
+        }
+      }
+    },
+    "costi": {
+      "partite": 384,
+      "ms": 865168,
+      "turni": 45811,
+      "nodi": 11859954319,
+      "riusi": 8731,
+      "ricerche": 37080,
+      "nodiFisici": 9582525598,
+      "nsFisici": 9497834400600,
+      "nodiPerTurno": 258888.7891336142,
+      "anomalie": 0
+    },
+    "E": {
+      "turni": 22901,
+      "nodi": 5971776888,
+      "riusi": 8731,
+      "ricerche": 14170,
+      "nodiFisici": 3694348167,
+      "nsFisici": 3560405029200,
+      "modalita": {
+        "A": {
+          "turni": 0,
+          "nodi": 0,
+          "riusi": 0,
+          "ricerche": 0,
+          "nodiFisici": 0,
+          "nsFisici": 0,
+          "frequenza": 0
+        },
+        "C": {
+          "turni": 14775,
+          "nodi": 3872919155,
+          "riusi": 4131,
+          "ricerche": 10644,
+          "nodiFisici": 2790002291,
+          "nsFisici": 2584915667200,
+          "nodiPerTurno": 262126.50795262266,
+          "frequenza": 0.6451683332605563
+        },
+        "S": {
+          "turni": 8126,
+          "nodi": 2098857733,
+          "riusi": 4600,
+          "ricerche": 3526,
+          "nodiFisici": 904345876,
+          "nsFisici": 975489362000,
+          "nodiPerTurno": 258289.16231848387,
+          "frequenza": 0.3548316667394437
+        }
+      },
+      "cambi": 428,
+      "creditoFinale": 31582856,
+      "piccoCredito": 1048064,
+      "estensioni": 0,
+      "risparmi": 122,
+      "nodiPerTurno": 260764.89620540588
+    },
+    "modalita": [
+      "C",
+      "S"
+    ],
+    "anomalie": 0,
+    "candidato": false,
+    "verdetto": "E non candidato, si conserva C-PVS"
+  },
+  "totale": {
+    "partite": 1536,
+    "turni": 180195,
+    "nodi": 46689021632,
+    "riusi": 51241,
+    "ricerche": 128954,
+    "nodiFisici": 33267851471,
+    "nsFisici": 32883155644100,
+    "nodiPerTurno": 259102.7588556841
+  }
+}

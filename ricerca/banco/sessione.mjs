@@ -15,7 +15,7 @@ function command(line) {
 
 // Una sessione conserva un solo processo. Una ricerca comprende la barriera
 // iniziale, il tratto misurato e una seconda barriera per le risposte tardive.
-export async function open(exe, { timeoutMs = 10000, closeMs = 2000, args = [] } = {}) {
+export async function open(exe, { timeoutMs = 10000, closeMs = 2000, args = [], onSend } = {}) {
   duration(timeoutMs)
   duration(closeMs)
   const child = spawn(exe, args, { windowsHide: true })
@@ -73,6 +73,7 @@ export async function open(exe, { timeoutMs = 10000, closeMs = 2000, args = [] }
     assert(!pending && !closing, 'Sessione UCI occupata o chiusa')
     duration(limit)
     if (stopAfterMs != null) assert(duration(stopAfterMs) < limit)
+    onSend?.(sent)
     const payload = sent + '\n'
     return new Promise((resolve, reject) => {
       const timer = setTimeout(() => fail(new Error('Timeout UCI ' + sent)), limit)
