@@ -1,0 +1,577 @@
+{
+  "tolleranze": {
+    "nodiPercento": 5,
+    "arrestiPP": 5,
+    "ordinariePP": 5,
+    "estensioniPP": 5
+  },
+  "comparabile": true,
+  "repliche": {
+    "A-B1": {
+      "A": {
+        "turni": 16463,
+        "utili": 14827,
+        "senzaPunto": 1636,
+        "arresti": 10057,
+        "ordinarie": 435,
+        "estensioni": 4335,
+        "nodi": 4183687661,
+        "partiteConcluse": 288,
+        "creditoResiduo": 131989011,
+        "frequenze": {
+          "arresti": 67.82896067984083,
+          "ordinarie": 2.9338369191340123,
+          "estensioni": 29.237202401025158
+        },
+        "nodiPerTurno": 254126.68778472938,
+        "senzaPuntoPercento": 9.937435461337545,
+        "creditoMedioResiduo": 458295.1770833333
+      },
+      "B": {
+        "turni": 16456,
+        "utili": 14826,
+        "senzaPunto": 1630,
+        "arresti": 9932,
+        "ordinarie": 397,
+        "estensioni": 4497,
+        "nodi": 4176216701,
+        "partiteConcluse": 288,
+        "creditoResiduo": 137624963,
+        "frequenze": {
+          "arresti": 66.99042223121543,
+          "ordinarie": 2.6777283151220828,
+          "estensioni": 30.331849453662485
+        },
+        "nodiPerTurno": 253780.79126154594,
+        "senzaPuntoPercento": 9.905201750121536,
+        "creditoMedioResiduo": 477864.4548611111
+      },
+      "scarti": {
+        "nodiPercento": -0.13611184492219144,
+        "arrestiPP": -0.8385384486253986,
+        "ordinariePP": -0.2561086040119295,
+        "estensioniPP": 1.094647052637328
+      },
+      "entroTolleranza": {
+        "nodiPercento": true,
+        "arrestiPP": true,
+        "ordinariePP": true,
+        "estensioniPP": true
+      },
+      "altriScarti": {
+        "senzaPuntoPP": -0.03223371121600849,
+        "creditoMedioResiduo": 19569.27777777781
+      },
+      "comparabile": true,
+      "fasce": {
+        "0": {
+          "A": {
+            "turni": 4168,
+            "utili": 3652,
+            "senzaPunto": 516,
+            "arresti": 3637,
+            "ordinarie": 15,
+            "estensioni": 0,
+            "nodi": 608028377,
+            "partiteConcluse": 73,
+            "creditoResiduo": 19118545,
+            "frequenze": {
+              "arresti": 99.58926615553122,
+              "ordinarie": 0.41073384446878425,
+              "estensioni": 0
+            },
+            "nodiPerTurno": 145880.1288387716,
+            "senzaPuntoPercento": 12.380038387715931,
+            "creditoMedioResiduo": 261897.87671232875
+          },
+          "B": {
+            "turni": 4167,
+            "utili": 3688,
+            "senzaPunto": 479,
+            "arresti": 3677,
+            "ordinarie": 11,
+            "estensioni": 0,
+            "nodi": 609952553,
+            "partiteConcluse": 59,
+            "creditoResiduo": 17312014,
+            "frequenze": {
+              "arresti": 99.70173535791757,
+              "ordinarie": 0.2982646420824295,
+              "estensioni": 0
+            },
+            "nodiPerTurno": 146376.90256779458,
+            "senzaPuntoPercento": 11.495080393568514,
+            "creditoMedioResiduo": 293423.9661016949
+          },
+          "scarti": {
+            "nodiPercento": 0.34053557052449784,
+            "arrestiPP": 0.11246920238635473,
+            "ordinariePP": -0.11246920238635473,
+            "estensioniPP": 0
+          },
+          "entroTolleranza": {
+            "nodiPercento": true,
+            "arrestiPP": true,
+            "ordinariePP": true,
+            "estensioniPP": true
+          },
+          "altriScarti": {
+            "senzaPuntoPP": -0.8849579941474168,
+            "creditoMedioResiduo": 31526.089389366156
+          }
+        },
+        "1": {
+          "A": {
+            "turni": 6616,
+            "utili": 5983,
+            "senzaPunto": 633,
+            "arresti": 4053,
+            "ordinarie": 152,
+            "estensioni": 1778,
+            "nodi": 1694311262,
+            "partiteConcluse": 124,
+            "creditoResiduo": 49585989,
+            "frequenze": {
+              "arresti": 67.74193548387096,
+              "ordinarie": 2.5405315059334783,
+              "estensioni": 29.717533010195552
+            },
+            "nodiPerTurno": 256092.996070133,
+            "senzaPuntoPercento": 9.567714631197099,
+            "creditoMedioResiduo": 399887.0080645161
+          },
+          "B": {
+            "turni": 7055,
+            "utili": 6343,
+            "senzaPunto": 712,
+            "arresti": 4352,
+            "ordinarie": 158,
+            "estensioni": 1833,
+            "nodi": 1750431665,
+            "partiteConcluse": 119,
+            "creditoResiduo": 49771316,
+            "frequenze": {
+              "arresti": 68.61106731830364,
+              "ordinarie": 2.4909348888538547,
+              "estensioni": 28.897997792842503
+            },
+            "nodiPerTurno": 248112.21332388377,
+            "senzaPuntoPercento": 10.092133238837704,
+            "creditoMedioResiduo": 418246.35294117645
+          },
+          "scarti": {
+            "nodiPercento": -3.1163611925035397,
+            "arrestiPP": 0.869131834432674,
+            "ordinariePP": -0.049596617079623546,
+            "estensioniPP": -0.8195352173530506
+          },
+          "entroTolleranza": {
+            "nodiPercento": true,
+            "arrestiPP": true,
+            "ordinariePP": true,
+            "estensioniPP": true
+          },
+          "altriScarti": {
+            "senzaPuntoPP": 0.5244186076406052,
+            "creditoMedioResiduo": 18359.344876660325
+          }
+        },
+        "2": {
+          "A": {
+            "turni": 4160,
+            "utili": 3801,
+            "senzaPunto": 359,
+            "arresti": 1835,
+            "ordinarie": 186,
+            "estensioni": 1780,
+            "nodi": 1341619873,
+            "partiteConcluse": 60,
+            "creditoResiduo": 33667088,
+            "frequenze": {
+              "arresti": 48.27676927124441,
+              "ordinarie": 4.89344909234412,
+              "estensioni": 46.82978163641147
+            },
+            "nodiPerTurno": 322504.77716346155,
+            "senzaPuntoPercento": 8.629807692307692,
+            "creditoMedioResiduo": 561118.1333333333
+          },
+          "B": {
+            "turni": 4108,
+            "utili": 3753,
+            "senzaPunto": 355,
+            "arresti": 1603,
+            "ordinarie": 160,
+            "estensioni": 1990,
+            "nodi": 1385670313,
+            "partiteConcluse": 76,
+            "creditoResiduo": 42249945,
+            "frequenze": {
+              "arresti": 42.7124966693312,
+              "ordinarie": 4.263256061817213,
+              "estensioni": 53.02424726885159
+            },
+            "nodiPerTurno": 337310.202775073,
+            "senzaPuntoPercento": 8.641674780915288,
+            "creditoMedioResiduo": 555920.3289473684
+          },
+          "scarti": {
+            "nodiPercento": 4.590761644472435,
+            "arrestiPP": -5.564272601913208,
+            "ordinariePP": -0.6301930305269071,
+            "estensioniPP": 6.194465632440115
+          },
+          "entroTolleranza": {
+            "nodiPercento": true,
+            "arrestiPP": false,
+            "ordinariePP": true,
+            "estensioniPP": false
+          },
+          "altriScarti": {
+            "senzaPuntoPP": 0.011867088607596443,
+            "creditoMedioResiduo": -5197.804385964875
+          }
+        },
+        "3+": {
+          "A": {
+            "turni": 1519,
+            "utili": 1391,
+            "senzaPunto": 128,
+            "arresti": 532,
+            "ordinarie": 82,
+            "estensioni": 777,
+            "nodi": 539728149,
+            "partiteConcluse": 31,
+            "creditoResiduo": 29617389,
+            "frequenze": {
+              "arresti": 38.24586628324946,
+              "ordinarie": 5.895039539899353,
+              "estensioni": 55.85909417685119
+            },
+            "nodiPerTurno": 355318.0704410797,
+            "senzaPuntoPercento": 8.426596445029626,
+            "creditoMedioResiduo": 955399.6451612903
+          },
+          "B": {
+            "turni": 1126,
+            "utili": 1042,
+            "senzaPunto": 84,
+            "arresti": 300,
+            "ordinarie": 68,
+            "estensioni": 674,
+            "nodi": 430162170,
+            "partiteConcluse": 34,
+            "creditoResiduo": 28291688,
+            "frequenze": {
+              "arresti": 28.790786948176585,
+              "ordinarie": 6.525911708253359,
+              "estensioni": 64.68330134357005
+            },
+            "nodiPerTurno": 382026.7939609236,
+            "senzaPuntoPercento": 7.460035523978686,
+            "creditoMedioResiduo": 832108.4705882353
+          },
+          "scarti": {
+            "nodiPercento": 7.516849195620328,
+            "arrestiPP": -9.455079335072877,
+            "ordinariePP": 0.630872168354006,
+            "estensioniPP": 8.824207166718871
+          },
+          "entroTolleranza": {
+            "nodiPercento": false,
+            "arrestiPP": false,
+            "ordinariePP": true,
+            "estensioniPP": false
+          },
+          "altriScarti": {
+            "senzaPuntoPP": -0.9665609210509398,
+            "creditoMedioResiduo": -123291.174573055
+          }
+        }
+      }
+    },
+    "A-B2": {
+      "A": {
+        "turni": 15906,
+        "utili": 14310,
+        "senzaPunto": 1596,
+        "arresti": 9718,
+        "ordinarie": 411,
+        "estensioni": 4181,
+        "nodi": 4037379006,
+        "partiteConcluse": 288,
+        "creditoResiduo": 132283458,
+        "frequenze": {
+          "arresti": 67.91055206149545,
+          "ordinarie": 2.8721174004192873,
+          "estensioni": 29.217330538085257
+        },
+        "nodiPerTurno": 253827.42399094682,
+        "senzaPuntoPercento": 10.03394945303659,
+        "creditoMedioResiduo": 459317.5625
+      },
+      "B": {
+        "turni": 15892,
+        "utili": 14335,
+        "senzaPunto": 1557,
+        "arresti": 9582,
+        "ordinarie": 396,
+        "estensioni": 4357,
+        "nodi": 4033200989,
+        "partiteConcluse": 288,
+        "creditoResiduo": 132791459,
+        "frequenze": {
+          "arresti": 66.84339030345309,
+          "ordinarie": 2.762469480292989,
+          "estensioni": 30.394140216253923
+        },
+        "nodiPerTurno": 253788.13170148502,
+        "senzaPuntoPercento": 9.797382330732445,
+        "creditoMedioResiduo": 461081.4548611111
+      },
+      "scarti": {
+        "nodiPercento": -0.015479922872002215,
+        "arrestiPP": -1.067161758042371,
+        "ordinariePP": -0.10964792012629802,
+        "estensioniPP": 1.176809678168669
+      },
+      "entroTolleranza": {
+        "nodiPercento": true,
+        "arrestiPP": true,
+        "ordinariePP": true,
+        "estensioniPP": true
+      },
+      "altriScarti": {
+        "senzaPuntoPP": -0.23656712230414456,
+        "creditoMedioResiduo": 1763.892361111124
+      },
+      "comparabile": true,
+      "fasce": {
+        "0": {
+          "A": {
+            "turni": 4106,
+            "utili": 3612,
+            "senzaPunto": 494,
+            "arresti": 3600,
+            "ordinarie": 12,
+            "estensioni": 0,
+            "nodi": 594206880,
+            "partiteConcluse": 67,
+            "creditoResiduo": 18344040,
+            "frequenze": {
+              "arresti": 99.66777408637874,
+              "ordinarie": 0.33222591362126247,
+              "estensioni": 0
+            },
+            "nodiPerTurno": 144716.72674135413,
+            "senzaPuntoPercento": 12.031173891865562,
+            "creditoMedioResiduo": 273791.6417910448
+          },
+          "B": {
+            "turni": 3916,
+            "utili": 3462,
+            "senzaPunto": 454,
+            "arresti": 3456,
+            "ordinarie": 6,
+            "estensioni": 0,
+            "nodi": 570865558,
+            "partiteConcluse": 62,
+            "creditoResiduo": 16586564,
+            "frequenze": {
+              "arresti": 99.8266897746967,
+              "ordinarie": 0.1733102253032929,
+              "estensioni": 0
+            },
+            "nodiPerTurno": 145777.72165474974,
+            "senzaPuntoPercento": 11.593462717058223,
+            "creditoMedioResiduo": 267525.22580645164
+          },
+          "scarti": {
+            "nodiPercento": 0.7331529238440408,
+            "arrestiPP": 0.15891568831796957,
+            "ordinariePP": -0.15891568831796957,
+            "estensioniPP": 0
+          },
+          "entroTolleranza": {
+            "nodiPercento": true,
+            "arrestiPP": true,
+            "ordinariePP": true,
+            "estensioniPP": true
+          },
+          "altriScarti": {
+            "senzaPuntoPP": -0.43771117480733857,
+            "creditoMedioResiduo": -6266.415984593157
+          }
+        },
+        "1": {
+          "A": {
+            "turni": 6390,
+            "utili": 5747,
+            "senzaPunto": 643,
+            "arresti": 3859,
+            "ordinarie": 144,
+            "estensioni": 1744,
+            "nodi": 1647530467,
+            "partiteConcluse": 132,
+            "creditoResiduo": 54492489,
+            "frequenze": {
+              "arresti": 67.14807725769967,
+              "ordinarie": 2.505655124412737,
+              "estensioni": 30.346267617887595
+            },
+            "nodiPerTurno": 257829.49405320812,
+            "senzaPuntoPercento": 10.062597809076681,
+            "creditoMedioResiduo": 412821.88636363635
+          },
+          "B": {
+            "turni": 6661,
+            "utili": 6059,
+            "senzaPunto": 602,
+            "arresti": 4228,
+            "ordinarie": 131,
+            "estensioni": 1700,
+            "nodi": 1627022079,
+            "partiteConcluse": 110,
+            "creditoResiduo": 45809926,
+            "frequenze": {
+              "arresti": 69.78049183033504,
+              "ordinarie": 2.1620729493315727,
+              "estensioni": 28.05743522033339
+            },
+            "nodiPerTurno": 244260.93364359706,
+            "senzaPuntoPercento": 9.037682029725266,
+            "creditoMedioResiduo": 416453.87272727274
+          },
+          "scarti": {
+            "nodiPercento": -5.262609873023659,
+            "arrestiPP": 2.6324145726353696,
+            "ordinariePP": -0.34358217508116423,
+            "estensioniPP": -2.2888323975542053
+          },
+          "entroTolleranza": {
+            "nodiPercento": false,
+            "arrestiPP": true,
+            "ordinariePP": true,
+            "estensioniPP": true
+          },
+          "altriScarti": {
+            "senzaPuntoPP": -1.0249157793514154,
+            "creditoMedioResiduo": 3631.986363636388
+          }
+        },
+        "2": {
+          "A": {
+            "turni": 3972,
+            "utili": 3636,
+            "senzaPunto": 336,
+            "arresti": 1741,
+            "ordinarie": 187,
+            "estensioni": 1708,
+            "nodi": 1287873457,
+            "partiteConcluse": 68,
+            "creditoResiduo": 35892396,
+            "frequenze": {
+              "arresti": 47.88228822882288,
+              "ordinarie": 5.143014301430143,
+              "estensioni": 46.97469746974698
+            },
+            "nodiPerTurno": 324238.03046324267,
+            "senzaPuntoPercento": 8.459214501510575,
+            "creditoMedioResiduo": 527829.3529411765
+          },
+          "B": {
+            "turni": 4195,
+            "utili": 3805,
+            "senzaPunto": 390,
+            "arresti": 1631,
+            "ordinarie": 187,
+            "estensioni": 1987,
+            "nodi": 1400958687,
+            "partiteConcluse": 91,
+            "creditoResiduo": 48095161,
+            "frequenze": {
+              "arresti": 42.864651773981606,
+              "ordinarie": 4.914586070959264,
+              "estensioni": 52.220762155059134
+            },
+            "nodiPerTurno": 333959.16257449344,
+            "senzaPuntoPercento": 9.29678188319428,
+            "creditoMedioResiduo": 528518.2527472527
+          },
+          "scarti": {
+            "nodiPercento": 2.998146792762727,
+            "arrestiPP": -5.017636454841279,
+            "ordinariePP": -0.2284282304708789,
+            "estensioniPP": 5.246064685312158
+          },
+          "entroTolleranza": {
+            "nodiPercento": true,
+            "arrestiPP": false,
+            "ordinariePP": true,
+            "estensioniPP": false
+          },
+          "altriScarti": {
+            "senzaPuntoPP": 0.837567381683705,
+            "creditoMedioResiduo": 688.8998060761951
+          }
+        },
+        "3+": {
+          "A": {
+            "turni": 1438,
+            "utili": 1315,
+            "senzaPunto": 123,
+            "arresti": 518,
+            "ordinarie": 68,
+            "estensioni": 729,
+            "nodi": 507768202,
+            "partiteConcluse": 21,
+            "creditoResiduo": 23554533,
+            "frequenze": {
+              "arresti": 39.39163498098859,
+              "ordinarie": 5.171102661596958,
+              "estensioni": 55.43726235741445
+            },
+            "nodiPerTurno": 353107.23365785816,
+            "senzaPuntoPercento": 8.55354659248957,
+            "creditoMedioResiduo": 1121644.4285714286
+          },
+          "B": {
+            "turni": 1120,
+            "utili": 1009,
+            "senzaPunto": 111,
+            "arresti": 267,
+            "ordinarie": 72,
+            "estensioni": 670,
+            "nodi": 434354665,
+            "partiteConcluse": 25,
+            "creditoResiduo": 22299808,
+            "frequenze": {
+              "arresti": 26.461843409316156,
+              "ordinarie": 7.135777998017839,
+              "estensioni": 66.40237859266601
+            },
+            "nodiPerTurno": 387816.6651785714,
+            "senzaPuntoPercento": 9.910714285714286,
+            "creditoMedioResiduo": 891992.32
+          },
+          "scarti": {
+            "nodiPercento": 9.829714095957847,
+            "arrestiPP": -12.929791571672439,
+            "ordinariePP": 1.9646753364208813,
+            "estensioniPP": 10.965116235251557
+          },
+          "entroTolleranza": {
+            "nodiPercento": false,
+            "arrestiPP": false,
+            "ordinariePP": true,
+            "estensioniPP": false
+          },
+          "altriScarti": {
+            "senzaPuntoPP": 1.3571676932247172,
+            "creditoMedioResiduo": -229652.1085714287
+          }
+        }
+      }
+    }
+  }
+}
