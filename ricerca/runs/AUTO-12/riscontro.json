@@ -1,0 +1,175 @@
+{
+  "conforme": true,
+  "piano": "37dabf8862a8e53289149c9859860acc0509254daed1d4ad660edc9a7cbc9634",
+  "sha256Verdetto": "6b2f4db86872b97d607a04e165dd4e2d2d1887931fc9dd6162858a6de10959cd",
+  "partite": 1440,
+  "spesa": {
+    "turni": 156633,
+    "nodi": 39982915427,
+    "nodiFisici": 27595668399,
+    "nsFisici": 29302593594200,
+    "riusi": 49427,
+    "ricerche": 107206,
+    "nodiPerTurno": 255264.95327932172
+  },
+  "sorteggi": {
+    "B1": 10377,
+    "B2": 10541
+  },
+  "famiglie": 24,
+  "repliche": 10000,
+  "prove": {
+    "E-A": {
+      "punti": 144.5,
+      "n": 288,
+      "ic": [
+        47.74305555555556,
+        52.77777777777778
+      ]
+    },
+    "E-C": {
+      "punti": 111.5,
+      "n": 192,
+      "ic": [
+        54.166666666666664,
+        61.71875
+      ]
+    },
+    "E-R": {
+      "punti": 104.5,
+      "n": 192,
+      "ic": [
+        51.041666666666664,
+        58.072916666666664
+      ]
+    },
+    "R-A": {
+      "punti": 89.5,
+      "n": 192,
+      "ic": [
+        43.229166666666664,
+        49.479166666666664
+      ]
+    },
+    "R-C": {
+      "punti": 103.5,
+      "n": 192,
+      "ic": [
+        50.520833333333336,
+        57.552083333333336
+      ]
+    },
+    "E-B1": {
+      "punti": 103.5,
+      "n": 192,
+      "ic": [
+        48.4375,
+        59.635416666666664
+      ]
+    },
+    "E-B2": {
+      "punti": 100.5,
+      "n": 192,
+      "ic": [
+        48.697916666666664,
+        55.989583333333336
+      ]
+    },
+    "E-A-comuni": {
+      "punti": 95,
+      "n": 192,
+      "ic": [
+        46.875,
+        52.34375
+      ]
+    },
+    "E-B": {
+      "punti": 204,
+      "n": 384,
+      "ic": [
+        49.479166666666664,
+        57.03125
+      ]
+    }
+  },
+  "differenze": {
+    "A": {
+      "n": 192,
+      "pp": 2.8645833333333335,
+      "ic": [
+        -0.2604166666666667,
+        6.770833333333333
+      ],
+      "includePareggio": true,
+      "lettura": "incerto"
+    },
+    "C": {
+      "n": 192,
+      "pp": 4.166666666666667,
+      "ic": [
+        0.2604166666666667,
+        7.8125
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole a E"
+    },
+    "media": {
+      "n": 384,
+      "pp": 3.515625,
+      "ic": [
+        0.9114583333333334,
+        6.380208333333333
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole a E"
+    }
+  },
+  "appaiate": {
+    "n": 384,
+    "sequenzeIdentiche": 171,
+    "esitiUguali": 313,
+    "miglioriE": 43,
+    "peggioriE": 28,
+    "puntiE": 206.5,
+    "puntiR": 193,
+    "prime": {
+      "azione": 370,
+      "saldoDopo": 370,
+      "saldoPrima": 321,
+      "mossa": 213
+    },
+    "creditoUguale": {
+      "turni": 4763,
+      "azioniDiverse": 370,
+      "mosseDiverse": 46
+    },
+    "creditoDiverso": {
+      "turni": 8082,
+      "azioniDiverse": 1533,
+      "mosseDiverse": 167
+    },
+    "pp": 3.515625
+  },
+  "controlli": {
+    "B1": {
+      "comparabile": true,
+      "scarti": {
+        "nodiPercento": -0.5197636943762528,
+        "arrestiPP": -1.0819224097015274,
+        "ordinariePP": 0.16378617515338556,
+        "estensioniPP": 0.918136234548142
+      }
+    },
+    "B2": {
+      "comparabile": true,
+      "scarti": {
+        "nodiPercento": -0.29918874825938085,
+        "arrestiPP": -1.2315535081142457,
+        "ordinariePP": 0.4515850744520923,
+        "estensioniPP": 0.7799684336621534
+      }
+    }
+  },
+  "candidatoE": false,
+  "segnalaR": false
+}

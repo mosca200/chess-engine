@@ -1,5 +1,20 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-12 · Validatore indipendente di E22 e R32
+
+[Rapporto](runs/AUTO-12/RAPPORTO.md) · [Verdetto](runs/AUTO-12/verdetto.json) · [Guida e test](runs/AUTO-12/PIANO.md) · [Importatore](runs/AUTO-12/IMPORTAZIONE.md) · [Aperture](runs/AUTO-12/APERTURE.md) · [Criteri](runs/AUTO-12/MISURE.md) · [Famiglie e credito](runs/AUTO-12/DETTAGLIO.md) · [Verifiche](runs/AUTO-12/VERIFICHE.md) · [Codice](auto12)
+
+**Si mantengono A e C.** Su 144 radici esterne allo studio E22 totalizza 144,5/288 contro A. L’intervallo al 95% comprende il 50%, come quello della media contro i due controlli. R32 perde contro A. Sulle 96 radici comuni il vantaggio osservato per R32 in selezione si inverte nei punteggi. E22 ottiene il 54,43% nello scontro diretto. Il risultato riguarda i due finalisti di AUTO-11.
+
+![Punteggi e differenze fra E22 e R32 con intervalli descrittivi al 95%](runs/AUTO-12/intervalli.svg)
+
+Per ricalcolare la prova senza motori, dalla radice di questo ramo con Node 24 e chess.js del laboratorio, eseguire il primo comando. Il secondo esegue un controllo indipendente con i soli moduli nativi di Node. Per validare un'altra esportazione di sviluppo v1 usare i comandi `prepara` ed `esegui` con il suo manifesto, come indicato nella [guida](runs/AUTO-12/PIANO.md#comandi-dalla-radice-del-progetto).
+
+```powershell
+node ricerca/auto12/avvia.mjs verifica ricerca/runs/AUTO-11/finalisti.json
+node ricerca/runs/AUTO-12/riscontro.mjs
+```
+
 ## AUTO-11 · Evoluzione autonoma dell’allocatore
 
 [Rapporto](runs/AUTO-11/RAPPORTO.md) · [Finalisti](runs/AUTO-11/finalisti.json) · [Uso e interfaccia](runs/AUTO-11/INTERFACCIA.md) · [Piano e test](runs/AUTO-11/PIANO.md) · [Mutazioni](runs/AUTO-11/POLITICHE.md) · [Aperture](runs/AUTO-11/APERTURE.md) · [Selezione](runs/AUTO-11/SELEZIONE.md) · [Classifiche](runs/AUTO-11/DETTAGLIO.md) · [Archivio](runs/AUTO-11/VERIFICHE.md) · [Codice](auto11)

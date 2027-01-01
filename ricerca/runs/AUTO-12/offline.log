@@ -1,0 +1,20 @@
+Commit 5213b0ea497fa9ec3dec242b589c802ebe8d55a5
+Node v24.19.0
+Copia pulita senza ricerca/build, chess.js dal progetto
+node ricerca/auto12/avvia.mjs verifica
+Importazione, classifiche e collaudo G3
+Collaudo G3 {"n":64,"sequenzeIdentiche":34,"esitiUguali":50,"miglioriE":5,"peggioriE":9,"puntiE":37,"puntiR":40,"prime":{"azione":60,"saldoDopo":60,"saldoPrima":52,"mossa":30},"creditoUguale":{"turni":751,"azioniDiverse":60,"mosseDiverse":8},"creditoDiverso":{"turni":1592,"azioniDiverse":287,"mosseDiverse":22},"pp":-4.6875}
+Controlli B e parità C++20
+Input verificati 5330 [
+  [ 5298, 32, 0 ],
+  [ 3480, 202, 1648 ],
+  [ 2057, 375, 2898 ],
+  [ 1223, 426, 3681 ]
+]
+Esclusioni e calendario
+Radici e riserve 144 144
+Torneo
+Verifica flussi e costi
+Confronti e decisione
+Ricalcolo offline conforme 6b2f4db86872b97d607a04e165dd4e2d2d1887931fc9dd6162858a6de10959cd Si mantengono A e C. R non supera i criteri di conferma.
+Al termine copia pulita, tempo in ms 585185

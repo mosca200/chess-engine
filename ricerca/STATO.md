@@ -1,3 +1,11 @@
+# AUTO-12 · Verifica indipendente dei due finalisti
+
+**1 gennaio 2027. Prova completa. Si mantengono A e C.** [Rapporto](runs/AUTO-12/RAPPORTO.md) · [Verdetto](runs/AUTO-12/verdetto.json) · [Grafico](runs/AUTO-12/intervalli.svg) · [Guida](runs/AUTO-12/PIANO.md) · [Archivio](runs/AUTO-12/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-12` parte dalla [revisione 2](https://github.com/mosca200/chess-engine/commit/93c5c2e6ae709196a3c4cbfad88f2a87af3c7c45) e integra la [consegna AUTO-11](https://github.com/mosca200/chess-engine/commit/b8f12f717d9be85e3a1c4cdd3f516607a12e1a44). [Software](https://github.com/mosca200/chess-engine/commit/24458d797c20f07972b04a23cdb9640f4970fbd4), [piano](https://github.com/mosca200/chess-engine/commit/38915a263e0411a022530e20c1b9126ef7d27bf7) e [dati di gara](https://github.com/mosca200/chess-engine/commit/0a2f767a67616bf5b0058f0170f7ff3c16de7bc3) fissati prima della prima partita.
+- E22 ottiene il 50,17% contro A e il 53,13% nella media contro B. Entrambi gli intervalli includono il 50%. R32 raggiunge il 46,61% contro A e il 53,91% contro C. Nessun finalista supera tutti i criteri del proprio ramo. Le differenze appaiate medie (+3,52 punti percentuali per E22) e lo scontro diretto (54,43% per E22) concordano.
+- [1.440 partite](runs/AUTO-12/partite.pgn.gz), 12 flussi, 156.633 turni, nessuna anomalia. [2.788,741 secondi](runs/AUTO-12/tempi.json) su 7.200. [32 test](runs/AUTO-12/test.log), [ricalcolo offline](runs/AUTO-12/offline.log) e [riscontro indipendente](runs/AUTO-12/riscontro.json).
+
 # AUTO-11 · Sviluppo dell’allocatore evolutivo
 
 **1 gennaio 2027. Ciclo completato.** [Rapporto](runs/AUTO-11/RAPPORTO.md) · [Modelli e genealogie](runs/AUTO-11/finalisti.json) · [Interfaccia](runs/AUTO-11/INTERFACCIA.md) · [Ricalcolo](runs/AUTO-11/VERIFICHE.md)
