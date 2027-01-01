@@ -1,0 +1,40 @@
+✔ salvataggio con rename transitoriamente negato, una sola risposta (64.4178ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1524.7624ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (25.0414ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (3889.4564ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (66.6449ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (26.0863ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (17.0401ms)
+✔ Sei giri per 24 famiglie, riserve e scarto di ogni apertura contaminata (6435.7264ms)
+✔ Un gruppo incompleto blocca il calendario senza consumare famiglie inedite (1778.1823ms)
+✔ Il seme 22061 permuta le linee in ordine di accettazione e poi i sei giri (2560.5177ms)
+✔ Tutte le partite di AUTO-10, i prefissi e le riserve entrano nelle esclusioni (7081.4138ms)
+✔ AUTO-11 protegge titolari, riserve, prefissi e continuazioni di tutte e tre le generazioni (4447.2908ms)
+✔ la prima scelta diversa può precedere la prima mossa diversa (9.6844ms)
+✔ parità con la tabella completa di AUTO-10 applicando il costruttore ad A (300.9117ms)
+✔ 192 E-A comuni già presenti nelle 288, quattro blocchi, flussi indipendenti dall’ordine (84.9189ms)
+✔ salvataggio transitorio, trasferimento della pausa, saldi e ripresa B senza duplicati (275.1806ms)
+✔ due avversari simultanei, riuso di B solo dopo il salvataggio della fonte (12.4207ms)
+✔ un salvataggio sincronizzato ma senza rinomina prolunga il prefisso una sola volta (917.4767ms)
+✔ parità C++20 e sette processi UCI, inclusa la stessa azione da modelli diversi (8620.8197ms)
+✔ interruzione, ripresa e rigioco conservano estrazioni, PGN, esito e fonti uniche (67.6875ms)
+✔ le 192 E–A comuni sono già nelle 288 della primaria, colori e famiglie appaiati (173.7277ms)
+✔ le 48 radici extra cambiano la primaria senza alterare i confronti sulle 96 comuni (282.1014ms)
+✔ 10.000 estrazioni comuni preservano compensazioni per avversario, colore e replica (332.2622ms)
+✔ intervalli alla parità, requisiti distinti di E e R, due repliche obbligatorie (1409.6026ms)
+✔ modelli coincidenti, nessun incontro doppio, vantaggio indeterminato (263.068ms)
+✔ azioni sui punti utili e saldo prima del turno in ogni fascia (314.9576ms)
+✔ scarti esatti ai due estremi inclusi con denominatori diversi (0.3889ms)
+✔ una replica sbilanciata sospende l’attribuzione e lascia separato R (373.9399ms)
+✔ nessun verdetto per partita mancante, confronto duplicato, saldo negativo o traccia errata (27.0498ms)
+✔ Nuovo manifesto v1, classifiche e genealogie distinte dal percorso di selezione (230.1114ms)
+✔ Un solo modello e una sola serie G3 quando i due vincitori coincidono (174.8766ms)
+✔ Rifiuto di esportazioni incomplete e di alterazioni nei documenti, nei modelli e nei lotti (519.2748ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 22497.3144

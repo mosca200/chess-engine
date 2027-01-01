@@ -1,0 +1,62 @@
+{
+  "attese": {
+    "sha256": "92f83c400dc7ae79a8689b0f5443c6a0ce9fe7b98ddc2e15856ae5f2b413b71f",
+    "genealogie": {
+      "E": [
+        "A",
+        "G13",
+        "E22"
+      ],
+      "R": [
+        "A",
+        "R32"
+      ]
+    },
+    "coppieG3": [
+      64,
+      34,
+      50,
+      5,
+      9
+    ],
+    "puntiG3": [
+      17,
+      20,
+      20,
+      20
+    ]
+  },
+  "semi": {
+    "aperture": 22061,
+    "B1": 22011,
+    "B2": 22012,
+    "ricampionamento": 22081
+  },
+  "partite": {
+    "E-A": 288,
+    "E-C": 192,
+    "E-R": 192,
+    "R-A": 192,
+    "R-C": 192,
+    "E-B1": 192,
+    "E-B2": 192
+  },
+  "radici": 144,
+  "comuni": 96,
+  "famiglie": 24,
+  "repliche": 10000,
+  "livello": 0.95,
+  "primaria": "E-A",
+  "quota": 262144,
+  "simultanee": 12,
+  "limiteMs": 7200000,
+  "thread": 1,
+  "ttMiB": 120,
+  "ponder": false,
+  "criteri": {
+    "E": "Prova completa e regolare, entrambe le repliche comparabili, limiti inferiori sopra 50% contro A, C, R e nella media contro B, punteggi sopra 50% contro B1 e B2.",
+    "R": "Prova completa e regolare, limiti inferiori sopra 50% contro A e C. Solo segnalazione.",
+    "comparabilita": "In ciascuna replica scarto assoluto aggregato di nodi/turno entro 5% rispetto a E, scarto assoluto di ogni frequenza sui punti utili entro 5 pp.",
+    "coincidenti": "Nessun E-R, riuso degli E-A comuni e di E-C. Vantaggio evolutivo indeterminato."
+  }
+}
