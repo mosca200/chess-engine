@@ -1,0 +1,42 @@
+{
+  "schema": "andrea.auto13.rete",
+  "versione": 1,
+  "dimensioni": [
+    782,
+    32,
+    3
+  ],
+  "classi": [
+    "W",
+    "D",
+    "L"
+  ],
+  "attivazione": "ReLU",
+  "perdita": "entropia incrociata in nat",
+  "peso": "inverso delle righe di partita, media unitaria per fonte",
+  "ottimizzatore": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "decadimento": 0.01,
+  "lotto": 4096,
+  "lr": 0.003,
+  "epoche": 6,
+  "selezione": "prima epoca a minima perdita di validazione",
+  "semi": {
+    "N0": 23011,
+    "L": 23012,
+    "ordine": 23031,
+    "umani": 23051,
+    "esperienza": 23052
+  },
+  "passi": 128,
+  "propri": 512,
+  "lrAggiornamento": 0.00035,
+  "fasce": 10,
+  "dispositivo": "cuda:0",
+  "deterministico": true,
+  "tf32": false
+}

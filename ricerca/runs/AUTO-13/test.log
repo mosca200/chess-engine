@@ -1,0 +1,44 @@
+✔ salvataggio con rename transitoriamente negato, una sola risposta (51.6436ms)
+✔ interruzione fra due risposte, recupero del temporaneo e ripresa senza duplicati (1351.6859ms)
+✔ conto cumulato dopo pausa, sviluppo escluso e blocco al limite (23.066ms)
+✔ Due tornei sintetici, calendario, riusi verificati tra semi, nessuna duplicazione (4511.0088ms)
+✔ Un risultato al 50% blocca la candidatura, anche con una replica vincente (76.3912ms)
+✔ Il minimo è ricalcolato in ciascuna estrazione delle stesse famiglie (27.683ms)
+✔ Limite di due ore cumulato, esclusione delle pause e nessun riavvio (16.55ms)
+✔ calendario a sei giri con colori invertiti e coincidenza gestita senza punti fittizi (22.3661ms)
+✔ interruzione di N0 contro sé stessa, chiusura, PGN e FEN pre-mossa (539.8039ms)
+✔ linea SAN legale prima della mossa, annotazioni scartate, filtri ed esito dal tratto (52.2058ms)
+✔ stessa posizione, nomi, commenti, continuazioni ed esiti differenti danno gli stessi 782 ingressi (138.8666ms)
+✔ tutte le partite ammissibili pesano uno e le orbite sono disgiunte anche per simmetria (1313.6448ms)
+✔ esperienza separata dalle posizioni di prova, EP legale e indipendenza dai contatori (103.7107ms)
+✔ pausa al confine del frammento, ricalcolo identico, rifiuto di registro alterato (250.7868ms)
+✔ 96 partite autonome, N0 gioca entrambi i colori e si contano tutti i turni una volta (12.6026ms)
+✔ punteggi, differenze e candidature da 864 registri, colori invertiti e riusi separati (287.6988ms)
+✔ il ricampionamento comune conserva la dipendenza fra le due serie contro C (323.5195ms)
+✔ un diretto incerto o uno scarto nullo impediscono di attribuire un beneficio (289.8517ms)
+✔ pesi identici, una sola serie fisica, nessun diretto e attribuzione indeterminata (102.0234ms)
+✔ rifiuto di archivi parziali, duplicati, costi e storie incoerenti (264.2035ms)
+✔ Zstandard concatenato, tag e partita divisi fra blocchi, ripresa idempotente (69.3276ms)
+✔ blocco troncato, coda estranea e impronta diversa arrestano la lettura senza sostituzione (14.2333ms)
+✔ consegna in flusso al lettore C++ e bilancio dei byte prima dei filtri (48.2447ms)
+✔ ANDWDL01, parità con il lettore JS, inversione, arrocco e solo en passant legale (141.6537ms)
+✔ nessun ripiego su dati corrotti, formato diverso o modalità incompatibili (428.4829ms)
+✔ UCI PVS, valore esclusivamente WDL, segno negamax e indipendenza dai pesi di C (286.7415ms)
+✔ PVS conserva matto, stallo e patte automatiche anche con probabilità estreme (72.2443ms)
+✔ senza --wdl, percorsi classico, C, residuo AUTO-01 e allocatore AUTO-03 invariati (223.6027ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4899.3418
+test_formula (__main__.TestRete.test_formula) ... ok
+test_metrica (__main__.TestRete.test_metrica) ... ok
+test_ripresa_e_aggiornamento (__main__.TestRete.test_ripresa_e_aggiornamento) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.353s
+
+OK
