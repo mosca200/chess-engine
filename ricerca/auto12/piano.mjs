@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { join, relative } from 'node:path'
 import { cpus, release } from 'node:os'
 import { root, leggi, hash, sha, json, ora } from '../auto01/comune.mjs'
 import { sigilla } from '../auto06/archivio.mjs'
@@ -59,7 +59,7 @@ function fonti(ufficiale) {
     'auto03','auto01','banco','pilota','replica']
   const files=nomi.flatMap(d=>readdirSync(join(root,d),{recursive:true,withFileTypes:true})
     .filter(x=>x.isFile() && /\.(mjs|json)$/.test(x.name))
-    .map(x=>join(x.parentPath,x.name).slice(root.length+1).replaceAll('\\','/')))
+    .map(x=>relative(root,join(x.parentPath,x.name)).replaceAll('\\','/')))
   files.push('../incarichi/AUTO-12.md','runs/P03-01/C.pesi','runs/AUTO-03/sviluppo/confronti.json.gz',
     'runs/AUTO-11/SHA256SUMS','runs/AUTO-11/piano.json','runs/AUTO-11/finalisti.json')
   if(ufficiale) for(const n of ['PIANO.md','MISURE.md','APERTURE.md','IMPORTAZIONE.md','test.log'])
@@ -81,9 +81,9 @@ export function congela(file=standard,dir=out) {
   if(ufficiale) {
     ramo()
     assert.equal(git('status','--porcelain'),'')
-    assert.equal(git('rev-parse','HEAD^'),integrazione)
-    assert.equal(git('rev-parse','HEAD^^1'),mandato)
-    assert.equal(git('rev-parse','HEAD^^2'),storico)
+    assert.equal(git('rev-list','--first-parent','--merges','-1','HEAD'),integrazione)
+    assert.equal(git('rev-parse',integrazione+'^1'),mandato)
+    assert.equal(git('rev-parse',integrazione+'^2'),storico)
   }
   const dati=parametri(file,ufficiale)
   const piano={codice:ufficiale?git('rev-parse','HEAD'):null,utc:ora(),ambiente:ambiente(),
