@@ -1,3 +1,11 @@
+# AUTO-11 · Sviluppo dell’allocatore evolutivo
+
+**1 gennaio 2027. Ciclo completato.** [Rapporto](runs/AUTO-11/RAPPORTO.md) · [Modelli e genealogie](runs/AUTO-11/finalisti.json) · [Interfaccia](runs/AUTO-11/INTERFACCIA.md) · [Ricalcolo](runs/AUTO-11/VERIFICHE.md)
+
+- Il ramo `esperimenti/auto-11` parte dal [mandato db5c8b5](https://github.com/mosca200/chess-engine/commit/db5c8b54ea172ffdc9fd6d28df412a484c81083c) e integra AUTO-10 solo nella copia sperimentale. [Codice e prove](https://github.com/mosca200/chess-engine/commit/1009dbbaef3e162b306b2ec14bc6b2e3afb31465), [semi, criteri, calendario e riserve](https://github.com/mosca200/chess-engine/commit/bfa674ebd75d3668db51abd6bd4529faa0a3739b) congelati prima della campagna.
+- I vincitori sono G13 → E22 → E22 per E e G13 → R22 → R32 per R. Nell’ultima selezione [E22](runs/AUTO-11/modelli/E22.txt) ha ottenuto 37/64 e [R32](runs/AUTO-11/modelli/R32.txt) 40/64, sempre contro A e C. Risultati di sviluppo, senza confronto finale indipendente. C-PVS resta il riferimento.
+- [1.472 partite](runs/AUTO-11/esito.json) in [2.459,669 secondi](runs/AUTO-11/tempi.json) su 7.200 con dodici flussi e nessuna anomalia. [32 test](runs/AUTO-11/test.log), [collaudo separato con ripresa](runs/AUTO-11/minimo.json), [ricalcolo offline](runs/AUTO-11/offline.log) e [controllo autonomo](runs/AUTO-11/riscontro.json).
+
 # AUTO-10 · Segnali di A e controllo a pari credito
 
 **1 gennaio 2027. Il vantaggio dei segnali resta incerto. C-PVS resta il riferimento.** [Rapporto](runs/AUTO-10/RAPPORTO.md) · [Esito](runs/AUTO-10/esito.json) · [Spesa](runs/AUTO-10/confronto.json) · [Archivio e verifiche](runs/AUTO-10/VERIFICHE.md)

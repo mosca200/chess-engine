@@ -1,5 +1,18 @@
 # Ricerca 0.1 · Motore UCI e banco di ricerca
 
+## AUTO-11 · Evoluzione autonoma dell’allocatore
+
+[Rapporto](runs/AUTO-11/RAPPORTO.md) · [Finalisti](runs/AUTO-11/finalisti.json) · [Uso e interfaccia](runs/AUTO-11/INTERFACCIA.md) · [Piano e test](runs/AUTO-11/PIANO.md) · [Mutazioni](runs/AUTO-11/POLITICHE.md) · [Aperture](runs/AUTO-11/APERTURE.md) · [Selezione](runs/AUTO-11/SELEZIONE.md) · [Classifiche](runs/AUTO-11/DETTAGLIO.md) · [Archivio](runs/AUTO-11/VERIFICHE.md) · [Codice](auto11)
+
+Il componente genera, filtra e seleziona modelli ANDREA03. E muta il vincitore precedente e ha confermato [E22](runs/AUTO-11/modelli/E22.txt). R genera sempre dal modello iniziale e ha selezionato [R32](runs/AUTO-11/modelli/R32.txt). Entrambi rivalutano il proprio uscente da zero punti. Le 1.472 partite sono di sviluppo. Nessun test finale o promozione.
+
+Dalla radice del ramo `esperimenti/auto-11`, il primo comando ricostruisce il ciclo con Node 24 e chess.js del laboratorio senza eseguibili. Il secondo verifica il solo archivio con Node. Per cambiare modello iniziale e semi in un profilo separato usare la [configurazione](runs/AUTO-11/INTERFACCIA.md).
+
+```powershell
+node ricerca/auto11/avvia.mjs verifica
+node ricerca/runs/AUTO-11/riscontro.mjs
+```
+
 ## AUTO-10 · Quanto valgono i segnali della ricerca in corso?
 
 [Rapporto](runs/AUTO-10/RAPPORTO.md) · [Piano e ripresa](runs/AUTO-10/PIANO.md) · [Costruzione di B](runs/AUTO-10/STRATEGIE.md) · [Aperture](runs/AUTO-10/APERTURE.md) · [Misure](runs/AUTO-10/MISURE.md) · [Colori, famiglie e credito](runs/AUTO-10/DETTAGLIO.md) · [Costi, PGN e registri](runs/AUTO-10/VERIFICHE.md) · [Codice](auto10)
