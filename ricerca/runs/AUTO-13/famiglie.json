@@ -1,0 +1,6536 @@
+{
+  "totale": {
+    "N-C": {
+      "n": 288,
+      "vinte": 169,
+      "patte": 24,
+      "perse": 95,
+      "punti": 181,
+      "percentuale": 62.84722222222222,
+      "bianco": {
+        "n": 144,
+        "vinte": 97,
+        "patte": 9,
+        "perse": 38,
+        "punti": 101.5,
+        "percentuale": 70.48611111111111,
+        "ic": [
+          64.58333333333333,
+          76.38888888888889
+        ],
+        "includePareggio": false,
+        "lettura": "favorevole"
+      },
+      "nero": {
+        "n": 144,
+        "vinte": 72,
+        "patte": 15,
+        "perse": 57,
+        "punti": 79.5,
+        "percentuale": 55.208333333333336,
+        "ic": [
+          45.833333333333336,
+          64.58333333333333
+        ],
+        "includePareggio": true,
+        "lettura": "incerto"
+      },
+      "ic": [
+        58.68055555555556,
+        67.01388888888889
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole"
+    },
+    "H-C": {
+      "n": 288,
+      "vinte": 165,
+      "patte": 35,
+      "perse": 88,
+      "punti": 182.5,
+      "percentuale": 63.36805555555556,
+      "bianco": {
+        "n": 144,
+        "vinte": 83,
+        "patte": 16,
+        "perse": 45,
+        "punti": 91,
+        "percentuale": 63.19444444444444,
+        "ic": [
+          55.90277777777778,
+          70.13888888888889
+        ],
+        "includePareggio": false,
+        "lettura": "favorevole"
+      },
+      "nero": {
+        "n": 144,
+        "vinte": 82,
+        "patte": 19,
+        "perse": 43,
+        "punti": 91.5,
+        "percentuale": 63.541666666666664,
+        "ic": [
+          55.208333333333336,
+          71.52777777777777
+        ],
+        "includePareggio": false,
+        "lettura": "favorevole"
+      },
+      "ic": [
+        57.8125,
+        68.75
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole"
+    },
+    "N-H": {
+      "n": 288,
+      "vinte": 128,
+      "patte": 44,
+      "perse": 116,
+      "punti": 150,
+      "percentuale": 52.083333333333336,
+      "bianco": {
+        "n": 144,
+        "vinte": 74,
+        "patte": 20,
+        "perse": 50,
+        "punti": 84,
+        "percentuale": 58.333333333333336,
+        "ic": [
+          50.34722222222222,
+          65.625
+        ],
+        "includePareggio": false,
+        "lettura": "favorevole"
+      },
+      "nero": {
+        "n": 144,
+        "vinte": 54,
+        "patte": 24,
+        "perse": 66,
+        "punti": 66,
+        "percentuale": 45.833333333333336,
+        "ic": [
+          35.763888888888886,
+          56.25
+        ],
+        "includePareggio": true,
+        "lettura": "incerto"
+      },
+      "ic": [
+        46.52777777777778,
+        57.8125
+      ],
+      "includePareggio": true,
+      "lettura": "incerto"
+    }
+  },
+  "perFamiglia": {
+    "amaropening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 1,
+        "perse": 3,
+        "punti": 8.5,
+        "percentuale": 70.83333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 10,
+        "patte": 1,
+        "perse": 1,
+        "punti": 10.5,
+        "percentuale": 87.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 6,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      }
+    },
+    "amazonattack": {
+      "N-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 0,
+        "perse": 5,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 2,
+        "perse": 3,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 2,
+          "perse": 1,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      }
+    },
+    "amsterdamattack": {
+      "N-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 4,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 2,
+        "perse": 3,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 2,
+          "perse": 1,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 3,
+        "patte": 0,
+        "perse": 9,
+        "punti": 3,
+        "percentuale": 25,
+        "bianco": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 0,
+          "perse": 5,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        }
+      }
+    },
+    "anderssensopening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 0,
+        "perse": 6,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 6,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 1,
+        "perse": 3,
+        "punti": 8.5,
+        "percentuale": 70.83333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      }
+    },
+    "australiandefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 9,
+        "patte": 0,
+        "perse": 3,
+        "punti": 9,
+        "percentuale": 75,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 6,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 3,
+        "perse": 4,
+        "punti": 6.5,
+        "percentuale": 54.166666666666664,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 0,
+          "patte": 2,
+          "perse": 4,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        }
+      }
+    },
+    "barnesdefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 9,
+        "patte": 0,
+        "perse": 3,
+        "punti": 9,
+        "percentuale": 75,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 7,
+        "punti": 4.5,
+        "percentuale": 37.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 0,
+          "patte": 0,
+          "perse": 6,
+          "punti": 0,
+          "percentuale": 0
+        }
+      }
+    },
+    "basqueopening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 1,
+          "perse": 4,
+          "punti": 1.5,
+          "percentuale": 25
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 9,
+        "patte": 3,
+        "perse": 0,
+        "punti": 10.5,
+        "percentuale": 87.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 2,
+          "perse": 0,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 2,
+        "perse": 2,
+        "punti": 9,
+        "percentuale": 75,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      }
+    },
+    "blumenfeldcountergambit": {
+      "N-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 0,
+        "perse": 5,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 3,
+        "perse": 2,
+        "punti": 8.5,
+        "percentuale": 70.83333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 2,
+          "perse": 1,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 3,
+        "perse": 3,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        }
+      }
+    },
+    "bongcloudattack": {
+      "N-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 2,
+          "perse": 3,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 1,
+        "perse": 3,
+        "punti": 8.5,
+        "percentuale": 70.83333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 2,
+          "perse": 0,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      }
+    },
+    "canardopening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 1,
+        "perse": 5,
+        "punti": 6.5,
+        "percentuale": 54.166666666666664,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 1,
+        "perse": 5,
+        "punti": 6.5,
+        "percentuale": 54.166666666666664,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 10,
+        "patte": 1,
+        "perse": 1,
+        "punti": 10.5,
+        "percentuale": 87.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 6,
+          "patte": 0,
+          "perse": 0,
+          "punti": 6,
+          "percentuale": 100
+        }
+      }
+    },
+    "carrdefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 2,
+        "perse": 3,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 3,
+        "patte": 2,
+        "perse": 7,
+        "punti": 4,
+        "percentuale": 33.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 1,
+          "perse": 4,
+          "punti": 1.5,
+          "percentuale": 25
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 3,
+        "perse": 4,
+        "punti": 6.5,
+        "percentuale": 54.166666666666664,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 2,
+          "perse": 1,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      }
+    },
+    "clemenzopening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 9,
+        "patte": 0,
+        "perse": 3,
+        "punti": 9,
+        "percentuale": 75,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 4,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 0,
+        "perse": 7,
+        "punti": 5,
+        "percentuale": 41.666666666666664,
+        "bianco": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        }
+      }
+    },
+    "collesystem": {
+      "N-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 0,
+        "perse": 4,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 6,
+          "patte": 0,
+          "perse": 0,
+          "punti": 6,
+          "percentuale": 100
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 4,
+        "patte": 3,
+        "perse": 5,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 0,
+          "patte": 2,
+          "perse": 4,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 4,
+        "patte": 1,
+        "perse": 7,
+        "punti": 4.5,
+        "percentuale": 37.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 0,
+          "patte": 1,
+          "perse": 5,
+          "punti": 0.5,
+          "percentuale": 8.333333333333334
+        }
+      }
+    },
+    "creepycrawlyformation": {
+      "N-C": {
+        "n": 12,
+        "vinte": 10,
+        "patte": 0,
+        "perse": 2,
+        "punti": 10,
+        "percentuale": 83.33333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 6,
+          "patte": 0,
+          "perse": 0,
+          "punti": 6,
+          "percentuale": 100
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 2,
+        "perse": 2,
+        "punti": 9,
+        "percentuale": 75,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 5,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      }
+    },
+    "czechdefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 0,
+        "perse": 4,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 6,
+          "patte": 0,
+          "perse": 0,
+          "punti": 6,
+          "percentuale": 100
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 0,
+          "perse": 4,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 4,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 5,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 2,
+          "perse": 3,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        }
+      }
+    },
+    "dorydefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 5,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 1,
+        "perse": 3,
+        "punti": 8.5,
+        "percentuale": 70.83333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 6,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 0,
+          "perse": 5,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        }
+      }
+    },
+    "dresdenopening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 9,
+        "patte": 1,
+        "perse": 2,
+        "punti": 9.5,
+        "percentuale": 79.16666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 2,
+          "perse": 3,
+          "punti": 2,
+          "percentuale": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 0,
+        "perse": 6,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 0,
+          "perse": 5,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      }
+    },
+    "durasgambit": {
+      "N-C": {
+        "n": 12,
+        "vinte": 9,
+        "patte": 1,
+        "perse": 2,
+        "punti": 9.5,
+        "percentuale": 79.16666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 0,
+        "perse": 4,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 1,
+        "perse": 5,
+        "punti": 6.5,
+        "percentuale": 54.166666666666664,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      }
+    },
+    "eastindiandefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 8,
+        "patte": 1,
+        "perse": 3,
+        "punti": 8.5,
+        "percentuale": 70.83333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 1,
+          "perse": 0,
+          "punti": 5.5,
+          "percentuale": 91.66666666666667
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 2,
+        "perse": 3,
+        "punti": 8,
+        "percentuale": 66.66666666666667,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 2,
+        "perse": 4,
+        "punti": 7,
+        "percentuale": 58.333333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 2,
+          "perse": 1,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        }
+      }
+    },
+    "friedfoxdefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 6,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 0,
+          "perse": 5,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 4,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 2,
+        "patte": 2,
+        "perse": 8,
+        "punti": 3,
+        "percentuale": 25,
+        "bianco": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 0,
+          "patte": 1,
+          "perse": 5,
+          "punti": 0.5,
+          "percentuale": 8.333333333333334
+        }
+      }
+    },
+    "globalopening": {
+      "N-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 4,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 10,
+        "patte": 0,
+        "perse": 2,
+        "punti": 10,
+        "percentuale": 83.33333333333333,
+        "bianco": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 5,
+          "patte": 0,
+          "perse": 1,
+          "punti": 5,
+          "percentuale": 83.33333333333333
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 2,
+        "patte": 5,
+        "perse": 5,
+        "punti": 4.5,
+        "percentuale": 37.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 0,
+          "patte": 3,
+          "perse": 3,
+          "punti": 1.5,
+          "percentuale": 25
+        }
+      }
+    },
+    "goldsmithdefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 5,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 7,
+        "patte": 1,
+        "perse": 4,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 3,
+        "perse": 3,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        }
+      }
+    },
+    "horwitzdefense": {
+      "N-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 1,
+        "perse": 6,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 1,
+          "perse": 1,
+          "punti": 4.5,
+          "percentuale": 75
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 1,
+          "patte": 0,
+          "perse": 5,
+          "punti": 1,
+          "percentuale": 16.666666666666668
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 5,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 3,
+        "perse": 3,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 2,
+          "perse": 1,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 1,
+          "perse": 2,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      }
+    },
+    "marienbadsystem": {
+      "N-C": {
+        "n": 12,
+        "vinte": 6,
+        "patte": 3,
+        "perse": 3,
+        "punti": 7.5,
+        "percentuale": 62.5,
+        "bianco": {
+          "n": 6,
+          "vinte": 4,
+          "patte": 0,
+          "perse": 2,
+          "punti": 4,
+          "percentuale": 66.66666666666667
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 3,
+          "perse": 1,
+          "punti": 3.5,
+          "percentuale": 58.333333333333336
+        }
+      },
+      "H-C": {
+        "n": 12,
+        "vinte": 5,
+        "patte": 2,
+        "perse": 5,
+        "punti": 6,
+        "percentuale": 50,
+        "bianco": {
+          "n": 6,
+          "vinte": 3,
+          "patte": 0,
+          "perse": 3,
+          "punti": 3,
+          "percentuale": 50
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        }
+      },
+      "N-H": {
+        "n": 12,
+        "vinte": 4,
+        "patte": 3,
+        "perse": 5,
+        "punti": 5.5,
+        "percentuale": 45.833333333333336,
+        "bianco": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 1,
+          "perse": 3,
+          "punti": 2.5,
+          "percentuale": 41.666666666666664
+        },
+        "nero": {
+          "n": 6,
+          "vinte": 2,
+          "patte": 2,
+          "perse": 2,
+          "punti": 3,
+          "percentuale": 50
+        }
+      }
+    }
+  },
+  "differenza": {
+    "totale": {
+      "n": 288,
+      "pp": -0.5208333333333334,
+      "bianco": {
+        "n": 144,
+        "pp": 7.291666666666667,
+        "ic": [
+          -0.6944444444444444,
+          15.625
+        ],
+        "includePareggio": true,
+        "lettura": "incerto"
+      },
+      "nero": {
+        "n": 144,
+        "pp": -8.333333333333334,
+        "ic": [
+          -17.36111111111111,
+          0.3472222222222222
+        ],
+        "includePareggio": true,
+        "lettura": "incerto"
+      },
+      "ic": [
+        -6.944444444444445,
+        6.25
+      ],
+      "includePareggio": true,
+      "lettura": "incerto"
+    },
+    "perFamiglia": {
+      "amaropening": {
+        "n": 12,
+        "pp": -16.666666666666668,
+        "bianco": {
+          "n": 6,
+          "pp": -16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": -16.666666666666668
+        }
+      },
+      "amazonattack": {
+        "n": 12,
+        "pp": -8.333333333333334,
+        "bianco": {
+          "n": 6,
+          "pp": -16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": 0
+        }
+      },
+      "amsterdamattack": {
+        "n": 12,
+        "pp": -4.166666666666667,
+        "bianco": {
+          "n": 6,
+          "pp": 0
+        },
+        "nero": {
+          "n": 6,
+          "pp": -8.333333333333334
+        }
+      },
+      "anderssensopening": {
+        "n": 12,
+        "pp": 4.166666666666667,
+        "bianco": {
+          "n": 6,
+          "pp": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": -8.333333333333334
+        }
+      },
+      "australiandefense": {
+        "n": 12,
+        "pp": 29.166666666666668,
+        "bianco": {
+          "n": 6,
+          "pp": 25
+        },
+        "nero": {
+          "n": 6,
+          "pp": 33.333333333333336
+        }
+      },
+      "barnesdefense": {
+        "n": 12,
+        "pp": -16.666666666666668,
+        "bianco": {
+          "n": 6,
+          "pp": -8.333333333333334
+        },
+        "nero": {
+          "n": 6,
+          "pp": -25
+        }
+      },
+      "basqueopening": {
+        "n": 12,
+        "pp": -29.166666666666668,
+        "bianco": {
+          "n": 6,
+          "pp": 8.333333333333334
+        },
+        "nero": {
+          "n": 6,
+          "pp": -66.66666666666667
+        }
+      },
+      "blumenfeldcountergambit": {
+        "n": 12,
+        "pp": -12.5,
+        "bianco": {
+          "n": 6,
+          "pp": -8.333333333333334
+        },
+        "nero": {
+          "n": 6,
+          "pp": -16.666666666666668
+        }
+      },
+      "bongcloudattack": {
+        "n": 12,
+        "pp": -12.5,
+        "bianco": {
+          "n": 6,
+          "pp": -16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": -8.333333333333334
+        }
+      },
+      "canardopening": {
+        "n": 12,
+        "pp": 0,
+        "bianco": {
+          "n": 6,
+          "pp": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": -16.666666666666668
+        }
+      },
+      "carrdefense": {
+        "n": 12,
+        "pp": 33.333333333333336,
+        "bianco": {
+          "n": 6,
+          "pp": 58.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "pp": 8.333333333333334
+        }
+      },
+      "clemenzopening": {
+        "n": 12,
+        "pp": 12.5,
+        "bianco": {
+          "n": 6,
+          "pp": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "pp": -8.333333333333334
+        }
+      },
+      "collesystem": {
+        "n": 12,
+        "pp": 20.833333333333332,
+        "bianco": {
+          "n": 6,
+          "pp": 25
+        },
+        "nero": {
+          "n": 6,
+          "pp": 16.666666666666668
+        }
+      },
+      "creepycrawlyformation": {
+        "n": 12,
+        "pp": 8.333333333333334,
+        "bianco": {
+          "n": 6,
+          "pp": 8.333333333333334
+        },
+        "nero": {
+          "n": 6,
+          "pp": 8.333333333333334
+        }
+      },
+      "czechdefense": {
+        "n": 12,
+        "pp": 4.166666666666667,
+        "bianco": {
+          "n": 6,
+          "pp": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": -8.333333333333334
+        }
+      },
+      "dorydefense": {
+        "n": 12,
+        "pp": -20.833333333333332,
+        "bianco": {
+          "n": 6,
+          "pp": -8.333333333333334
+        },
+        "nero": {
+          "n": 6,
+          "pp": -33.333333333333336
+        }
+      },
+      "dresdenopening": {
+        "n": 12,
+        "pp": 20.833333333333332,
+        "bianco": {
+          "n": 6,
+          "pp": 33.333333333333336
+        },
+        "nero": {
+          "n": 6,
+          "pp": 8.333333333333334
+        }
+      },
+      "durasgambit": {
+        "n": 12,
+        "pp": 12.5,
+        "bianco": {
+          "n": 6,
+          "pp": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": 8.333333333333334
+        }
+      },
+      "eastindiandefense": {
+        "n": 12,
+        "pp": 4.166666666666667,
+        "bianco": {
+          "n": 6,
+          "pp": -25
+        },
+        "nero": {
+          "n": 6,
+          "pp": 33.333333333333336
+        }
+      },
+      "friedfoxdefense": {
+        "n": 12,
+        "pp": -16.666666666666668,
+        "bianco": {
+          "n": 6,
+          "pp": 0
+        },
+        "nero": {
+          "n": 6,
+          "pp": -33.333333333333336
+        }
+      },
+      "globalopening": {
+        "n": 12,
+        "pp": -20.833333333333332,
+        "bianco": {
+          "n": 6,
+          "pp": -16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": -25
+        }
+      },
+      "goldsmithdefense": {
+        "n": 12,
+        "pp": -12.5,
+        "bianco": {
+          "n": 6,
+          "pp": -8.333333333333334
+        },
+        "nero": {
+          "n": 6,
+          "pp": -16.666666666666668
+        }
+      },
+      "horwitzdefense": {
+        "n": 12,
+        "pp": -4.166666666666667,
+        "bianco": {
+          "n": 6,
+          "pp": 25
+        },
+        "nero": {
+          "n": 6,
+          "pp": -33.333333333333336
+        }
+      },
+      "marienbadsystem": {
+        "n": 12,
+        "pp": 12.5,
+        "bianco": {
+          "n": 6,
+          "pp": 16.666666666666668
+        },
+        "nero": {
+          "n": 6,
+          "pp": 8.333333333333334
+        }
+      }
+    }
+  },
+  "appaiate": [
+    {
+      "apertura": 1,
+      "famiglia": "australiandefense",
+      "colore": "bianco",
+      "idN": 1,
+      "idH": 25,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "f1a6",
+        "H": "d4e5"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 1,
+      "famiglia": "australiandefense",
+      "colore": "nero",
+      "idN": 73,
+      "idH": 97,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "a6c5",
+        "H": "d7d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 2,
+      "famiglia": "amaropening",
+      "colore": "bianco",
+      "idN": 2,
+      "idH": 26,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "h3f2",
+        "H": "f1g2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 2,
+      "famiglia": "amaropening",
+      "colore": "nero",
+      "idN": 74,
+      "idH": 98,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "g8f6",
+        "H": "c6d4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 3,
+      "famiglia": "marienbadsystem",
+      "colore": "bianco",
+      "idN": 3,
+      "idH": 27,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 15,
+        "N": "e2e4",
+        "H": "f1e1"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 3,
+      "famiglia": "marienbadsystem",
+      "colore": "nero",
+      "idN": 75,
+      "idH": 99,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 22,
+        "N": "h7h6",
+        "H": "a7a6"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 4,
+      "famiglia": "anderssensopening",
+      "colore": "bianco",
+      "idN": 4,
+      "idH": 28,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "e4e5",
+        "H": "c1g5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 4,
+      "famiglia": "anderssensopening",
+      "colore": "nero",
+      "idN": 76,
+      "idH": 100,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "d8e7",
+        "H": "c7c5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 5,
+      "famiglia": "durasgambit",
+      "colore": "bianco",
+      "idN": 5,
+      "idH": 29,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "c3d5",
+        "H": "c4d5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 5,
+      "famiglia": "durasgambit",
+      "colore": "nero",
+      "idN": 77,
+      "idH": 101,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "e6g4",
+        "H": "f6h5"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 6,
+      "famiglia": "eastindiandefense",
+      "colore": "bianco",
+      "idN": 6,
+      "idH": 30,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "h2h4",
+        "H": "f1d3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 6,
+      "famiglia": "eastindiandefense",
+      "colore": "nero",
+      "idN": 78,
+      "idH": 102,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "h7h6",
+        "H": "f6e4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 7,
+      "famiglia": "amsterdamattack",
+      "colore": "bianco",
+      "idN": 7,
+      "idH": 31,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 13,
+        "N": "g1f3",
+        "H": "d2d4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 7,
+      "famiglia": "amsterdamattack",
+      "colore": "nero",
+      "idN": 79,
+      "idH": 103,
+      "turniComuni": 11,
+      "prima": {
+        "ply": 32,
+        "N": "f4d3",
+        "H": "e8f7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 8,
+      "famiglia": "creepycrawlyformation",
+      "colore": "bianco",
+      "idN": 8,
+      "idH": 32,
+      "turniComuni": 10,
+      "prima": {
+        "ply": 27,
+        "N": "e4c3",
+        "H": "d2d3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 8,
+      "famiglia": "creepycrawlyformation",
+      "colore": "nero",
+      "idN": 80,
+      "idH": 104,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "b8d7",
+        "H": "d8e7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 9,
+      "famiglia": "czechdefense",
+      "colore": "bianco",
+      "idN": 9,
+      "idH": 33,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "f1d3",
+        "H": "e4e5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 9,
+      "famiglia": "czechdefense",
+      "colore": "nero",
+      "idN": 81,
+      "idH": 105,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "d8b6",
+        "H": "b8d7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 10,
+      "famiglia": "bongcloudattack",
+      "colore": "bianco",
+      "idN": 10,
+      "idH": 34,
+      "turniComuni": 14,
+      "prima": {
+        "ply": 35,
+        "N": "f1b5",
+        "H": "g5e6"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 10,
+      "famiglia": "bongcloudattack",
+      "colore": "nero",
+      "idN": 82,
+      "idH": 106,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c8g4",
+        "H": "b8d7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 11,
+      "famiglia": "goldsmithdefense",
+      "colore": "bianco",
+      "idN": 11,
+      "idH": 35,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "d2d4",
+        "H": "h2h3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 11,
+      "famiglia": "goldsmithdefense",
+      "colore": "nero",
+      "idN": 83,
+      "idH": 107,
+      "turniComuni": 16,
+      "prima": {
+        "ply": 40,
+        "N": "g8h7",
+        "H": "c6d5"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 12,
+      "famiglia": "amazonattack",
+      "colore": "bianco",
+      "idN": 12,
+      "idH": 36,
+      "turniComuni": 14,
+      "prima": {
+        "ply": 35,
+        "N": "a1e1",
+        "H": "f1c1"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 12,
+      "famiglia": "amazonattack",
+      "colore": "nero",
+      "idN": 84,
+      "idH": 108,
+      "turniComuni": 10,
+      "prima": {
+        "ply": 28,
+        "N": "f5g4",
+        "H": "h8e8"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 13,
+      "famiglia": "canardopening",
+      "colore": "bianco",
+      "idN": 13,
+      "idH": 37,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "b1c3",
+        "H": "a2a3"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 13,
+      "famiglia": "canardopening",
+      "colore": "nero",
+      "idN": 85,
+      "idH": 109,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 26,
+        "N": "d4e4",
+        "H": "d4f4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 14,
+      "famiglia": "barnesdefense",
+      "colore": "bianco",
+      "idN": 14,
+      "idH": 38,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "d1h5",
+        "H": "b1c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 14,
+      "famiglia": "barnesdefense",
+      "colore": "nero",
+      "idN": 86,
+      "idH": 110,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 24,
+        "N": "d7c5",
+        "H": "f8e8"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 15,
+      "famiglia": "collesystem",
+      "colore": "bianco",
+      "idN": 15,
+      "idH": 39,
+      "turniComuni": 12,
+      "prima": {
+        "ply": 33,
+        "N": "f1d1",
+        "H": "a3b2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 15,
+      "famiglia": "collesystem",
+      "colore": "nero",
+      "idN": 87,
+      "idH": 111,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 22,
+        "N": "c8e6",
+        "H": "c8g4"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 16,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "bianco",
+      "idN": 16,
+      "idH": 40,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 17,
+        "N": "a2a4",
+        "H": "f1e2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 16,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "nero",
+      "idN": 88,
+      "idH": 112,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 24,
+        "N": "b7c6",
+        "H": "b8c6"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 17,
+      "famiglia": "globalopening",
+      "colore": "bianco",
+      "idN": 17,
+      "idH": 41,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 25,
+        "N": "d1a4",
+        "H": "g1e2"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 17,
+      "famiglia": "globalopening",
+      "colore": "nero",
+      "idN": 89,
+      "idH": 113,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "d7d5",
+        "H": "e8g8"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 18,
+      "famiglia": "dorydefense",
+      "colore": "bianco",
+      "idN": 18,
+      "idH": 42,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "c4d5",
+        "H": "c1g5"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 18,
+      "famiglia": "dorydefense",
+      "colore": "nero",
+      "idN": 90,
+      "idH": 114,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "a7a6",
+        "H": "b7b6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 19,
+      "famiglia": "horwitzdefense",
+      "colore": "bianco",
+      "idN": 19,
+      "idH": 43,
+      "turniComuni": 12,
+      "prima": {
+        "ply": 31,
+        "N": "a1c1",
+        "H": "e8c7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 19,
+      "famiglia": "horwitzdefense",
+      "colore": "nero",
+      "idN": 91,
+      "idH": 115,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "c5c4",
+        "H": "g8e7"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 20,
+      "famiglia": "dresdenopening",
+      "colore": "bianco",
+      "idN": 20,
+      "idH": 44,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 11,
+        "N": "d3c2",
+        "H": "e1g1"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 20,
+      "famiglia": "dresdenopening",
+      "colore": "nero",
+      "idN": 92,
+      "idH": 116,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "e4f3",
+        "H": "e5d3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 21,
+      "famiglia": "clemenzopening",
+      "colore": "bianco",
+      "idN": 21,
+      "idH": 45,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "d2d3",
+        "H": "b2b3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 21,
+      "famiglia": "clemenzopening",
+      "colore": "nero",
+      "idN": 93,
+      "idH": 117,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "d8e7",
+        "H": "c6e5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 22,
+      "famiglia": "friedfoxdefense",
+      "colore": "bianco",
+      "idN": 22,
+      "idH": 46,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "f3d1",
+        "H": "f3d3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 22,
+      "famiglia": "friedfoxdefense",
+      "colore": "nero",
+      "idN": 94,
+      "idH": 118,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 26,
+        "N": "c7c6",
+        "H": "g7h8"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 23,
+      "famiglia": "carrdefense",
+      "colore": "bianco",
+      "idN": 23,
+      "idH": 47,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 23,
+        "N": "c4d5",
+        "H": "c4b3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 23,
+      "famiglia": "carrdefense",
+      "colore": "nero",
+      "idN": 95,
+      "idH": 119,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "e8f7",
+        "H": "d6e5"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 24,
+      "famiglia": "basqueopening",
+      "colore": "bianco",
+      "idN": 24,
+      "idH": 48,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "a2a4",
+        "H": "g1f3"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 24,
+      "famiglia": "basqueopening",
+      "colore": "nero",
+      "idN": 96,
+      "idH": 120,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "f6d5",
+        "H": "b8c6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 25,
+      "famiglia": "australiandefense",
+      "colore": "bianco",
+      "idN": 265,
+      "idH": 217,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "e4f6",
+        "H": "e4d6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 25,
+      "famiglia": "australiandefense",
+      "colore": "nero",
+      "idN": 193,
+      "idH": 145,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "a6c5",
+        "H": "d7d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 26,
+      "famiglia": "globalopening",
+      "colore": "bianco",
+      "idN": 266,
+      "idH": 218,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "b1d2",
+        "H": "g1f3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 26,
+      "famiglia": "globalopening",
+      "colore": "nero",
+      "idN": 194,
+      "idH": 146,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c6e7",
+        "H": "f8g7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 27,
+      "famiglia": "eastindiandefense",
+      "colore": "bianco",
+      "idN": 267,
+      "idH": 219,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d1b3",
+        "H": "h2h3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 27,
+      "famiglia": "eastindiandefense",
+      "colore": "nero",
+      "idN": 195,
+      "idH": 147,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "f6d5",
+        "H": "a7a5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 28,
+      "famiglia": "durasgambit",
+      "colore": "bianco",
+      "idN": 268,
+      "idH": 220,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 25,
+        "N": "h6g7",
+        "H": "g1e2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 28,
+      "famiglia": "durasgambit",
+      "colore": "nero",
+      "idN": 196,
+      "idH": 148,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "e7e5",
+        "H": "g7g6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 29,
+      "famiglia": "anderssensopening",
+      "colore": "bianco",
+      "idN": 269,
+      "idH": 221,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d5c6",
+        "H": "b1c3"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 29,
+      "famiglia": "anderssensopening",
+      "colore": "nero",
+      "idN": 197,
+      "idH": 149,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 26,
+        "N": "c7c5",
+        "H": "d4f3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 30,
+      "famiglia": "horwitzdefense",
+      "colore": "bianco",
+      "idN": 270,
+      "idH": 222,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "g2g3",
+        "H": "e2e4"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 30,
+      "famiglia": "horwitzdefense",
+      "colore": "nero",
+      "idN": 198,
+      "idH": 150,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "d8a5",
+        "H": "d7d5"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 31,
+      "famiglia": "marienbadsystem",
+      "colore": "bianco",
+      "idN": 271,
+      "idH": 223,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 27,
+        "N": "c1f4",
+        "H": "e1g1"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 31,
+      "famiglia": "marienbadsystem",
+      "colore": "nero",
+      "idN": 199,
+      "idH": 151,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 14,
+        "N": "e7e6",
+        "H": "h7h6"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 32,
+      "famiglia": "czechdefense",
+      "colore": "bianco",
+      "idN": 272,
+      "idH": 224,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "f2f4",
+        "H": "g1e2"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 32,
+      "famiglia": "czechdefense",
+      "colore": "nero",
+      "idN": 200,
+      "idH": 152,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "b8d7",
+        "H": "e7e6"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 33,
+      "famiglia": "goldsmithdefense",
+      "colore": "bianco",
+      "idN": 273,
+      "idH": 225,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "c1e3",
+        "H": "f1c4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 33,
+      "famiglia": "goldsmithdefense",
+      "colore": "nero",
+      "idN": 201,
+      "idH": 153,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "b8d7",
+        "H": "d4c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 34,
+      "famiglia": "dresdenopening",
+      "colore": "bianco",
+      "idN": 274,
+      "idH": 226,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 13,
+        "N": "c1b2",
+        "H": "c3e4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 34,
+      "famiglia": "dresdenopening",
+      "colore": "nero",
+      "idN": 202,
+      "idH": 154,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 22,
+        "N": "c8f5",
+        "H": "c8e6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 35,
+      "famiglia": "canardopening",
+      "colore": "bianco",
+      "idN": 275,
+      "idH": 227,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "d1a4",
+        "H": "d1c2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 35,
+      "famiglia": "canardopening",
+      "colore": "nero",
+      "idN": 203,
+      "idH": 155,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "e6d5",
+        "H": "c7c6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 36,
+      "famiglia": "amsterdamattack",
+      "colore": "bianco",
+      "idN": 276,
+      "idH": 228,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 19,
+        "N": "e3d4",
+        "H": "d1d4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 36,
+      "famiglia": "amsterdamattack",
+      "colore": "nero",
+      "idN": 204,
+      "idH": 156,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 16,
+        "N": "e8g8",
+        "H": "f6e4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 37,
+      "famiglia": "clemenzopening",
+      "colore": "bianco",
+      "idN": 277,
+      "idH": 229,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "e2e3",
+        "H": "f1g2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 37,
+      "famiglia": "clemenzopening",
+      "colore": "nero",
+      "idN": 205,
+      "idH": 157,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 22,
+        "N": "e5c4",
+        "H": "a8a5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 38,
+      "famiglia": "amazonattack",
+      "colore": "bianco",
+      "idN": 278,
+      "idH": 230,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 19,
+        "N": "g1f3",
+        "H": "f6g7"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 38,
+      "famiglia": "amazonattack",
+      "colore": "nero",
+      "idN": 206,
+      "idH": 158,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 22,
+        "N": "f8d8",
+        "H": "g4f2"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 39,
+      "famiglia": "bongcloudattack",
+      "colore": "bianco",
+      "idN": 279,
+      "idH": 231,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "e2e1",
+        "H": "d2d4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 39,
+      "famiglia": "bongcloudattack",
+      "colore": "nero",
+      "idN": 207,
+      "idH": 159,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 22,
+        "N": "d8e7",
+        "H": "c6d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 40,
+      "famiglia": "basqueopening",
+      "colore": "bianco",
+      "idN": 280,
+      "idH": 232,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "f1d3",
+        "H": "d1c2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 40,
+      "famiglia": "basqueopening",
+      "colore": "nero",
+      "idN": 208,
+      "idH": 160,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6g4",
+        "H": "f6e4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 41,
+      "famiglia": "carrdefense",
+      "colore": "bianco",
+      "idN": 281,
+      "idH": 233,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "c1e3",
+        "H": "b1c3"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 41,
+      "famiglia": "carrdefense",
+      "colore": "nero",
+      "idN": 209,
+      "idH": 161,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "d7c5",
+        "H": "d7e5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 42,
+      "famiglia": "collesystem",
+      "colore": "bianco",
+      "idN": 282,
+      "idH": 234,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 21,
+        "N": "d3c2",
+        "H": "c1g5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 42,
+      "famiglia": "collesystem",
+      "colore": "nero",
+      "idN": 210,
+      "idH": 162,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 18,
+        "N": "c8g4",
+        "H": "b8d7"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 43,
+      "famiglia": "dorydefense",
+      "colore": "bianco",
+      "idN": 283,
+      "idH": 235,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 25,
+        "N": "b6d8",
+        "H": "g5f6"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 43,
+      "famiglia": "dorydefense",
+      "colore": "nero",
+      "idN": 211,
+      "idH": 163,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "a8a5",
+        "H": "f8d6"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 44,
+      "famiglia": "barnesdefense",
+      "colore": "bianco",
+      "idN": 284,
+      "idH": 236,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "f1b5",
+        "H": "e4e5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 44,
+      "famiglia": "barnesdefense",
+      "colore": "nero",
+      "idN": 212,
+      "idH": 164,
+      "turniComuni": 25,
+      "prima": {
+        "ply": 58,
+        "N": "g4f5",
+        "H": "e8a8"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 45,
+      "famiglia": "friedfoxdefense",
+      "colore": "bianco",
+      "idN": 285,
+      "idH": 237,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "b1c3",
+        "H": "g1f3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 45,
+      "famiglia": "friedfoxdefense",
+      "colore": "nero",
+      "idN": 213,
+      "idH": 165,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "f6d5",
+        "H": "c7c5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 46,
+      "famiglia": "amaropening",
+      "colore": "bianco",
+      "idN": 286,
+      "idH": 238,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "c1h6",
+        "H": "e1g1"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 46,
+      "famiglia": "amaropening",
+      "colore": "nero",
+      "idN": 214,
+      "idH": 166,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c7c6",
+        "H": "f8g7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 47,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "bianco",
+      "idN": 287,
+      "idH": 239,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 17,
+        "N": "d1d2",
+        "H": "d1b3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 47,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "nero",
+      "idN": 215,
+      "idH": 167,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 16,
+        "N": "f8d6",
+        "H": "c8b7"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 48,
+      "famiglia": "creepycrawlyformation",
+      "colore": "bianco",
+      "idN": 288,
+      "idH": 240,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "c1g5",
+        "H": "d4e5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 48,
+      "famiglia": "creepycrawlyformation",
+      "colore": "nero",
+      "idN": 216,
+      "idH": 168,
+      "turniComuni": 7,
+      "prima": null,
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 49,
+      "famiglia": "eastindiandefense",
+      "colore": "bianco",
+      "idN": 313,
+      "idH": 337,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "a2a3",
+        "H": "c2c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 49,
+      "famiglia": "eastindiandefense",
+      "colore": "nero",
+      "idN": 385,
+      "idH": 409,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "b8a6",
+        "H": "e8g8"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 50,
+      "famiglia": "australiandefense",
+      "colore": "bianco",
+      "idN": 314,
+      "idH": 338,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "g1e2",
+        "H": "d3e4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 50,
+      "famiglia": "australiandefense",
+      "colore": "nero",
+      "idN": 386,
+      "idH": 410,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6e4",
+        "H": "f8b4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 51,
+      "famiglia": "dresdenopening",
+      "colore": "bianco",
+      "idN": 315,
+      "idH": 339,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 19,
+        "N": "c1e3",
+        "H": "h2h3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 51,
+      "famiglia": "dresdenopening",
+      "colore": "nero",
+      "idN": 387,
+      "idH": 411,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "f8c5",
+        "H": "f6g4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 52,
+      "famiglia": "horwitzdefense",
+      "colore": "bianco",
+      "idN": 316,
+      "idH": 340,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "e2e3",
+        "H": "c3e4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 52,
+      "famiglia": "horwitzdefense",
+      "colore": "nero",
+      "idN": 388,
+      "idH": 412,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "d8d2",
+        "H": "b8d7"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 53,
+      "famiglia": "friedfoxdefense",
+      "colore": "bianco",
+      "idN": 317,
+      "idH": 341,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "f1c4",
+        "H": "b1c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 53,
+      "famiglia": "friedfoxdefense",
+      "colore": "nero",
+      "idN": 389,
+      "idH": 413,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "e7g6",
+        "H": "c7c6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 54,
+      "famiglia": "clemenzopening",
+      "colore": "bianco",
+      "idN": 318,
+      "idH": 342,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "h3h4",
+        "H": "d2d4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 54,
+      "famiglia": "clemenzopening",
+      "colore": "nero",
+      "idN": 390,
+      "idH": 414,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6h7",
+        "H": "d7d5"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 55,
+      "famiglia": "amsterdamattack",
+      "colore": "bianco",
+      "idN": 319,
+      "idH": 343,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 13,
+        "N": "f1e2",
+        "H": "a1c1"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 55,
+      "famiglia": "amsterdamattack",
+      "colore": "nero",
+      "idN": 391,
+      "idH": 415,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 20,
+        "N": "b4a6",
+        "H": "d8b6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 56,
+      "famiglia": "barnesdefense",
+      "colore": "bianco",
+      "idN": 320,
+      "idH": 344,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 19,
+        "N": "c3d5",
+        "H": "e1c1"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 56,
+      "famiglia": "barnesdefense",
+      "colore": "nero",
+      "idN": 392,
+      "idH": 416,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "d5d6",
+        "H": "d5d8"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 57,
+      "famiglia": "creepycrawlyformation",
+      "colore": "bianco",
+      "idN": 321,
+      "idH": 345,
+      "turniComuni": 15,
+      "prima": {
+        "ply": 37,
+        "N": "g5e6",
+        "H": "b1b7"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 57,
+      "famiglia": "creepycrawlyformation",
+      "colore": "nero",
+      "idN": 393,
+      "idH": 417,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "g8e7",
+        "H": "f8d6"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 58,
+      "famiglia": "basqueopening",
+      "colore": "bianco",
+      "idN": 322,
+      "idH": 346,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "d4d5",
+        "H": "d4e5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 58,
+      "famiglia": "basqueopening",
+      "colore": "nero",
+      "idN": 394,
+      "idH": 418,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "d8a5",
+        "H": "f8e7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 59,
+      "famiglia": "canardopening",
+      "colore": "bianco",
+      "idN": 323,
+      "idH": 347,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "e2e3",
+        "H": "g1f3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 59,
+      "famiglia": "canardopening",
+      "colore": "nero",
+      "idN": 395,
+      "idH": 419,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "a7a6",
+        "H": "b8d7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 60,
+      "famiglia": "bongcloudattack",
+      "colore": "bianco",
+      "idN": 324,
+      "idH": 348,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "b1c3",
+        "H": "d2d4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 60,
+      "famiglia": "bongcloudattack",
+      "colore": "nero",
+      "idN": 396,
+      "idH": 420,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "d8e7",
+        "H": "d7d5"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 61,
+      "famiglia": "marienbadsystem",
+      "colore": "bianco",
+      "idN": 325,
+      "idH": 349,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 15,
+        "N": "f3d4",
+        "H": "f1d1"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 61,
+      "famiglia": "marienbadsystem",
+      "colore": "nero",
+      "idN": 397,
+      "idH": 421,
+      "turniComuni": 18,
+      "prima": null,
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 62,
+      "famiglia": "goldsmithdefense",
+      "colore": "bianco",
+      "idN": 326,
+      "idH": 350,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "e4d5",
+        "H": "g1f3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 62,
+      "famiglia": "goldsmithdefense",
+      "colore": "nero",
+      "idN": 398,
+      "idH": 422,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "c6b4",
+        "H": "h5h4"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 63,
+      "famiglia": "collesystem",
+      "colore": "bianco",
+      "idN": 327,
+      "idH": 351,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 27,
+        "N": "d2f3",
+        "H": "e5c6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 63,
+      "famiglia": "collesystem",
+      "colore": "nero",
+      "idN": 399,
+      "idH": 423,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 14,
+        "N": "b7b6",
+        "H": "c6a5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 64,
+      "famiglia": "globalopening",
+      "colore": "bianco",
+      "idN": 328,
+      "idH": 352,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "b1c3",
+        "H": "c4c5"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 64,
+      "famiglia": "globalopening",
+      "colore": "nero",
+      "idN": 400,
+      "idH": 424,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "d7d5",
+        "H": "g8f6"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 65,
+      "famiglia": "amazonattack",
+      "colore": "bianco",
+      "idN": 329,
+      "idH": 353,
+      "turniComuni": 11,
+      "prima": {
+        "ply": 29,
+        "N": "c2c3",
+        "H": "e5g3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 65,
+      "famiglia": "amazonattack",
+      "colore": "nero",
+      "idN": 401,
+      "idH": 425,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "f8b4",
+        "H": "a8c8"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 66,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "bianco",
+      "idN": 330,
+      "idH": 354,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 21,
+        "N": "c3b5",
+        "H": "c4f7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 66,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "nero",
+      "idN": 402,
+      "idH": 426,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 18,
+        "N": "e8g8",
+        "H": "b8d7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 67,
+      "famiglia": "czechdefense",
+      "colore": "bianco",
+      "idN": 331,
+      "idH": 355,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "e5f6",
+        "H": "e1g1"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 67,
+      "famiglia": "czechdefense",
+      "colore": "nero",
+      "idN": 403,
+      "idH": 427,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f8g7",
+        "H": "f6g4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 68,
+      "famiglia": "dorydefense",
+      "colore": "bianco",
+      "idN": 332,
+      "idH": 356,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d4d5",
+        "H": "f1g2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 68,
+      "famiglia": "dorydefense",
+      "colore": "nero",
+      "idN": 404,
+      "idH": 428,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6g4",
+        "H": "h7h6"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 69,
+      "famiglia": "carrdefense",
+      "colore": "bianco",
+      "idN": 333,
+      "idH": 357,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "d1e2",
+        "H": "e4e5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 69,
+      "famiglia": "carrdefense",
+      "colore": "nero",
+      "idN": 405,
+      "idH": 429,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "d7d5",
+        "H": "d8c7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 70,
+      "famiglia": "anderssensopening",
+      "colore": "bianco",
+      "idN": 334,
+      "idH": 358,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "e2e4",
+        "H": "g1f3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 70,
+      "famiglia": "anderssensopening",
+      "colore": "nero",
+      "idN": 406,
+      "idH": 430,
+      "turniComuni": 11,
+      "prima": {
+        "ply": 30,
+        "N": "b4c6",
+        "H": "d4e4"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 71,
+      "famiglia": "amaropening",
+      "colore": "bianco",
+      "idN": 335,
+      "idH": 359,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 15,
+        "N": "c2c4",
+        "H": "d2d3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 71,
+      "famiglia": "amaropening",
+      "colore": "nero",
+      "idN": 407,
+      "idH": 431,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 20,
+        "N": "d8h4",
+        "H": "d8c7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 72,
+      "famiglia": "durasgambit",
+      "colore": "bianco",
+      "idN": 336,
+      "idH": 360,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "c1g5",
+        "H": "c4d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 72,
+      "famiglia": "durasgambit",
+      "colore": "nero",
+      "idN": 408,
+      "idH": 432,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "d7e5",
+        "H": "d8e7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 73,
+      "famiglia": "clemenzopening",
+      "colore": "bianco",
+      "idN": 505,
+      "idH": 529,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "c4d5",
+        "H": "g1f3"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 73,
+      "famiglia": "clemenzopening",
+      "colore": "nero",
+      "idN": 433,
+      "idH": 457,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "g6c2",
+        "H": "f6e4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 74,
+      "famiglia": "dresdenopening",
+      "colore": "bianco",
+      "idN": 506,
+      "idH": 530,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 13,
+        "N": "e1g1",
+        "H": "d2d4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 74,
+      "famiglia": "dresdenopening",
+      "colore": "nero",
+      "idN": 434,
+      "idH": 458,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "d7d6",
+        "H": "d8e7"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 75,
+      "famiglia": "creepycrawlyformation",
+      "colore": "bianco",
+      "idN": 507,
+      "idH": 531,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "g1f3",
+        "H": "f1c4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 75,
+      "famiglia": "creepycrawlyformation",
+      "colore": "nero",
+      "idN": 435,
+      "idH": 459,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f8d6",
+        "H": "f8g7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 76,
+      "famiglia": "basqueopening",
+      "colore": "bianco",
+      "idN": 508,
+      "idH": 532,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "f3d4",
+        "H": "a2b3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 76,
+      "famiglia": "basqueopening",
+      "colore": "nero",
+      "idN": 436,
+      "idH": 460,
+      "turniComuni": 24,
+      "prima": {
+        "ply": 56,
+        "N": "e6e5",
+        "H": "e6e7"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 77,
+      "famiglia": "friedfoxdefense",
+      "colore": "bianco",
+      "idN": 509,
+      "idH": 533,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d3g6",
+        "H": "h5e2"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 77,
+      "famiglia": "friedfoxdefense",
+      "colore": "nero",
+      "idN": 437,
+      "idH": 461,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 22,
+        "N": "c7c6",
+        "H": "g8e7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 78,
+      "famiglia": "bongcloudattack",
+      "colore": "bianco",
+      "idN": 510,
+      "idH": 534,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "d2d3",
+        "H": "d2d4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 78,
+      "famiglia": "bongcloudattack",
+      "colore": "nero",
+      "idN": 438,
+      "idH": 462,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "d5c4",
+        "H": "b8c6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 79,
+      "famiglia": "dorydefense",
+      "colore": "bianco",
+      "idN": 511,
+      "idH": 535,
+      "turniComuni": 12,
+      "prima": null,
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 79,
+      "famiglia": "dorydefense",
+      "colore": "nero",
+      "idN": 439,
+      "idH": 463,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6e5",
+        "H": "d7d5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 80,
+      "famiglia": "collesystem",
+      "colore": "bianco",
+      "idN": 512,
+      "idH": 536,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 11,
+        "N": "b2b4",
+        "H": "f1c4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 80,
+      "famiglia": "collesystem",
+      "colore": "nero",
+      "idN": 440,
+      "idH": 464,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 26,
+        "N": "d6d5",
+        "H": "e8g8"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 81,
+      "famiglia": "horwitzdefense",
+      "colore": "bianco",
+      "idN": 513,
+      "idH": 537,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "f3e5",
+        "H": "c2c4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 81,
+      "famiglia": "horwitzdefense",
+      "colore": "nero",
+      "idN": 441,
+      "idH": 465,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "g8f6",
+        "H": "g8e7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 82,
+      "famiglia": "eastindiandefense",
+      "colore": "bianco",
+      "idN": 514,
+      "idH": 538,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 25,
+        "N": "a1b1",
+        "H": "d1d2"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 82,
+      "famiglia": "eastindiandefense",
+      "colore": "nero",
+      "idN": 442,
+      "idH": 466,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "d8a5",
+        "H": "c5c4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 83,
+      "famiglia": "canardopening",
+      "colore": "bianco",
+      "idN": 515,
+      "idH": 539,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 21,
+        "N": "a3a4",
+        "H": "f1e2"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 83,
+      "famiglia": "canardopening",
+      "colore": "nero",
+      "idN": 443,
+      "idH": 467,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c7c5",
+        "H": "e8g8"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 84,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "bianco",
+      "idN": 516,
+      "idH": 540,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 25,
+        "N": "e1c1",
+        "H": "e2e3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 84,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "nero",
+      "idN": 444,
+      "idH": 468,
+      "turniComuni": 13,
+      "prima": {
+        "ply": 40,
+        "N": "g6f6",
+        "H": "g6e4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 85,
+      "famiglia": "barnesdefense",
+      "colore": "bianco",
+      "idN": 517,
+      "idH": 541,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "d1e2",
+        "H": "e1g1"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 85,
+      "famiglia": "barnesdefense",
+      "colore": "nero",
+      "idN": 445,
+      "idH": 469,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "d7d6",
+        "H": "d7d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 86,
+      "famiglia": "czechdefense",
+      "colore": "bianco",
+      "idN": 518,
+      "idH": 542,
+      "turniComuni": 18,
+      "prima": {
+        "ply": 43,
+        "N": "c3a4",
+        "H": "c3e2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 86,
+      "famiglia": "czechdefense",
+      "colore": "nero",
+      "idN": 446,
+      "idH": 470,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 24,
+        "N": "f8d8",
+        "H": "a7a5"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 87,
+      "famiglia": "globalopening",
+      "colore": "bianco",
+      "idN": 519,
+      "idH": 543,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 19,
+        "N": "e2e3",
+        "H": "e2e4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 87,
+      "famiglia": "globalopening",
+      "colore": "nero",
+      "idN": 447,
+      "idH": 471,
+      "turniComuni": 15,
+      "prima": {
+        "ply": 38,
+        "N": "d7e6",
+        "H": "f7e6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 88,
+      "famiglia": "anderssensopening",
+      "colore": "bianco",
+      "idN": 520,
+      "idH": 544,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "b4a5",
+        "H": "g1f3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 88,
+      "famiglia": "anderssensopening",
+      "colore": "nero",
+      "idN": 448,
+      "idH": 472,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c7c6",
+        "H": "b8d7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 89,
+      "famiglia": "australiandefense",
+      "colore": "bianco",
+      "idN": 521,
+      "idH": 545,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "c1e3",
+        "H": "f1c4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 89,
+      "famiglia": "australiandefense",
+      "colore": "nero",
+      "idN": 449,
+      "idH": 473,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "a6c5",
+        "H": "d6d5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 90,
+      "famiglia": "amsterdamattack",
+      "colore": "bianco",
+      "idN": 522,
+      "idH": 546,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 11,
+        "N": "d2d3",
+        "H": "f1g2"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 90,
+      "famiglia": "amsterdamattack",
+      "colore": "nero",
+      "idN": 450,
+      "idH": 474,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 16,
+        "N": "c6d4",
+        "H": "f8g7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 91,
+      "famiglia": "amazonattack",
+      "colore": "bianco",
+      "idN": 523,
+      "idH": 547,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "g1f3",
+        "H": "c1f4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 91,
+      "famiglia": "amazonattack",
+      "colore": "nero",
+      "idN": 451,
+      "idH": 475,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6g4",
+        "H": "b8d7"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 92,
+      "famiglia": "marienbadsystem",
+      "colore": "bianco",
+      "idN": 524,
+      "idH": 548,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 21,
+        "N": "b4a4",
+        "H": "b4b5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 92,
+      "famiglia": "marienbadsystem",
+      "colore": "nero",
+      "idN": 452,
+      "idH": 476,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 16,
+        "N": "f8b4",
+        "H": "c6a5"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 93,
+      "famiglia": "amaropening",
+      "colore": "bianco",
+      "idN": 525,
+      "idH": 549,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 25,
+        "N": "a3b5",
+        "H": "c2c4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 93,
+      "famiglia": "amaropening",
+      "colore": "nero",
+      "idN": 453,
+      "idH": 477,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 14,
+        "N": "b8c6",
+        "H": "f8d6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 94,
+      "famiglia": "carrdefense",
+      "colore": "bianco",
+      "idN": 526,
+      "idH": 550,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "f1e1",
+        "H": "c2c3"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 94,
+      "famiglia": "carrdefense",
+      "colore": "nero",
+      "idN": 454,
+      "idH": 478,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 24,
+        "N": "f6f7",
+        "H": "f6f5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 95,
+      "famiglia": "goldsmithdefense",
+      "colore": "bianco",
+      "idN": 527,
+      "idH": 551,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "d2d4",
+        "H": "g1e2"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 95,
+      "famiglia": "goldsmithdefense",
+      "colore": "nero",
+      "idN": 455,
+      "idH": 479,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "f8c5",
+        "H": "f6g4"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 96,
+      "famiglia": "durasgambit",
+      "colore": "bianco",
+      "idN": 528,
+      "idH": 552,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d2d4",
+        "H": "d2d3"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 96,
+      "famiglia": "durasgambit",
+      "colore": "nero",
+      "idN": 456,
+      "idH": 480,
+      "turniComuni": 20,
+      "prima": null,
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 97,
+      "famiglia": "marienbadsystem",
+      "colore": "bianco",
+      "idN": 625,
+      "idH": 577,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 15,
+        "N": "b1d2",
+        "H": "d1a4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 97,
+      "famiglia": "marienbadsystem",
+      "colore": "nero",
+      "idN": 697,
+      "idH": 649,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 12,
+        "N": "d7d5",
+        "H": "c5d4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 98,
+      "famiglia": "friedfoxdefense",
+      "colore": "bianco",
+      "idN": 626,
+      "idH": 578,
+      "turniComuni": 11,
+      "prima": {
+        "ply": 29,
+        "N": "d5f6",
+        "H": "f3h3"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 98,
+      "famiglia": "friedfoxdefense",
+      "colore": "nero",
+      "idN": 698,
+      "idH": 650,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f6e5",
+        "H": "d7d5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 99,
+      "famiglia": "dresdenopening",
+      "colore": "bianco",
+      "idN": 627,
+      "idH": 579,
+      "turniComuni": 11,
+      "prima": {
+        "ply": 31,
+        "N": "c1d2",
+        "H": "f1d3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 99,
+      "famiglia": "dresdenopening",
+      "colore": "nero",
+      "idN": 699,
+      "idH": 651,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 24,
+        "N": "c8g4",
+        "H": "d8h4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 100,
+      "famiglia": "creepycrawlyformation",
+      "colore": "bianco",
+      "idN": 628,
+      "idH": 580,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 19,
+        "N": "g1f3",
+        "H": "b4c5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 100,
+      "famiglia": "creepycrawlyformation",
+      "colore": "nero",
+      "idN": 700,
+      "idH": 652,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "e8g8",
+        "H": "d5e4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 101,
+      "famiglia": "amsterdamattack",
+      "colore": "bianco",
+      "idN": 629,
+      "idH": 581,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 19,
+        "N": "g2f3",
+        "H": "d1h5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 101,
+      "famiglia": "amsterdamattack",
+      "colore": "nero",
+      "idN": 701,
+      "idH": 653,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 12,
+        "N": "e5e4",
+        "H": "e5d4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 102,
+      "famiglia": "horwitzdefense",
+      "colore": "bianco",
+      "idN": 630,
+      "idH": 582,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "f4e5",
+        "H": "d4e5"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 102,
+      "famiglia": "horwitzdefense",
+      "colore": "nero",
+      "idN": 702,
+      "idH": 654,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "c8e6",
+        "H": "c8f5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 103,
+      "famiglia": "goldsmithdefense",
+      "colore": "bianco",
+      "idN": 631,
+      "idH": 583,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "b2c3",
+        "H": "f3g5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 103,
+      "famiglia": "goldsmithdefense",
+      "colore": "nero",
+      "idN": 703,
+      "idH": 655,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c5d4",
+        "H": "h5h4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 104,
+      "famiglia": "amazonattack",
+      "colore": "bianco",
+      "idN": 632,
+      "idH": 584,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "g1f3",
+        "H": "b1c3"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 104,
+      "famiglia": "amazonattack",
+      "colore": "nero",
+      "idN": 704,
+      "idH": 656,
+      "turniComuni": 12,
+      "prima": {
+        "ply": 32,
+        "N": "a8c8",
+        "H": "c6d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 105,
+      "famiglia": "amaropening",
+      "colore": "bianco",
+      "idN": 633,
+      "idH": 585,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d3d4",
+        "H": "b1c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 105,
+      "famiglia": "amaropening",
+      "colore": "nero",
+      "idN": 705,
+      "idH": 657,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "d5d4",
+        "H": "c7c6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 106,
+      "famiglia": "globalopening",
+      "colore": "bianco",
+      "idN": 634,
+      "idH": 586,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "d1g4",
+        "H": "f1d3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 106,
+      "famiglia": "globalopening",
+      "colore": "nero",
+      "idN": 706,
+      "idH": 658,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "b8c6",
+        "H": "g8h8"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 107,
+      "famiglia": "dorydefense",
+      "colore": "bianco",
+      "idN": 635,
+      "idH": 587,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 25,
+        "N": "g5f7",
+        "H": "d1f3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 107,
+      "famiglia": "dorydefense",
+      "colore": "nero",
+      "idN": 707,
+      "idH": 659,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "c8g4",
+        "H": "g7g6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 108,
+      "famiglia": "eastindiandefense",
+      "colore": "bianco",
+      "idN": 636,
+      "idH": 588,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "f3g5",
+        "H": "f1c4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 108,
+      "famiglia": "eastindiandefense",
+      "colore": "nero",
+      "idN": 708,
+      "idH": 660,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 22,
+        "N": "e8g8",
+        "H": "d7d5"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 109,
+      "famiglia": "australiandefense",
+      "colore": "bianco",
+      "idN": 637,
+      "idH": 589,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "a1d1",
+        "H": "e1c1"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 109,
+      "famiglia": "australiandefense",
+      "colore": "nero",
+      "idN": 709,
+      "idH": 661,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "e8g8",
+        "H": "d7d6"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 110,
+      "famiglia": "collesystem",
+      "colore": "bianco",
+      "idN": 638,
+      "idH": 590,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 15,
+        "N": "b1c3",
+        "H": "c1b2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 110,
+      "famiglia": "collesystem",
+      "colore": "nero",
+      "idN": 710,
+      "idH": 662,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 16,
+        "N": "e8g8",
+        "H": "h7h6"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 111,
+      "famiglia": "canardopening",
+      "colore": "bianco",
+      "idN": 639,
+      "idH": 591,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "c3f6",
+        "H": "c3d2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 111,
+      "famiglia": "canardopening",
+      "colore": "nero",
+      "idN": 711,
+      "idH": 663,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "c8b7",
+        "H": "f6e4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 112,
+      "famiglia": "barnesdefense",
+      "colore": "bianco",
+      "idN": 640,
+      "idH": 592,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "g1e2",
+        "H": "c1f4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 112,
+      "famiglia": "barnesdefense",
+      "colore": "nero",
+      "idN": 712,
+      "idH": 664,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 26,
+        "N": "d8e8",
+        "H": "d8d6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 113,
+      "famiglia": "czechdefense",
+      "colore": "bianco",
+      "idN": 641,
+      "idH": 593,
+      "turniComuni": 15,
+      "prima": {
+        "ply": 37,
+        "N": "g5f7",
+        "H": "g5e6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 113,
+      "famiglia": "czechdefense",
+      "colore": "nero",
+      "idN": 713,
+      "idH": 665,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 24,
+        "N": "b8d7",
+        "H": "h7h5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 114,
+      "famiglia": "bongcloudattack",
+      "colore": "bianco",
+      "idN": 642,
+      "idH": 594,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "d1d5",
+        "H": "h1g1"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 114,
+      "famiglia": "bongcloudattack",
+      "colore": "nero",
+      "idN": 714,
+      "idH": 666,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "e7c5",
+        "H": "d7d6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 115,
+      "famiglia": "clemenzopening",
+      "colore": "bianco",
+      "idN": 643,
+      "idH": 595,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 23,
+        "N": "e1g1",
+        "H": "f3e5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 115,
+      "famiglia": "clemenzopening",
+      "colore": "nero",
+      "idN": 715,
+      "idH": 667,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "d8a5",
+        "H": "d8b6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 116,
+      "famiglia": "carrdefense",
+      "colore": "bianco",
+      "idN": 644,
+      "idH": 596,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "d2d4",
+        "H": "d2d3"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 116,
+      "famiglia": "carrdefense",
+      "colore": "nero",
+      "idN": 716,
+      "idH": 668,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "f6d5",
+        "H": "d8d3"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 117,
+      "famiglia": "anderssensopening",
+      "colore": "bianco",
+      "idN": 645,
+      "idH": 597,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "b5c6",
+        "H": "b5c4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 117,
+      "famiglia": "anderssensopening",
+      "colore": "nero",
+      "idN": 717,
+      "idH": 669,
+      "turniComuni": 11,
+      "prima": {
+        "ply": 30,
+        "N": "e7g6",
+        "H": "e8g8"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 118,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "bianco",
+      "idN": 646,
+      "idH": 598,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 19,
+        "N": "e4e5",
+        "H": "f1c4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 118,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "nero",
+      "idN": 718,
+      "idH": 670,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 12,
+        "N": "b5c4",
+        "H": "c8b7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 119,
+      "famiglia": "basqueopening",
+      "colore": "bianco",
+      "idN": 647,
+      "idH": 599,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "e2e3",
+        "H": "f3d2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 119,
+      "famiglia": "basqueopening",
+      "colore": "nero",
+      "idN": 719,
+      "idH": 671,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "b4d2",
+        "H": "f6e4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 120,
+      "famiglia": "durasgambit",
+      "colore": "bianco",
+      "idN": 648,
+      "idH": 600,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "f5e6",
+        "H": "d2d4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 120,
+      "famiglia": "durasgambit",
+      "colore": "nero",
+      "idN": 720,
+      "idH": 672,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f8b4",
+        "H": "d7e6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 121,
+      "famiglia": "amaropening",
+      "colore": "bianco",
+      "idN": 817,
+      "idH": 841,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 15,
+        "N": "d1a4",
+        "H": "b1c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 121,
+      "famiglia": "amaropening",
+      "colore": "nero",
+      "idN": 745,
+      "idH": 769,
+      "turniComuni": 9,
+      "prima": {
+        "ply": 30,
+        "N": "e8g8",
+        "H": "e8c8"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 122,
+      "famiglia": "canardopening",
+      "colore": "bianco",
+      "idN": 818,
+      "idH": 842,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "e2e4",
+        "H": "f1g2"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 122,
+      "famiglia": "canardopening",
+      "colore": "nero",
+      "idN": 746,
+      "idH": 770,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "f8b4",
+        "H": "f8g7"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 123,
+      "famiglia": "friedfoxdefense",
+      "colore": "bianco",
+      "idN": 819,
+      "idH": 843,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "b1d2",
+        "H": "c1f4"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 123,
+      "famiglia": "friedfoxdefense",
+      "colore": "nero",
+      "idN": 747,
+      "idH": 771,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "d6d5",
+        "H": "g8e7"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 124,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "bianco",
+      "idN": 820,
+      "idH": 844,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 21,
+        "N": "d1a4",
+        "H": "d2f4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 124,
+      "famiglia": "blumenfeldcountergambit",
+      "colore": "nero",
+      "idN": 748,
+      "idH": 772,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 18,
+        "N": "a7a6",
+        "H": "e8c8"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 125,
+      "famiglia": "globalopening",
+      "colore": "bianco",
+      "idN": 821,
+      "idH": 845,
+      "turniComuni": 14,
+      "prima": {
+        "ply": 35,
+        "N": "d3g6",
+        "H": "d3e4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 125,
+      "famiglia": "globalopening",
+      "colore": "nero",
+      "idN": 749,
+      "idH": 773,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "g7g6",
+        "H": "c7c6"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 126,
+      "famiglia": "durasgambit",
+      "colore": "bianco",
+      "idN": 822,
+      "idH": 846,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "e1g1",
+        "H": "d2d4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 126,
+      "famiglia": "durasgambit",
+      "colore": "nero",
+      "idN": 750,
+      "idH": 774,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "g8f6",
+        "H": "f8d6"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 127,
+      "famiglia": "horwitzdefense",
+      "colore": "bianco",
+      "idN": 823,
+      "idH": 847,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "e1g1",
+        "H": "f3e5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 127,
+      "famiglia": "horwitzdefense",
+      "colore": "nero",
+      "idN": 751,
+      "idH": 775,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "d7d6",
+        "H": "f8b4"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 128,
+      "famiglia": "barnesdefense",
+      "colore": "bianco",
+      "idN": 824,
+      "idH": 848,
+      "turniComuni": 10,
+      "prima": {
+        "ply": 27,
+        "N": "d5e6",
+        "H": "d5b3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 128,
+      "famiglia": "barnesdefense",
+      "colore": "nero",
+      "idN": 752,
+      "idH": 776,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "f8g7",
+        "H": "c7c6"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 129,
+      "famiglia": "clemenzopening",
+      "colore": "bianco",
+      "idN": 825,
+      "idH": 849,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "c1e3",
+        "H": "e4e5"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 129,
+      "famiglia": "clemenzopening",
+      "colore": "nero",
+      "idN": 753,
+      "idH": 777,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "d8f6",
+        "H": "c8b7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 130,
+      "famiglia": "bongcloudattack",
+      "colore": "bianco",
+      "idN": 826,
+      "idH": 850,
+      "turniComuni": 14,
+      "prima": {
+        "ply": 35,
+        "N": "e3g5",
+        "H": "d5c6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 130,
+      "famiglia": "bongcloudattack",
+      "colore": "nero",
+      "idN": 754,
+      "idH": 778,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 18,
+        "N": "f8e7",
+        "H": "c6e7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 131,
+      "famiglia": "creepycrawlyformation",
+      "colore": "bianco",
+      "idN": 827,
+      "idH": 851,
+      "turniComuni": 15,
+      "prima": {
+        "ply": 37,
+        "N": "g3g4",
+        "H": "h1d1"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 131,
+      "famiglia": "creepycrawlyformation",
+      "colore": "nero",
+      "idN": 755,
+      "idH": 779,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "e4f2",
+        "H": "e4c3"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 132,
+      "famiglia": "czechdefense",
+      "colore": "bianco",
+      "idN": 828,
+      "idH": 852,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 15,
+        "N": "h4g3",
+        "H": "h4f2"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 132,
+      "famiglia": "czechdefense",
+      "colore": "nero",
+      "idN": 756,
+      "idH": 780,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "c6c5",
+        "H": "h7h6"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 133,
+      "famiglia": "anderssensopening",
+      "colore": "bianco",
+      "idN": 829,
+      "idH": 853,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 11,
+        "N": "c2c4",
+        "H": "e2e3"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 133,
+      "famiglia": "anderssensopening",
+      "colore": "nero",
+      "idN": 757,
+      "idH": 781,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "e7e5",
+        "H": "g7g6"
+      },
+      "puntiN": 0,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 134,
+      "famiglia": "dorydefense",
+      "colore": "bianco",
+      "idN": 830,
+      "idH": 854,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 17,
+        "N": "c1g5",
+        "H": "b5c6"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 134,
+      "famiglia": "dorydefense",
+      "colore": "nero",
+      "idN": 758,
+      "idH": 782,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "d5e4",
+        "H": "d6b8"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 135,
+      "famiglia": "eastindiandefense",
+      "colore": "bianco",
+      "idN": 831,
+      "idH": 855,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 13,
+        "N": "c2c4",
+        "H": "f2f4"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 135,
+      "famiglia": "eastindiandefense",
+      "colore": "nero",
+      "idN": 759,
+      "idH": 783,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "b8c6",
+        "H": "c7c6"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 136,
+      "famiglia": "australiandefense",
+      "colore": "bianco",
+      "idN": 832,
+      "idH": 856,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 19,
+        "N": "e6f8",
+        "H": "e6f4"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 136,
+      "famiglia": "australiandefense",
+      "colore": "nero",
+      "idN": 760,
+      "idH": 784,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "c5c4",
+        "H": "b7d5"
+      },
+      "puntiN": 0,
+      "puntiH": 0
+    },
+    {
+      "apertura": 137,
+      "famiglia": "marienbadsystem",
+      "colore": "bianco",
+      "idN": 833,
+      "idH": 857,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 15,
+        "N": "d4h4",
+        "H": "d4d1"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 137,
+      "famiglia": "marienbadsystem",
+      "colore": "nero",
+      "idN": 761,
+      "idH": 785,
+      "turniComuni": 12,
+      "prima": {
+        "ply": 36,
+        "N": "d8f6",
+        "H": "b4c3"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 138,
+      "famiglia": "collesystem",
+      "colore": "bianco",
+      "idN": 834,
+      "idH": 858,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 13,
+        "N": "b1d2",
+        "H": "e1g1"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 138,
+      "famiglia": "collesystem",
+      "colore": "nero",
+      "idN": 762,
+      "idH": 786,
+      "turniComuni": 5,
+      "prima": {
+        "ply": 22,
+        "N": "a5c7",
+        "H": "a5b6"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 139,
+      "famiglia": "amsterdamattack",
+      "colore": "bianco",
+      "idN": 835,
+      "idH": 859,
+      "turniComuni": 7,
+      "prima": {
+        "ply": 23,
+        "N": "d5f3",
+        "H": "d5b7"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 139,
+      "famiglia": "amsterdamattack",
+      "colore": "nero",
+      "idN": 763,
+      "idH": 787,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 16,
+        "N": "f5g4",
+        "H": "e5d4"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 140,
+      "famiglia": "dresdenopening",
+      "colore": "bianco",
+      "idN": 836,
+      "idH": 860,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 13,
+        "N": "d2d4",
+        "H": "c3e4"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 140,
+      "famiglia": "dresdenopening",
+      "colore": "nero",
+      "idN": 764,
+      "idH": 788,
+      "turniComuni": 6,
+      "prima": {
+        "ply": 20,
+        "N": "d7d5",
+        "H": "e5b2"
+      },
+      "puntiN": 0.5,
+      "puntiH": 1
+    },
+    {
+      "apertura": 141,
+      "famiglia": "carrdefense",
+      "colore": "bianco",
+      "idN": 837,
+      "idH": 861,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "c4d5",
+        "H": "d4e5"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 141,
+      "famiglia": "carrdefense",
+      "colore": "nero",
+      "idN": 765,
+      "idH": 789,
+      "turniComuni": 3,
+      "prima": {
+        "ply": 14,
+        "N": "c7c5",
+        "H": "g8f6"
+      },
+      "puntiN": 0.5,
+      "puntiH": 0
+    },
+    {
+      "apertura": 142,
+      "famiglia": "amazonattack",
+      "colore": "bianco",
+      "idN": 838,
+      "idH": 862,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "c4d5",
+        "H": "d3d1"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    },
+    {
+      "apertura": 142,
+      "famiglia": "amazonattack",
+      "colore": "nero",
+      "idN": 766,
+      "idH": 790,
+      "turniComuni": 2,
+      "prima": {
+        "ply": 12,
+        "N": "f8d6",
+        "H": "f8e7"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 143,
+      "famiglia": "goldsmithdefense",
+      "colore": "bianco",
+      "idN": 839,
+      "idH": 863,
+      "turniComuni": 8,
+      "prima": {
+        "ply": 23,
+        "N": "f1b5",
+        "H": "c1f4"
+      },
+      "puntiN": 1,
+      "puntiH": 1
+    },
+    {
+      "apertura": 143,
+      "famiglia": "goldsmithdefense",
+      "colore": "nero",
+      "idN": 767,
+      "idH": 791,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 10,
+        "N": "c7c5",
+        "H": "b8c6"
+      },
+      "puntiN": 1,
+      "puntiH": 0
+    },
+    {
+      "apertura": 144,
+      "famiglia": "basqueopening",
+      "colore": "bianco",
+      "idN": 840,
+      "idH": 864,
+      "turniComuni": 1,
+      "prima": {
+        "ply": 9,
+        "N": "d5c6",
+        "H": "e2e3"
+      },
+      "puntiN": 1,
+      "puntiH": 0.5
+    },
+    {
+      "apertura": 144,
+      "famiglia": "basqueopening",
+      "colore": "nero",
+      "idN": 768,
+      "idH": 792,
+      "turniComuni": 4,
+      "prima": {
+        "ply": 16,
+        "N": "f6d5",
+        "H": "f6g4"
+      },
+      "puntiN": 0,
+      "puntiH": 1
+    }
+  ]
+}

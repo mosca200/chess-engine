@@ -1,0 +1,103 @@
+{
+  "schema": "andrea.auto13.verdetto",
+  "versione": 1,
+  "piano": "ce4c40a04e9b10824e8f7858e6a9de7bd594ce04e27229c7ca0fe7e530702cc2",
+  "ufficiale": true,
+  "primaria": "N-C",
+  "partite": 864,
+  "completa": true,
+  "regolare": true,
+  "anomalie": 0,
+  "coincidenti": false,
+  "seme": 23081,
+  "repliche": 10000,
+  "prove": {
+    "N-C": {
+      "n": 288,
+      "vinte": 169,
+      "patte": 24,
+      "perse": 95,
+      "punti": 181,
+      "percentuale": 62.84722222222222,
+      "ic": [
+        58.68055555555556,
+        67.01388888888889
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole"
+    },
+    "H-C": {
+      "n": 288,
+      "vinte": 165,
+      "patte": 35,
+      "perse": 88,
+      "punti": 182.5,
+      "percentuale": 63.36805555555556,
+      "ic": [
+        57.8125,
+        68.75
+      ],
+      "includePareggio": false,
+      "lettura": "favorevole"
+    },
+    "N-H": {
+      "n": 288,
+      "vinte": 128,
+      "patte": 44,
+      "perse": 116,
+      "punti": 150,
+      "percentuale": 52.083333333333336,
+      "ic": [
+        46.52777777777778,
+        57.8125
+      ],
+      "includePareggio": true,
+      "lettura": "incerto"
+    }
+  },
+  "differenza": {
+    "n": 288,
+    "pp": -0.5208333333333334,
+    "ic": [
+      -6.944444444444445,
+      6.25
+    ],
+    "includePareggio": true,
+    "lettura": "incerto"
+  },
+  "appaiate": {
+    "n": 288,
+    "sequenzeIdentiche": 4,
+    "esitiUguali": 149,
+    "miglioriN": 73,
+    "peggioriN": 66,
+    "turniComuni": 1314,
+    "mosseDiverse": 284,
+    "puntiN": 181,
+    "puntiH": 182.5,
+    "pp": -0.5208333333333334,
+    "percentualeMosseDiverse": 21.61339421613394
+  },
+  "criteri": {
+    "completa": true,
+    "regolare": true,
+    "limiteC": true,
+    "limiteH": false,
+    "limiteDifferenza": false
+  },
+  "candidatoN": true,
+  "beneficio": false,
+  "verdetto": "C resta il riferimento. N è candidato a conferma indipendente. La prova non consente di attribuire un beneficio all’esperienza propria.",
+  "partiteAutonome": 96,
+  "totale": 960,
+  "modelli": {
+    "N0": "5fc085391ee81bcc6e5cbd4f2f185b9e5b66e171e5bfa1a593d0c5cf2db229ba",
+    "L": "0b9e5b139f75622c3998150fd1622eb08e6c552c1901f8f094def07d3ea1f21b",
+    "N": "11f909292c1f87156b9ffa95e6699661a1457210d25c91172f6a5a2be1c82ee1",
+    "H": "1f0ebf092203877c6d996999d15938a96bc742ec2d36d88c351d5e686a5333ac"
+  },
+  "corpus": "0482237b08b67d44c3512a5938d99de0042802e671ab89b29a4e9eb90f4df45c",
+  "partizioni": "5b491980f4685938269124e8f6d50051ac41fd603d4da085564236ee1bbd83c0",
+  "previsione": "64c67ae40bc40992abcc03030c0e607bf1c9d49872dba8fca7e63baac352c5f4",
+  "spesa": "e88e7b83611e337d0e79a3a64d45225b65dcba7575a874af3bc76fb6031a3cae"
+}

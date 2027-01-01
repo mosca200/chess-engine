@@ -1,0 +1,82 @@
+{
+  "impronta": "ce4c40a04e9b10824e8f7858e6a9de7bd594ce04e27229c7ca0fe7e530702cc2",
+  "ms": 3277072,
+  "limiteMs": 7200000,
+  "avvii": [
+    {
+      "utc": "2027-01-01T17:31:32.150Z",
+      "prima": 0
+    }
+  ],
+  "fasi": [
+    {
+      "nome": "Verifica consegna AUTO-12 e piano",
+      "inizioMs": 0,
+      "ms": 3621,
+      "utc": "2027-01-01T17:31:32.152Z"
+    },
+    {
+      "nome": "Esclusioni storiche, riserve e calendario",
+      "inizioMs": 3621,
+      "ms": 181833,
+      "utc": "2027-01-01T17:31:35.772Z"
+    },
+    {
+      "nome": "Archivio mensile, legalità, duplicati e partizioni",
+      "inizioMs": 185454,
+      "ms": 33106,
+      "utc": "2027-01-01T17:34:37.603Z"
+    },
+    {
+      "nome": "N0 e modello lineare",
+      "inizioMs": 218560,
+      "ms": 47622,
+      "utc": "2027-01-01T17:35:10.709Z"
+    },
+    {
+      "nome": "Partite esperienza",
+      "inizioMs": 266182,
+      "ms": 370665,
+      "utc": "2027-01-01T17:35:58.330Z"
+    },
+    {
+      "nome": "Controllo delle posizioni autonome",
+      "inizioMs": 636847,
+      "ms": 9656,
+      "utc": "2027-01-01T17:42:08.991Z"
+    },
+    {
+      "nome": "Due continuazioni da N0",
+      "inizioMs": 646503,
+      "ms": 14790,
+      "utc": "2027-01-01T17:42:18.647Z"
+    },
+    {
+      "nome": "Test di previsione fuori campione",
+      "inizioMs": 661293,
+      "ms": 5965,
+      "utc": "2027-01-01T17:42:33.437Z"
+    },
+    {
+      "nome": "Partite finale",
+      "inizioMs": 667258,
+      "ms": 2598935,
+      "utc": "2027-01-01T17:42:39.401Z"
+    },
+    {
+      "nome": "Controllo incrociato delle posizioni finali",
+      "inizioMs": 3266193,
+      "ms": 9898,
+      "utc": "2027-01-01T18:25:58.334Z"
+    },
+    {
+      "nome": "Ricampionamento appaiato e decisione",
+      "inizioMs": 3276091,
+      "ms": 981,
+      "utc": "2027-01-01T18:26:08.232Z"
+    }
+  ],
+  "stato": "conclusa",
+  "progresso": null,
+  "utc": "2027-01-01T18:26:09.214Z"
+}

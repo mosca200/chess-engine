@@ -1,0 +1,61 @@
+{
+  "contesto": {
+    "impronta": "ce4c40a04e9b10824e8f7858e6a9de7bd594ce04e27229c7ca0fe7e530702cc2",
+    "calendario": "3f268254ccf4c71be8269dd90bc6998e7fea5b041e4ee024b6dbac84bd7b32cf",
+    "numero": 864,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "eseguibili": {
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "H": "e3a349aea777b60e18ed7ac0b5e47a460940d570d1b90d13c21be313fc9d4b9f",
+      "N": "e3a349aea777b60e18ed7ac0b5e47a460940d570d1b90d13c21be313fc9d4b9f"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": {
+      "C": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+      "H": "1f0ebf092203877c6d996999d15938a96bc742ec2d36d88c351d5e686a5333ac",
+      "N": "11f909292c1f87156b9ffa95e6699661a1457210d25c91172f6a5a2be1c82ee1"
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 852,
+  "riusi": 1839,
+  "ricerche": 95076,
+  "partite": 864,
+  "turni": 96915,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "C / N": 288,
+    "C / H": 288,
+    "H / N": 288
+  },
+  "nsDodici": 1724862247500,
+  "nsFinestra": 2594215731100,
+  "finestreNulle": 7,
+  "intervalloFineInizioNs": {
+    "osservazioni": 852,
+    "mediana": 28544200,
+    "massimo": 154325900
+  }
+}
