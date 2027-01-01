@@ -1,0 +1,35 @@
+{
+  "train": {
+    "partite": 881072,
+    "righe": 7125737,
+    "orbite": 6234249,
+    "WDL": [
+      3327686,
+      512246,
+      3285805
+    ],
+    "sha256": "a6c87c1bb54925198324c8cd6a029a71a139c21a86501e09aaef375a65d5739b"
+  },
+  "val": {
+    "partite": 48851,
+    "righe": 350587,
+    "orbite": 347663,
+    "WDL": [
+      162394,
+      26801,
+      161392
+    ],
+    "sha256": "7e6ee93961b7e169d9d7f00cfe094c42fc9cb9edde69dec9ea774ac33560acc1"
+  },
+  "test": {
+    "partite": 49314,
+    "righe": 356658,
+    "orbite": 347028,
+    "WDL": [
+      166128,
+      26630,
+      163900
+    ],
+    "sha256": "aabf9c3d92f7197c409d0a65bbd3b4bc7c03472e48a62f0b56a8719ce04832eb"
+  }
+}

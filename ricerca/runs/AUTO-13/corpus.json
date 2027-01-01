@@ -1,0 +1,111 @@
+{
+  "origine": {
+    "catalogo": {
+      "file": "catalogo-2013-01_2026-11.json",
+      "sha256": "269c9fc02f94891544dc6a8678d270fcd3b851290a216e8757ffb42b27b5472b",
+      "mesi": 167,
+      "elenco": "https://database.lichess.org/standard/list.txt",
+      "impronte": "https://database.lichess.org/standard/sha256sums.txt"
+    },
+    "origine": "https://database.lichess.org/#standard",
+    "licenza": "CC0",
+    "month": "2015-01",
+    "filename": "lichess_db_standard_rated_2015-01.pgn.zst",
+    "sha256": "9061f9dc0ab0d8710886d1745b5ca83a27b61fe5e504f9dcd549218fa3598f57",
+    "url": "https://database.lichess.org/standard/lichess_db_standard_rated_2015-01.pgn.zst",
+    "attese": {
+      "compressi": 285559460,
+      "pgn": 1504279575,
+      "blocchi": 45,
+      "partite": 1497237,
+      "risultati": {
+        "1-0": 748608,
+        "0-1": 693341,
+        "1/2-1/2": 55288
+      }
+    }
+  },
+  "lettura": {
+    "compressi": 285559460,
+    "blocchi": 45,
+    "skippable": 45,
+    "pgn": 1504279575,
+    "sha256": "9061f9dc0ab0d8710886d1745b5ca83a27b61fe5e504f9dcd549218fa3598f57",
+    "sha256PGN": "6816c95680f9de6745a9456cfb311cca4ddd75222bc80f94e07a900be0f14f42",
+    "eventi": 1497237,
+    "partite": 1497237,
+    "risultati": {
+      "1-0": 748608,
+      "0-1": 693341,
+      "1/2-1/2": 55288
+    }
+  },
+  "aggregati": {
+    "partite": 1497237,
+    "bytePGN": 1504279575,
+    "frammenti": 183,
+    "risultati": {
+      "1-0": 748608,
+      "1/2-1/2": 55288,
+      "0-1": 693341,
+      "altro": 0
+    },
+    "senzaTermination": 0,
+    "scarti": {
+      "risultato": 0,
+      "tempo": 484208,
+      "termineTecnicoOAnomalo": 11816,
+      "posizioneOVariante": 0,
+      "sintassi": 0,
+      "mossaIllegale": 0,
+      "terminaleIncoerente": 898,
+      "menoDiOttoSemimosse": 19622,
+      "lineaDuplicata": 1456,
+      "solePosizioniProtette": 0
+    },
+    "legaliDopoFiltri": 980693,
+    "semimosseLegaliDopoFiltri": 65141766,
+    "duplicatiConEsitoDiverso": 17,
+    "partiteUniche": 979237,
+    "partiteUsate": 979237,
+    "partiteRiassegnate": 1728,
+    "campioniPrimaDellaDeduplica": 8143098,
+    "campioniDuplicati": 2306,
+    "campioniProtetti": 14,
+    "campioniAltraPartizione": 307796,
+    "righe": 7832982,
+    "orbite": 6928940,
+    "protette": 288,
+    "studio": 96,
+    "train": {
+      "partite": 881072,
+      "righe": 7125737,
+      "orbite": 6234249,
+      "WDL": [
+        3327686,
+        512246,
+        3285805
+      ]
+    },
+    "val": {
+      "partite": 48851,
+      "righe": 350587,
+      "orbite": 347663,
+      "WDL": [
+        162394,
+        26801,
+        161392
+      ]
+    },
+    "test": {
+      "partite": 49314,
+      "righe": 356658,
+      "orbite": 347028,
+      "WDL": [
+        166128,
+        26630,
+        163900
+      ]
+    }
+  }
+}
