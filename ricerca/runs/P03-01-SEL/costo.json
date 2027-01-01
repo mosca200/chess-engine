@@ -1,0 +1,77 @@
+{
+  "S": {
+    "ricerche": 200,
+    "ns": 35962638000,
+    "nodi": 52428800,
+    "tempiNs": [
+      158117500,
+      179763200,
+      201629100
+    ],
+    "nodiEffettivi": [
+      262144,
+      262144,
+      262144
+    ],
+    "profondita": [
+      5,
+      6,
+      7
+    ],
+    "anticipi": []
+  },
+  "C": {
+    "ricerche": 200,
+    "ns": 36736061100,
+    "nodi": 52428800,
+    "tempiNs": [
+      162359300,
+      186303200,
+      208515900
+    ],
+    "nodiEffettivi": [
+      262144,
+      262144,
+      262144
+    ],
+    "profondita": [
+      5,
+      6,
+      8
+    ],
+    "anticipi": []
+  },
+  "riscaldamento": [
+    {
+      "indice": 0,
+      "versione": "S",
+      "ns": 162677100,
+      "nodi": 262144,
+      "profondita": 6
+    },
+    {
+      "indice": 0,
+      "versione": "C",
+      "ns": 164959600,
+      "nodi": 262144,
+      "profondita": 6
+    },
+    {
+      "indice": 0,
+      "versione": "C",
+      "ns": 160432600,
+      "nodi": 262144,
+      "profondita": 6
+    },
+    {
+      "indice": 0,
+      "versione": "S",
+      "ns": 156920300,
+      "nodi": 262144,
+      "profondita": 6
+    }
+  ],
+  "costo": 0.021506294949775295,
+  "passa": true,
+  "markdown": "## Costo isolato\n\nSu 100 posizioni, 200 ricerche per versione dopo quattro ricerche di riscaldamento escluse. Costo relativo di C **+2,151%**. Superato il controllo sul costo.\n\n| Versione | Secondi totali | Nodi totali | Nodi P10 / P50 / P90 | Semimosse P10 / P50 / P90 | Arresti anticipati |\n|---|---:|---:|---:|---:|---:|\n| S | 35,963 | 52428800 | 262144 / 262144 / 262144 | 5 / 6 / 7 | 0 |\n| C | 36,736 | 52428800 | 262144 / 262144 / 262144 | 5 / 6 / 8 | 0 |\n\nLa decisione usa le somme in nanosecondi prima di arrotondare. [Metodo](COSTO.md) · [Campione](campione.json)"
+}

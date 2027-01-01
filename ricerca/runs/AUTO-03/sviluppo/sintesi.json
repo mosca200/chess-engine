@@ -1,0 +1,180 @@
+{
+  "retro": {
+    "storie": 2960,
+    "invariate": 2924,
+    "spesi": 775946240,
+    "risparmio": 354810881,
+    "cambiTaglio": 644
+  },
+  "tutte": {
+    "n": 7680,
+    "senzaPunto": 774,
+    "divergenti": 614,
+    "figli": 1228,
+    "prove": 1,
+    "nodiRianalisi": 2573205504,
+    "nodiTracce": 4025499372,
+    "prefissi": 279,
+    "esiti": [
+      {
+        "a": 0,
+        "nodi": 1091987229,
+        "livelloUlteriore": 0,
+        "saldo": 0,
+        "migliori": 0,
+        "peggiori": 0,
+        "classi": {
+          "invariata": 7680,
+          "dimostrata": 0,
+          "stima": 0,
+          "neutra": 0,
+          "incerta": 0
+        }
+      },
+      {
+        "a": 1,
+        "nodi": 2012757740,
+        "livelloUlteriore": 1161,
+        "saldo": 9,
+        "migliori": 11,
+        "peggiori": 2,
+        "classi": {
+          "invariata": 7587,
+          "dimostrata": 0,
+          "stima": 13,
+          "neutra": 65,
+          "incerta": 15
+        }
+      },
+      {
+        "a": 2,
+        "nodi": 3823124204,
+        "livelloUlteriore": 4249,
+        "saldo": 63,
+        "migliori": 75,
+        "peggiori": 12,
+        "classi": {
+          "invariata": 7066,
+          "dimostrata": 0,
+          "stima": 87,
+          "neutra": 438,
+          "incerta": 89
+        }
+      }
+    ]
+  },
+  "apprendimento": {
+    "n": 5920,
+    "senzaPunto": 590,
+    "divergenti": 479,
+    "figli": 958,
+    "prove": 1,
+    "nodiRianalisi": 2006974464,
+    "nodiTracce": 3103272186,
+    "prefissi": 279,
+    "esiti": [
+      {
+        "a": 0,
+        "nodi": 840687404,
+        "livelloUlteriore": 0,
+        "saldo": 0,
+        "migliori": 0,
+        "peggiori": 0,
+        "classi": {
+          "invariata": 5920,
+          "dimostrata": 0,
+          "stima": 0,
+          "neutra": 0,
+          "incerta": 0
+        }
+      },
+      {
+        "a": 1,
+        "nodi": 1551641850,
+        "livelloUlteriore": 905,
+        "saldo": 6,
+        "migliori": 8,
+        "peggiori": 2,
+        "classi": {
+          "invariata": 5849,
+          "dimostrata": 0,
+          "stima": 10,
+          "neutra": 50,
+          "incerta": 11
+        }
+      },
+      {
+        "a": 2,
+        "nodi": 2948869370,
+        "livelloUlteriore": 3304,
+        "saldo": 52,
+        "migliori": 60,
+        "peggiori": 8,
+        "classi": {
+          "invariata": 5441,
+          "dimostrata": 0,
+          "stima": 68,
+          "neutra": 342,
+          "incerta": 69
+        }
+      }
+    ]
+  },
+  "validazione": {
+    "n": 1760,
+    "senzaPunto": 184,
+    "divergenti": 135,
+    "figli": 270,
+    "prove": 0,
+    "nodiRianalisi": 566231040,
+    "nodiTracce": 922227186,
+    "prefissi": 0,
+    "esiti": [
+      {
+        "a": 0,
+        "nodi": 251299825,
+        "livelloUlteriore": 0,
+        "saldo": 0,
+        "migliori": 0,
+        "peggiori": 0,
+        "classi": {
+          "invariata": 1760,
+          "dimostrata": 0,
+          "stima": 0,
+          "neutra": 0,
+          "incerta": 0
+        }
+      },
+      {
+        "a": 1,
+        "nodi": 461115890,
+        "livelloUlteriore": 256,
+        "saldo": 3,
+        "migliori": 3,
+        "peggiori": 0,
+        "classi": {
+          "invariata": 1738,
+          "dimostrata": 0,
+          "stima": 3,
+          "neutra": 15,
+          "incerta": 4
+        }
+      },
+      {
+        "a": 2,
+        "nodi": 874254834,
+        "livelloUlteriore": 945,
+        "saldo": 11,
+        "migliori": 15,
+        "peggiori": 4,
+        "classi": {
+          "invariata": 1625,
+          "dimostrata": 0,
+          "stima": 19,
+          "neutra": 96,
+          "incerta": 20
+        }
+      }
+    ]
+  }
+}

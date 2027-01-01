@@ -1,0 +1,135 @@
+{
+  "contesto": {
+    "impronta": "5521a319a7883a2ebc34217aee2b4ece4c0a1b48c2bca4bf6d8ee83f1f810d45",
+    "calendario": "6100ba10ccfff9bc1a00adbbe7e211bec77681b4c651f96eac683f404f95d496",
+    "numero": 1728,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "eseguibili": {
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "A": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+    "strategie": {
+      "R34": [
+        "stasi",
+        3,
+        "A",
+        "C"
+      ],
+      "C": "C",
+      "A": "A",
+      "M": {
+        "dominio": "AUTO-09/M/v1",
+        "seme": 19011,
+        "partite": 48,
+        "turni": 2749,
+        "A": 1992,
+        "C": 757,
+        "cambi": 478,
+        "righe": [
+          {
+            "fascia": "1",
+            "precedente": null,
+            "A": 45,
+            "C": 3
+          },
+          {
+            "fascia": "2-20",
+            "precedente": "A",
+            "A": 764,
+            "C": 64
+          },
+          {
+            "fascia": "2-20",
+            "precedente": "C",
+            "A": 55,
+            "C": 29
+          },
+          {
+            "fascia": "21-40",
+            "precedente": "A",
+            "A": 559,
+            "C": 97
+          },
+          {
+            "fascia": "21-40",
+            "precedente": "C",
+            "A": 93,
+            "C": 128
+          },
+          {
+            "fascia": "41-60",
+            "precedente": "A",
+            "A": 272,
+            "C": 68
+          },
+          {
+            "fascia": "41-60",
+            "precedente": "C",
+            "A": 57,
+            "C": 150
+          },
+          {
+            "fascia": "61+",
+            "precedente": "A",
+            "A": 123,
+            "C": 20
+          },
+          {
+            "fascia": "61+",
+            "precedente": "C",
+            "A": 24,
+            "C": 198
+          }
+        ]
+      }
+    },
+    "interprete": "2aac6c8567297b11788a3d67f08d41a26cd46a11ccfcdfd4d3ff136080702101"
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 1716,
+  "riusi": 75543,
+  "ricerche": 114717,
+  "partite": 1728,
+  "turni": 190260,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "A / R34": 288,
+    "C / R34": 288,
+    "M / R34": 288,
+    "A / C": 288,
+    "A / M": 288,
+    "C / M": 288
+  },
+  "nsDodici": 1330889126300,
+  "nsFinestra": 2755191000400,
+  "finestreNulle": 17,
+  "intervalloFineInizioNs": {
+    "osservazioni": 1716,
+    "mediana": 31645500,
+    "massimo": 91954500
+  }
+}

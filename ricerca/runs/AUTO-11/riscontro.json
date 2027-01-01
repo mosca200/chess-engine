@@ -1,0 +1,323 @@
+{
+  "esito": {
+    "impronta": "3eaa4a0b87b88985ace2f117b4ffae854d7372323ded48afbf8f57384652130e",
+    "completo": true,
+    "stato": "ciclo completo",
+    "generazioni": [
+      {
+        "generazione": 1,
+        "partite": 256,
+        "condivise": 256,
+        "vincitori": {
+          "E": "G13",
+          "R": "G13"
+        },
+        "turni": 25733,
+        "nodi": 6596111687,
+        "riusi": 10180,
+        "ricerche": 15553,
+        "nodiFisici": 4014830689,
+        "nsFisici": 4628702915600,
+        "nodiPerTurno": 256328.9040143007,
+        "anomalie": 0
+      },
+      {
+        "generazione": 2,
+        "partite": 576,
+        "condivise": 64,
+        "vincitori": {
+          "E": "E22",
+          "R": "R22"
+        },
+        "turni": 62464,
+        "nodi": 15978045867,
+        "riusi": 29122,
+        "ricerche": 33342,
+        "nodiFisici": 8569797432,
+        "nsFisici": 9935227488800,
+        "nodiPerTurno": 255796.072409708,
+        "anomalie": 0
+      },
+      {
+        "generazione": 3,
+        "partite": 640,
+        "condivise": 0,
+        "vincitori": {
+          "E": "E22",
+          "R": "R32"
+        },
+        "turni": 70983,
+        "nodi": 18215721969,
+        "riusi": 34478,
+        "ricerche": 36505,
+        "nodiFisici": 9456760834,
+        "nsFisici": 11092124315000,
+        "nodiPerTurno": 256620.90879506362,
+        "anomalie": 0
+      }
+    ],
+    "totali": {
+      "partite": 1472,
+      "condivise": 320,
+      "turni": 159180,
+      "nodi": 40789879523,
+      "riusi": 73780,
+      "ricerche": 85400,
+      "nodiFisici": 22041388955,
+      "anomalie": 0
+    },
+    "vincitori": {
+      "E": "E22",
+      "R": "R32"
+    },
+    "testFinale": false
+  },
+  "modelli": 21,
+  "ingressi": 5330,
+  "rifiutati": [
+    {
+      "gruppo": "G1",
+      "scarti": 0
+    },
+    {
+      "gruppo": "E2",
+      "scarti": 0
+    },
+    {
+      "gruppo": "R2",
+      "scarti": 0
+    },
+    {
+      "gruppo": "E3",
+      "scarti": 0
+    },
+    {
+      "gruppo": "R3",
+      "scarti": 0
+    }
+  ],
+  "confrontiParita": 1343160,
+  "classifiche": [
+    {
+      "generazione": 1,
+      "G": [
+        {
+          "id": "G13",
+          "fonte": "G13",
+          "punti": 35.5,
+          "A": 17.5,
+          "C": 18
+        },
+        {
+          "id": "G12",
+          "fonte": "G12",
+          "punti": 31.5,
+          "A": 14.5,
+          "C": 17
+        },
+        {
+          "id": "G14",
+          "fonte": "G14",
+          "punti": 31,
+          "A": 15.5,
+          "C": 15.5
+        },
+        {
+          "id": "G11",
+          "fonte": "G11",
+          "punti": 29.5,
+          "A": 14,
+          "C": 15.5
+        }
+      ]
+    },
+    {
+      "generazione": 2,
+      "E": [
+        {
+          "id": "E22",
+          "fonte": "E22",
+          "punti": 31.5,
+          "A": 15,
+          "C": 16.5
+        },
+        {
+          "id": "E21",
+          "fonte": "E21",
+          "punti": 30,
+          "A": 13,
+          "C": 17
+        },
+        {
+          "id": "G13",
+          "fonte": "G13",
+          "punti": 30,
+          "A": 14.5,
+          "C": 15.5
+        },
+        {
+          "id": "E24",
+          "fonte": "E24",
+          "punti": 29.5,
+          "A": 12.5,
+          "C": 17
+        },
+        {
+          "id": "E23",
+          "fonte": "E23",
+          "punti": 28.5,
+          "A": 12,
+          "C": 16.5
+        }
+      ],
+      "R": [
+        {
+          "id": "R22",
+          "fonte": "R22",
+          "punti": 31,
+          "A": 15,
+          "C": 16
+        },
+        {
+          "id": "R21",
+          "fonte": "R21",
+          "punti": 31,
+          "A": 14.5,
+          "C": 16.5
+        },
+        {
+          "id": "G13",
+          "fonte": "G13",
+          "punti": 30,
+          "A": 14.5,
+          "C": 15.5
+        },
+        {
+          "id": "R24",
+          "fonte": "R24",
+          "punti": 27.5,
+          "A": 12.5,
+          "C": 15
+        },
+        {
+          "id": "R23",
+          "fonte": "R23",
+          "punti": 26.5,
+          "A": 12,
+          "C": 14.5
+        }
+      ]
+    },
+    {
+      "generazione": 3,
+      "E": [
+        {
+          "id": "E22",
+          "fonte": "E22",
+          "punti": 37,
+          "A": 17,
+          "C": 20
+        },
+        {
+          "id": "E34",
+          "fonte": "E34",
+          "punti": 36.5,
+          "A": 16,
+          "C": 20.5
+        },
+        {
+          "id": "E31",
+          "fonte": "E31",
+          "punti": 35,
+          "A": 16,
+          "C": 19
+        },
+        {
+          "id": "E32",
+          "fonte": "E32",
+          "punti": 34.5,
+          "A": 15.5,
+          "C": 19
+        },
+        {
+          "id": "E33",
+          "fonte": "E33",
+          "punti": 32.5,
+          "A": 15.5,
+          "C": 17
+        }
+      ],
+      "R": [
+        {
+          "id": "R32",
+          "fonte": "R32",
+          "punti": 40,
+          "A": 20,
+          "C": 20
+        },
+        {
+          "id": "R34",
+          "fonte": "R34",
+          "punti": 33.5,
+          "A": 16,
+          "C": 17.5
+        },
+        {
+          "id": "R22",
+          "fonte": "R22",
+          "punti": 33.5,
+          "A": 15,
+          "C": 18.5
+        },
+        {
+          "id": "R33",
+          "fonte": "R33",
+          "punti": 33,
+          "A": 15,
+          "C": 18
+        },
+        {
+          "id": "R31",
+          "fonte": "R31",
+          "punti": 32,
+          "A": 15.5,
+          "C": 16.5
+        }
+      ]
+    }
+  ],
+  "finalisti": {
+    "E": {
+      "id": "E22",
+      "sha256": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2",
+      "firma": "e5d2a43fab4fa7992e17c5752136bac84c38c4fd17f996bd2309f0712e6405b5",
+      "percorso": "modelli/E22.txt",
+      "genealogia": [
+        "A",
+        "G13",
+        "E22"
+      ],
+      "vincitori": [
+        "G13",
+        "E22",
+        "E22"
+      ]
+    },
+    "R": {
+      "id": "R32",
+      "sha256": "5d5a025e02a1227558d187a1645f7876a20c12fe53c11f653f8457c92ca1c28b",
+      "firma": "db14d7c89e546729b9af86977876f307c12db994eb2249a57ef2d28852abf160",
+      "percorso": "modelli/R32.txt",
+      "genealogia": [
+        "A",
+        "R32"
+      ],
+      "vincitori": [
+        "G13",
+        "R22",
+        "R32"
+      ]
+    }
+  },
+  "sha256Finalisti": "92f83c400dc7ae79a8689b0f5443c6a0ce9fe7b98ddc2e15856ae5f2b413b71f"
+}

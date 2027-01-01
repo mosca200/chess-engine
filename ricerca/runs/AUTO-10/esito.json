@@ -1,0 +1,116 @@
+{
+  "impronta": "66649034e641f1161a11588775d3a5c365205fd421c833f44679be47c2f182eb",
+  "arresto": "piano completato",
+  "primaria": "A-B",
+  "partite": 1440,
+  "completa": true,
+  "seme": 20081,
+  "repliche": 10000,
+  "prove": {
+    "A-B1": {
+      "n": 288,
+      "vinte": 120,
+      "patte": 58,
+      "perse": 110,
+      "punti": 149,
+      "percentuale": 51.736111111111114,
+      "ic": [
+        48.09027777777778,
+        55.55555555555556
+      ],
+      "includePareggio": true
+    },
+    "A-B2": {
+      "n": 288,
+      "vinte": 123,
+      "patte": 54,
+      "perse": 111,
+      "punti": 150,
+      "percentuale": 52.083333333333336,
+      "ic": [
+        48.78472222222222,
+        55.03472222222222
+      ],
+      "includePareggio": true
+    },
+    "B1-C": {
+      "n": 288,
+      "vinte": 118,
+      "patte": 69,
+      "perse": 101,
+      "punti": 152.5,
+      "percentuale": 52.951388888888886,
+      "ic": [
+        49.65277777777778,
+        56.423611111111114
+      ],
+      "includePareggio": true
+    },
+    "B2-C": {
+      "n": 288,
+      "vinte": 125,
+      "patte": 55,
+      "perse": 108,
+      "punti": 152.5,
+      "percentuale": 52.951388888888886,
+      "ic": [
+        50.173611111111114,
+        55.729166666666664
+      ],
+      "includePareggio": false
+    },
+    "A-C": {
+      "n": 288,
+      "vinte": 126,
+      "patte": 49,
+      "perse": 113,
+      "punti": 150.5,
+      "percentuale": 52.25694444444444,
+      "ic": [
+        48.78472222222222,
+        55.729166666666664
+      ],
+      "includePareggio": true
+    },
+    "A-B": {
+      "n": 576,
+      "vinte": 243,
+      "patte": 112,
+      "perse": 221,
+      "punti": 299,
+      "percentuale": 51.90972222222222,
+      "ic": [
+        49.30555555555556,
+        54.427083333333336
+      ],
+      "includePareggio": true
+    },
+    "B-C": {
+      "n": 576,
+      "vinte": 243,
+      "patte": 124,
+      "perse": 209,
+      "punti": 305,
+      "percentuale": 52.951388888888886,
+      "ic": [
+        50.173611111111114,
+        55.729166666666664
+      ],
+      "includePareggio": false
+    }
+  },
+  "comparabile": true,
+  "anomalie": 0,
+  "supera": {
+    "A-B1": true,
+    "A-B2": true,
+    "B1-C": true,
+    "B2-C": true,
+    "A-C": true,
+    "A-B": true,
+    "B-C": true
+  },
+  "segnaliSostenuti": false,
+  "verdetto": "Questa prova non dimostra un vantaggio dei segnali di A",
+  "interpretazione": "A e entrambe le repliche di B superano C nel campione. È possibile un beneficio della flessibilità. Il contributo dei segnali resta incerto. L’intervallo primario include la parità e non dimostra equivalenza. C-PVS resta il riferimento. Nessuna stima Elo o conclusione a tempo uguale."
+}

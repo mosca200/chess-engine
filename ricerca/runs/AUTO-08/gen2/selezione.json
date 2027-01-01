@@ -1,0 +1,175 @@
+{
+  "classifiche": {
+    "E": {
+      "prove": [
+        {
+          "id": "A",
+          "fonte": "A",
+          "ordine": 0,
+          "dimensione": 0,
+          "genitore": true,
+          "n": 48,
+          "vinte": 19,
+          "patte": 10,
+          "perse": 19,
+          "punti": 24,
+          "percentuale": 50
+        },
+        {
+          "id": "E21",
+          "fonte": "E21",
+          "ordine": 1,
+          "dimensione": 2,
+          "genitore": false,
+          "n": 48,
+          "vinte": 20,
+          "patte": 11,
+          "perse": 17,
+          "punti": 25.5,
+          "percentuale": 53.125
+        },
+        {
+          "id": "E22",
+          "fonte": "E22",
+          "ordine": 2,
+          "dimensione": 1,
+          "genitore": false,
+          "n": 48,
+          "vinte": 22,
+          "patte": 9,
+          "perse": 17,
+          "punti": 26.5,
+          "percentuale": 55.208333333333336
+        },
+        {
+          "id": "E23",
+          "fonte": "E23",
+          "ordine": 3,
+          "dimensione": 1,
+          "genitore": false,
+          "n": 48,
+          "vinte": 20,
+          "patte": 13,
+          "perse": 15,
+          "punti": 26.5,
+          "percentuale": 55.208333333333336
+        },
+        {
+          "id": "E24",
+          "fonte": "E24",
+          "ordine": 4,
+          "dimensione": 3,
+          "genitore": false,
+          "n": 48,
+          "vinte": 17,
+          "patte": 10,
+          "perse": 21,
+          "punti": 22,
+          "percentuale": 45.833333333333336
+        }
+      ],
+      "vincitore": "E22"
+    },
+    "R": {
+      "prove": [
+        {
+          "id": "A",
+          "fonte": "A",
+          "ordine": 0,
+          "dimensione": 0,
+          "genitore": true,
+          "n": 48,
+          "vinte": 19,
+          "patte": 10,
+          "perse": 19,
+          "punti": 24,
+          "percentuale": 50
+        },
+        {
+          "id": "R21",
+          "fonte": "R21",
+          "ordine": 1,
+          "dimensione": 1,
+          "genitore": false,
+          "n": 48,
+          "vinte": 18,
+          "patte": 12,
+          "perse": 18,
+          "punti": 24,
+          "percentuale": 50
+        },
+        {
+          "id": "R22",
+          "fonte": "R22",
+          "ordine": 2,
+          "dimensione": 2,
+          "genitore": false,
+          "n": 48,
+          "vinte": 18,
+          "patte": 11,
+          "perse": 19,
+          "punti": 23.5,
+          "percentuale": 48.958333333333336
+        },
+        {
+          "id": "R23",
+          "fonte": "R23",
+          "ordine": 3,
+          "dimensione": 2,
+          "genitore": false,
+          "n": 48,
+          "vinte": 20,
+          "patte": 12,
+          "perse": 16,
+          "punti": 26,
+          "percentuale": 54.166666666666664
+        },
+        {
+          "id": "R24",
+          "fonte": "R24",
+          "ordine": 4,
+          "dimensione": 3,
+          "genitore": false,
+          "n": 48,
+          "vinte": 23,
+          "patte": 10,
+          "perse": 15,
+          "punti": 28,
+          "percentuale": 58.333333333333336
+        }
+      ],
+      "vincitore": "R24"
+    }
+  },
+  "vincitori": {
+    "E": {
+      "id": "E22",
+      "albero": [
+        "stasi",
+        0,
+        "C",
+        "S"
+      ]
+    },
+    "R": {
+      "id": "R24",
+      "albero": [
+        "pedoni",
+        8,
+        "A",
+        [
+          "centro",
+          7,
+          [
+            "stasi",
+            0,
+            "S",
+            "C"
+          ],
+          "A"
+        ]
+      ]
+    }
+  },
+  "partite": 432
+}

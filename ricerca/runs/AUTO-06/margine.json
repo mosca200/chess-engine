@@ -1,0 +1,688 @@
+{
+  "n": 5920,
+  "identiche": 5632,
+  "divergenti": 288,
+  "treMosse": 0,
+  "figli": 576,
+  "saldi": {
+    "PVS": 0,
+    "AlphaBeta": -14,
+    "SogliaConferma": 28
+  },
+  "massimo": 40,
+  "migliorFisso": 28,
+  "ottimiFissi": [
+    "SogliaConferma"
+  ],
+  "margine": 12,
+  "perCento": 0.20270270270270271,
+  "unico": {
+    "PVS": 1,
+    "AlphaBeta": 2,
+    "SogliaConferma": 38
+  },
+  "pariDue": {
+    "PVS+AlphaBeta": {
+      "casi": 9,
+      "stessaMossa": 9,
+      "mosseDiverse": 0
+    },
+    "PVS+SogliaConferma": {
+      "casi": 15,
+      "stessaMossa": 15,
+      "mosseDiverse": 0
+    },
+    "AlphaBeta+SogliaConferma": {
+      "casi": 0,
+      "stessaMossa": 0,
+      "mosseDiverse": 0
+    }
+  },
+  "pariTre": 5855,
+  "metodi": {
+    "AlphaBeta": {
+      "cambi": 134,
+      "guadagni": 2,
+      "regressioni": 16,
+      "senzaSaldo": 116,
+      "classi": {
+        "invariata": 5786,
+        "dimostrata": 0,
+        "stima": 18,
+        "neutra": 91,
+        "incerta": 25
+      }
+    },
+    "SogliaConferma": {
+      "cambi": 187,
+      "guadagni": 38,
+      "regressioni": 10,
+      "senzaSaldo": 139,
+      "classi": {
+        "invariata": 5733,
+        "dimostrata": 0,
+        "stima": 48,
+        "neutra": 104,
+        "incerta": 35
+      }
+    }
+  },
+  "divari": {
+    "PVS": 40,
+    "AlphaBeta": 54,
+    "SogliaConferma": 12
+  },
+  "riferimento": "SogliaConferma",
+  "famiglie": {
+    "siciliandefense": {
+      "n": 1120,
+      "identiche": 1065,
+      "divergenti": 55,
+      "treMosse": 0,
+      "figli": 110,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": -3,
+        "SogliaConferma": 4
+      },
+      "massimo": 7,
+      "migliorFisso": 4,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 3,
+      "perCento": 0.26785714285714285,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 1,
+        "SogliaConferma": 6
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 2,
+          "stessaMossa": 2,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 4,
+          "stessaMossa": 4,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 1107,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 27,
+          "guadagni": 1,
+          "regressioni": 4,
+          "senzaSaldo": 22,
+          "classi": {
+            "invariata": 1093,
+            "dimostrata": 0,
+            "stima": 5,
+            "neutra": 14,
+            "incerta": 8
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 31,
+          "guadagni": 6,
+          "regressioni": 2,
+          "senzaSaldo": 23,
+          "classi": {
+            "invariata": 1089,
+            "dimostrata": 0,
+            "stima": 8,
+            "neutra": 15,
+            "incerta": 8
+          }
+        }
+      },
+      "divari": {
+        "PVS": 7,
+        "AlphaBeta": 10,
+        "SogliaConferma": 3
+      },
+      "contributo": 3
+    },
+    "scotchgame": {
+      "n": 400,
+      "identiche": 380,
+      "divergenti": 20,
+      "treMosse": 0,
+      "figli": 40,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 5
+      },
+      "massimo": 5,
+      "migliorFisso": 5,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 0,
+      "perCento": 0,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 5
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 395,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 10,
+          "guadagni": 0,
+          "regressioni": 0,
+          "senzaSaldo": 10,
+          "classi": {
+            "invariata": 390,
+            "dimostrata": 0,
+            "stima": 0,
+            "neutra": 9,
+            "incerta": 1
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 13,
+          "guadagni": 5,
+          "regressioni": 0,
+          "senzaSaldo": 8,
+          "classi": {
+            "invariata": 387,
+            "dimostrata": 0,
+            "stima": 5,
+            "neutra": 6,
+            "incerta": 2
+          }
+        }
+      },
+      "divari": {
+        "PVS": 5,
+        "AlphaBeta": 5,
+        "SogliaConferma": 0
+      },
+      "contributo": 0
+    },
+    "kingsindiandefense": {
+      "n": 720,
+      "identiche": 687,
+      "divergenti": 33,
+      "treMosse": 0,
+      "figli": 66,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 4
+      },
+      "massimo": 6,
+      "migliorFisso": 4,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 2,
+      "perCento": 0.2777777777777778,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 1,
+        "SogliaConferma": 5
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 1,
+          "stessaMossa": 1,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 1,
+          "stessaMossa": 1,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 712,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 13,
+          "guadagni": 1,
+          "regressioni": 1,
+          "senzaSaldo": 11,
+          "classi": {
+            "invariata": 707,
+            "dimostrata": 0,
+            "stima": 2,
+            "neutra": 9,
+            "incerta": 2
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 24,
+          "guadagni": 5,
+          "regressioni": 1,
+          "senzaSaldo": 18,
+          "classi": {
+            "invariata": 696,
+            "dimostrata": 0,
+            "stima": 6,
+            "neutra": 16,
+            "incerta": 2
+          }
+        }
+      },
+      "divari": {
+        "PVS": 6,
+        "AlphaBeta": 6,
+        "SogliaConferma": 2
+      },
+      "contributo": 2
+    },
+    "nimzoindiandefense": {
+      "n": 640,
+      "identiche": 613,
+      "divergenti": 27,
+      "treMosse": 0,
+      "figli": 54,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": -2,
+        "SogliaConferma": 1
+      },
+      "massimo": 2,
+      "migliorFisso": 1,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 1,
+      "perCento": 0.15625,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 2
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 1,
+          "stessaMossa": 1,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 2,
+          "stessaMossa": 2,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 635,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 13,
+          "guadagni": 0,
+          "regressioni": 2,
+          "senzaSaldo": 11,
+          "classi": {
+            "invariata": 627,
+            "dimostrata": 0,
+            "stima": 2,
+            "neutra": 10,
+            "incerta": 1
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 19,
+          "guadagni": 2,
+          "regressioni": 1,
+          "senzaSaldo": 16,
+          "classi": {
+            "invariata": 621,
+            "dimostrata": 0,
+            "stima": 3,
+            "neutra": 13,
+            "incerta": 3
+          }
+        }
+      },
+      "divari": {
+        "PVS": 2,
+        "AlphaBeta": 4,
+        "SogliaConferma": 1
+      },
+      "contributo": 1
+    },
+    "ruylopez": {
+      "n": 960,
+      "identiche": 910,
+      "divergenti": 50,
+      "treMosse": 0,
+      "figli": 100,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": -5,
+        "SogliaConferma": 4
+      },
+      "massimo": 7,
+      "migliorFisso": 4,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 3,
+      "perCento": 0.3125,
+      "unico": {
+        "PVS": 1,
+        "AlphaBeta": 0,
+        "SogliaConferma": 7
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 2,
+          "stessaMossa": 2,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 4,
+          "stessaMossa": 4,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 946,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 22,
+          "guadagni": 0,
+          "regressioni": 5,
+          "senzaSaldo": 17,
+          "classi": {
+            "invariata": 938,
+            "dimostrata": 0,
+            "stima": 5,
+            "neutra": 12,
+            "incerta": 5
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 33,
+          "guadagni": 7,
+          "regressioni": 3,
+          "senzaSaldo": 23,
+          "classi": {
+            "invariata": 927,
+            "dimostrata": 0,
+            "stima": 10,
+            "neutra": 15,
+            "incerta": 8
+          }
+        }
+      },
+      "divari": {
+        "PVS": 7,
+        "AlphaBeta": 12,
+        "SogliaConferma": 3
+      },
+      "contributo": 3
+    },
+    "queensgambit": {
+      "n": 1040,
+      "identiche": 985,
+      "divergenti": 55,
+      "treMosse": 0,
+      "figli": 110,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": -2,
+        "SogliaConferma": 4
+      },
+      "massimo": 6,
+      "migliorFisso": 4,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 2,
+      "perCento": 0.19230769230769232,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 6
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 2,
+          "stessaMossa": 2,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 2,
+          "stessaMossa": 2,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 1030,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 26,
+          "guadagni": 0,
+          "regressioni": 2,
+          "senzaSaldo": 24,
+          "classi": {
+            "invariata": 1014,
+            "dimostrata": 0,
+            "stima": 2,
+            "neutra": 20,
+            "incerta": 4
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 36,
+          "guadagni": 6,
+          "regressioni": 2,
+          "senzaSaldo": 28,
+          "classi": {
+            "invariata": 1004,
+            "dimostrata": 0,
+            "stima": 8,
+            "neutra": 22,
+            "incerta": 6
+          }
+        }
+      },
+      "divari": {
+        "PVS": 6,
+        "AlphaBeta": 8,
+        "SogliaConferma": 2
+      },
+      "contributo": 2
+    },
+    "dutchdefense": {
+      "n": 400,
+      "identiche": 374,
+      "divergenti": 26,
+      "treMosse": 0,
+      "figli": 52,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": -1,
+        "SogliaConferma": 3
+      },
+      "massimo": 4,
+      "migliorFisso": 3,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 1,
+      "perCento": 0.25,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 4
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 1,
+          "stessaMossa": 1,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 1,
+          "stessaMossa": 1,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 394,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 11,
+          "guadagni": 0,
+          "regressioni": 1,
+          "senzaSaldo": 10,
+          "classi": {
+            "invariata": 389,
+            "dimostrata": 0,
+            "stima": 1,
+            "neutra": 9,
+            "incerta": 1
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 18,
+          "guadagni": 4,
+          "regressioni": 1,
+          "senzaSaldo": 13,
+          "classi": {
+            "invariata": 382,
+            "dimostrata": 0,
+            "stima": 5,
+            "neutra": 9,
+            "incerta": 4
+          }
+        }
+      },
+      "divari": {
+        "PVS": 4,
+        "AlphaBeta": 5,
+        "SogliaConferma": 1
+      },
+      "contributo": 1
+    },
+    "carokanndefense": {
+      "n": 640,
+      "identiche": 618,
+      "divergenti": 22,
+      "treMosse": 0,
+      "figli": 44,
+      "saldi": {
+        "PVS": 0,
+        "AlphaBeta": -1,
+        "SogliaConferma": 3
+      },
+      "massimo": 3,
+      "migliorFisso": 3,
+      "ottimiFissi": [
+        "SogliaConferma"
+      ],
+      "margine": 0,
+      "perCento": 0,
+      "unico": {
+        "PVS": 0,
+        "AlphaBeta": 0,
+        "SogliaConferma": 3
+      },
+      "pariDue": {
+        "PVS+AlphaBeta": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        },
+        "PVS+SogliaConferma": {
+          "casi": 1,
+          "stessaMossa": 1,
+          "mosseDiverse": 0
+        },
+        "AlphaBeta+SogliaConferma": {
+          "casi": 0,
+          "stessaMossa": 0,
+          "mosseDiverse": 0
+        }
+      },
+      "pariTre": 636,
+      "metodi": {
+        "AlphaBeta": {
+          "cambi": 12,
+          "guadagni": 0,
+          "regressioni": 1,
+          "senzaSaldo": 11,
+          "classi": {
+            "invariata": 628,
+            "dimostrata": 0,
+            "stima": 1,
+            "neutra": 8,
+            "incerta": 3
+          }
+        },
+        "SogliaConferma": {
+          "cambi": 13,
+          "guadagni": 3,
+          "regressioni": 0,
+          "senzaSaldo": 10,
+          "classi": {
+            "invariata": 627,
+            "dimostrata": 0,
+            "stima": 3,
+            "neutra": 8,
+            "incerta": 2
+          }
+        }
+      },
+      "divari": {
+        "PVS": 3,
+        "AlphaBeta": 4,
+        "SogliaConferma": 0
+      },
+      "contributo": 0
+    }
+  },
+  "soglia": 60,
+  "prosegue": false
+}

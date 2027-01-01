@@ -1,0 +1,93 @@
+{
+  "contesto": {
+    "impronta": "37dabf8862a8e53289149c9859860acc0509254daed1d4ad660edc9a7cbc9634",
+    "calendario": "8059896c343e34c1958bf102c667e9af1ddc1b79e247d84ba0d387ccbd6d0100",
+    "numero": 1440,
+    "limiti": {
+      "mode": "PVS",
+      "nodes": 262144,
+      "timeoutMs": 120000,
+      "threads": 1,
+      "ttMiB": 120,
+      "flussi": 12,
+      "options": [
+        "ucinewgame",
+        "setoption name SearchMode value PVS",
+        "setoption name TraceQuestions value false",
+        "setoption name ReuseDefense value false",
+        "setoption name ProfileSearch value Off"
+      ],
+      "ponder": false
+    },
+    "saluto": "4950583870197ebd0adf7abde4cbd8525904a7db05e05e5cfeefc81e00366e00",
+    "eseguibili": {
+      "A": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "C": "d5d4ed8a905aa7880971511073658fb32201de6c7ddd5c0abc24a4b6c861231e",
+      "E": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "K0": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "K1": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "K2": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d",
+      "R": "bcc14647e76f41a5d09ff811119e557bbd4ed4a0d308f80096cbb694f4e5fe1d"
+    },
+    "pesi": "7d588cea368c925e809f662477608fb7e14b47f6b29cb202f02c06f2e6959a3e",
+    "modello": {
+      "A": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+      "C": null,
+      "E": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2",
+      "K0": "509f2679e0d769efa2c6085c1d6d7949420617381fe3c0e2dc0be5aeed992eeb",
+      "K1": "548d0c7ea7878c743bba50e33da1869ebcca20a6cc521b862d94affdf6121baa",
+      "K2": "f862aa9d14a59d336ecb460a5bf749dba51c143c27562f537b47c4e4593c533c",
+      "R": "5d5a025e02a1227558d187a1645f7876a20c12fe53c11f653f8457c92ca1c28b"
+    },
+    "strategie": {
+      "C": "C",
+      "A": "b3f04e07fe640d99a64f184201aca3895a2c12b2bfd633e411b7f23ee2e7df6b",
+      "E": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2",
+      "R": "5d5a025e02a1227558d187a1645f7876a20c12fe53c11f653f8457c92ca1c28b",
+      "B1": {
+        "dominio": "AUTO-12/B/v1",
+        "seme": 22011,
+        "punti": 5330,
+        "sha256Input": "33b11bb06eb7193794d424782d1280e66d86a3fb96aab2a5429e70571e865ccb",
+        "modello": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2"
+      },
+      "B2": {
+        "dominio": "AUTO-12/B/v1",
+        "seme": 22012,
+        "punti": 5330,
+        "sha256Input": "33b11bb06eb7193794d424782d1280e66d86a3fb96aab2a5429e70571e865ccb",
+        "modello": "ffec1128f634e0f390eff3e498627462faeb1372595e913f0289db5b5b0c9bf2"
+      }
+    }
+  },
+  "flussi": 12,
+  "massimoPartite": 12,
+  "massimoRicerche": 12,
+  "ricambi": 1428,
+  "riusi": 49427,
+  "ricerche": 107206,
+  "partite": 1440,
+  "turni": 156633,
+  "sessioni": 1,
+  "pause": 0,
+  "ripreseBrusche": 0,
+  "recuperi": 0,
+  "anomalie": 0,
+  "confronti": {
+    "A / E": 288,
+    "C / E": 192,
+    "E / R": 192,
+    "A / R": 192,
+    "C / R": 192,
+    "B1 / E": 192,
+    "B2 / E": 192
+  },
+  "nsDodici": 1348788954900,
+  "nsFinestra": 2629099208500,
+  "finestreNulle": 64,
+  "intervalloFineInizioNs": {
+    "osservazioni": 1428,
+    "mediana": 29853600,
+    "massimo": 182675500
+  }
+}

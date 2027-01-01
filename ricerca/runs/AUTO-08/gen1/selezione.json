@@ -1,0 +1,85 @@
+{
+  "classifiche": {
+    "ER": {
+      "prove": [
+        {
+          "id": "A",
+          "fonte": "A",
+          "ordine": 0,
+          "dimensione": 0,
+          "genitore": true,
+          "n": 48,
+          "vinte": 20,
+          "patte": 12,
+          "perse": 16,
+          "punti": 26,
+          "percentuale": 54.166666666666664
+        },
+        {
+          "id": "ER11",
+          "fonte": "ER11",
+          "ordine": 1,
+          "dimensione": 1,
+          "genitore": false,
+          "n": 48,
+          "vinte": 18,
+          "patte": 14,
+          "perse": 16,
+          "punti": 25,
+          "percentuale": 52.083333333333336
+        },
+        {
+          "id": "ER12",
+          "fonte": "ER12",
+          "ordine": 2,
+          "dimensione": 2,
+          "genitore": false,
+          "n": 48,
+          "vinte": 17,
+          "patte": 13,
+          "perse": 18,
+          "punti": 23.5,
+          "percentuale": 48.958333333333336
+        },
+        {
+          "id": "ER13",
+          "fonte": "ER13",
+          "ordine": 3,
+          "dimensione": 2,
+          "genitore": false,
+          "n": 48,
+          "vinte": 17,
+          "patte": 14,
+          "perse": 17,
+          "punti": 24,
+          "percentuale": 50
+        },
+        {
+          "id": "ER14",
+          "fonte": "ER14",
+          "ordine": 4,
+          "dimensione": 1,
+          "genitore": false,
+          "n": 48,
+          "vinte": 17,
+          "patte": 14,
+          "perse": 17,
+          "punti": 24,
+          "percentuale": 50
+        }
+      ],
+      "vincitore": "A"
+    }
+  },
+  "vincitori": {
+    "E": {
+      "id": "A",
+      "albero": "A"
+    },
+    "R": {
+      "id": "A",
+      "albero": "A"
+    }
+  },
+  "partite": 240
+}

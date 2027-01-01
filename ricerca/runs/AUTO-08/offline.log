@@ -1,0 +1,25 @@
+Commit b2bdd73c77ecc5af743cb1dad2298c60c4f168da
+Node v24.19.0
+Copia pulita senza ricerca/build, chess.js dal progetto
+node ricerca/auto08/avvia.mjs verifica
+Campioni
+Calendari e riserve
+Casi di studio 23680 radici e riserve 240
+gen1/preparazione
+gen1/partite
+gen1/decisione
+Selezione gen1 {"E":{"id":"A","albero":"A"},"R":{"id":"A","albero":"A"}}
+gen2/preparazione
+gen2/partite
+gen2/decisione
+Selezione gen2 {"E":{"id":"E22","albero":["stasi",0,"C","S"]},"R":{"id":"R24","albero":["pedoni",8,"A",["centro",7,["stasi",0,"S","C"],"A"]]}}
+gen3/preparazione
+gen3/partite
+gen3/decisione
+Selezione gen3 {"E":{"id":"E31","albero":["donne",1,"C","S"]},"R":{"id":"R34","albero":["stasi",3,"A","C"]}}
+finale/preparazione
+finale/partite
+finale/decisione
+Ricalcolo offline conforme piano completato E non candidato, si conserva C-PVS
+node ricerca/runs/AUTO-08/riscontro.mjs
+Riscontro indipendente identico a riscontro.json, albero pulito

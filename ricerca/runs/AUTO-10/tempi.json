@@ -1,0 +1,46 @@
+{
+  "impronta": "66649034e641f1161a11588775d3a5c365205fd421c833f44679be47c2f182eb",
+  "ms": 2962736,
+  "limiteMs": 7200000,
+  "avvii": [
+    {
+      "utc": "2027-01-01T13:56:44.165Z",
+      "prima": 0
+    }
+  ],
+  "fasi": [
+    {
+      "nome": "Provenienza, controllo B e parità C++20",
+      "inizioMs": 0,
+      "ms": 3614,
+      "utc": "2027-01-01T13:56:44.166Z"
+    },
+    {
+      "nome": "Esclusioni e calendario",
+      "inizioMs": 3614,
+      "ms": 94291,
+      "utc": "2027-01-01T13:56:47.779Z"
+    },
+    {
+      "nome": "Torneo",
+      "inizioMs": 97905,
+      "ms": 2862720,
+      "utc": "2027-01-01T13:58:22.059Z"
+    },
+    {
+      "nome": "Verifica flussi e costi",
+      "inizioMs": 2960625,
+      "ms": 1457,
+      "utc": "2027-01-01T14:46:04.480Z"
+    },
+    {
+      "nome": "Confronti e decisione",
+      "inizioMs": 2962082,
+      "ms": 654,
+      "utc": "2027-01-01T14:46:05.937Z"
+    }
+  ],
+  "stato": "conclusa",
+  "progresso": null,
+  "utc": "2027-01-01T14:46:06.591Z"
+}

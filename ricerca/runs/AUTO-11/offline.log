@@ -1,0 +1,28 @@
+Commit 36cb0bd238596846c7bf5ab5fe4151af7c154ed1
+Node v24.19.0
+Copia pulita senza ricerca/build, chess.js dal progetto
+node ricerca/auto11/avvia.mjs verifica
+Archivio runs/AUTO-11 piano 3eaa4a0b87b88985ace2f117b4ffae854d7372323ded48afbf8f57384652130e
+Provenienza e segnali di studio
+Ingressi 5330 radici [ 16, 16, 16 ]
+G1/generazione
+G1/partite
+G1/selezione
+G2/generazione
+G2/partite
+G2/selezione
+G3/generazione
+G3/partite
+G3/selezione
+Esportazione
+Ricalcolo offline conforme {
+  partite: 1472,
+  condivise: 320,
+  turni: 159180,
+  nodi: 40789879523,
+  riusi: 73780,
+  ricerche: 85400,
+  nodiFisici: 22041388955,
+  anomalie: 0
+} { E: 'E22', R: 'R32' }
+Al termine copia pulita, tempo in ms 477589

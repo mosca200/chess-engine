@@ -1,0 +1,82 @@
+{
+  "impronta": "3eaa4a0b87b88985ace2f117b4ffae854d7372323ded48afbf8f57384652130e",
+  "ms": 2459669,
+  "limiteMs": 7200000,
+  "avvii": [
+    {
+      "utc": "2027-01-01T15:07:28.446Z",
+      "prima": 0
+    }
+  ],
+  "fasi": [
+    {
+      "nome": "Provenienza e segnali di studio",
+      "inizioMs": 0,
+      "ms": 4389,
+      "utc": "2027-01-01T15:07:28.447Z"
+    },
+    {
+      "nome": "G1/generazione",
+      "inizioMs": 4389,
+      "ms": 4284,
+      "utc": "2027-01-01T15:07:32.836Z"
+    },
+    {
+      "nome": "G1/partite",
+      "inizioMs": 8673,
+      "ms": 432179,
+      "utc": "2027-01-01T15:07:37.120Z"
+    },
+    {
+      "nome": "G1/selezione",
+      "inizioMs": 440852,
+      "ms": 1378,
+      "utc": "2027-01-01T15:14:49.275Z"
+    },
+    {
+      "nome": "G2/generazione",
+      "inizioMs": 442230,
+      "ms": 8109,
+      "utc": "2027-01-01T15:14:50.652Z"
+    },
+    {
+      "nome": "G2/partite",
+      "inizioMs": 450339,
+      "ms": 959067,
+      "utc": "2027-01-01T15:14:58.762Z"
+    },
+    {
+      "nome": "G2/selezione",
+      "inizioMs": 1409406,
+      "ms": 2461,
+      "utc": "2027-01-01T15:30:57.781Z"
+    },
+    {
+      "nome": "G3/generazione",
+      "inizioMs": 1411867,
+      "ms": 8409,
+      "utc": "2027-01-01T15:31:00.243Z"
+    },
+    {
+      "nome": "G3/partite",
+      "inizioMs": 1420276,
+      "ms": 1035407,
+      "utc": "2027-01-01T15:31:08.652Z"
+    },
+    {
+      "nome": "G3/selezione",
+      "inizioMs": 2455683,
+      "ms": 2679,
+      "utc": "2027-01-01T15:48:24.018Z"
+    },
+    {
+      "nome": "Esportazione",
+      "inizioMs": 2458362,
+      "ms": 1307,
+      "utc": "2027-01-01T15:48:26.697Z"
+    }
+  ],
+  "stato": "conclusa",
+  "progresso": null,
+  "utc": "2027-01-01T15:48:28.004Z"
+}

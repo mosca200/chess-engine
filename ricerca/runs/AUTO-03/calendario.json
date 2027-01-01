@@ -1,0 +1,6942 @@
+[
+  {
+    "id": 1,
+    "fase": 1,
+    "coppia": 1,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 1,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:40",
+    "nome": "Blumenfeld Countergambit: Spielmann Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g5h4",
+      "g7g5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "e6d5",
+      "c4d5",
+      "h7h6",
+      "g5h4",
+      "g7g5"
+    ],
+    "fen": "rnbqkb1r/p2p1p2/5n1p/1ppP2p1/7B/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 8",
+    "chiave": "rn1qkb1r/pp2pppp/5n2/7b/1PPp2P1/5N1P/P2P1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 2,
+    "fase": 1,
+    "coppia": 1,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 1,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:40",
+    "nome": "Blumenfeld Countergambit: Spielmann Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g5h4",
+      "g7g5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "e6d5",
+      "c4d5",
+      "h7h6",
+      "g5h4",
+      "g7g5"
+    ],
+    "fen": "rnbqkb1r/p2p1p2/5n1p/1ppP2p1/7B/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 8",
+    "chiave": "rn1qkb1r/pp2pppp/5n2/7b/1PPp2P1/5N1P/P2P1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 3,
+    "fase": 1,
+    "coppia": 2,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 1,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:40",
+    "nome": "Blumenfeld Countergambit: Spielmann Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g5h4",
+      "g7g5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "e6d5",
+      "c4d5",
+      "h7h6",
+      "g5h4",
+      "g7g5"
+    ],
+    "fen": "rnbqkb1r/p2p1p2/5n1p/1ppP2p1/7B/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 8",
+    "chiave": "rn1qkb1r/pp2pppp/5n2/7b/1PPp2P1/5N1P/P2P1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 4,
+    "fase": 1,
+    "coppia": 2,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 1,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:40",
+    "nome": "Blumenfeld Countergambit: Spielmann Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g5h4",
+      "g7g5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "e6d5",
+      "c4d5",
+      "h7h6",
+      "g5h4",
+      "g7g5"
+    ],
+    "fen": "rnbqkb1r/p2p1p2/5n1p/1ppP2p1/7B/5N2/PP2PPPP/RN1QKB1R w KQkq - 0 8",
+    "chiave": "rn1qkb1r/pp2pppp/5n2/7b/1PPp2P1/5N1P/P2P1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 5,
+    "fase": 1,
+    "coppia": 3,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 2,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:99",
+    "nome": "Sodium Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "b1a3",
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 6,
+    "fase": 1,
+    "coppia": 3,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 2,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:99",
+    "nome": "Sodium Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "b1a3",
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 7,
+    "fase": 1,
+    "coppia": 4,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 2,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:99",
+    "nome": "Sodium Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "b1a3",
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 8,
+    "fase": 1,
+    "coppia": 4,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 2,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:99",
+    "nome": "Sodium Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "b1a3",
+      "b7b5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/p1pp1ppp/2n1pn2/1p6/2PP4/N4N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 9,
+    "fase": 1,
+    "coppia": 5,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 3,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 10,
+    "fase": 1,
+    "coppia": 5,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 3,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 11,
+    "fase": 1,
+    "coppia": 6,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 3,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 12,
+    "fase": 1,
+    "coppia": 6,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 3,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1pp1pppp/2n2n2/p2p4/1P6/P1N2N2/2PPPPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 13,
+    "fase": 1,
+    "coppia": 7,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 4,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2pp1/4pn2/3p3p/2P3P1/2N4P/PP1PPP2/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp1ppp2/2n4p/2p3p1/3P3P/4PN2/PPP2PP1/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 14,
+    "fase": 1,
+    "coppia": 7,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 4,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2pp1/4pn2/3p3p/2P3P1/2N4P/PP1PPP2/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp1ppp2/2n4p/2p3p1/3P3P/4PN2/PPP2PP1/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 15,
+    "fase": 1,
+    "coppia": 8,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 4,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2pp1/4pn2/3p3p/2P3P1/2N4P/PP1PPP2/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp1ppp2/2n4p/2p3p1/3P3P/4PN2/PPP2PP1/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 16,
+    "fase": 1,
+    "coppia": 8,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 4,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2pp1/4pn2/3p3p/2P3P1/2N4P/PP1PPP2/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp1ppp2/2n4p/2p3p1/3P3P/4PN2/PPP2PP1/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 17,
+    "fase": 1,
+    "coppia": 9,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 5,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:70",
+    "nome": "Mieses Opening: Reversed Rat",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 18,
+    "fase": 1,
+    "coppia": 9,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 5,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:70",
+    "nome": "Mieses Opening: Reversed Rat",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 19,
+    "fase": 1,
+    "coppia": 10,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 5,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:70",
+    "nome": "Mieses Opening: Reversed Rat",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 20,
+    "fase": 1,
+    "coppia": 10,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 5,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:70",
+    "nome": "Mieses Opening: Reversed Rat",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d3d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 21,
+    "fase": 1,
+    "coppia": 11,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 6,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/ppp1pp1p/2n2np1/3p4/3P4/2NQ2P1/PPP1PP1P/R1B1KBNR w KQkq - 0 5",
+    "chiave": "r1b1kbnr/ppp1pp1p/2nq2p1/3p4/3P4/2N2NP1/PPP1PP1P/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 22,
+    "fase": 1,
+    "coppia": 11,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 6,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/ppp1pp1p/2n2np1/3p4/3P4/2NQ2P1/PPP1PP1P/R1B1KBNR w KQkq - 0 5",
+    "chiave": "r1b1kbnr/ppp1pp1p/2nq2p1/3p4/3P4/2N2NP1/PPP1PP1P/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 23,
+    "fase": 1,
+    "coppia": 12,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 6,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/ppp1pp1p/2n2np1/3p4/3P4/2NQ2P1/PPP1PP1P/R1B1KBNR w KQkq - 0 5",
+    "chiave": "r1b1kbnr/ppp1pp1p/2nq2p1/3p4/3P4/2N2NP1/PPP1PP1P/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 24,
+    "fase": 1,
+    "coppia": 12,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 6,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/ppp1pp1p/2n2np1/3p4/3P4/2NQ2P1/PPP1PP1P/R1B1KBNR w KQkq - 0 5",
+    "chiave": "r1b1kbnr/ppp1pp1p/2nq2p1/3p4/3P4/2N2NP1/PPP1PP1P/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 25,
+    "fase": 1,
+    "coppia": 13,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 7,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g8f6",
+      "b1c3"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "b1c3"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/8/2N3PB/PPPPP3/R1BQ1RK1 b kq - 2 7",
+    "chiave": "r1bq1rk1/ppppp3/2n3pb/8/3P4/5N2/PPP2PPP/RN1QKB1R w KQ -"
+  },
+  {
+    "id": 26,
+    "fase": 1,
+    "coppia": 13,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 7,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g8f6",
+      "b1c3"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "b1c3"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/8/2N3PB/PPPPP3/R1BQ1RK1 b kq - 2 7",
+    "chiave": "r1bq1rk1/ppppp3/2n3pb/8/3P4/5N2/PPP2PPP/RN1QKB1R w KQ -"
+  },
+  {
+    "id": 27,
+    "fase": 1,
+    "coppia": 14,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 7,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g8f6",
+      "b1c3"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "b1c3"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/8/2N3PB/PPPPP3/R1BQ1RK1 b kq - 2 7",
+    "chiave": "r1bq1rk1/ppppp3/2n3pb/8/3P4/5N2/PPP2PPP/RN1QKB1R w KQ -"
+  },
+  {
+    "id": 28,
+    "fase": 1,
+    "coppia": 14,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 7,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g8f6",
+      "b1c3"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "b1c3"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/8/2N3PB/PPPPP3/R1BQ1RK1 b kq - 2 7",
+    "chiave": "r1bq1rk1/ppppp3/2n3pb/8/3P4/5N2/PPP2PPP/RN1QKB1R w KQ -"
+  },
+  {
+    "id": 29,
+    "fase": 1,
+    "coppia": 15,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 8,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q7/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 3 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q7/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 30,
+    "fase": 1,
+    "coppia": 15,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 8,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q7/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 3 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q7/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 31,
+    "fase": 1,
+    "coppia": 16,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 8,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q7/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 3 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q7/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 32,
+    "fase": 1,
+    "coppia": 16,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 8,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q7/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 3 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q7/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 33,
+    "fase": 1,
+    "coppia": 17,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 9,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 34,
+    "fase": 1,
+    "coppia": 17,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 9,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 35,
+    "fase": 1,
+    "coppia": 18,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 9,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 36,
+    "fase": 1,
+    "coppia": 18,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 9,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n1p/8/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 37,
+    "fase": 1,
+    "coppia": 19,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 10,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:79",
+    "nome": "St. George Defense: Polish Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rn1qkb1r/1bpp1ppp/p3pn2/1p6/3PP3/2NB1N2/PPP2PPP/R1BQK2R w KQkq - 2 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nb1n2/3pp3/1P6/P3PN2/1BPP1PPP/RN1QKB1R b KQkq -"
+  },
+  {
+    "id": 38,
+    "fase": 1,
+    "coppia": 19,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 10,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:79",
+    "nome": "St. George Defense: Polish Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rn1qkb1r/1bpp1ppp/p3pn2/1p6/3PP3/2NB1N2/PPP2PPP/R1BQK2R w KQkq - 2 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nb1n2/3pp3/1P6/P3PN2/1BPP1PPP/RN1QKB1R b KQkq -"
+  },
+  {
+    "id": 39,
+    "fase": 1,
+    "coppia": 20,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 10,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:79",
+    "nome": "St. George Defense: Polish Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rn1qkb1r/1bpp1ppp/p3pn2/1p6/3PP3/2NB1N2/PPP2PPP/R1BQK2R w KQkq - 2 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nb1n2/3pp3/1P6/P3PN2/1BPP1PPP/RN1QKB1R b KQkq -"
+  },
+  {
+    "id": 40,
+    "fase": 1,
+    "coppia": 20,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 10,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:79",
+    "nome": "St. George Defense: Polish Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rn1qkb1r/1bpp1ppp/p3pn2/1p6/3PP3/2NB1N2/PPP2PPP/R1BQK2R w KQkq - 2 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nb1n2/3pp3/1P6/P3PN2/1BPP1PPP/RN1QKB1R b KQkq -"
+  },
+  {
+    "id": 41,
+    "fase": 1,
+    "coppia": 21,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 11,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp2pp/4p2n/5p2/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/5P2/4P2N/PPPP2PP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 42,
+    "fase": 1,
+    "coppia": 21,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 11,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp2pp/4p2n/5p2/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/5P2/4P2N/PPPP2PP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 43,
+    "fase": 1,
+    "coppia": 22,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 11,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp2pp/4p2n/5p2/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/5P2/4P2N/PPPP2PP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 44,
+    "fase": 1,
+    "coppia": 22,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 11,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "f7f5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp2pp/4p2n/5p2/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/5P2/4P2N/PPPP2PP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 45,
+    "fase": 1,
+    "coppia": 23,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 12,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 46,
+    "fase": 1,
+    "coppia": 23,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 12,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 47,
+    "fase": 1,
+    "coppia": 24,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 12,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 48,
+    "fase": 1,
+    "coppia": 24,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 12,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6",
+      "b5a4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/1pppppp1/p1n2n2/7p/B3P3/5N2/PPPP1PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 49,
+    "fase": 1,
+    "coppia": 25,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 13,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/ppp2ppp/4p2n/3p4/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/3P4/4P2N/PPP2PPP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 50,
+    "fase": 1,
+    "coppia": 25,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 13,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/ppp2ppp/4p2n/3p4/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/3P4/4P2N/PPP2PPP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 51,
+    "fase": 1,
+    "coppia": 26,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 13,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/ppp2ppp/4p2n/3p4/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/3P4/4P2N/PPP2PPP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 52,
+    "fase": 1,
+    "coppia": 26,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 13,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:13",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/ppp2ppp/4p2n/3p4/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/3P4/4P2N/PPP2PPP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 53,
+    "fase": 1,
+    "coppia": 27,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 14,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8f6",
+      "c2c4"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "c2c4"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq - 0 7",
+    "chiave": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq -"
+  },
+  {
+    "id": 54,
+    "fase": 1,
+    "coppia": 27,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 14,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8f6",
+      "c2c4"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "c2c4"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq - 0 7",
+    "chiave": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq -"
+  },
+  {
+    "id": 55,
+    "fase": 1,
+    "coppia": 28,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 14,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8f6",
+      "c2c4"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "c2c4"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq - 0 7",
+    "chiave": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq -"
+  },
+  {
+    "id": 56,
+    "fase": 1,
+    "coppia": 28,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 14,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:4",
+    "nome": "Amar Opening: Paris Gambit, Gent Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8f6",
+      "c2c4"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "c8h3",
+      "f1h3",
+      "e5f4",
+      "e1g1",
+      "f4g3",
+      "h2g3",
+      "g8f6",
+      "c2c4"
+    ],
+    "fen": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq - 0 7",
+    "chiave": "rn1qkb1r/ppp2ppp/5n2/3p4/2P5/6PB/PP1PP3/RNBQ1RK1 b kq -"
+  },
+  {
+    "id": 57,
+    "fase": 1,
+    "coppia": 29,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 15,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 58,
+    "fase": 1,
+    "coppia": 29,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 15,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 59,
+    "fase": 1,
+    "coppia": 30,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 15,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 60,
+    "fase": 1,
+    "coppia": 30,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 15,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bPPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/1Bppp3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 61,
+    "fase": 1,
+    "coppia": 31,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 16,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "fen": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+    "chiave": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 62,
+    "fase": 1,
+    "coppia": 31,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 16,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "fen": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+    "chiave": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 63,
+    "fase": 1,
+    "coppia": 32,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 16,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "fen": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+    "chiave": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 64,
+    "fase": 1,
+    "coppia": 32,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 16,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "a7a6"
+    ],
+    "fen": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 5",
+    "chiave": "r1bqkbnr/1ppp1pp1/p1n4p/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 65,
+    "fase": 1,
+    "coppia": 33,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 17,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:38",
+    "nome": "Blumenfeld Countergambit Accepted",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "b8c6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "d5e6",
+      "f7e6",
+      "c4b5",
+      "d7d5",
+      "b1c3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 8",
+    "chiave": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 66,
+    "fase": 1,
+    "coppia": 33,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 17,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:38",
+    "nome": "Blumenfeld Countergambit Accepted",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "b8c6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "d5e6",
+      "f7e6",
+      "c4b5",
+      "d7d5",
+      "b1c3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 8",
+    "chiave": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 67,
+    "fase": 1,
+    "coppia": 34,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 17,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:38",
+    "nome": "Blumenfeld Countergambit Accepted",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "b8c6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "d5e6",
+      "f7e6",
+      "c4b5",
+      "d7d5",
+      "b1c3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 8",
+    "chiave": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 68,
+    "fase": 1,
+    "coppia": 34,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 17,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:38",
+    "nome": "Blumenfeld Countergambit Accepted",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "b8c6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "d5e6",
+      "f7e6",
+      "c4b5",
+      "d7d5",
+      "b1c3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 2 8",
+    "chiave": "r1bqkb1r/p5pp/2n1pn2/1Ppp4/8/2N2N2/PP2PPPP/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 69,
+    "fase": 1,
+    "coppia": 35,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 18,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 70,
+    "fase": 1,
+    "coppia": 35,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 18,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 71,
+    "fase": 1,
+    "coppia": 36,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 18,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 72,
+    "fase": 1,
+    "coppia": 36,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 18,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:14",
+    "nome": "Clemenz Opening: Spike Lee Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "h2h3",
+      "h7h5",
+      "g2g4",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/ppp1ppp1/2n2n2/3p3p/6P1/2N2N1P/PPPPPP2/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 73,
+    "fase": 1,
+    "coppia": 37,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 19,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/1pp2ppp/4pn2/p2p4/1PP5/P1N5/3PPPPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/3ppppp/p1n5/1pp5/P2P4/4PN2/1PP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 74,
+    "fase": 1,
+    "coppia": 37,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 19,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/1pp2ppp/4pn2/p2p4/1PP5/P1N5/3PPPPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/3ppppp/p1n5/1pp5/P2P4/4PN2/1PP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 75,
+    "fase": 1,
+    "coppia": 38,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 19,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/1pp2ppp/4pn2/p2p4/1PP5/P1N5/3PPPPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/3ppppp/p1n5/1pp5/P2P4/4PN2/1PP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 76,
+    "fase": 1,
+    "coppia": 38,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 19,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:7",
+    "nome": "Anderssen's Opening: Polish Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "a2a3",
+      "a7a5",
+      "b2b4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/1pp2ppp/4pn2/p2p4/1PP5/P1N5/3PPPPP/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/3ppppp/p1n5/1pp5/P2P4/4PN2/1PP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 77,
+    "fase": 1,
+    "coppia": 39,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 20,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "fen": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 78,
+    "fase": 1,
+    "coppia": 39,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 20,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "fen": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 79,
+    "fase": 1,
+    "coppia": 40,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 20,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "fen": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 80,
+    "fase": 1,
+    "coppia": 40,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 20,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "e2e4",
+      "e7e5"
+    ],
+    "fen": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/4P3/2NP2P1/PPP2P1P/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 81,
+    "fase": 1,
+    "coppia": 41,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 21,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/3P4/2NQ1N2/PPP1PPPP/R1B1KB1R w KQkq - 0 5",
+    "chiave": "r1b1kb1r/ppp1pppp/2nq1n2/3p4/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 82,
+    "fase": 1,
+    "coppia": 41,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 21,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/3P4/2NQ1N2/PPP1PPPP/R1B1KB1R w KQkq - 0 5",
+    "chiave": "r1b1kb1r/ppp1pppp/2nq1n2/3p4/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 83,
+    "fase": 1,
+    "coppia": 42,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 21,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/3P4/2NQ1N2/PPP1PPPP/R1B1KB1R w KQkq - 0 5",
+    "chiave": "r1b1kb1r/ppp1pppp/2nq1n2/3p4/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 84,
+    "fase": 1,
+    "coppia": 42,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 21,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/3P4/2NQ1N2/PPP1PPPP/R1B1KB1R w KQkq - 0 5",
+    "chiave": "r1b1kb1r/ppp1pppp/2nq1n2/3p4/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 85,
+    "fase": 1,
+    "coppia": 43,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 22,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:495",
+    "nome": "Colle System: Pterodactyl Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1p5/3P4/2NBPN2/PPP2PPP/R1BQK2R w KQkq - 4 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nbpn2/3p4/Q1P5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 86,
+    "fase": 1,
+    "coppia": 43,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 22,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:495",
+    "nome": "Colle System: Pterodactyl Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1p5/3P4/2NBPN2/PPP2PPP/R1BQK2R w KQkq - 4 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nbpn2/3p4/Q1P5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 87,
+    "fase": 1,
+    "coppia": 44,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 22,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:495",
+    "nome": "Colle System: Pterodactyl Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1p5/3P4/2NBPN2/PPP2PPP/R1BQK2R w KQkq - 4 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nbpn2/3p4/Q1P5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 88,
+    "fase": 1,
+    "coppia": 44,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 22,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:495",
+    "nome": "Colle System: Pterodactyl Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1p5/3P4/2NBPN2/PPP2PPP/R1BQK2R w KQkq - 4 6",
+    "chiave": "r1bqk2r/ppp2ppp/2nbpn2/3p4/Q1P5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 89,
+    "fase": 1,
+    "coppia": 45,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 23,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:80",
+    "nome": "St. George Defense: San Jorge Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g2g3",
+      "d6d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "d7d6",
+      "e1g1",
+      "g7g6",
+      "c2c3",
+      "f8g7",
+      "g2g3",
+      "d6d5"
+    ],
+    "fen": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq - 0 8",
+    "chiave": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq -"
+  },
+  {
+    "id": 90,
+    "fase": 1,
+    "coppia": 45,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 23,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:80",
+    "nome": "St. George Defense: San Jorge Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g2g3",
+      "d6d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "d7d6",
+      "e1g1",
+      "g7g6",
+      "c2c3",
+      "f8g7",
+      "g2g3",
+      "d6d5"
+    ],
+    "fen": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq - 0 8",
+    "chiave": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq -"
+  },
+  {
+    "id": 91,
+    "fase": 1,
+    "coppia": 46,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 23,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:80",
+    "nome": "St. George Defense: San Jorge Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g2g3",
+      "d6d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "d7d6",
+      "e1g1",
+      "g7g6",
+      "c2c3",
+      "f8g7",
+      "g2g3",
+      "d6d5"
+    ],
+    "fen": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq - 0 8",
+    "chiave": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq -"
+  },
+  {
+    "id": 92,
+    "fase": 1,
+    "coppia": 46,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 23,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:80",
+    "nome": "St. George Defense: San Jorge Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g2g3",
+      "d6d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "b7b5",
+      "g1f3",
+      "c8b7",
+      "f1d3",
+      "d7d6",
+      "e1g1",
+      "g7g6",
+      "c2c3",
+      "f8g7",
+      "g2g3",
+      "d6d5"
+    ],
+    "fen": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq - 0 8",
+    "chiave": "rn1qk1nr/1bp1ppbp/p5p1/1p1p4/3PP3/2PB1NP1/PP3P1P/RNBQ1RK1 w kq -"
+  },
+  {
+    "id": 93,
+    "fase": 1,
+    "coppia": 47,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 24,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:101",
+    "nome": "Sodium Attack: Chenoboskion Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "b1a3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkbnr/ppp2p1p/2n1p1p1/3p4/2P3P1/N4N2/PP1PPP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1ppp1p/n4n2/2p3p1/3P4/2N1P1P1/PPP2P1P/R1BQKBNR b KQkq -"
+  },
+  {
+    "id": 94,
+    "fase": 1,
+    "coppia": 47,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 24,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:101",
+    "nome": "Sodium Attack: Chenoboskion Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "b1a3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkbnr/ppp2p1p/2n1p1p1/3p4/2P3P1/N4N2/PP1PPP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1ppp1p/n4n2/2p3p1/3P4/2N1P1P1/PPP2P1P/R1BQKBNR b KQkq -"
+  },
+  {
+    "id": 95,
+    "fase": 1,
+    "coppia": 48,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 24,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:101",
+    "nome": "Sodium Attack: Chenoboskion Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "b1a3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkbnr/ppp2p1p/2n1p1p1/3p4/2P3P1/N4N2/PP1PPP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1ppp1p/n4n2/2p3p1/3P4/2N1P1P1/PPP2P1P/R1BQKBNR b KQkq -"
+  },
+  {
+    "id": 96,
+    "fase": 1,
+    "coppia": 48,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 24,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:101",
+    "nome": "Sodium Attack: Chenoboskion Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "b1a3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkbnr/ppp2p1p/2n1p1p1/3p4/2P3P1/N4N2/PP1PPP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1ppp1p/n4n2/2p3p1/3P4/2N1P1P1/PPP2P1P/R1BQKBNR b KQkq -"
+  },
+  {
+    "id": 97,
+    "fase": 1,
+    "coppia": 49,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 25,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "rnbqkb1r/pppp1p2/5npp/4p3/2PPP3/5N2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "rnbqkb1r/pp3ppp/5n2/2ppp3/4P3/5NPP/PPPP1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 98,
+    "fase": 1,
+    "coppia": 49,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 25,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "rnbqkb1r/pppp1p2/5npp/4p3/2PPP3/5N2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "rnbqkb1r/pp3ppp/5n2/2ppp3/4P3/5NPP/PPPP1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 99,
+    "fase": 1,
+    "coppia": 50,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 25,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "rnbqkb1r/pppp1p2/5npp/4p3/2PPP3/5N2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "rnbqkb1r/pp3ppp/5n2/2ppp3/4P3/5NPP/PPPP1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 100,
+    "fase": 1,
+    "coppia": 50,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 25,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:8",
+    "nome": "Carr Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "rnbqkb1r/pppp1p2/5npp/4p3/2PPP3/5N2/PP3PPP/RNBQKB1R w KQkq - 0 5",
+    "chiave": "rnbqkb1r/pp3ppp/5n2/2ppp3/4P3/5NPP/PPPP1P2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 101,
+    "fase": 1,
+    "coppia": 51,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 26,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:37",
+    "nome": "Blumenfeld Countergambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c4b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c4b5",
+      "a7a6"
+    ],
+    "fen": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 6",
+    "chiave": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 102,
+    "fase": 1,
+    "coppia": 51,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 26,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:37",
+    "nome": "Blumenfeld Countergambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c4b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c4b5",
+      "a7a6"
+    ],
+    "fen": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 6",
+    "chiave": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 103,
+    "fase": 1,
+    "coppia": 52,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 26,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:37",
+    "nome": "Blumenfeld Countergambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c4b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c4b5",
+      "a7a6"
+    ],
+    "fen": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 6",
+    "chiave": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 104,
+    "fase": 1,
+    "coppia": 52,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 26,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:37",
+    "nome": "Blumenfeld Countergambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c4b5",
+      "a7a6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c4b5",
+      "a7a6"
+    ],
+    "fen": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 6",
+    "chiave": "rnbqkb1r/3p1ppp/p3pn2/1PpP4/8/5N2/PP2PPPP/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 105,
+    "fase": 1,
+    "coppia": 53,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 27,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnb1k1nr/pp2ppbp/6p1/q2p4/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 0 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q2P4/6P1/PP2PPBP/RNB1K1NR b KQkq -"
+  },
+  {
+    "id": 106,
+    "fase": 1,
+    "coppia": 53,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 27,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnb1k1nr/pp2ppbp/6p1/q2p4/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 0 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q2P4/6P1/PP2PPBP/RNB1K1NR b KQkq -"
+  },
+  {
+    "id": 107,
+    "fase": 1,
+    "coppia": 54,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 27,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnb1k1nr/pp2ppbp/6p1/q2p4/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 0 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q2P4/6P1/PP2PPBP/RNB1K1NR b KQkq -"
+  },
+  {
+    "id": 108,
+    "fase": 1,
+    "coppia": 54,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 27,
+    "famiglia": "collesystem",
+    "eco": "A40",
+    "fonte": "a.tsv:496",
+    "nome": "Colle System: Siroccopteryx Variation",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "d2d4",
+      "g7g6",
+      "g1f3",
+      "f8g7",
+      "e2e3",
+      "c7c5",
+      "f1d3",
+      "c5d4",
+      "f3d4",
+      "d8a5",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnb1k1nr/pp2ppbp/6p1/q2p4/3N4/2NBP3/PPP2PPP/R1BQK2R w KQkq - 0 7",
+    "chiave": "r1bqk2r/ppp2ppp/2nbp3/3n4/Q2P4/6P1/PP2PPBP/RNB1K1NR b KQkq -"
+  },
+  {
+    "id": 109,
+    "fase": 1,
+    "coppia": 55,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 28,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:69",
+    "nome": "Mieses Opening: Myers Spike Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2p1p/4pnp1/3p4/2P3P1/2NP4/PP2PP1P/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp2pp1p/2np4/2p3p1/3P4/4PNP1/PPP2P1P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 110,
+    "fase": 1,
+    "coppia": 55,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 28,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:69",
+    "nome": "Mieses Opening: Myers Spike Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2p1p/4pnp1/3p4/2P3P1/2NP4/PP2PP1P/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp2pp1p/2np4/2p3p1/3P4/4PNP1/PPP2P1P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 111,
+    "fase": 1,
+    "coppia": 56,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 28,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:69",
+    "nome": "Mieses Opening: Myers Spike Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2p1p/4pnp1/3p4/2P3P1/2NP4/PP2PP1P/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp2pp1p/2np4/2p3p1/3P4/4PNP1/PPP2P1P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 112,
+    "fase": 1,
+    "coppia": 56,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 28,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:69",
+    "nome": "Mieses Opening: Myers Spike Attack",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "g7g6",
+      "g2g4",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2p1p/4pnp1/3p4/2P3P1/2NP4/PP2PP1P/R1BQKBNR w KQkq - 2 5",
+    "chiave": "r1bqkbnr/pp2pp1p/2np4/2p3p1/3P4/4PNP1/PPP2P1P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 113,
+    "fase": 1,
+    "coppia": 57,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 29,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/3P4/P1N2N2/1PP1PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/1pp1pppp/p1n2n2/3p4/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 114,
+    "fase": 1,
+    "coppia": 57,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 29,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/3P4/P1N2N2/1PP1PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/1pp1pppp/p1n2n2/3p4/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 115,
+    "fase": 1,
+    "coppia": 58,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 29,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/3P4/P1N2N2/1PP1PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/1pp1pppp/p1n2n2/3p4/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 116,
+    "fase": 1,
+    "coppia": 58,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 29,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "e7e5"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n2n2/3pp3/3P4/P1N2N2/1PP1PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/1pp1pppp/p1n2n2/3p4/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 117,
+    "fase": 1,
+    "coppia": 59,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 30,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 118,
+    "fase": 1,
+    "coppia": 59,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 30,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 119,
+    "fase": 1,
+    "coppia": 60,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 30,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 120,
+    "fase": 1,
+    "coppia": 60,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 30,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:11",
+    "nome": "Goldsmith Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn2/7p/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/7P/4PN2/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 121,
+    "fase": 1,
+    "coppia": 61,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 31,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:81",
+    "nome": "St. George Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 122,
+    "fase": 1,
+    "coppia": 61,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 31,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:81",
+    "nome": "St. George Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 123,
+    "fase": 1,
+    "coppia": 62,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 31,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:81",
+    "nome": "St. George Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 124,
+    "fase": 1,
+    "coppia": 62,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 31,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:81",
+    "nome": "St. George Defense: Zilbermints Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "d2d4",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1ppp1ppp/p1n2n2/1B2p3/3PP3/5N2/PPP2PPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 125,
+    "fase": 1,
+    "coppia": 63,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 32,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:2",
+    "nome": "Amar Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2PP4/2N4N/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n4n/2pp4/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 126,
+    "fase": 1,
+    "coppia": 63,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 32,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:2",
+    "nome": "Amar Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2PP4/2N4N/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n4n/2pp4/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 127,
+    "fase": 1,
+    "coppia": 64,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 32,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:2",
+    "nome": "Amar Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2PP4/2N4N/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n4n/2pp4/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 128,
+    "fase": 1,
+    "coppia": 64,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 32,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:2",
+    "nome": "Amar Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "d2d4",
+      "e6e5"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3pp3/2PP4/2N4N/PP2PPPP/R1BQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n4n/2pp4/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 129,
+    "fase": 1,
+    "coppia": 65,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 33,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c1e3",
+      "f8g7"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "f8g7"
+    ],
+    "fen": "rnbqk2r/ppppp1bp/5ppn/8/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 2 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/8/5PPN/PPPPP1BP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 130,
+    "fase": 1,
+    "coppia": 65,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 33,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c1e3",
+      "f8g7"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "f8g7"
+    ],
+    "fen": "rnbqk2r/ppppp1bp/5ppn/8/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 2 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/8/5PPN/PPPPP1BP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 131,
+    "fase": 1,
+    "coppia": 66,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 33,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c1e3",
+      "f8g7"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "f8g7"
+    ],
+    "fen": "rnbqk2r/ppppp1bp/5ppn/8/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 2 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/8/5PPN/PPPPP1BP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 132,
+    "fase": 1,
+    "coppia": 66,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 33,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "c1e3",
+      "f8g7"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "f8g7"
+    ],
+    "fen": "rnbqk2r/ppppp1bp/5ppn/8/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 2 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/8/5PPN/PPPPP1BP/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 133,
+    "fase": 1,
+    "coppia": 67,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 34,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:100",
+    "nome": "Sodium Attack: Celadon Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8h6",
+      "d3d4"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "d2d3",
+      "f8a3",
+      "b2a3",
+      "d7d5",
+      "e2e3",
+      "c7c5",
+      "a1b1",
+      "g8h6",
+      "d3d4"
+    ],
+    "fen": "rnbqk2r/pp3ppp/7n/2ppp3/3P4/P3P3/P1P2PPP/1RBQKBNR b Kkq - 0 6",
+    "chiave": "1rbqkbnr/p1p2ppp/p3p3/3p4/2PPP3/7N/PP3PPP/RNBQK2R w KQk -"
+  },
+  {
+    "id": 134,
+    "fase": 1,
+    "coppia": 67,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 34,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:100",
+    "nome": "Sodium Attack: Celadon Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8h6",
+      "d3d4"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "d2d3",
+      "f8a3",
+      "b2a3",
+      "d7d5",
+      "e2e3",
+      "c7c5",
+      "a1b1",
+      "g8h6",
+      "d3d4"
+    ],
+    "fen": "rnbqk2r/pp3ppp/7n/2ppp3/3P4/P3P3/P1P2PPP/1RBQKBNR b Kkq - 0 6",
+    "chiave": "1rbqkbnr/p1p2ppp/p3p3/3p4/2PPP3/7N/PP3PPP/RNBQK2R w KQk -"
+  },
+  {
+    "id": 135,
+    "fase": 1,
+    "coppia": 68,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 34,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:100",
+    "nome": "Sodium Attack: Celadon Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8h6",
+      "d3d4"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "d2d3",
+      "f8a3",
+      "b2a3",
+      "d7d5",
+      "e2e3",
+      "c7c5",
+      "a1b1",
+      "g8h6",
+      "d3d4"
+    ],
+    "fen": "rnbqk2r/pp3ppp/7n/2ppp3/3P4/P3P3/P1P2PPP/1RBQKBNR b Kkq - 0 6",
+    "chiave": "1rbqkbnr/p1p2ppp/p3p3/3p4/2PPP3/7N/PP3PPP/RNBQK2R w KQk -"
+  },
+  {
+    "id": 136,
+    "fase": 1,
+    "coppia": 68,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 34,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:100",
+    "nome": "Sodium Attack: Celadon Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "g8h6",
+      "d3d4"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "d2d3",
+      "f8a3",
+      "b2a3",
+      "d7d5",
+      "e2e3",
+      "c7c5",
+      "a1b1",
+      "g8h6",
+      "d3d4"
+    ],
+    "fen": "rnbqk2r/pp3ppp/7n/2ppp3/3P4/P3P3/P1P2PPP/1RBQKBNR b Kkq - 0 6",
+    "chiave": "1rbqkbnr/p1p2ppp/p3p3/3p4/2PPP3/7N/PP3PPP/RNBQK2R w KQk -"
+  },
+  {
+    "id": 137,
+    "fase": 1,
+    "coppia": 69,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 35,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      2
+    ],
+    "aggiunte": [
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq -"
+  },
+  {
+    "id": 138,
+    "fase": 1,
+    "coppia": 69,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 35,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      2
+    ],
+    "aggiunte": [
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq -"
+  },
+  {
+    "id": 139,
+    "fase": 1,
+    "coppia": 70,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 35,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      2
+    ],
+    "aggiunte": [
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq -"
+  },
+  {
+    "id": 140,
+    "fase": 1,
+    "coppia": 70,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 35,
+    "famiglia": "amazonattack",
+    "eco": "A45",
+    "fonte": "a.tsv:583",
+    "nome": "Amazon Attack: Siberian Attack",
+    "indici": [
+      0,
+      2
+    ],
+    "aggiunte": [
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "b1c3",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "c1g5",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p2B1/3P4/2NQ4/PPP1PPPP/R3KBNR w KQkq -"
+  },
+  {
+    "id": 141,
+    "fase": 1,
+    "coppia": 71,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 36,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 142,
+    "fase": 1,
+    "coppia": 71,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 36,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 143,
+    "fase": 1,
+    "coppia": 72,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 36,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 144,
+    "fase": 1,
+    "coppia": 72,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 36,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp1ppp/2n2n2/8/3P1p2/5N1P/PPP1P1P1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 145,
+    "fase": 1,
+    "coppia": 73,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 37,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c1e3",
+      "e7e5"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "e7e5"
+    ],
+    "fen": "rnbqkb1r/pppp3p/5ppn/4p3/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 0 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/4P3/5PPN/PPPP3P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 146,
+    "fase": 1,
+    "coppia": 73,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 37,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c1e3",
+      "e7e5"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "e7e5"
+    ],
+    "fen": "rnbqkb1r/pppp3p/5ppn/4p3/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 0 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/4P3/5PPN/PPPP3P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 147,
+    "fase": 1,
+    "coppia": 74,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 37,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c1e3",
+      "e7e5"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "e7e5"
+    ],
+    "fen": "rnbqkb1r/pppp3p/5ppn/4p3/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 0 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/4P3/5PPN/PPPP3P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 148,
+    "fase": 1,
+    "coppia": 74,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 37,
+    "famiglia": "hippopotamusdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:14",
+    "nome": "Hippopotamus Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c1e3",
+      "e7e5"
+    ],
+    "mosse": [
+      "e2e4",
+      "g8h6",
+      "d2d4",
+      "g7g6",
+      "c2c4",
+      "f7f6",
+      "c1e3",
+      "e7e5"
+    ],
+    "fen": "rnbqkb1r/pppp3p/5ppn/4p3/2PPP3/4B3/PP3PPP/RN1QKBNR w KQkq - 0 5",
+    "chiave": "rn1qkbnr/pp3ppp/4b3/2ppp3/4P3/5PPN/PPPP3P/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 149,
+    "fase": 1,
+    "coppia": 75,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 38,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:78",
+    "nome": "St. George Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "fen": "r1bqkb1r/1ppppppp/p4n2/1B6/3nP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+    "chiave": "r1bqk2r/pppp1ppp/2n2n2/3Np3/1b6/P4N2/1PPPPPPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 150,
+    "fase": 1,
+    "coppia": 75,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 38,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:78",
+    "nome": "St. George Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "fen": "r1bqkb1r/1ppppppp/p4n2/1B6/3nP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+    "chiave": "r1bqk2r/pppp1ppp/2n2n2/3Np3/1b6/P4N2/1PPPPPPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 151,
+    "fase": 1,
+    "coppia": 76,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 38,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:78",
+    "nome": "St. George Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "fen": "r1bqkb1r/1ppppppp/p4n2/1B6/3nP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+    "chiave": "r1bqk2r/pppp1ppp/2n2n2/3Np3/1b6/P4N2/1PPPPPPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 152,
+    "fase": 1,
+    "coppia": 76,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 38,
+    "famiglia": "stgeorgedefense",
+    "eco": "B00",
+    "fonte": "b.tsv:78",
+    "nome": "St. George Defense",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "mosse": [
+      "e2e4",
+      "a7a6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6",
+      "f1b5",
+      "c6d4"
+    ],
+    "fen": "r1bqkb1r/1ppppppp/p4n2/1B6/3nP3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+    "chiave": "r1bqk2r/pppp1ppp/2n2n2/3Np3/1b6/P4N2/1PPPPPPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 153,
+    "fase": 1,
+    "coppia": 77,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 39,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:3",
+    "nome": "Amar Opening: Paris Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3p4/3P1p2/6PN/PPP1P2P/RNBQKB1R w KQkq - 1 5",
+    "chiave": "rnbqkb1r/ppp1p2p/6pn/3p1P2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 154,
+    "fase": 1,
+    "coppia": 77,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 39,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:3",
+    "nome": "Amar Opening: Paris Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3p4/3P1p2/6PN/PPP1P2P/RNBQKB1R w KQkq - 1 5",
+    "chiave": "rnbqkb1r/ppp1p2p/6pn/3p1P2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 155,
+    "fase": 1,
+    "coppia": 78,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 39,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:3",
+    "nome": "Amar Opening: Paris Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3p4/3P1p2/6PN/PPP1P2P/RNBQKB1R w KQkq - 1 5",
+    "chiave": "rnbqkb1r/ppp1p2p/6pn/3p1P2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 156,
+    "fase": 1,
+    "coppia": 78,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 39,
+    "famiglia": "amaropening",
+    "eco": "A00",
+    "fonte": "a.tsv:3",
+    "nome": "Amar Opening: Paris Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1h3",
+      "d7d5",
+      "g2g3",
+      "e7e5",
+      "f2f4",
+      "e5f4",
+      "d2d4",
+      "g8f6"
+    ],
+    "fen": "rnbqkb1r/ppp2ppp/5n2/3p4/3P1p2/6PN/PPP1P2P/RNBQKB1R w KQkq - 1 5",
+    "chiave": "rnbqkb1r/ppp1p2p/6pn/3p1P2/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 157,
+    "fase": 1,
+    "coppia": 79,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 40,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 158,
+    "fase": 1,
+    "coppia": 79,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 40,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 159,
+    "fase": 1,
+    "coppia": 80,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 40,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 160,
+    "fase": 1,
+    "coppia": 80,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 40,
+    "famiglia": "miesesopening",
+    "eco": "A00",
+    "fonte": "a.tsv:71",
+    "nome": "Mieses Opening: Venezolana Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "mosse": [
+      "d2d3",
+      "c7c5",
+      "b1c3",
+      "b8c6",
+      "g2g3",
+      "d7d5",
+      "g1f3",
+      "g8f6"
+    ],
+    "fen": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp2pppp/2n2n2/2pp4/8/2NP1NP1/PPP1PP1P/R1BQKB1R w KQkq -"
+  },
+  {
+    "id": 161,
+    "fase": 1,
+    "coppia": 81,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 41,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2P5/P1N2N2/1P1PPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1p1ppppp/p1n2n2/2p5/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 162,
+    "fase": 1,
+    "coppia": 81,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 41,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2P5/P1N2N2/1P1PPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1p1ppppp/p1n2n2/2p5/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 163,
+    "fase": 1,
+    "coppia": 82,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 41,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2P5/P1N2N2/1P1PPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1p1ppppp/p1n2n2/2p5/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 164,
+    "fase": 1,
+    "coppia": 82,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 41,
+    "famiglia": "anderssensopening",
+    "eco": "A00",
+    "fonte": "a.tsv:6",
+    "nome": "Anderssen's Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "mosse": [
+      "a2a3",
+      "d7d5",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "g8f6",
+      "g1f3",
+      "b8c6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2P5/P1N2N2/1P1PPPPP/R1BQKB1R w KQkq - 4 5",
+    "chiave": "r1bqkb1r/1p1ppppp/p1n2n2/2p5/3P4/2N1PN2/PPP2PPP/R1BQKB1R b KQkq -"
+  },
+  {
+    "id": 165,
+    "fase": 1,
+    "coppia": 83,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 42,
+    "famiglia": "collesystem",
+    "eco": "A04",
+    "fonte": "a.tsv:188",
+    "nome": "Colle System: Rhamphorhynchus Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1f3",
+      "c7c5",
+      "e2e3",
+      "g7g6",
+      "d2d4",
+      "f8g7",
+      "d4c5",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1P5/8/2N1PN2/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/8/Q1p5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 166,
+    "fase": 1,
+    "coppia": 83,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 42,
+    "famiglia": "collesystem",
+    "eco": "A04",
+    "fonte": "a.tsv:188",
+    "nome": "Colle System: Rhamphorhynchus Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1f3",
+      "c7c5",
+      "e2e3",
+      "g7g6",
+      "d2d4",
+      "f8g7",
+      "d4c5",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1P5/8/2N1PN2/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/8/Q1p5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 167,
+    "fase": 1,
+    "coppia": 84,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 42,
+    "famiglia": "collesystem",
+    "eco": "A04",
+    "fonte": "a.tsv:188",
+    "nome": "Colle System: Rhamphorhynchus Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1f3",
+      "c7c5",
+      "e2e3",
+      "g7g6",
+      "d2d4",
+      "f8g7",
+      "d4c5",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1P5/8/2N1PN2/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/8/Q1p5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 168,
+    "fase": 1,
+    "coppia": 84,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 42,
+    "famiglia": "collesystem",
+    "eco": "A04",
+    "fonte": "a.tsv:188",
+    "nome": "Colle System: Rhamphorhynchus Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "b1c3",
+      "g8f6"
+    ],
+    "mosse": [
+      "g1f3",
+      "c7c5",
+      "e2e3",
+      "g7g6",
+      "d2d4",
+      "f8g7",
+      "d4c5",
+      "d8a5",
+      "b1c3",
+      "g8f6"
+    ],
+    "fen": "rnb1k2r/pp1pppbp/5np1/q1P5/8/2N1PN2/PPP2PPP/R1BQKB1R w KQkq - 3 6",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/8/Q1p5/5NP1/PP1PPPBP/RNB1K2R b KQkq -"
+  },
+  {
+    "id": 169,
+    "fase": 1,
+    "coppia": 85,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 43,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:39",
+    "nome": "Blumenfeld Countergambit: Duz-Khotimirsky Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "f8e7",
+      "e2e3"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "f8e7",
+      "e2e3"
+    ],
+    "fen": "rnbqk2r/p2pbppp/4pn2/1ppP2B1/2P5/4PN2/PP3PPP/RN1QKB1R b KQkq - 0 6",
+    "chiave": "rn1qkb1r/pp3ppp/4pn2/2p5/1PPp2b1/4PN2/P2PBPPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 170,
+    "fase": 1,
+    "coppia": 85,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 43,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:39",
+    "nome": "Blumenfeld Countergambit: Duz-Khotimirsky Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "f8e7",
+      "e2e3"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "f8e7",
+      "e2e3"
+    ],
+    "fen": "rnbqk2r/p2pbppp/4pn2/1ppP2B1/2P5/4PN2/PP3PPP/RN1QKB1R b KQkq - 0 6",
+    "chiave": "rn1qkb1r/pp3ppp/4pn2/2p5/1PPp2b1/4PN2/P2PBPPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 171,
+    "fase": 1,
+    "coppia": 86,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 43,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:39",
+    "nome": "Blumenfeld Countergambit: Duz-Khotimirsky Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "f8e7",
+      "e2e3"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "f8e7",
+      "e2e3"
+    ],
+    "fen": "rnbqk2r/p2pbppp/4pn2/1ppP2B1/2P5/4PN2/PP3PPP/RN1QKB1R b KQkq - 0 6",
+    "chiave": "rn1qkb1r/pp3ppp/4pn2/2p5/1PPp2b1/4PN2/P2PBPPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 172,
+    "fase": 1,
+    "coppia": 86,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 43,
+    "famiglia": "blumenfeldcountergambit",
+    "eco": "E10",
+    "fonte": "e.tsv:39",
+    "nome": "Blumenfeld Countergambit: Duz-Khotimirsky Variation",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "f8e7",
+      "e2e3"
+    ],
+    "mosse": [
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "g1f3",
+      "c7c5",
+      "d4d5",
+      "b7b5",
+      "c1g5",
+      "f8e7",
+      "e2e3"
+    ],
+    "fen": "rnbqk2r/p2pbppp/4pn2/1ppP2B1/2P5/4PN2/PP3PPP/RN1QKB1R b KQkq - 0 6",
+    "chiave": "rn1qkb1r/pp3ppp/4pn2/2p5/1PPp2b1/4PN2/P2PBPPP/RNBQK2R w KQkq -"
+  },
+  {
+    "id": 173,
+    "fase": 1,
+    "coppia": 87,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 44,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq -"
+  },
+  {
+    "id": 174,
+    "fase": 1,
+    "coppia": 87,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 44,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq -"
+  },
+  {
+    "id": 175,
+    "fase": 1,
+    "coppia": 88,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 44,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq -"
+  },
+  {
+    "id": 176,
+    "fase": 1,
+    "coppia": 88,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 44,
+    "famiglia": "amazonattack",
+    "eco": "D00",
+    "fonte": "d.tsv:2",
+    "nome": "Amazon Attack",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "mosse": [
+      "d2d4",
+      "d7d5",
+      "d1d3",
+      "b8c6",
+      "g2g3",
+      "g8f6",
+      "c2c4",
+      "e7e6"
+    ],
+    "fen": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq - 0 5",
+    "chiave": "r1bqkb1r/ppp2ppp/2n1pn2/3p4/2PP4/3Q2P1/PP2PP1P/RNB1KBNR w KQkq -"
+  },
+  {
+    "id": 177,
+    "fase": 1,
+    "coppia": 89,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 45,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:102",
+    "nome": "Sodium Attack: Durkin Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e4f5",
+      "g8h6"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "a3c4",
+      "b8c6",
+      "e2e4",
+      "f7f5",
+      "e4f5",
+      "g8h6"
+    ],
+    "fen": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 178,
+    "fase": 1,
+    "coppia": 89,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 45,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:102",
+    "nome": "Sodium Attack: Durkin Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e4f5",
+      "g8h6"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "a3c4",
+      "b8c6",
+      "e2e4",
+      "f7f5",
+      "e4f5",
+      "g8h6"
+    ],
+    "fen": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 179,
+    "fase": 1,
+    "coppia": 90,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 45,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:102",
+    "nome": "Sodium Attack: Durkin Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e4f5",
+      "g8h6"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "a3c4",
+      "b8c6",
+      "e2e4",
+      "f7f5",
+      "e4f5",
+      "g8h6"
+    ],
+    "fen": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 180,
+    "fase": 1,
+    "coppia": 90,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 45,
+    "famiglia": "sodiumattack",
+    "eco": "A00",
+    "fonte": "a.tsv:102",
+    "nome": "Sodium Attack: Durkin Gambit",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e4f5",
+      "g8h6"
+    ],
+    "mosse": [
+      "b1a3",
+      "e7e5",
+      "a3c4",
+      "b8c6",
+      "e2e4",
+      "f7f5",
+      "e4f5",
+      "g8h6"
+    ],
+    "fen": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq - 1 5",
+    "chiave": "r1bqkb1r/pppp2pp/2n4n/4pP2/2N5/8/PPPP1PPP/R1BQKBNR w KQkq -"
+  },
+  {
+    "id": 181,
+    "fase": 1,
+    "coppia": 91,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 46,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnbqkb1r/ppp1pp2/5np1/3p3p/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/3P3P/5NP1/PPP1PP2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 182,
+    "fase": 1,
+    "coppia": 91,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 46,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnbqkb1r/ppp1pp2/5np1/3p3p/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/3P3P/5NP1/PPP1PP2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 183,
+    "fase": 1,
+    "coppia": 92,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 46,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnbqkb1r/ppp1pp2/5np1/3p3p/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/3P3P/5NP1/PPP1PP2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 184,
+    "fase": 1,
+    "coppia": 92,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 46,
+    "famiglia": "goldsmithdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:12",
+    "nome": "Goldsmith Defense: Picklepuss Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h5",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6",
+      "b1c3",
+      "d7d5"
+    ],
+    "fen": "rnbqkb1r/ppp1pp2/5np1/3p3p/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+    "chiave": "r1bqkbnr/pp3ppp/2n5/2ppp3/3P3P/5NP1/PPP1PP2/RNBQKB1R b KQkq -"
+  },
+  {
+    "id": 185,
+    "fase": 1,
+    "coppia": 93,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 47,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn1p/8/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/8/4PN1P/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 186,
+    "fase": 1,
+    "coppia": 93,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 47,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn1p/8/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/8/4PN1P/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 187,
+    "fase": 1,
+    "coppia": 94,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 47,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn1p/8/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/8/4PN1P/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 188,
+    "fase": 1,
+    "coppia": 94,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 47,
+    "famiglia": "carrdefense",
+    "eco": "B00",
+    "fonte": "b.tsv:7",
+    "nome": "Carr Defense",
+    "indici": [
+      0,
+      1
+    ],
+    "aggiunte": [
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "mosse": [
+      "e2e4",
+      "h7h6",
+      "g1f3",
+      "g8f6",
+      "c2c4",
+      "e7e6",
+      "b1c3",
+      "f8b4"
+    ],
+    "fen": "rnbqk2r/pppp1pp1/4pn1p/8/1bP1P3/2N2N2/PP1P1PPP/R1BQKB1R w KQkq - 2 5",
+    "chiave": "r1bqkb1r/pp1p1ppp/2n2n2/1Bp1p3/8/4PN1P/PPPP1PP1/RNBQK2R b KQkq -"
+  },
+  {
+    "id": 189,
+    "fase": 1,
+    "coppia": 95,
+    "bianco": "A",
+    "nero": "C",
+    "avversario": "C",
+    "apertura": 48,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 190,
+    "fase": 1,
+    "coppia": 95,
+    "bianco": "C",
+    "nero": "A",
+    "avversario": "C",
+    "apertura": 48,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 191,
+    "fase": 1,
+    "coppia": 96,
+    "bianco": "A",
+    "nero": "H",
+    "avversario": "H",
+    "apertura": 48,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq -"
+  },
+  {
+    "id": 192,
+    "fase": 1,
+    "coppia": 96,
+    "bianco": "H",
+    "nero": "A",
+    "avversario": "H",
+    "apertura": 48,
+    "famiglia": "clemenzopening",
+    "eco": "A00",
+    "fonte": "a.tsv:13",
+    "nome": "Clemenz Opening",
+    "indici": [
+      0,
+      0
+    ],
+    "aggiunte": [
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "mosse": [
+      "h2h3",
+      "e7e5",
+      "g1f3",
+      "b8c6",
+      "d2d4",
+      "g8f6",
+      "c2c4",
+      "g7g6"
+    ],
+    "fen": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq - 0 5",
+    "chiave": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2PP4/5N1P/PP2PPP1/RNBQKB1R w KQkq -"
+  }
+]

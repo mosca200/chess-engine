@@ -1,0 +1,127 @@
+{
+  "generazione": 1,
+  "vincitori": {
+    "E": "G13",
+    "R": "G13"
+  },
+  "classifiche": {
+    "G": [
+      {
+        "id": "G13",
+        "fonte": "G13",
+        "sha256": "de77900d35f913ee8ddbda0f39183ac03c75b0528d3d994e6de6bb15709df3b7",
+        "spareggio": "7ec0be9c11215ab05981cac6706050779f2ea34081a55282b6a66f831643a237",
+        "n": 64,
+        "vinte": 31,
+        "patte": 9,
+        "perse": 24,
+        "punti": 35.5,
+        "contro": {
+          "A": {
+            "n": 32,
+            "vinte": 16,
+            "patte": 3,
+            "perse": 13,
+            "punti": 17.5
+          },
+          "C": {
+            "n": 32,
+            "vinte": 15,
+            "patte": 6,
+            "perse": 11,
+            "punti": 18
+          }
+        }
+      },
+      {
+        "id": "G12",
+        "fonte": "G12",
+        "sha256": "ecce2f3564055892b3d5c2273e00d07dd990c01e0b91fd567f7e22b46d1fea75",
+        "spareggio": "22d90ffe2a36f4b69d5a9e774249ba263aafc94a94f8df7a064d201eec1769a0",
+        "n": 64,
+        "vinte": 29,
+        "patte": 5,
+        "perse": 30,
+        "punti": 31.5,
+        "contro": {
+          "A": {
+            "n": 32,
+            "vinte": 13,
+            "patte": 3,
+            "perse": 16,
+            "punti": 14.5
+          },
+          "C": {
+            "n": 32,
+            "vinte": 16,
+            "patte": 2,
+            "perse": 14,
+            "punti": 17
+          }
+        }
+      },
+      {
+        "id": "G14",
+        "fonte": "G14",
+        "sha256": "26df3a641e16538ada251b04dfb1b204a2f9e8cbfed80dfa3828d44fdc533e0d",
+        "spareggio": "b7e816a3615f6d6ee386ea8990520295b18b8a898097abfc4fa7eb51db91db60",
+        "n": 64,
+        "vinte": 29,
+        "patte": 4,
+        "perse": 31,
+        "punti": 31,
+        "contro": {
+          "A": {
+            "n": 32,
+            "vinte": 15,
+            "patte": 1,
+            "perse": 16,
+            "punti": 15.5
+          },
+          "C": {
+            "n": 32,
+            "vinte": 14,
+            "patte": 3,
+            "perse": 15,
+            "punti": 15.5
+          }
+        }
+      },
+      {
+        "id": "G11",
+        "fonte": "G11",
+        "sha256": "70d98a17a54f5149f8a16489682a25d9affca36d0ab7ade5eb8df3d68e56c4d4",
+        "spareggio": "acaa6c7d74691dd5950e7ab247cd66327c43c46b0c89a79746dde031e7e75d80",
+        "n": 64,
+        "vinte": 27,
+        "patte": 5,
+        "perse": 32,
+        "punti": 29.5,
+        "contro": {
+          "A": {
+            "n": 32,
+            "vinte": 13,
+            "patte": 2,
+            "perse": 17,
+            "punti": 14
+          },
+          "C": {
+            "n": 32,
+            "vinte": 14,
+            "patte": 3,
+            "perse": 15,
+            "punti": 15.5
+          }
+        }
+      }
+    ]
+  },
+  "partite": 256,
+  "condivise": 256,
+  "fonti": {
+    "G11": "G11",
+    "G12": "G12",
+    "G13": "G13",
+    "G14": "G14"
+  }
+}

@@ -1,0 +1,413 @@
+[
+  {
+    "ramo": "G",
+    "genitore": "A",
+    "uscente": null,
+    "nuove": [
+      "G11",
+      "G12",
+      "G13",
+      "G14"
+    ],
+    "candidati": [
+      "G11",
+      "G12",
+      "G13",
+      "G14"
+    ],
+    "seme": 3269806044,
+    "proposte": [
+      {
+        "id": "G11",
+        "genitore": "A",
+        "seme": 3269806044,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 2,
+            "colonna": 0,
+            "prima": 29441,
+            "dopo": 27949
+          },
+          {
+            "riga": 9,
+            "colonna": 16,
+            "prima": 25,
+            "dopo": 29
+          },
+          {
+            "riga": 6,
+            "colonna": 17,
+            "prima": -39,
+            "dopo": -47
+          },
+          {
+            "riga": 8,
+            "colonna": 17,
+            "prima": 14,
+            "dopo": 6
+          },
+          {
+            "riga": 10,
+            "colonna": 21,
+            "prima": -12,
+            "dopo": -18
+          },
+          {
+            "riga": 6,
+            "colonna": 22,
+            "prima": -83,
+            "dopo": -81
+          },
+          {
+            "riga": 14,
+            "colonna": 23,
+            "prima": 815,
+            "dopo": 907
+          },
+          {
+            "riga": 12,
+            "colonna": 26,
+            "prima": 1548,
+            "dopo": 1486
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": -129994
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -3009096
+          }
+        ],
+        "sha256": "70d98a17a54f5149f8a16489682a25d9affca36d0ab7ade5eb8df3d68e56c4d4",
+        "firma": "28224c96f8f4d1d172a2153cd1cf180c36e2d22a8fd0df3dc2cebe9cf3697e47",
+        "conteggi": [
+          [
+            5324,
+            6,
+            0
+          ],
+          [
+            3771,
+            50,
+            1509
+          ],
+          [
+            2305,
+            100,
+            2925
+          ],
+          [
+            1489,
+            111,
+            3730
+          ]
+        ],
+        "distanze": {
+          "A": 948
+        },
+        "percorso": "modelli/G11.txt"
+      },
+      {
+        "id": "G12",
+        "genitore": "A",
+        "seme": 3269806044,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 5,
+            "colonna": 0,
+            "prima": -5086,
+            "dopo": -3635
+          },
+          {
+            "riga": 3,
+            "colonna": 10,
+            "prima": -39,
+            "dopo": -31
+          },
+          {
+            "riga": 1,
+            "colonna": 16,
+            "prima": -13,
+            "dopo": -10
+          },
+          {
+            "riga": 0,
+            "colonna": 1,
+            "prima": 281,
+            "dopo": 287
+          },
+          {
+            "riga": 6,
+            "colonna": 21,
+            "prima": -12,
+            "dopo": -17
+          },
+          {
+            "riga": 7,
+            "colonna": 22,
+            "prima": 110,
+            "dopo": 107
+          },
+          {
+            "riga": 3,
+            "colonna": 24,
+            "prima": 991,
+            "dopo": 1115
+          },
+          {
+            "riga": 3,
+            "colonna": 25,
+            "prima": 424,
+            "dopo": 449
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": 17579
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -2862685
+          }
+        ],
+        "sha256": "ecce2f3564055892b3d5c2273e00d07dd990c01e0b91fd567f7e22b46d1fea75",
+        "firma": "b24f06d663c2fbfa9268855f53fd0c50d46da3b17391daf5e590fa9e24987c0a",
+        "conteggi": [
+          [
+            5314,
+            16,
+            0
+          ],
+          [
+            3599,
+            139,
+            1592
+          ],
+          [
+            2121,
+            296,
+            2913
+          ],
+          [
+            1256,
+            399,
+            3675
+          ]
+        ],
+        "distanze": {
+          "A": 622,
+          "G11": 1158
+        },
+        "percorso": "modelli/G12.txt"
+      },
+      {
+        "id": "G13",
+        "genitore": "A",
+        "seme": 3269806044,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 2,
+            "colonna": 0,
+            "prima": 29441,
+            "dopo": 28420
+          },
+          {
+            "riga": 9,
+            "colonna": 3,
+            "prima": -12,
+            "dopo": -16
+          },
+          {
+            "riga": 15,
+            "colonna": 8,
+            "prima": -32,
+            "dopo": -34
+          },
+          {
+            "riga": 14,
+            "colonna": 10,
+            "prima": 6,
+            "dopo": 2
+          },
+          {
+            "riga": 5,
+            "colonna": 21,
+            "prima": -1,
+            "dopo": -6
+          },
+          {
+            "riga": 4,
+            "colonna": 22,
+            "prima": -174,
+            "dopo": -180
+          },
+          {
+            "riga": 14,
+            "colonna": 24,
+            "prima": 1588,
+            "dopo": 1712
+          },
+          {
+            "riga": 11,
+            "colonna": 26,
+            "prima": 631,
+            "dopo": 687
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": 93295
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -2844628
+          }
+        ],
+        "sha256": "de77900d35f913ee8ddbda0f39183ac03c75b0528d3d994e6de6bb15709df3b7",
+        "firma": "4236d766b6489036d33c7ba6f4c391154075468fa019bee9bd8d4e489dfc27c7",
+        "conteggi": [
+          [
+            5296,
+            34,
+            0
+          ],
+          [
+            3654,
+            264,
+            1412
+          ],
+          [
+            2072,
+            539,
+            2719
+          ],
+          [
+            1247,
+            621,
+            3462
+          ]
+        ],
+        "distanze": {
+          "A": 1051,
+          "G11": 1783,
+          "G12": 1076
+        },
+        "percorso": "modelli/G13.txt"
+      },
+      {
+        "id": "G14",
+        "genitore": "A",
+        "seme": 3269806044,
+        "tentativo": 1,
+        "modifiche": [
+          {
+            "riga": 3,
+            "colonna": 0,
+            "prima": 12117,
+            "dopo": 14153
+          },
+          {
+            "riga": 4,
+            "colonna": 19,
+            "prima": 15,
+            "dopo": 7
+          },
+          {
+            "riga": 15,
+            "colonna": 18,
+            "prima": -16,
+            "dopo": -21
+          },
+          {
+            "riga": 10,
+            "colonna": 11,
+            "prima": -32,
+            "dopo": -35
+          },
+          {
+            "riga": 8,
+            "colonna": 21,
+            "prima": -69,
+            "dopo": -71
+          },
+          {
+            "riga": 2,
+            "colonna": 22,
+            "prima": 81,
+            "dopo": 76
+          },
+          {
+            "riga": 15,
+            "colonna": 23,
+            "prima": 87,
+            "dopo": 27
+          },
+          {
+            "riga": 7,
+            "colonna": 25,
+            "prima": 780,
+            "dopo": 807
+          },
+          {
+            "riga": 16,
+            "colonna": 0,
+            "prima": -21423,
+            "dopo": 86830
+          },
+          {
+            "riga": 16,
+            "colonna": 1,
+            "prima": -2934588,
+            "dopo": -2979087
+          }
+        ],
+        "sha256": "26df3a641e16538ada251b04dfb1b204a2f9e8cbfed80dfa3828d44fdc533e0d",
+        "firma": "ad01a6ee37f78cbba2d24b2ec5193ff1297b5950f9bd3ec771483036745244f7",
+        "conteggi": [
+          [
+            5292,
+            38,
+            0
+          ],
+          [
+            3560,
+            273,
+            1497
+          ],
+          [
+            1754,
+            645,
+            2931
+          ],
+          [
+            870,
+            774,
+            3686
+          ]
+        ],
+        "distanze": {
+          "A": 1546,
+          "G11": 1803,
+          "G12": 1318,
+          "G13": 1287
+        },
+        "percorso": "modelli/G14.txt"
+      }
+    ],
+    "scarti": []
+  }
+]
